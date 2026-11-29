@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T22:39:08.953Z",
+  "generated_at": "2026-11-29T22:54:11.612Z",
   "article_count": 50,
   "top_words": [
     [
@@ -23,11 +23,6 @@
       "anger"
     ],
     [
-      "majority",
-      5,
-      "joy"
-    ],
-    [
       "strike",
       5,
       "anger"
@@ -38,14 +33,9 @@
       "anger"
     ],
     [
-      "trump",
+      "majority",
       4,
-      "anger"
-    ],
-    [
-      "socialist",
-      4,
-      "anger"
+      "joy"
     ],
     [
       "power",
@@ -61,6 +51,11 @@
       "show",
       4,
       "trust"
+    ],
+    [
+      "socialist",
+      3,
+      "anger"
     ],
     [
       "general",
@@ -101,6 +96,11 @@
       "result",
       3,
       "anticipation"
+    ],
+    [
+      "trump",
+      3,
+      "anger"
     ],
     [
       "system",
@@ -379,13 +379,13 @@
     ]
   ],
   "emotion_totals": {
-    "joy": 29,
+    "joy": 28,
     "trust": 71,
     "fear": 41,
     "surprise": 10,
     "sadness": 11,
     "disgust": 3,
-    "anger": 100,
+    "anger": 98,
     "anticipation": 32
   }
 }
