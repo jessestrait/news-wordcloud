@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T15:50:47.182Z",
+  "generated_at": "2026-11-29T16:05:48.984Z",
   "article_count": 50,
   "top_words": [
     [
@@ -33,14 +33,14 @@
       "trust"
     ],
     [
+      "government",
+      4,
+      "fear"
+    ],
+    [
       "show",
       4,
       "trust"
-    ],
-    [
-      "government",
-      3,
-      "fear"
     ],
     [
       "top",
@@ -83,11 +83,6 @@
       "trust"
     ],
     [
-      "happened",
-      3,
-      "anticipation"
-    ],
-    [
       "young",
       3,
       "surprise"
@@ -101,6 +96,11 @@
       "hostage",
       3,
       "anger"
+    ],
+    [
+      "general",
+      2,
+      "trust"
     ],
     [
       "deal",
@@ -178,6 +178,11 @@
       "trust"
     ],
     [
+      "happened",
+      2,
+      "anticipation"
+    ],
+    [
       "law",
       2,
       "trust"
@@ -193,11 +198,6 @@
       "joy"
     ],
     [
-      "warns",
-      2,
-      "fear"
-    ],
-    [
       "expose",
       2,
       "fear"
@@ -206,11 +206,6 @@
       "looms",
       2,
       "fear"
-    ],
-    [
-      "chancellor",
-      2,
-      "trust"
     ],
     [
       "waiting",
@@ -224,6 +219,11 @@
     ],
     [
       "force",
+      2,
+      "anger"
+    ],
+    [
+      "vote",
       2,
       "anger"
     ],
@@ -385,7 +385,7 @@
     "surprise": 13,
     "sadness": 11,
     "disgust": 2,
-    "anger": 108,
-    "anticipation": 30
+    "anger": 107,
+    "anticipation": 29
   }
 }
