@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T21:53:38.614Z",
+  "generated_at": "2026-11-29T22:08:40.707Z",
   "article_count": 50,
   "top_words": [
     [
@@ -18,14 +18,9 @@
       "anger"
     ],
     [
-      "show",
+      "majority",
       5,
-      "trust"
-    ],
-    [
-      "result",
-      5,
-      "anticipation"
+      "joy"
     ],
     [
       "strike",
@@ -43,19 +38,14 @@
       "trust"
     ],
     [
-      "majority",
+      "trump",
       4,
-      "joy"
+      "anger"
     ],
     [
-      "victory",
+      "socialist",
       4,
-      "joy"
-    ],
-    [
-      "polls",
-      4,
-      "trust"
+      "anger"
     ],
     [
       "government",
@@ -63,12 +53,17 @@
       "fear"
     ],
     [
-      "socialist",
-      3,
-      "anger"
+      "show",
+      4,
+      "trust"
     ],
     [
       "general",
+      3,
+      "trust"
+    ],
+    [
+      "polls",
       3,
       "trust"
     ],
@@ -93,14 +88,19 @@
       "trust"
     ],
     [
+      "victory",
+      3,
+      "joy"
+    ],
+    [
       "ruling",
       3,
       "fear"
     ],
     [
-      "trump",
+      "result",
       3,
-      "anger"
+      "anticipation"
     ],
     [
       "system",
@@ -113,14 +113,14 @@
       "surprise"
     ],
     [
+      "vote",
+      3,
+      "anger"
+    ],
+    [
       "sex",
       3,
       "joy"
-    ],
-    [
-      "expected",
-      2,
-      "anticipation"
     ],
     [
       "letter",
@@ -229,16 +229,6 @@
     ],
     [
       "exploded",
-      2,
-      "anger"
-    ],
-    [
-      "suggest",
-      2,
-      "trust"
-    ],
-    [
-      "vote",
       2,
       "anger"
     ],
@@ -376,16 +366,26 @@
       "constant",
       1,
       "trust"
+    ],
+    [
+      "world",
+      1,
+      "trust"
+    ],
+    [
+      "ousts",
+      1,
+      "anger"
     ]
   ],
   "emotion_totals": {
     "joy": 29,
-    "trust": 73,
+    "trust": 70,
     "fear": 41,
     "surprise": 10,
     "sadness": 11,
     "disgust": 3,
-    "anger": 98,
-    "anticipation": 34
+    "anger": 101,
+    "anticipation": 31
   }
 }
