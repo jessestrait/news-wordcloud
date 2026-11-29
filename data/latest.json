@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T19:07:33.966Z",
+  "generated_at": "2026-11-29T19:22:35.856Z",
   "article_count": 50,
   "top_words": [
     [
@@ -33,6 +33,16 @@
       "trust"
     ],
     [
+      "show",
+      5,
+      "trust"
+    ],
+    [
+      "poll",
+      4,
+      "trust"
+    ],
+    [
       "general",
       4,
       "trust"
@@ -43,14 +53,9 @@
       "fear"
     ],
     [
-      "show",
-      4,
-      "trust"
-    ],
-    [
-      "polls",
+      "majority",
       3,
-      "trust"
+      "joy"
     ],
     [
       "found",
@@ -101,11 +106,6 @@
       "young",
       3,
       "surprise"
-    ],
-    [
-      "vote",
-      3,
-      "anger"
     ],
     [
       "sex",
@@ -228,6 +228,11 @@
       "anger"
     ],
     [
+      "vote",
+      2,
+      "anger"
+    ],
+    [
       "launched",
       2,
       "anticipation"
@@ -236,11 +241,6 @@
       "hit",
       2,
       "anger"
-    ],
-    [
-      "majority",
-      2,
-      "joy"
     ],
     [
       "official",
@@ -379,13 +379,13 @@
     ]
   ],
   "emotion_totals": {
-    "joy": 26,
-    "trust": 71,
+    "joy": 27,
+    "trust": 73,
     "fear": 40,
     "surprise": 10,
     "sadness": 12,
     "disgust": 3,
-    "anger": 99,
+    "anger": 98,
     "anticipation": 31
   }
 }
