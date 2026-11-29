@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T01:58:44.346Z",
+  "generated_at": "2026-11-29T02:13:47.062Z",
   "article_count": 50,
   "top_words": [
     [
@@ -8,18 +8,18 @@
       "anger"
     ],
     [
+      "war",
+      6,
+      "anger"
+    ],
+    [
       "people",
       6,
       "trust"
     ],
     [
-      "war",
-      5,
-      "anger"
-    ],
-    [
       "strike",
-      4,
+      5,
       "anger"
     ],
     [
@@ -30,6 +30,11 @@
     [
       "show",
       4,
+      "trust"
+    ],
+    [
+      "critical",
+      3,
       "trust"
     ],
     [
@@ -71,11 +76,6 @@
       "law",
       3,
       "trust"
-    ],
-    [
-      "warns",
-      3,
-      "fear"
     ],
     [
       "young",
@@ -188,9 +188,9 @@
       "joy"
     ],
     [
-      "critical",
+      "warns",
       2,
-      "trust"
+      "fear"
     ],
     [
       "expose",
@@ -268,9 +268,24 @@
       "anger"
     ],
     [
-      "guard",
-      2,
-      "fear"
+      "restricts",
+      1,
+      "sadness"
+    ],
+    [
+      "media",
+      1,
+      "disgust"
+    ],
+    [
+      "damage",
+      1,
+      "anger"
+    ],
+    [
+      "structures",
+      1,
+      "trust"
     ],
     [
       "expected",
@@ -348,6 +363,11 @@
       "anger"
     ],
     [
+      "guards",
+      1,
+      "fear"
+    ],
+    [
       "socialist",
       1,
       "anger"
@@ -356,36 +376,16 @@
       "devastating",
       1,
       "anger"
-    ],
-    [
-      "struggle",
-      1,
-      "anger"
-    ],
-    [
-      "unable",
-      1,
-      "sadness"
-    ],
-    [
-      "family",
-      1,
-      "joy"
-    ],
-    [
-      "football",
-      1,
-      "joy"
     ]
   ],
   "emotion_totals": {
     "joy": 29,
     "trust": 60,
-    "fear": 48,
+    "fear": 45,
     "surprise": 12,
-    "sadness": 10,
+    "sadness": 11,
     "disgust": 2,
-    "anger": 98,
+    "anger": 100,
     "anticipation": 29
   }
 }
