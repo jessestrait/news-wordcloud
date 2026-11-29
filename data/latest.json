@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T01:28:24.074Z",
+  "generated_at": "2026-11-29T01:43:26.000Z",
   "article_count": 50,
   "top_words": [
     [
@@ -108,14 +108,14 @@
       "anger"
     ],
     [
-      "bank",
-      2,
-      "trust"
-    ],
-    [
       "result",
       2,
       "anticipation"
+    ],
+    [
+      "bank",
+      2,
+      "trust"
     ],
     [
       "planning",
@@ -273,6 +273,16 @@
       "fear"
     ],
     [
+      "expected",
+      1,
+      "anticipation"
+    ],
+    [
+      "anger",
+      1,
+      "anger"
+    ],
+    [
       "leading",
       1,
       "trust"
@@ -286,16 +296,6 @@
       "grounds",
       1,
       "trust"
-    ],
-    [
-      "expected",
-      1,
-      "anticipation"
-    ],
-    [
-      "anger",
-      1,
-      "anger"
     ],
     [
       "building",
