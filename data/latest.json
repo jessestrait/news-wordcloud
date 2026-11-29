@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T14:50:20.998Z",
+  "generated_at": "2026-11-29T15:05:23.140Z",
   "article_count": 50,
   "top_words": [
     [
@@ -101,6 +101,11 @@
       "hostage",
       3,
       "anger"
+    ],
+    [
+      "deal",
+      2,
+      "surprise"
     ],
     [
       "aggression",
@@ -268,14 +273,9 @@
       "anger"
     ],
     [
-      "invites",
+      "reject",
       1,
-      "surprise"
-    ],
-    [
-      "caretaker",
-      1,
-      "trust"
+      "anger"
     ],
     [
       "unity",
@@ -380,12 +380,12 @@
   ],
   "emotion_totals": {
     "joy": 27,
-    "trust": 68,
+    "trust": 67,
     "fear": 44,
     "surprise": 13,
     "sadness": 11,
     "disgust": 2,
-    "anger": 107,
+    "anger": 108,
     "anticipation": 30
   }
 }
