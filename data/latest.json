@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T16:51:26.003Z",
+  "generated_at": "2026-11-29T17:06:28.319Z",
   "article_count": 50,
   "top_words": [
     [
@@ -41,6 +41,11 @@
       "show",
       4,
       "trust"
+    ],
+    [
+      "found",
+      3,
+      "joy"
     ],
     [
       "top",
@@ -103,6 +108,11 @@
       "trust"
     ],
     [
+      "doubt",
+      2,
+      "fear"
+    ],
+    [
       "deal",
       2,
       "surprise"
@@ -116,6 +126,11 @@
       "threat",
       2,
       "anger"
+    ],
+    [
+      "case",
+      2,
+      "fear"
     ],
     [
       "president",
@@ -208,11 +223,6 @@
       "fear"
     ],
     [
-      "waiting",
-      2,
-      "anticipation"
-    ],
-    [
       "exploded",
       2,
       "anger"
@@ -258,11 +268,6 @@
       "anger"
     ],
     [
-      "found",
-      2,
-      "joy"
-    ],
-    [
       "allegations",
       2,
       "anger"
@@ -271,6 +276,26 @@
       "tackle",
       2,
       "anger"
+    ],
+    [
+      "disease",
+      1,
+      "anger"
+    ],
+    [
+      "lethal",
+      1,
+      "fear"
+    ],
+    [
+      "wild",
+      1,
+      "surprise"
+    ],
+    [
+      "bovine",
+      1,
+      "disgust"
     ],
     [
       "reject",
@@ -348,44 +373,19 @@
       "anger"
     ],
     [
-      "case",
-      1,
-      "fear"
-    ],
-    [
       "crimes",
       1,
       "anger"
-    ],
-    [
-      "humanity",
-      1,
-      "joy"
-    ],
-    [
-      "criminal",
-      1,
-      "anger"
-    ],
-    [
-      "related",
-      1,
-      "trust"
-    ],
-    [
-      "restricts",
-      1,
-      "sadness"
     ]
   ],
   "emotion_totals": {
     "joy": 27,
     "trust": 67,
-    "fear": 44,
-    "surprise": 13,
+    "fear": 47,
+    "surprise": 14,
     "sadness": 11,
-    "disgust": 2,
-    "anger": 107,
-    "anticipation": 29
+    "disgust": 3,
+    "anger": 108,
+    "anticipation": 28
   }
 }
