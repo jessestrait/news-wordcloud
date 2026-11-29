@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T19:22:35.856Z",
+  "generated_at": "2026-11-29T19:37:37.947Z",
   "article_count": 50,
   "top_words": [
     [
@@ -33,11 +33,6 @@
       "trust"
     ],
     [
-      "show",
-      5,
-      "trust"
-    ],
-    [
       "poll",
       4,
       "trust"
@@ -51,6 +46,11 @@
       "government",
       4,
       "fear"
+    ],
+    [
+      "show",
+      4,
+      "trust"
     ],
     [
       "majority",
@@ -111,6 +111,11 @@
       "sex",
       3,
       "joy"
+    ],
+    [
+      "voting",
+      2,
+      "anger"
     ],
     [
       "socialist",
@@ -318,11 +323,6 @@
       "anger"
     ],
     [
-      "voting",
-      1,
-      "anger"
-    ],
-    [
       "creeping",
       1,
       "anticipation"
@@ -380,12 +380,12 @@
   ],
   "emotion_totals": {
     "joy": 27,
-    "trust": 73,
+    "trust": 72,
     "fear": 40,
     "surprise": 10,
     "sadness": 12,
     "disgust": 3,
-    "anger": 98,
+    "anger": 99,
     "anticipation": 31
   }
 }
