@@ -1,11 +1,16 @@
 {
-  "generated_at": "2026-11-29T22:24:06.224Z",
+  "generated_at": "2026-11-29T22:39:08.953Z",
   "article_count": 50,
   "top_words": [
     [
       "war",
       7,
       "anger"
+    ],
+    [
+      "people",
+      6,
+      "trust"
     ],
     [
       "leader",
@@ -33,11 +38,6 @@
       "anger"
     ],
     [
-      "people",
-      5,
-      "trust"
-    ],
-    [
       "trump",
       4,
       "anger"
@@ -46,6 +46,11 @@
       "socialist",
       4,
       "anger"
+    ],
+    [
+      "power",
+      4,
+      "anticipation"
     ],
     [
       "government",
@@ -78,11 +83,6 @@
       "trust"
     ],
     [
-      "power",
-      3,
-      "anticipation"
-    ],
-    [
       "critical",
       3,
       "trust"
@@ -111,11 +111,6 @@
       "young",
       3,
       "surprise"
-    ],
-    [
-      "vote",
-      3,
-      "anger"
     ],
     [
       "sex",
@@ -229,6 +224,11 @@
     ],
     [
       "exploded",
+      2,
+      "anger"
+    ],
+    [
+      "vote",
       2,
       "anger"
     ],
@@ -380,12 +380,12 @@
   ],
   "emotion_totals": {
     "joy": 29,
-    "trust": 70,
+    "trust": 71,
     "fear": 41,
     "surprise": 10,
     "sadness": 11,
     "disgust": 3,
-    "anger": 101,
-    "anticipation": 31
+    "anger": 100,
+    "anticipation": 32
   }
 }
