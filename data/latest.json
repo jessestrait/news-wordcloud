@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T17:51:53.381Z",
+  "generated_at": "2026-11-29T18:06:55.991Z",
   "article_count": 50,
   "top_words": [
     [
@@ -14,7 +14,7 @@
     ],
     [
       "leader",
-      5,
+      6,
       "trust"
     ],
     [
@@ -58,11 +58,6 @@
       "anticipation"
     ],
     [
-      "killed",
-      3,
-      "fear"
-    ],
-    [
       "critical",
       3,
       "trust"
@@ -93,19 +88,24 @@
       "surprise"
     ],
     [
+      "vote",
+      3,
+      "anger"
+    ],
+    [
       "sex",
       3,
       "joy"
     ],
     [
-      "hostage",
-      3,
-      "anger"
-    ],
-    [
       "general",
       2,
       "trust"
+    ],
+    [
+      "letter",
+      2,
+      "anticipation"
     ],
     [
       "doubt",
@@ -128,11 +128,6 @@
       "anger"
     ],
     [
-      "case",
-      2,
-      "fear"
-    ],
-    [
       "president",
       2,
       "trust"
@@ -141,6 +136,11 @@
       "court",
       2,
       "anger"
+    ],
+    [
+      "killed",
+      2,
+      "fear"
     ],
     [
       "result",
@@ -228,16 +228,6 @@
       "anger"
     ],
     [
-      "force",
-      2,
-      "anger"
-    ],
-    [
-      "vote",
-      2,
-      "anger"
-    ],
-    [
       "launched",
       2,
       "anticipation"
@@ -251,11 +241,6 @@
       "majority",
       2,
       "joy"
-    ],
-    [
-      "fear",
-      2,
-      "anger"
     ],
     [
       "official",
@@ -273,9 +258,29 @@
       "anger"
     ],
     [
-      "tackle",
-      2,
+      "restrictions",
+      1,
       "anger"
+    ],
+    [
+      "neutrality",
+      1,
+      "trust"
+    ],
+    [
+      "conflicts",
+      1,
+      "anger"
+    ],
+    [
+      "forgotten",
+      1,
+      "sadness"
+    ],
+    [
+      "history",
+      1,
+      "trust"
     ],
     [
       "disease",
@@ -288,14 +293,14 @@
       "fear"
     ],
     [
-      "wild",
-      1,
-      "surprise"
-    ],
-    [
       "bovine",
       1,
       "disgust"
+    ],
+    [
+      "wild",
+      1,
+      "surprise"
     ],
     [
       "reject",
@@ -371,21 +376,16 @@
       "ousts",
       1,
       "anger"
-    ],
-    [
-      "crimes",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
-    "joy": 27,
-    "trust": 67,
-    "fear": 47,
-    "surprise": 14,
-    "sadness": 11,
+    "joy": 26,
+    "trust": 68,
+    "fear": 43,
+    "surprise": 12,
+    "sadness": 12,
     "disgust": 3,
-    "anger": 108,
-    "anticipation": 28
+    "anger": 101,
+    "anticipation": 30
   }
 }
