@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T09:47:57.037Z",
+  "generated_at": "2026-11-29T10:02:59.164Z",
   "article_count": 50,
   "top_words": [
     [
@@ -18,6 +18,11 @@
       "anger"
     ],
     [
+      "attack",
+      5,
+      "anger"
+    ],
+    [
       "people",
       5,
       "trust"
@@ -31,11 +36,6 @@
       "leader",
       4,
       "trust"
-    ],
-    [
-      "attack",
-      4,
-      "anger"
     ],
     [
       "show",
@@ -83,11 +83,6 @@
       "surprise"
     ],
     [
-      "space",
-      3,
-      "joy"
-    ],
-    [
       "sex",
       3,
       "joy"
@@ -98,7 +93,7 @@
       "anger"
     ],
     [
-      "vote",
+      "aggression",
       2,
       "anger"
     ],
@@ -273,6 +268,31 @@
       "anger"
     ],
     [
+      "creeping",
+      1,
+      "anticipation"
+    ],
+    [
+      "continuing",
+      1,
+      "trust"
+    ],
+    [
+      "bombard",
+      1,
+      "anger"
+    ],
+    [
+      "launching",
+      1,
+      "anticipation"
+    ],
+    [
+      "voting",
+      1,
+      "anger"
+    ],
+    [
       "socialist",
       1,
       "anger"
@@ -356,36 +376,16 @@
       "expected",
       1,
       "anticipation"
-    ],
-    [
-      "anger",
-      1,
-      "anger"
-    ],
-    [
-      "leading",
-      1,
-      "trust"
-    ],
-    [
-      "abuses",
-      1,
-      "anger"
-    ],
-    [
-      "grounds",
-      1,
-      "trust"
     ]
   ],
   "emotion_totals": {
-    "joy": 29,
-    "trust": 63,
-    "fear": 44,
+    "joy": 27,
+    "trust": 64,
+    "fear": 43,
     "surprise": 12,
     "sadness": 11,
     "disgust": 2,
-    "anger": 104,
-    "anticipation": 29
+    "anger": 107,
+    "anticipation": 31
   }
 }
