@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T10:33:16.577Z",
+  "generated_at": "2026-11-29T10:48:18.436Z",
   "article_count": 50,
   "top_words": [
     [
@@ -268,6 +268,16 @@
       "anger"
     ],
     [
+      "voting",
+      1,
+      "anger"
+    ],
+    [
+      "socialist",
+      1,
+      "anger"
+    ],
+    [
       "creeping",
       1,
       "anticipation"
@@ -286,16 +296,6 @@
       "launching",
       1,
       "anticipation"
-    ],
-    [
-      "voting",
-      1,
-      "anger"
-    ],
-    [
-      "socialist",
-      1,
-      "anger"
     ],
     [
       "constantly",
