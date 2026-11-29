@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T23:39:50.157Z",
+  "generated_at": "2026-11-29T23:54:52.678Z",
   "article_count": 50,
   "top_words": [
     [
@@ -38,11 +38,6 @@
       "joy"
     ],
     [
-      "power",
-      4,
-      "anticipation"
-    ],
-    [
       "government",
       4,
       "fear"
@@ -51,6 +46,11 @@
       "show",
       4,
       "trust"
+    ],
+    [
+      "happened",
+      3,
+      "anticipation"
     ],
     [
       "socialist",
@@ -76,6 +76,11 @@
       "top",
       3,
       "trust"
+    ],
+    [
+      "power",
+      3,
+      "anticipation"
     ],
     [
       "critical",
@@ -189,11 +194,6 @@
     ],
     [
       "game",
-      2,
-      "anticipation"
-    ],
-    [
-      "happened",
       2,
       "anticipation"
     ],
