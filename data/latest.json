@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T20:53:15.024Z",
+  "generated_at": "2026-11-29T21:08:17.479Z",
   "article_count": 50,
   "top_words": [
     [
@@ -38,14 +38,9 @@
       "trust"
     ],
     [
-      "general",
+      "majority",
       4,
-      "trust"
-    ],
-    [
-      "government",
-      4,
-      "fear"
+      "joy"
     ],
     [
       "result",
@@ -53,19 +48,29 @@
       "anticipation"
     ],
     [
+      "socialist",
+      3,
+      "anger"
+    ],
+    [
+      "general",
+      3,
+      "trust"
+    ],
+    [
       "polls",
       3,
       "trust"
     ],
     [
-      "majority",
+      "found",
       3,
       "joy"
     ],
     [
-      "found",
+      "government",
       3,
-      "joy"
+      "fear"
     ],
     [
       "top",
@@ -108,14 +113,19 @@
       "surprise"
     ],
     [
+      "vote",
+      3,
+      "anger"
+    ],
+    [
       "sex",
       3,
       "joy"
     ],
     [
-      "socialist",
+      "expected",
       2,
-      "anger"
+      "anticipation"
     ],
     [
       "letter",
@@ -228,11 +238,6 @@
       "anger"
     ],
     [
-      "vote",
-      2,
-      "anger"
-    ],
-    [
       "launched",
       2,
       "anticipation"
@@ -251,6 +256,16 @@
       "torture",
       2,
       "anger"
+    ],
+    [
+      "counted",
+      1,
+      "trust"
+    ],
+    [
+      "rule",
+      1,
+      "fear"
     ],
     [
       "restrictions",
@@ -361,31 +376,16 @@
       "constant",
       1,
       "trust"
-    ],
-    [
-      "world",
-      1,
-      "trust"
-    ],
-    [
-      "ousts",
-      1,
-      "anger"
-    ],
-    [
-      "case",
-      1,
-      "fear"
     ]
   ],
   "emotion_totals": {
-    "joy": 27,
+    "joy": 28,
     "trust": 72,
     "fear": 40,
     "surprise": 10,
     "sadness": 12,
     "disgust": 3,
-    "anger": 98,
-    "anticipation": 32
+    "anger": 100,
+    "anticipation": 33
   }
 }
