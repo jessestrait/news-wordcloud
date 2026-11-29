@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-11-29T03:59:59.384Z",
+  "generated_at": "2026-11-29T04:15:01.922Z",
   "article_count": 50,
   "top_words": [
     [
-      "gaza",
+      "war",
       7,
       "anger"
     ],
     [
-      "war",
-      6,
+      "gaza",
+      7,
       "anger"
     ],
     [
@@ -23,6 +23,11 @@
       "anger"
     ],
     [
+      "leader",
+      4,
+      "trust"
+    ],
+    [
       "power",
       4,
       "anticipation"
@@ -31,6 +36,11 @@
       "show",
       4,
       "trust"
+    ],
+    [
+      "killed",
+      3,
+      "fear"
     ],
     [
       "critical",
@@ -58,11 +68,6 @@
       "anger"
     ],
     [
-      "leader",
-      3,
-      "trust"
-    ],
-    [
       "system",
       3,
       "trust"
@@ -81,11 +86,6 @@
       "young",
       3,
       "surprise"
-    ],
-    [
-      "hit",
-      3,
-      "anger"
     ],
     [
       "space",
@@ -108,6 +108,16 @@
       "anger"
     ],
     [
+      "president",
+      2,
+      "trust"
+    ],
+    [
+      "court",
+      2,
+      "anger"
+    ],
+    [
       "result",
       2,
       "anticipation"
@@ -126,11 +136,6 @@
       "hopes",
       2,
       "surprise"
-    ],
-    [
-      "killed",
-      2,
-      "fear"
     ],
     [
       "vote",
@@ -233,14 +238,14 @@
       "anticipation"
     ],
     [
+      "hit",
+      2,
+      "anger"
+    ],
+    [
       "majority",
       2,
       "joy"
-    ],
-    [
-      "experts",
-      2,
-      "trust"
     ],
     [
       "official",
@@ -266,6 +271,26 @@
       "tackle",
       2,
       "anger"
+    ],
+    [
+      "crimes",
+      1,
+      "anger"
+    ],
+    [
+      "humanity",
+      1,
+      "joy"
+    ],
+    [
+      "criminal",
+      1,
+      "anger"
+    ],
+    [
+      "related",
+      1,
+      "trust"
     ],
     [
       "restricts",
@@ -351,41 +376,16 @@
       "deportations",
       1,
       "anger"
-    ],
-    [
-      "charity",
-      1,
-      "joy"
-    ],
-    [
-      "denounce",
-      1,
-      "anger"
-    ],
-    [
-      "guards",
-      1,
-      "fear"
-    ],
-    [
-      "socialist",
-      1,
-      "anger"
-    ],
-    [
-      "devastating",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
-    "joy": 29,
-    "trust": 60,
-    "fear": 45,
+    "joy": 30,
+    "trust": 62,
+    "fear": 43,
     "surprise": 12,
     "sadness": 11,
     "disgust": 2,
-    "anger": 100,
+    "anger": 103,
     "anticipation": 29
   }
 }
