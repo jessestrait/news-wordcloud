@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T15:02:26.836Z",
+  "generated_at": "2026-11-30T15:17:29.044Z",
   "article_count": 50,
   "top_words": [
     [
@@ -53,12 +53,12 @@
       "trust"
     ],
     [
-      "court",
+      "trump",
       3,
       "anger"
     ],
     [
-      "trump",
+      "court",
       3,
       "anger"
     ],
@@ -223,6 +223,16 @@
       "anger"
     ],
     [
+      "invites",
+      1,
+      "surprise"
+    ],
+    [
+      "speculation",
+      1,
+      "fear"
+    ],
+    [
       "resigns",
       1,
       "anger"
@@ -321,16 +331,6 @@
       "happens",
       1,
       "anticipation"
-    ],
-    [
-      "invites",
-      1,
-      "surprise"
-    ],
-    [
-      "speculation",
-      1,
-      "fear"
     ],
     [
       "alive",
