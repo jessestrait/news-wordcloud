@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-11-30T06:42:57.063Z",
+  "generated_at": "2026-11-30T06:57:58.809Z",
   "article_count": 50,
   "top_words": [
-    [
-      "leader",
-      7,
-      "trust"
-    ],
     [
       "war",
       7,
       "anger"
+    ],
+    [
+      "leader",
+      7,
+      "trust"
     ],
     [
       "strike",
@@ -28,9 +28,14 @@
       "anger"
     ],
     [
-      "people",
+      "socialist",
       5,
-      "trust"
+      "anger"
+    ],
+    [
+      "government",
+      5,
+      "fear"
     ],
     [
       "trump",
@@ -38,19 +43,14 @@
       "anger"
     ],
     [
-      "socialist",
+      "people",
       4,
-      "anger"
+      "trust"
     ],
     [
       "majority",
       4,
       "joy"
-    ],
-    [
-      "government",
-      4,
-      "fear"
     ],
     [
       "law",
@@ -106,6 +106,16 @@
       "result",
       3,
       "anticipation"
+    ],
+    [
+      "broke",
+      2,
+      "fear"
+    ],
+    [
+      "rule",
+      2,
+      "fear"
     ],
     [
       "triumph",
@@ -223,36 +233,6 @@
       "anticipation"
     ],
     [
-      "speculation",
-      1,
-      "fear"
-    ],
-    [
-      "surge",
-      1,
-      "surprise"
-    ],
-    [
-      "stolen",
-      1,
-      "anger"
-    ],
-    [
-      "tightened",
-      1,
-      "anger"
-    ],
-    [
-      "theft",
-      1,
-      "anger"
-    ],
-    [
-      "hail",
-      1,
-      "trust"
-    ],
-    [
       "alive",
       1,
       "joy"
@@ -283,6 +263,36 @@
       "anticipation"
     ],
     [
+      "speculation",
+      1,
+      "fear"
+    ],
+    [
+      "surge",
+      1,
+      "surprise"
+    ],
+    [
+      "stolen",
+      1,
+      "anger"
+    ],
+    [
+      "tightened",
+      1,
+      "anger"
+    ],
+    [
+      "theft",
+      1,
+      "anger"
+    ],
+    [
+      "hail",
+      1,
+      "trust"
+    ],
+    [
       "jails",
       1,
       "fear"
@@ -306,11 +316,6 @@
       "administrative",
       1,
       "trust"
-    ],
-    [
-      "rule",
-      1,
-      "fear"
     ],
     [
       "restrictions",
@@ -371,21 +376,16 @@
       "reject",
       1,
       "anger"
-    ],
-    [
-      "unity",
-      1,
-      "trust"
     ]
   ],
   "emotion_totals": {
     "joy": 27,
-    "trust": 67,
-    "fear": 38,
+    "trust": 66,
+    "fear": 41,
     "surprise": 9,
     "sadness": 10,
     "disgust": 3,
-    "anger": 94,
+    "anger": 93,
     "anticipation": 31
   }
 }
