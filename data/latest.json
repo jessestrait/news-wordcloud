@@ -1,16 +1,11 @@
 {
-  "generated_at": "2026-11-30T01:40:36.513Z",
+  "generated_at": "2026-11-30T01:55:38.371Z",
   "article_count": 50,
   "top_words": [
     [
       "war",
       7,
       "anger"
-    ],
-    [
-      "people",
-      6,
-      "trust"
     ],
     [
       "leader",
@@ -43,6 +38,11 @@
       "joy"
     ],
     [
+      "people",
+      4,
+      "trust"
+    ],
+    [
       "government",
       4,
       "fear"
@@ -66,11 +66,6 @@
       "polls",
       3,
       "trust"
-    ],
-    [
-      "found",
-      3,
-      "joy"
     ],
     [
       "top",
@@ -108,19 +103,24 @@
       "anger"
     ],
     [
-      "young",
+      "law",
       3,
-      "surprise"
+      "trust"
     ],
     [
-      "sex",
-      3,
+      "family",
+      2,
       "joy"
     ],
     [
       "letter",
       2,
       "anticipation"
+    ],
+    [
+      "found",
+      2,
+      "joy"
     ],
     [
       "deal",
@@ -173,11 +173,6 @@
       "anger"
     ],
     [
-      "never",
-      2,
-      "fear"
-    ],
-    [
       "death",
       2,
       "sadness"
@@ -191,11 +186,6 @@
       "game",
       2,
       "anticipation"
-    ],
-    [
-      "law",
-      2,
-      "trust"
     ],
     [
       "public",
@@ -246,6 +236,31 @@
       "torture",
       2,
       "anger"
+    ],
+    [
+      "jails",
+      1,
+      "fear"
+    ],
+    [
+      "condemned",
+      1,
+      "anger"
+    ],
+    [
+      "jailing",
+      1,
+      "fear"
+    ],
+    [
+      "special",
+      1,
+      "joy"
+    ],
+    [
+      "administrative",
+      1,
+      "trust"
     ],
     [
       "triumph",
@@ -361,28 +376,13 @@
       "passengers",
       1,
       "anticipation"
-    ],
-    [
-      "constant",
-      1,
-      "trust"
-    ],
-    [
-      "world",
-      1,
-      "trust"
-    ],
-    [
-      "ousts",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
-    "joy": 28,
-    "trust": 68,
-    "fear": 40,
-    "surprise": 10,
+    "joy": 26,
+    "trust": 67,
+    "fear": 41,
+    "surprise": 8,
     "sadness": 9,
     "disgust": 3,
     "anger": 97,
