@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T18:19:28.005Z",
+  "generated_at": "2026-11-30T18:34:30.905Z",
   "article_count": 50,
   "top_words": [
     [
@@ -23,11 +23,6 @@
       "anger"
     ],
     [
-      "majority",
-      5,
-      "joy"
-    ],
-    [
       "strike",
       5,
       "anger"
@@ -43,9 +38,9 @@
       "anticipation"
     ],
     [
-      "power",
+      "majority",
       4,
-      "anticipation"
+      "joy"
     ],
     [
       "critical",
@@ -73,6 +68,11 @@
       "anger"
     ],
     [
+      "power",
+      3,
+      "anticipation"
+    ],
+    [
       "court",
       3,
       "anger"
@@ -88,14 +88,9 @@
       "trust"
     ],
     [
-      "result",
-      3,
-      "anticipation"
-    ],
-    [
-      "show",
-      3,
-      "trust"
+      "police",
+      2,
+      "fear"
     ],
     [
       "force",
@@ -173,9 +168,9 @@
       "joy"
     ],
     [
-      "ruling",
+      "result",
       2,
-      "fear"
+      "anticipation"
     ],
     [
       "bank",
@@ -184,6 +179,11 @@
     ],
     [
       "planning",
+      2,
+      "trust"
+    ],
+    [
+      "shows",
       2,
       "trust"
     ],
@@ -221,6 +221,11 @@
       "vote",
       2,
       "anger"
+    ],
+    [
+      "accidentally",
+      1,
+      "surprise"
     ],
     [
       "slave",
@@ -371,21 +376,16 @@
       "rubble",
       1,
       "fear"
-    ],
-    [
-      "rescued",
-      1,
-      "surprise"
     ]
   ],
   "emotion_totals": {
-    "joy": 26,
-    "trust": 63,
-    "fear": 37,
-    "surprise": 9,
+    "joy": 25,
+    "trust": 61,
+    "fear": 38,
+    "surprise": 10,
     "sadness": 10,
     "disgust": 4,
-    "anger": 101,
-    "anticipation": 37
+    "anger": 100,
+    "anticipation": 34
   }
 }
