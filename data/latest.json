@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T11:30:26.768Z",
+  "generated_at": "2026-11-30T11:45:29.374Z",
   "article_count": 50,
   "top_words": [
     [
@@ -28,14 +28,14 @@
       "anger"
     ],
     [
-      "people",
-      5,
-      "trust"
-    ],
-    [
       "majority",
       5,
       "joy"
+    ],
+    [
+      "people",
+      5,
+      "trust"
     ],
     [
       "government",
@@ -233,6 +233,11 @@
       "anticipation"
     ],
     [
+      "winners",
+      1,
+      "surprise"
+    ],
+    [
       "resigns",
       1,
       "anger"
@@ -241,11 +246,6 @@
       "immigrant",
       1,
       "fear"
-    ],
-    [
-      "winners",
-      1,
-      "surprise"
     ],
     [
       "killings",
