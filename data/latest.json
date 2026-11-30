@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T09:29:31.323Z",
+  "generated_at": "2026-11-30T09:44:33.724Z",
   "article_count": 50,
   "top_words": [
     [
@@ -13,6 +13,11 @@
       "trust"
     ],
     [
+      "government",
+      6,
+      "fear"
+    ],
+    [
       "strike",
       6,
       "anger"
@@ -23,29 +28,19 @@
       "anger"
     ],
     [
+      "people",
+      5,
+      "trust"
+    ],
+    [
       "socialist",
       5,
       "anger"
     ],
     [
-      "government",
-      5,
-      "fear"
-    ],
-    [
       "attack",
       5,
       "anger"
-    ],
-    [
-      "trump",
-      4,
-      "anger"
-    ],
-    [
-      "people",
-      4,
-      "trust"
     ],
     [
       "majority",
@@ -73,6 +68,11 @@
       "anger"
     ],
     [
+      "trump",
+      3,
+      "anger"
+    ],
+    [
       "polls",
       3,
       "trust"
@@ -81,11 +81,6 @@
       "kill",
       3,
       "fear"
-    ],
-    [
-      "happened",
-      3,
-      "anticipation"
     ],
     [
       "top",
@@ -111,6 +106,11 @@
       "result",
       3,
       "anticipation"
+    ],
+    [
+      "anti",
+      2,
+      "anger"
     ],
     [
       "crimes",
@@ -153,24 +153,14 @@
       "joy"
     ],
     [
-      "letter",
+      "happened",
       2,
       "anticipation"
     ],
     [
-      "deal",
+      "letter",
       2,
-      "surprise"
-    ],
-    [
-      "aggression",
-      2,
-      "anger"
-    ],
-    [
-      "president",
-      2,
-      "trust"
+      "anticipation"
     ],
     [
       "killed",
@@ -186,11 +176,6 @@
       "planning",
       2,
       "trust"
-    ],
-    [
-      "hopes",
-      2,
-      "surprise"
     ],
     [
       "fight",
@@ -241,6 +226,11 @@
       "launched",
       2,
       "anticipation"
+    ],
+    [
+      "immigrant",
+      1,
+      "fear"
     ],
     [
       "killings",
@@ -376,16 +366,26 @@
       "lethal",
       1,
       "fear"
+    ],
+    [
+      "bovine",
+      1,
+      "disgust"
+    ],
+    [
+      "wild",
+      1,
+      "surprise"
     ]
   ],
   "emotion_totals": {
     "joy": 27,
     "trust": 66,
-    "fear": 41,
-    "surprise": 9,
+    "fear": 42,
+    "surprise": 7,
     "sadness": 10,
     "disgust": 3,
-    "anger": 97,
-    "anticipation": 32
+    "anger": 96,
+    "anticipation": 31
   }
 }
