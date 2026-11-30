@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T13:46:42.127Z",
+  "generated_at": "2026-11-30T14:01:44.420Z",
   "article_count": 50,
   "top_words": [
     [
@@ -23,19 +23,14 @@
       "joy"
     ],
     [
-      "strike",
-      6,
-      "anger"
-    ],
-    [
-      "gaza",
-      6,
-      "anger"
-    ],
-    [
       "government",
       5,
       "fear"
+    ],
+    [
+      "strike",
+      5,
+      "anger"
     ],
     [
       "attack",
@@ -46,6 +41,11 @@
       "critical",
       4,
       "trust"
+    ],
+    [
+      "gaza",
+      4,
+      "anger"
     ],
     [
       "law",
@@ -71,11 +71,6 @@
       "polls",
       3,
       "trust"
-    ],
-    [
-      "kill",
-      3,
-      "fear"
     ],
     [
       "people",
@@ -126,6 +121,11 @@
       "general",
       2,
       "trust"
+    ],
+    [
+      "kill",
+      2,
+      "fear"
     ],
     [
       "broke",
@@ -183,11 +183,6 @@
       "anger"
     ],
     [
-      "death",
-      2,
-      "sadness"
-    ],
-    [
       "laser",
       2,
       "trust"
@@ -229,6 +224,26 @@
     ],
     [
       "lost",
+      1,
+      "sadness"
+    ],
+    [
+      "present",
+      1,
+      "surprise"
+    ],
+    [
+      "renovated",
+      1,
+      "anticipation"
+    ],
+    [
+      "art",
+      1,
+      "sadness"
+    ],
+    [
+      "fall",
       1,
       "sadness"
     ],
@@ -361,31 +376,16 @@
       "condemned",
       1,
       "anger"
-    ],
-    [
-      "jailing",
-      1,
-      "fear"
-    ],
-    [
-      "special",
-      1,
-      "joy"
-    ],
-    [
-      "administrative",
-      1,
-      "trust"
     ]
   ],
   "emotion_totals": {
-    "joy": 27,
-    "trust": 63,
-    "fear": 41,
-    "surprise": 9,
+    "joy": 26,
+    "trust": 62,
+    "fear": 40,
+    "surprise": 10,
     "sadness": 12,
     "disgust": 4,
-    "anger": 100,
-    "anticipation": 31
+    "anger": 97,
+    "anticipation": 32
   }
 }
