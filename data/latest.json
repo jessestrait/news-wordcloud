@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T17:49:22.033Z",
+  "generated_at": "2026-11-30T18:04:25.130Z",
   "article_count": 50,
   "top_words": [
     [
@@ -8,14 +8,14 @@
       "anger"
     ],
     [
+      "government",
+      8,
+      "fear"
+    ],
+    [
       "leader",
       8,
       "trust"
-    ],
-    [
-      "government",
-      7,
-      "fear"
     ],
     [
       "socialist",
@@ -36,6 +36,16 @@
       "attack",
       5,
       "anger"
+    ],
+    [
+      "letter",
+      4,
+      "anticipation"
+    ],
+    [
+      "power",
+      4,
+      "anticipation"
     ],
     [
       "critical",
@@ -76,11 +86,6 @@
       "top",
       3,
       "trust"
-    ],
-    [
-      "power",
-      3,
-      "anticipation"
     ],
     [
       "result",
@@ -158,11 +163,6 @@
       "joy"
     ],
     [
-      "letter",
-      2,
-      "anticipation"
-    ],
-    [
       "killed",
       2,
       "fear"
@@ -220,6 +220,26 @@
     [
       "vote",
       2,
+      "anger"
+    ],
+    [
+      "slave",
+      1,
+      "anger"
+    ],
+    [
+      "trade",
+      1,
+      "trust"
+    ],
+    [
+      "violations",
+      1,
+      "anger"
+    ],
+    [
+      "abandonment",
+      1,
       "anger"
     ],
     [
@@ -283,9 +303,9 @@
       "sadness"
     ],
     [
-      "fall",
+      "mighty",
       1,
-      "sadness"
+      "anger"
     ],
     [
       "bear",
@@ -356,36 +376,16 @@
       "rescued",
       1,
       "surprise"
-    ],
-    [
-      "mother",
-      1,
-      "sadness"
-    ],
-    [
-      "governor",
-      1,
-      "trust"
-    ],
-    [
-      "coming",
-      1,
-      "anticipation"
-    ],
-    [
-      "surge",
-      1,
-      "surprise"
     ]
   ],
   "emotion_totals": {
     "joy": 26,
     "trust": 63,
-    "fear": 38,
+    "fear": 37,
     "surprise": 9,
-    "sadness": 12,
+    "sadness": 10,
     "disgust": 4,
-    "anger": 98,
-    "anticipation": 34
+    "anger": 101,
+    "anticipation": 37
   }
 }
