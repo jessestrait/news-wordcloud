@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-11-30T12:00:54.048Z",
+  "generated_at": "2026-11-30T12:15:56.928Z",
   "article_count": 50,
   "top_words": [
-    [
-      "leader",
-      8,
-      "trust"
-    ],
     [
       "war",
       8,
       "anger"
     ],
     [
-      "majority",
-      6,
-      "joy"
+      "leader",
+      7,
+      "trust"
     ],
     [
       "socialist",
       6,
       "anger"
+    ],
+    [
+      "majority",
+      6,
+      "joy"
     ],
     [
       "strike",
@@ -41,11 +41,6 @@
       "attack",
       5,
       "anger"
-    ],
-    [
-      "people",
-      4,
-      "trust"
     ],
     [
       "critical",
@@ -83,6 +78,11 @@
       "fear"
     ],
     [
+      "people",
+      3,
+      "trust"
+    ],
+    [
       "top",
       3,
       "trust"
@@ -101,6 +101,11 @@
       "result",
       3,
       "anticipation"
+    ],
+    [
+      "president",
+      2,
+      "trust"
     ],
     [
       "crimes",
@@ -238,14 +243,14 @@
       "sadness"
     ],
     [
-      "winners",
-      1,
-      "surprise"
-    ],
-    [
       "killings",
       1,
       "anger"
+    ],
+    [
+      "winners",
+      1,
+      "surprise"
     ],
     [
       "invites",
@@ -371,16 +376,11 @@
       "found",
       1,
       "joy"
-    ],
-    [
-      "disease",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
     "joy": 28,
-    "trust": 65,
+    "trust": 64,
     "fear": 40,
     "surprise": 9,
     "sadness": 11,
