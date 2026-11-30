@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-11-30T08:59:08.698Z",
+  "generated_at": "2026-11-30T09:14:11.404Z",
   "article_count": 50,
   "top_words": [
     [
-      "war",
-      7,
-      "anger"
+      "leader",
+      8,
+      "trust"
     ],
     [
-      "leader",
-      7,
-      "trust"
+      "war",
+      8,
+      "anger"
     ],
     [
       "strike",
@@ -68,6 +68,11 @@
       "trust"
     ],
     [
+      "court",
+      3,
+      "anger"
+    ],
+    [
       "polls",
       3,
       "trust"
@@ -106,6 +111,21 @@
       "result",
       3,
       "anticipation"
+    ],
+    [
+      "crimes",
+      2,
+      "anger"
+    ],
+    [
+      "humanity",
+      2,
+      "joy"
+    ],
+    [
+      "criminal",
+      2,
+      "anger"
     ],
     [
       "general",
@@ -151,11 +171,6 @@
       "president",
       2,
       "trust"
-    ],
-    [
-      "court",
-      2,
-      "anger"
     ],
     [
       "killed",
@@ -228,6 +243,16 @@
       "anticipation"
     ],
     [
+      "speculation",
+      1,
+      "fear"
+    ],
+    [
+      "killings",
+      1,
+      "anger"
+    ],
+    [
       "alive",
       1,
       "joy"
@@ -256,11 +281,6 @@
       "coming",
       1,
       "anticipation"
-    ],
-    [
-      "speculation",
-      1,
-      "fear"
     ],
     [
       "surge",
@@ -356,26 +376,6 @@
       "lethal",
       1,
       "fear"
-    ],
-    [
-      "bovine",
-      1,
-      "disgust"
-    ],
-    [
-      "wild",
-      1,
-      "surprise"
-    ],
-    [
-      "reject",
-      1,
-      "anger"
-    ],
-    [
-      "unity",
-      1,
-      "trust"
     ]
   ],
   "emotion_totals": {
@@ -385,7 +385,7 @@
     "surprise": 9,
     "sadness": 10,
     "disgust": 3,
-    "anger": 93,
+    "anger": 97,
     "anticipation": 32
   }
 }
