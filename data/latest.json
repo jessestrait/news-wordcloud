@@ -1,12 +1,7 @@
 {
-  "generated_at": "2026-11-30T19:35:17.341Z",
+  "generated_at": "2026-11-30T19:50:20.211Z",
   "article_count": 50,
   "top_words": [
-    [
-      "war",
-      9,
-      "anger"
-    ],
     [
       "government",
       8,
@@ -18,12 +13,17 @@
       "trust"
     ],
     [
+      "war",
+      7,
+      "anger"
+    ],
+    [
       "socialist",
       6,
       "anger"
     ],
     [
-      "strike",
+      "court",
       5,
       "anger"
     ],
@@ -73,14 +73,14 @@
       "anticipation"
     ],
     [
-      "court",
-      3,
-      "anger"
-    ],
-    [
       "polls",
       3,
       "trust"
+    ],
+    [
+      "strike",
+      3,
+      "anger"
     ],
     [
       "top",
@@ -183,11 +183,6 @@
       "trust"
     ],
     [
-      "shows",
-      2,
-      "trust"
-    ],
-    [
       "fight",
       2,
       "anger"
@@ -221,6 +216,21 @@
       "vote",
       2,
       "anger"
+    ],
+    [
+      "david",
+      1,
+      "trust"
+    ],
+    [
+      "pay",
+      1,
+      "joy"
+    ],
+    [
+      "michael",
+      1,
+      "trust"
     ],
     [
       "accidentally",
@@ -366,26 +376,16 @@
       "happens",
       1,
       "anticipation"
-    ],
-    [
-      "alive",
-      1,
-      "joy"
-    ],
-    [
-      "rubble",
-      1,
-      "fear"
     ]
   ],
   "emotion_totals": {
-    "joy": 25,
-    "trust": 61,
+    "joy": 26,
+    "trust": 62,
     "fear": 38,
     "surprise": 10,
     "sadness": 10,
     "disgust": 4,
-    "anger": 100,
-    "anticipation": 34
+    "anger": 97,
+    "anticipation": 33
   }
 }
