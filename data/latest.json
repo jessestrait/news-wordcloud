@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T14:32:06.250Z",
+  "generated_at": "2026-11-30T14:47:09.257Z",
   "article_count": 50,
   "top_words": [
     [
@@ -9,8 +9,13 @@
     ],
     [
       "leader",
-      7,
+      8,
       "trust"
+    ],
+    [
+      "government",
+      6,
+      "fear"
     ],
     [
       "socialist",
@@ -19,13 +24,8 @@
     ],
     [
       "majority",
-      6,
-      "joy"
-    ],
-    [
-      "government",
       5,
-      "fear"
+      "joy"
     ],
     [
       "strike",
@@ -53,11 +53,6 @@
       "trust"
     ],
     [
-      "show",
-      4,
-      "trust"
-    ],
-    [
       "court",
       3,
       "anger"
@@ -69,11 +64,6 @@
     ],
     [
       "polls",
-      3,
-      "trust"
-    ],
-    [
-      "people",
       3,
       "trust"
     ],
@@ -96,6 +86,16 @@
       "result",
       3,
       "anticipation"
+    ],
+    [
+      "show",
+      3,
+      "trust"
+    ],
+    [
+      "force",
+      2,
+      "anger"
     ],
     [
       "president",
@@ -141,6 +141,11 @@
       "triumph",
       2,
       "joy"
+    ],
+    [
+      "people",
+      2,
+      "trust"
     ],
     [
       "family",
@@ -216,6 +221,21 @@
       "vote",
       2,
       "anger"
+    ],
+    [
+      "vows",
+      1,
+      "joy"
+    ],
+    [
+      "policies",
+      1,
+      "trust"
+    ],
+    [
+      "prepares",
+      1,
+      "anticipation"
     ],
     [
       "resigns",
@@ -356,26 +376,6 @@
       "tightened",
       1,
       "anger"
-    ],
-    [
-      "theft",
-      1,
-      "anger"
-    ],
-    [
-      "hail",
-      1,
-      "trust"
-    ],
-    [
-      "jails",
-      1,
-      "fear"
-    ],
-    [
-      "condemned",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
@@ -385,7 +385,7 @@
     "surprise": 10,
     "sadness": 12,
     "disgust": 4,
-    "anger": 97,
-    "anticipation": 32
+    "anger": 98,
+    "anticipation": 33
   }
 }
