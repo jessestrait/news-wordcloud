@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T20:35:44.533Z",
+  "generated_at": "2026-11-30T20:50:47.049Z",
   "article_count": 50,
   "top_words": [
     [
@@ -238,9 +238,9 @@
       "trust"
     ],
     [
-      "accidentally",
+      "thief",
       1,
-      "surprise"
+      "anger"
     ],
     [
       "slave",
@@ -382,10 +382,10 @@
     "joy": 27,
     "trust": 61,
     "fear": 38,
-    "surprise": 10,
+    "surprise": 9,
     "sadness": 10,
     "disgust": 4,
-    "anger": 95,
+    "anger": 96,
     "anticipation": 33
   }
 }
