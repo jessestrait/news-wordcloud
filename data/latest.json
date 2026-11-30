@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T07:43:21.832Z",
+  "generated_at": "2026-11-30T07:58:24.595Z",
   "article_count": 50,
   "top_words": [
     [
@@ -63,6 +63,11 @@
       "trust"
     ],
     [
+      "polls",
+      3,
+      "trust"
+    ],
+    [
       "kill",
       3,
       "fear"
@@ -71,11 +76,6 @@
       "happened",
       3,
       "anticipation"
-    ],
-    [
-      "polls",
-      3,
-      "trust"
     ],
     [
       "top",
@@ -108,6 +108,11 @@
       "anticipation"
     ],
     [
+      "general",
+      2,
+      "trust"
+    ],
+    [
       "broke",
       2,
       "fear"
@@ -126,11 +131,6 @@
       "family",
       2,
       "joy"
-    ],
-    [
-      "general",
-      2,
-      "trust"
     ],
     [
       "letter",
