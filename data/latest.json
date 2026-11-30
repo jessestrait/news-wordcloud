@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-30T13:31:38.974Z",
+  "generated_at": "2026-11-30T13:46:42.127Z",
   "article_count": 50,
   "top_words": [
     [
       "war",
-      8,
+      9,
       "anger"
     ],
     [
@@ -223,16 +223,6 @@
       "anger"
     ],
     [
-      "launched",
-      2,
-      "anticipation"
-    ],
-    [
-      "happen",
-      2,
-      "anticipation"
-    ],
-    [
       "resigns",
       1,
       "anger"
@@ -243,6 +233,46 @@
       "sadness"
     ],
     [
+      "bear",
+      1,
+      "anger"
+    ],
+    [
+      "brunt",
+      1,
+      "anger"
+    ],
+    [
+      "black",
+      1,
+      "sadness"
+    ],
+    [
+      "blockade",
+      1,
+      "anger"
+    ],
+    [
+      "seeks",
+      1,
+      "anticipation"
+    ],
+    [
+      "terror",
+      1,
+      "fear"
+    ],
+    [
+      "stalling",
+      1,
+      "disgust"
+    ],
+    [
+      "battlefield",
+      1,
+      "fear"
+    ],
+    [
       "killings",
       1,
       "anger"
@@ -251,6 +281,11 @@
       "winners",
       1,
       "surprise"
+    ],
+    [
+      "happens",
+      1,
+      "anticipation"
     ],
     [
       "invites",
@@ -341,51 +376,16 @@
       "administrative",
       1,
       "trust"
-    ],
-    [
-      "restrictions",
-      1,
-      "anger"
-    ],
-    [
-      "neutrality",
-      1,
-      "trust"
-    ],
-    [
-      "conflicts",
-      1,
-      "anger"
-    ],
-    [
-      "forgotten",
-      1,
-      "sadness"
-    ],
-    [
-      "history",
-      1,
-      "trust"
-    ],
-    [
-      "doubt",
-      1,
-      "fear"
-    ],
-    [
-      "found",
-      1,
-      "joy"
     ]
   ],
   "emotion_totals": {
-    "joy": 28,
-    "trust": 64,
-    "fear": 40,
+    "joy": 27,
+    "trust": 63,
+    "fear": 41,
     "surprise": 9,
-    "sadness": 11,
-    "disgust": 3,
-    "anger": 96,
-    "anticipation": 32
+    "sadness": 12,
+    "disgust": 4,
+    "anger": 100,
+    "anticipation": 31
   }
 }
