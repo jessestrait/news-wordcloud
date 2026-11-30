@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T10:14:55.304Z",
+  "generated_at": "2026-11-30T10:29:57.896Z",
   "article_count": 50,
   "top_words": [
     [
@@ -9,7 +9,7 @@
     ],
     [
       "leader",
-      8,
+      7,
       "trust"
     ],
     [
@@ -33,6 +33,11 @@
       "trust"
     ],
     [
+      "majority",
+      5,
+      "joy"
+    ],
+    [
       "socialist",
       5,
       "anger"
@@ -41,11 +46,6 @@
       "attack",
       5,
       "anger"
-    ],
-    [
-      "majority",
-      4,
-      "joy"
     ],
     [
       "critical",
@@ -91,11 +91,6 @@
       "power",
       3,
       "anticipation"
-    ],
-    [
-      "victory",
-      3,
-      "joy"
     ],
     [
       "ruling",
@@ -168,6 +163,11 @@
       "fear"
     ],
     [
+      "victory",
+      2,
+      "joy"
+    ],
+    [
       "bank",
       2,
       "trust"
@@ -228,14 +228,29 @@
       "anticipation"
     ],
     [
+      "happen",
+      2,
+      "anticipation"
+    ],
+    [
       "immigrant",
       1,
       "fear"
     ],
     [
+      "winners",
+      1,
+      "surprise"
+    ],
+    [
       "killings",
       1,
       "anger"
+    ],
+    [
+      "invites",
+      1,
+      "surprise"
     ],
     [
       "speculation",
@@ -361,31 +376,16 @@
       "disease",
       1,
       "anger"
-    ],
-    [
-      "lethal",
-      1,
-      "fear"
-    ],
-    [
-      "bovine",
-      1,
-      "disgust"
-    ],
-    [
-      "wild",
-      1,
-      "surprise"
     ]
   ],
   "emotion_totals": {
     "joy": 27,
-    "trust": 66,
+    "trust": 65,
     "fear": 42,
-    "surprise": 7,
+    "surprise": 9,
     "sadness": 10,
     "disgust": 3,
-    "anger": 96,
-    "anticipation": 31
+    "anger": 95,
+    "anticipation": 32
   }
 }
