@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T01:39:06.904Z",
+  "generated_at": "2026-12-01T01:54:09.460Z",
   "article_count": 50,
   "top_words": [
     [
@@ -8,14 +8,14 @@
       "trust"
     ],
     [
+      "war",
+      8,
+      "anger"
+    ],
+    [
       "government",
       7,
       "fear"
-    ],
-    [
-      "war",
-      7,
-      "anger"
     ],
     [
       "socialist",
@@ -28,9 +28,9 @@
       "anger"
     ],
     [
-      "attack",
-      5,
-      "anger"
+      "home",
+      4,
+      "joy"
     ],
     [
       "letter",
@@ -53,19 +53,34 @@
       "anger"
     ],
     [
+      "attack",
+      4,
+      "anger"
+    ],
+    [
       "law",
       4,
+      "trust"
+    ],
+    [
+      "displaced",
+      3,
+      "anger"
+    ],
+    [
+      "warns",
+      3,
+      "fear"
+    ],
+    [
+      "people",
+      3,
       "trust"
     ],
     [
       "general",
       3,
       "trust"
-    ],
-    [
-      "home",
-      3,
-      "joy"
     ],
     [
       "happened",
@@ -106,11 +121,6 @@
       "vote",
       2,
       "anger"
-    ],
-    [
-      "warns",
-      2,
-      "fear"
     ],
     [
       "police",
@@ -168,11 +178,6 @@
       "joy"
     ],
     [
-      "people",
-      2,
-      "trust"
-    ],
-    [
       "family",
       2,
       "joy"
@@ -191,11 +196,6 @@
       "result",
       2,
       "anticipation"
-    ],
-    [
-      "bank",
-      2,
-      "trust"
     ],
     [
       "planning",
@@ -221,6 +221,16 @@
       "expose",
       2,
       "fear"
+    ],
+    [
+      "seizing",
+      1,
+      "fear"
+    ],
+    [
+      "impossible",
+      1,
+      "sadness"
     ],
     [
       "stalemate",
@@ -366,26 +376,16 @@
       "mighty",
       1,
       "anger"
-    ],
-    [
-      "bear",
-      1,
-      "anger"
-    ],
-    [
-      "brunt",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
-    "joy": 25,
+    "joy": 26,
     "trust": 69,
-    "fear": 38,
+    "fear": 40,
     "surprise": 8,
-    "sadness": 10,
+    "sadness": 11,
     "disgust": 4,
-    "anger": 95,
+    "anger": 94,
     "anticipation": 32
   }
 }
