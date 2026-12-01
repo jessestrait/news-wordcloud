@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T11:29:35.515Z",
+  "generated_at": "2026-12-01T11:44:37.921Z",
   "article_count": 50,
   "top_words": [
     [
@@ -8,14 +8,14 @@
       "trust"
     ],
     [
-      "government",
-      7,
-      "fear"
-    ],
-    [
       "war",
       7,
       "anger"
+    ],
+    [
+      "government",
+      7,
+      "fear"
     ],
     [
       "attack",
@@ -31,6 +31,11 @@
       "law",
       5,
       "trust"
+    ],
+    [
+      "crimes",
+      4,
+      "anger"
     ],
     [
       "court",
@@ -56,6 +61,11 @@
       "gaza",
       4,
       "anger"
+    ],
+    [
+      "humanity",
+      3,
+      "joy"
     ],
     [
       "president",
@@ -91,6 +101,11 @@
       "general",
       3,
       "trust"
+    ],
+    [
+      "killing",
+      2,
+      "anger"
     ],
     [
       "missile",
@@ -161,16 +176,6 @@
       "trump",
       2,
       "anger"
-    ],
-    [
-      "crimes",
-      2,
-      "anger"
-    ],
-    [
-      "humanity",
-      2,
-      "joy"
     ],
     [
       "criminal",
@@ -371,21 +376,16 @@
       "exile",
       1,
       "anger"
-    ],
-    [
-      "david",
-      1,
-      "trust"
     ]
   ],
   "emotion_totals": {
     "joy": 22,
     "trust": 65,
-    "fear": 38,
+    "fear": 37,
     "surprise": 11,
-    "sadness": 9,
+    "sadness": 8,
     "disgust": 4,
-    "anger": 89,
+    "anger": 91,
     "anticipation": 33
   }
 }
