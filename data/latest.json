@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T02:09:27.805Z",
+  "generated_at": "2026-12-01T02:24:29.769Z",
   "article_count": 50,
   "top_words": [
     [
@@ -63,6 +63,11 @@
       "trust"
     ],
     [
+      "nations",
+      3,
+      "trust"
+    ],
+    [
       "displaced",
       3,
       "anger"
@@ -71,11 +76,6 @@
       "warns",
       3,
       "fear"
-    ],
-    [
-      "people",
-      3,
-      "trust"
     ],
     [
       "general",
@@ -108,12 +108,12 @@
       "trust"
     ],
     [
-      "united",
+      "people",
       2,
       "trust"
     ],
     [
-      "nations",
+      "united",
       2,
       "trust"
     ],
@@ -221,6 +221,21 @@
       "expose",
       2,
       "fear"
+    ],
+    [
+      "burnt",
+      1,
+      "disgust"
+    ],
+    [
+      "hospitals",
+      1,
+      "fear"
+    ],
+    [
+      "shortages",
+      1,
+      "anger"
     ],
     [
       "seizing",
@@ -361,31 +376,16 @@
       "present",
       1,
       "surprise"
-    ],
-    [
-      "renovated",
-      1,
-      "anticipation"
-    ],
-    [
-      "art",
-      1,
-      "sadness"
-    ],
-    [
-      "mighty",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
-    "joy": 26,
+    "joy": 25,
     "trust": 69,
-    "fear": 40,
+    "fear": 41,
     "surprise": 8,
     "sadness": 11,
-    "disgust": 4,
-    "anger": 94,
-    "anticipation": 32
+    "disgust": 5,
+    "anger": 95,
+    "anticipation": 30
   }
 }
