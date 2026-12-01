@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T14:46:12.012Z",
+  "generated_at": "2026-12-01T15:01:14.591Z",
   "article_count": 50,
   "top_words": [
     [
@@ -233,6 +233,16 @@
       "anger"
     ],
     [
+      "trip",
+      1,
+      "surprise"
+    ],
+    [
+      "importance",
+      1,
+      "anticipation"
+    ],
+    [
       "govern",
       1,
       "trust"
@@ -366,16 +376,6 @@
       "constitutional",
       1,
       "trust"
-    ],
-    [
-      "tussle",
-      1,
-      "anger"
-    ],
-    [
-      "board",
-      1,
-      "anticipation"
     ]
   ],
   "emotion_totals": {
