@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T16:17:05.322Z",
+  "generated_at": "2026-12-01T16:32:07.438Z",
   "article_count": 50,
   "top_words": [
     [
@@ -8,14 +8,14 @@
       "trust"
     ],
     [
+      "attack",
+      8,
+      "anger"
+    ],
+    [
       "government",
       8,
       "fear"
-    ],
-    [
-      "attack",
-      7,
-      "anger"
     ],
     [
       "war",
@@ -43,11 +43,6 @@
       "trust"
     ],
     [
-      "strike",
-      4,
-      "anger"
-    ],
-    [
       "crimes",
       4,
       "anger"
@@ -69,6 +64,11 @@
     ],
     [
       "vote",
+      3,
+      "anger"
+    ],
+    [
+      "strike",
       3,
       "anger"
     ],
@@ -208,14 +208,49 @@
       "joy"
     ],
     [
-      "critical",
-      2,
-      "trust"
-    ],
-    [
       "network",
       2,
       "anticipation"
+    ],
+    [
+      "fears",
+      1,
+      "anger"
+    ],
+    [
+      "hardship",
+      1,
+      "sadness"
+    ],
+    [
+      "crossing",
+      1,
+      "anger"
+    ],
+    [
+      "closure",
+      1,
+      "sadness"
+    ],
+    [
+      "life",
+      1,
+      "joy"
+    ],
+    [
+      "difficult",
+      1,
+      "fear"
+    ],
+    [
+      "collateral",
+      1,
+      "trust"
+    ],
+    [
+      "damage",
+      1,
+      "anger"
     ],
     [
       "reckless",
@@ -341,51 +376,16 @@
       "illegal",
       1,
       "anger"
-    ],
-    [
-      "guardian",
-      1,
-      "trust"
-    ],
-    [
-      "friends",
-      1,
-      "joy"
-    ],
-    [
-      "school",
-      1,
-      "trust"
-    ],
-    [
-      "allegiance",
-      1,
-      "trust"
-    ],
-    [
-      "appeal",
-      1,
-      "anticipation"
-    ],
-    [
-      "legislature",
-      1,
-      "trust"
-    ],
-    [
-      "constitutional",
-      1,
-      "trust"
     ]
   ],
   "emotion_totals": {
-    "joy": 25,
-    "trust": 72,
-    "fear": 39,
+    "joy": 26,
+    "trust": 71,
+    "fear": 40,
     "surprise": 11,
-    "sadness": 8,
-    "disgust": 5,
-    "anger": 94,
+    "sadness": 9,
+    "disgust": 4,
+    "anger": 96,
     "anticipation": 30
   }
 }
