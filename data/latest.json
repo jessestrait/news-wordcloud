@@ -1,21 +1,26 @@
 {
-  "generated_at": "2026-12-01T10:59:10.200Z",
+  "generated_at": "2026-12-01T11:14:13.789Z",
   "article_count": 50,
   "top_words": [
     [
       "leader",
-      10,
+      9,
       "trust"
-    ],
-    [
-      "war",
-      8,
-      "anger"
     ],
     [
       "government",
       7,
       "fear"
+    ],
+    [
+      "war",
+      7,
+      "anger"
+    ],
+    [
+      "attack",
+      6,
+      "anger"
     ],
     [
       "socialist",
@@ -26,11 +31,6 @@
       "law",
       5,
       "trust"
-    ],
-    [
-      "attack",
-      5,
-      "anger"
     ],
     [
       "court",
@@ -48,9 +48,19 @@
       "joy"
     ],
     [
+      "strike",
+      4,
+      "anger"
+    ],
+    [
       "gaza",
       4,
       "anger"
+    ],
+    [
+      "president",
+      3,
+      "trust"
     ],
     [
       "people",
@@ -83,14 +93,19 @@
       "trust"
     ],
     [
-      "trump",
-      3,
-      "anger"
+      "missile",
+      2,
+      "fear"
     ],
     [
-      "strike",
-      3,
-      "anger"
+      "world",
+      2,
+      "trust"
+    ],
+    [
+      "bank",
+      2,
+      "trust"
     ],
     [
       "shortage",
@@ -143,9 +158,9 @@
       "anticipation"
     ],
     [
-      "president",
+      "trump",
       2,
-      "trust"
+      "anger"
     ],
     [
       "crimes",
@@ -168,11 +183,6 @@
       "fear"
     ],
     [
-      "broke",
-      2,
-      "fear"
-    ],
-    [
       "rule",
       2,
       "fear"
@@ -186,11 +196,6 @@
       "family",
       2,
       "joy"
-    ],
-    [
-      "top",
-      2,
-      "trust"
     ],
     [
       "critical",
@@ -218,26 +223,6 @@
       "trust"
     ],
     [
-      "laser",
-      2,
-      "trust"
-    ],
-    [
-      "game",
-      2,
-      "anticipation"
-    ],
-    [
-      "trip",
-      1,
-      "surprise"
-    ],
-    [
-      "importance",
-      1,
-      "anticipation"
-    ],
-    [
       "promises",
       1,
       "joy"
@@ -251,6 +236,26 @@
       "measures",
       1,
       "trust"
+    ],
+    [
+      "launches",
+      1,
+      "anticipation"
+    ],
+    [
+      "board",
+      1,
+      "anticipation"
+    ],
+    [
+      "trip",
+      1,
+      "surprise"
+    ],
+    [
+      "importance",
+      1,
+      "anticipation"
     ],
     [
       "university",
@@ -371,21 +376,16 @@
       "david",
       1,
       "trust"
-    ],
-    [
-      "pay",
-      1,
-      "joy"
     ]
   ],
   "emotion_totals": {
-    "joy": 23,
-    "trust": 68,
-    "fear": 37,
+    "joy": 22,
+    "trust": 65,
+    "fear": 38,
     "surprise": 11,
     "sadness": 9,
     "disgust": 4,
-    "anger": 91,
-    "anticipation": 34
+    "anger": 89,
+    "anticipation": 33
   }
 }
