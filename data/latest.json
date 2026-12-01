@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T13:30:45.114Z",
+  "generated_at": "2026-12-01T13:45:47.123Z",
   "article_count": 50,
   "top_words": [
     [
@@ -113,17 +113,17 @@
       "fear"
     ],
     [
-      "opposition",
-      2,
-      "anger"
-    ],
-    [
       "ambassador",
       2,
       "trust"
     ],
     [
       "damaged",
+      2,
+      "anger"
+    ],
+    [
+      "opposition",
       2,
       "anger"
     ],
@@ -218,6 +218,21 @@
       "anticipation"
     ],
     [
+      "reckless",
+      1,
+      "anger"
+    ],
+    [
+      "launched",
+      1,
+      "anticipation"
+    ],
+    [
+      "deadly",
+      1,
+      "anger"
+    ],
+    [
       "lower",
       1,
       "sadness"
@@ -236,21 +251,6 @@
       "attempt",
       1,
       "anticipation"
-    ],
-    [
-      "reckless",
-      1,
-      "anger"
-    ],
-    [
-      "launched",
-      1,
-      "anticipation"
-    ],
-    [
-      "deadly",
-      1,
-      "anger"
     ],
     [
       "missile",
