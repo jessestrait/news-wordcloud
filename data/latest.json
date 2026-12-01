@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T13:45:47.123Z",
+  "generated_at": "2026-12-01T14:00:49.356Z",
   "article_count": 50,
   "top_words": [
     [
@@ -13,13 +13,13 @@
       "fear"
     ],
     [
-      "war",
+      "attack",
       7,
       "anger"
     ],
     [
-      "attack",
-      6,
+      "war",
+      7,
       "anger"
     ],
     [
@@ -58,14 +58,14 @@
       "joy"
     ],
     [
-      "vote",
-      3,
-      "anger"
-    ],
-    [
       "bank",
       3,
       "trust"
+    ],
+    [
+      "vote",
+      3,
+      "anger"
     ],
     [
       "humanity",
@@ -123,6 +123,11 @@
       "anger"
     ],
     [
+      "missile",
+      2,
+      "fear"
+    ],
+    [
       "opposition",
       2,
       "anger"
@@ -149,11 +154,6 @@
     ],
     [
       "shortage",
-      2,
-      "anger"
-    ],
-    [
-      "abuse",
       2,
       "anger"
     ],
@@ -233,6 +233,26 @@
       "anger"
     ],
     [
+      "fire",
+      1,
+      "fear"
+    ],
+    [
+      "churches",
+      1,
+      "joy"
+    ],
+    [
+      "terrorism",
+      1,
+      "anger"
+    ],
+    [
+      "condemnation",
+      1,
+      "anger"
+    ],
+    [
       "lower",
       1,
       "sadness"
@@ -251,11 +271,6 @@
       "attempt",
       1,
       "anticipation"
-    ],
-    [
-      "missile",
-      1,
-      "fear"
     ],
     [
       "condemns",
@@ -361,31 +376,16 @@
       "university",
       1,
       "anticipation"
-    ],
-    [
-      "applicants",
-      1,
-      "anticipation"
-    ],
-    [
-      "powerful",
-      1,
-      "anger"
-    ],
-    [
-      "threatened",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
-    "joy": 23,
-    "trust": 71,
-    "fear": 39,
+    "joy": 24,
+    "trust": 69,
+    "fear": 41,
     "surprise": 10,
     "sadness": 8,
     "disgust": 5,
-    "anger": 93,
+    "anger": 94,
     "anticipation": 32
   }
 }
