@@ -1,11 +1,16 @@
 {
-  "generated_at": "2026-12-01T12:29:59.476Z",
+  "generated_at": "2026-12-01T12:45:01.727Z",
   "article_count": 50,
   "top_words": [
     [
       "leader",
       9,
       "trust"
+    ],
+    [
+      "attack",
+      7,
+      "anger"
     ],
     [
       "war",
@@ -33,8 +38,8 @@
       "trust"
     ],
     [
-      "attack",
-      5,
+      "strike",
+      4,
       "anger"
     ],
     [
@@ -88,19 +93,14 @@
       "trust"
     ],
     [
-      "displaced",
-      3,
-      "anger"
-    ],
-    [
       "general",
       3,
       "trust"
     ],
     [
-      "strike",
+      "kill",
       3,
-      "anger"
+      "fear"
     ],
     [
       "rule",
@@ -108,9 +108,9 @@
       "fear"
     ],
     [
-      "launches",
+      "soldiers",
       2,
-      "anticipation"
+      "anger"
     ],
     [
       "missile",
@@ -148,11 +148,6 @@
       "anger"
     ],
     [
-      "deportations",
-      2,
-      "anger"
-    ],
-    [
       "found",
       2,
       "joy"
@@ -161,6 +156,11 @@
       "surge",
       2,
       "surprise"
+    ],
+    [
+      "displaced",
+      2,
+      "anger"
     ],
     [
       "united",
@@ -188,19 +188,9 @@
       "anticipation"
     ],
     [
-      "trump",
-      2,
-      "anger"
-    ],
-    [
       "criminal",
       2,
       "anger"
-    ],
-    [
-      "kill",
-      2,
-      "fear"
     ],
     [
       "triumph",
@@ -228,24 +218,49 @@
       "trust"
     ],
     [
+      "injured",
+      1,
+      "fear"
+    ],
+    [
+      "soil",
+      1,
+      "disgust"
+    ],
+    [
+      "sponsor",
+      1,
+      "trust"
+    ],
+    [
+      "ambassador",
+      1,
+      "trust"
+    ],
+    [
+      "damaged",
+      1,
+      "anger"
+    ],
+    [
+      "reckless",
+      1,
+      "anger"
+    ],
+    [
+      "launched",
+      1,
+      "anticipation"
+    ],
+    [
       "deadly",
       1,
       "anger"
     ],
     [
-      "promises",
+      "launches",
       1,
-      "joy"
-    ],
-    [
-      "diplomatic",
-      1,
-      "trust"
-    ],
-    [
-      "measures",
-      1,
-      "trust"
+      "anticipation"
     ],
     [
       "charity",
@@ -343,6 +358,11 @@
       "fear"
     ],
     [
+      "deportations",
+      1,
+      "anger"
+    ],
+    [
       "clues",
       1,
       "anticipation"
@@ -356,36 +376,16 @@
       "public",
       1,
       "anticipation"
-    ],
-    [
-      "enabled",
-      1,
-      "trust"
-    ],
-    [
-      "intrusion",
-      1,
-      "fear"
-    ],
-    [
-      "burnt",
-      1,
-      "disgust"
-    ],
-    [
-      "hospitals",
-      1,
-      "fear"
     ]
   ],
   "emotion_totals": {
-    "joy": 22,
+    "joy": 21,
     "trust": 73,
-    "fear": 36,
-    "surprise": 11,
+    "fear": 38,
+    "surprise": 10,
     "sadness": 7,
-    "disgust": 4,
-    "anger": 87,
+    "disgust": 5,
+    "anger": 89,
     "anticipation": 35
   }
 }
