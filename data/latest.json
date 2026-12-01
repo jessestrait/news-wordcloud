@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-01T09:43:41.725Z",
+  "generated_at": "2026-12-01T09:58:43.798Z",
   "article_count": 50,
   "top_words": [
     [
       "leader",
-      10,
+      9,
       "trust"
     ],
     [
@@ -23,14 +23,14 @@
       "anger"
     ],
     [
-      "attack",
-      5,
-      "anger"
-    ],
-    [
       "law",
       5,
       "trust"
+    ],
+    [
+      "attack",
+      4,
+      "anger"
     ],
     [
       "court",
@@ -83,11 +83,6 @@
       "trust"
     ],
     [
-      "happened",
-      3,
-      "anticipation"
-    ],
-    [
       "trump",
       3,
       "anger"
@@ -95,6 +90,11 @@
     [
       "strike",
       3,
+      "anger"
+    ],
+    [
+      "shortage",
+      2,
       "anger"
     ],
     [
@@ -138,9 +138,9 @@
       "fear"
     ],
     [
-      "losing",
+      "happened",
       2,
-      "anger"
+      "anticipation"
     ],
     [
       "president",
@@ -161,11 +161,6 @@
       "criminal",
       2,
       "anger"
-    ],
-    [
-      "polls",
-      2,
-      "trust"
     ],
     [
       "kill",
@@ -213,11 +208,6 @@
       "fear"
     ],
     [
-      "victory",
-      2,
-      "joy"
-    ],
-    [
       "result",
       2,
       "anticipation"
@@ -236,6 +226,21 @@
       "game",
       2,
       "anticipation"
+    ],
+    [
+      "university",
+      1,
+      "anticipation"
+    ],
+    [
+      "applicants",
+      1,
+      "anticipation"
+    ],
+    [
+      "explosions",
+      1,
+      "fear"
     ],
     [
       "promises",
@@ -328,11 +333,6 @@
       "fear"
     ],
     [
-      "shortages",
-      1,
-      "anger"
-    ],
-    [
       "seizing",
       1,
       "fear"
@@ -379,13 +379,13 @@
     ]
   ],
   "emotion_totals": {
-    "joy": 25,
-    "trust": 69,
-    "fear": 37,
+    "joy": 23,
+    "trust": 67,
+    "fear": 38,
     "surprise": 11,
     "sadness": 9,
     "disgust": 4,
-    "anger": 91,
-    "anticipation": 34
+    "anger": 90,
+    "anticipation": 35
   }
 }
