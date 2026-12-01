@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T16:32:23.953Z",
+  "generated_at": "2026-12-01T16:47:26.718Z",
   "article_count": 50,
   "top_words": [
     [
@@ -213,6 +213,21 @@
       "anticipation"
     ],
     [
+      "reckless",
+      1,
+      "anger"
+    ],
+    [
+      "launched",
+      1,
+      "anticipation"
+    ],
+    [
+      "deadly",
+      1,
+      "anger"
+    ],
+    [
       "fears",
       1,
       "anger"
@@ -249,21 +264,6 @@
     ],
     [
       "damage",
-      1,
-      "anger"
-    ],
-    [
-      "reckless",
-      1,
-      "anger"
-    ],
-    [
-      "launched",
-      1,
-      "anticipation"
-    ],
-    [
-      "deadly",
       1,
       "anger"
     ],
