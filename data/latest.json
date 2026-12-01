@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T14:00:49.356Z",
+  "generated_at": "2026-12-01T14:15:51.462Z",
   "article_count": 50,
   "top_words": [
     [
@@ -218,6 +218,26 @@
       "anticipation"
     ],
     [
+      "terrorism",
+      1,
+      "anger"
+    ],
+    [
+      "churches",
+      1,
+      "joy"
+    ],
+    [
+      "goods",
+      1,
+      "surprise"
+    ],
+    [
+      "condemnation",
+      1,
+      "anger"
+    ],
+    [
       "reckless",
       1,
       "anger"
@@ -229,26 +249,6 @@
     ],
     [
       "deadly",
-      1,
-      "anger"
-    ],
-    [
-      "fire",
-      1,
-      "fear"
-    ],
-    [
-      "churches",
-      1,
-      "joy"
-    ],
-    [
-      "terrorism",
-      1,
-      "anger"
-    ],
-    [
-      "condemnation",
       1,
       "anger"
     ],
@@ -381,8 +381,8 @@
   "emotion_totals": {
     "joy": 24,
     "trust": 69,
-    "fear": 41,
-    "surprise": 10,
+    "fear": 40,
+    "surprise": 11,
     "sadness": 8,
     "disgust": 5,
     "anger": 94,
