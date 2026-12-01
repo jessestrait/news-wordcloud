@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-01T10:44:07.264Z",
+  "generated_at": "2026-12-01T10:59:10.200Z",
   "article_count": 50,
   "top_words": [
     [
       "leader",
-      9,
+      10,
       "trust"
     ],
     [
@@ -228,6 +228,16 @@
       "anticipation"
     ],
     [
+      "trip",
+      1,
+      "surprise"
+    ],
+    [
+      "importance",
+      1,
+      "anticipation"
+    ],
+    [
       "promises",
       1,
       "joy"
@@ -249,21 +259,6 @@
     ],
     [
       "applicants",
-      1,
-      "anticipation"
-    ],
-    [
-      "arrives",
-      1,
-      "anticipation"
-    ],
-    [
-      "trip",
-      1,
-      "surprise"
-    ],
-    [
-      "importance",
       1,
       "anticipation"
     ],
@@ -376,16 +371,21 @@
       "david",
       1,
       "trust"
+    ],
+    [
+      "pay",
+      1,
+      "joy"
     ]
   ],
   "emotion_totals": {
     "joy": 23,
-    "trust": 67,
+    "trust": 68,
     "fear": 37,
     "surprise": 11,
     "sadness": 9,
     "disgust": 4,
     "anger": 91,
-    "anticipation": 35
+    "anticipation": 34
   }
 }
