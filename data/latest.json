@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T14:31:09.624Z",
+  "generated_at": "2026-12-01T14:46:12.012Z",
   "article_count": 50,
   "top_words": [
     [
@@ -113,11 +113,6 @@
       "fear"
     ],
     [
-      "vows",
-      2,
-      "joy"
-    ],
-    [
       "ambassador",
       2,
       "trust"
@@ -131,6 +126,11 @@
       "missile",
       2,
       "fear"
+    ],
+    [
+      "vows",
+      2,
+      "joy"
     ],
     [
       "opposition",
@@ -218,6 +218,21 @@
       "anticipation"
     ],
     [
+      "reckless",
+      1,
+      "anger"
+    ],
+    [
+      "launched",
+      1,
+      "anticipation"
+    ],
+    [
+      "deadly",
+      1,
+      "anger"
+    ],
+    [
       "govern",
       1,
       "trust"
@@ -249,21 +264,6 @@
     ],
     [
       "condemnation",
-      1,
-      "anger"
-    ],
-    [
-      "reckless",
-      1,
-      "anger"
-    ],
-    [
-      "launched",
-      1,
-      "anticipation"
-    ],
-    [
-      "deadly",
       1,
       "anger"
     ],
