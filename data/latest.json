@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T10:13:45.737Z",
+  "generated_at": "2026-12-01T10:28:47.940Z",
   "article_count": 50,
   "top_words": [
     [
@@ -29,7 +29,7 @@
     ],
     [
       "attack",
-      4,
+      5,
       "anger"
     ],
     [
@@ -228,11 +228,6 @@
       "anticipation"
     ],
     [
-      "explosions",
-      1,
-      "fear"
-    ],
-    [
       "promises",
       1,
       "joy"
@@ -376,16 +371,21 @@
       "exile",
       1,
       "anger"
+    ],
+    [
+      "david",
+      1,
+      "trust"
     ]
   ],
   "emotion_totals": {
     "joy": 23,
     "trust": 67,
-    "fear": 38,
+    "fear": 37,
     "surprise": 11,
     "sadness": 9,
     "disgust": 4,
-    "anger": 90,
+    "anger": 91,
     "anticipation": 35
   }
 }
