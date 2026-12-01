@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T23:21:07.649Z",
+  "generated_at": "2026-12-01T23:36:10.312Z",
   "article_count": 50,
   "top_words": [
     [
@@ -8,14 +8,14 @@
       "trust"
     ],
     [
-      "attack",
-      8,
-      "anger"
-    ],
-    [
       "government",
       8,
       "fear"
+    ],
+    [
+      "attack",
+      7,
+      "anger"
     ],
     [
       "war",
@@ -116,6 +116,11 @@
       "rule",
       3,
       "fear"
+    ],
+    [
+      "powerful",
+      2,
+      "anger"
     ],
     [
       "trump",
@@ -221,6 +226,36 @@
       "triumph",
       2,
       "joy"
+    ],
+    [
+      "storm",
+      1,
+      "anger"
+    ],
+    [
+      "flooding",
+      1,
+      "fear"
+    ],
+    [
+      "missing",
+      1,
+      "fear"
+    ],
+    [
+      "debris",
+      1,
+      "disgust"
+    ],
+    [
+      "county",
+      1,
+      "trust"
+    ],
+    [
+      "officials",
+      1,
+      "trust"
     ],
     [
       "young",
@@ -341,51 +376,16 @@
       "trip",
       1,
       "surprise"
-    ],
-    [
-      "importance",
-      1,
-      "anticipation"
-    ],
-    [
-      "govern",
-      1,
-      "trust"
-    ],
-    [
-      "promising",
-      1,
-      "joy"
-    ],
-    [
-      "lies",
-      1,
-      "anger"
-    ],
-    [
-      "terrorism",
-      1,
-      "anger"
-    ],
-    [
-      "churches",
-      1,
-      "joy"
-    ],
-    [
-      "goods",
-      1,
-      "surprise"
     ]
   ],
   "emotion_totals": {
     "joy": 26,
-    "trust": 69,
-    "fear": 44,
+    "trust": 70,
+    "fear": 46,
     "surprise": 13,
     "sadness": 11,
-    "disgust": 4,
-    "anger": 94,
-    "anticipation": 30
+    "disgust": 5,
+    "anger": 93,
+    "anticipation": 28
   }
 }
