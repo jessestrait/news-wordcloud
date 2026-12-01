@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T04:55:47.350Z",
+  "generated_at": "2026-12-01T05:10:49.952Z",
   "article_count": 50,
   "top_words": [
     [
@@ -8,14 +8,14 @@
       "trust"
     ],
     [
+      "government",
+      8,
+      "fear"
+    ],
+    [
       "war",
       8,
       "anger"
-    ],
-    [
-      "government",
-      7,
-      "fear"
     ],
     [
       "socialist",
@@ -31,6 +31,11 @@
       "court",
       5,
       "anger"
+    ],
+    [
+      "power",
+      4,
+      "anticipation"
     ],
     [
       "warns",
@@ -88,11 +93,6 @@
       "anger"
     ],
     [
-      "power",
-      3,
-      "anticipation"
-    ],
-    [
       "strike",
       3,
       "anger"
@@ -106,6 +106,16 @@
       "critical",
       3,
       "trust"
+    ],
+    [
+      "deportations",
+      2,
+      "anger"
+    ],
+    [
+      "demand",
+      2,
+      "anger"
     ],
     [
       "public",
@@ -238,6 +248,11 @@
       "fear"
     ],
     [
+      "clues",
+      1,
+      "anticipation"
+    ],
+    [
       "enabled",
       1,
       "trust"
@@ -361,21 +376,6 @@
       "policies",
       1,
       "trust"
-    ],
-    [
-      "prepares",
-      1,
-      "anticipation"
-    ],
-    [
-      "elected",
-      1,
-      "trust"
-    ],
-    [
-      "leaning",
-      1,
-      "trust"
     ]
   ],
   "emotion_totals": {
@@ -383,9 +383,9 @@
     "trust": 68,
     "fear": 41,
     "surprise": 9,
-    "sadness": 11,
-    "disgust": 5,
-    "anger": 95,
-    "anticipation": 32
+    "sadness": 10,
+    "disgust": 4,
+    "anger": 96,
+    "anticipation": 34
   }
 }
