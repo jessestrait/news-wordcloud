@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T03:53:30.667Z",
+  "generated_at": "2026-12-02T04:08:33.550Z",
   "article_count": 50,
   "top_words": [
     [
@@ -73,6 +73,11 @@
       "fear"
     ],
     [
+      "power",
+      3,
+      "anticipation"
+    ],
+    [
       "missile",
       3,
       "fear"
@@ -116,6 +121,16 @@
       "rule",
       3,
       "fear"
+    ],
+    [
+      "opportunity",
+      2,
+      "anticipation"
+    ],
+    [
+      "policies",
+      2,
+      "trust"
     ],
     [
       "powerful",
@@ -183,16 +198,6 @@
       "anger"
     ],
     [
-      "power",
-      2,
-      "anticipation"
-    ],
-    [
-      "found",
-      2,
-      "joy"
-    ],
-    [
       "surge",
       2,
       "surprise"
@@ -226,6 +231,16 @@
       "triumph",
       2,
       "joy"
+    ],
+    [
+      "opposed",
+      1,
+      "anger"
+    ],
+    [
+      "based",
+      1,
+      "trust"
     ],
     [
       "storm",
@@ -361,31 +376,16 @@
       "crossing",
       1,
       "anger"
-    ],
-    [
-      "closure",
-      1,
-      "sadness"
-    ],
-    [
-      "life",
-      1,
-      "joy"
-    ],
-    [
-      "difficult",
-      1,
-      "fear"
     ]
   ],
   "emotion_totals": {
-    "joy": 26,
-    "trust": 65,
-    "fear": 47,
-    "surprise": 13,
+    "joy": 25,
+    "trust": 67,
+    "fear": 45,
+    "surprise": 12,
     "sadness": 11,
-    "disgust": 4,
+    "disgust": 3,
     "anger": 94,
-    "anticipation": 30
+    "anticipation": 33
   }
 }
