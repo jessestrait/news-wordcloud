@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T16:00:11.097Z",
+  "generated_at": "2026-12-02T16:15:14.143Z",
   "article_count": 50,
   "top_words": [
     [
@@ -8,19 +8,19 @@
       "anger"
     ],
     [
-      "attack",
-      9,
-      "anger"
-    ],
-    [
       "leader",
-      9,
+      10,
       "trust"
     ],
     [
       "government",
-      8,
+      9,
       "fear"
+    ],
+    [
+      "attack",
+      9,
+      "anger"
     ],
     [
       "people",
@@ -51,6 +51,11 @@
       "court",
       4,
       "anger"
+    ],
+    [
+      "vow",
+      3,
+      "joy"
     ],
     [
       "trump",
@@ -93,9 +98,19 @@
       "anger"
     ],
     [
-      "majority",
-      3,
-      "joy"
+      "break",
+      2,
+      "surprise"
+    ],
+    [
+      "blockade",
+      2,
+      "anger"
+    ],
+    [
+      "stalemate",
+      2,
+      "anger"
     ],
     [
       "risk",
@@ -163,11 +178,6 @@
       "anticipation"
     ],
     [
-      "vows",
-      2,
-      "joy"
-    ],
-    [
       "soldiers",
       2,
       "anger"
@@ -226,6 +236,41 @@
       "letter",
       2,
       "anticipation"
+    ],
+    [
+      "majority",
+      2,
+      "joy"
+    ],
+    [
+      "iran",
+      1,
+      "anger"
+    ],
+    [
+      "nervous",
+      1,
+      "fear"
+    ],
+    [
+      "unrest",
+      1,
+      "fear"
+    ],
+    [
+      "fatal",
+      1,
+      "anger"
+    ],
+    [
+      "strait",
+      1,
+      "fear"
+    ],
+    [
+      "hormuz",
+      1,
+      "fear"
     ],
     [
       "killed",
@@ -331,61 +376,16 @@
       "happening",
       1,
       "anticipation"
-    ],
-    [
-      "collapses",
-      1,
-      "fear"
-    ],
-    [
-      "improve",
-      1,
-      "joy"
-    ],
-    [
-      "mediator",
-      1,
-      "trust"
-    ],
-    [
-      "diplomatic",
-      1,
-      "trust"
-    ],
-    [
-      "coup",
-      1,
-      "anger"
-    ],
-    [
-      "independence",
-      1,
-      "surprise"
-    ],
-    [
-      "motion",
-      1,
-      "anticipation"
-    ],
-    [
-      "ratify",
-      1,
-      "trust"
-    ],
-    [
-      "defeated",
-      1,
-      "sadness"
     ]
   ],
   "emotion_totals": {
     "joy": 22,
-    "trust": 65,
-    "fear": 49,
+    "trust": 66,
+    "fear": 54,
     "surprise": 12,
     "sadness": 10,
     "disgust": 3,
-    "anger": 99,
-    "anticipation": 32
+    "anger": 103,
+    "anticipation": 31
   }
 }
