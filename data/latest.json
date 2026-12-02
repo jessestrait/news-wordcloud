@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T03:08:06.242Z",
+  "generated_at": "2026-12-02T03:23:08.533Z",
   "article_count": 50,
   "top_words": [
     [
@@ -36,6 +36,11 @@
       "socialist",
       5,
       "anger"
+    ],
+    [
+      "happened",
+      4,
+      "anticipation"
     ],
     [
       "strike",
@@ -81,11 +86,6 @@
       "president",
       3,
       "trust"
-    ],
-    [
-      "happened",
-      3,
-      "anticipation"
     ],
     [
       "bank",
@@ -238,26 +238,6 @@
       "fear"
     ],
     [
-      "missing",
-      1,
-      "fear"
-    ],
-    [
-      "debris",
-      1,
-      "disgust"
-    ],
-    [
-      "county",
-      1,
-      "trust"
-    ],
-    [
-      "officials",
-      1,
-      "trust"
-    ],
-    [
       "break",
       1,
       "surprise"
@@ -376,16 +356,36 @@
       "hardship",
       1,
       "sadness"
+    ],
+    [
+      "crossing",
+      1,
+      "anger"
+    ],
+    [
+      "closure",
+      1,
+      "sadness"
+    ],
+    [
+      "life",
+      1,
+      "joy"
+    ],
+    [
+      "difficult",
+      1,
+      "fear"
     ]
   ],
   "emotion_totals": {
     "joy": 26,
-    "trust": 67,
-    "fear": 48,
+    "trust": 65,
+    "fear": 47,
     "surprise": 13,
     "sadness": 11,
-    "disgust": 5,
+    "disgust": 4,
     "anger": 94,
-    "anticipation": 29
+    "anticipation": 30
   }
 }
