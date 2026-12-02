@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-02T04:08:33.550Z",
+  "generated_at": "2026-12-02T04:23:36.287Z",
   "article_count": 50,
   "top_words": [
     [
       "leader",
-      9,
+      8,
       "trust"
     ],
     [
@@ -38,6 +38,11 @@
       "anger"
     ],
     [
+      "nation",
+      4,
+      "trust"
+    ],
+    [
       "happened",
       4,
       "anticipation"
@@ -53,14 +58,14 @@
       "fear"
     ],
     [
-      "court",
+      "vote",
       4,
       "anger"
     ],
     [
-      "letter",
+      "court",
       4,
-      "anticipation"
+      "anger"
     ],
     [
       "majority",
@@ -98,19 +103,9 @@
       "trust"
     ],
     [
-      "vote",
-      3,
-      "anger"
-    ],
-    [
       "crimes",
       3,
       "anger"
-    ],
-    [
-      "nations",
-      3,
-      "trust"
     ],
     [
       "general",
@@ -223,6 +218,11 @@
       "fear"
     ],
     [
+      "letter",
+      2,
+      "anticipation"
+    ],
+    [
       "hail",
       2,
       "trust"
@@ -231,6 +231,31 @@
       "triumph",
       2,
       "joy"
+    ],
+    [
+      "rejects",
+      1,
+      "anger"
+    ],
+    [
+      "independence",
+      1,
+      "surprise"
+    ],
+    [
+      "motion",
+      1,
+      "anticipation"
+    ],
+    [
+      "ratify",
+      1,
+      "trust"
+    ],
+    [
+      "defeated",
+      1,
+      "sadness"
     ],
     [
       "opposed",
@@ -351,41 +376,16 @@
       "outcry",
       1,
       "anger"
-    ],
-    [
-      "forced",
-      1,
-      "fear"
-    ],
-    [
-      "remove",
-      1,
-      "anger"
-    ],
-    [
-      "fears",
-      1,
-      "anger"
-    ],
-    [
-      "hardship",
-      1,
-      "sadness"
-    ],
-    [
-      "crossing",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
     "joy": 25,
     "trust": 67,
     "fear": 45,
-    "surprise": 12,
+    "surprise": 13,
     "sadness": 11,
     "disgust": 3,
-    "anger": 94,
-    "anticipation": 33
+    "anger": 96,
+    "anticipation": 32
   }
 }
