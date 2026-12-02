@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T10:42:20.695Z",
+  "generated_at": "2026-12-02T10:57:22.964Z",
   "article_count": 50,
   "top_words": [
     [
@@ -118,11 +118,6 @@
       "joy"
     ],
     [
-      "rejects",
-      2,
-      "anger"
-    ],
-    [
       "risk",
       2,
       "fear"
@@ -131,6 +126,11 @@
       "difficult",
       2,
       "fear"
+    ],
+    [
+      "rejects",
+      2,
+      "anger"
     ],
     [
       "world",
@@ -243,6 +243,11 @@
       "fear"
     ],
     [
+      "alarming",
+      1,
+      "fear"
+    ],
+    [
       "shoot",
       1,
       "anger"
@@ -261,11 +266,6 @@
       "escalating",
       1,
       "anger"
-    ],
-    [
-      "alarming",
-      1,
-      "fear"
     ],
     [
       "history",
