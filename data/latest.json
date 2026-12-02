@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T08:41:13.476Z",
+  "generated_at": "2026-12-02T08:56:15.651Z",
   "article_count": 50,
   "top_words": [
     [
@@ -53,11 +53,6 @@
       "anger"
     ],
     [
-      "law",
-      4,
-      "trust"
-    ],
-    [
       "kill",
       4,
       "fear"
@@ -101,6 +96,11 @@
       "crimes",
       3,
       "anger"
+    ],
+    [
+      "law",
+      3,
+      "trust"
     ],
     [
       "general",
@@ -226,6 +226,21 @@
       "hail",
       2,
       "trust"
+    ],
+    [
+      "lines",
+      1,
+      "fear"
+    ],
+    [
+      "growing",
+      1,
+      "joy"
+    ],
+    [
+      "tensions",
+      1,
+      "anger"
     ],
     [
       "history",
@@ -361,27 +376,12 @@
       "disabled",
       1,
       "fear"
-    ],
-    [
-      "lose",
-      1,
-      "anger"
-    ],
-    [
-      "shows",
-      1,
-      "trust"
-    ],
-    [
-      "disability",
-      1,
-      "sadness"
     ]
   ],
   "emotion_totals": {
-    "joy": 24,
-    "trust": 67,
-    "fear": 47,
+    "joy": 23,
+    "trust": 65,
+    "fear": 46,
     "surprise": 14,
     "sadness": 11,
     "disgust": 3,
