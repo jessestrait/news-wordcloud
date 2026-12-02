@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-02T13:13:32.780Z",
+  "generated_at": "2026-12-02T13:28:35.155Z",
   "article_count": 50,
   "top_words": [
     [
       "war",
-      9,
+      11,
       "anger"
     ],
     [
@@ -14,13 +14,18 @@
     ],
     [
       "government",
-      8,
+      7,
       "fear"
     ],
     [
       "attack",
       7,
       "anger"
+    ],
+    [
+      "warn",
+      5,
+      "fear"
     ],
     [
       "general",
@@ -48,11 +53,6 @@
       "trust"
     ],
     [
-      "warn",
-      4,
-      "fear"
-    ],
-    [
       "court",
       4,
       "anger"
@@ -60,6 +60,11 @@
     [
       "kill",
       4,
+      "fear"
+    ],
+    [
+      "risk",
+      3,
       "fear"
     ],
     [
@@ -103,19 +108,9 @@
       "anger"
     ],
     [
-      "socialist",
-      3,
-      "anger"
-    ],
-    [
       "majority",
       3,
       "joy"
-    ],
-    [
-      "risk",
-      2,
-      "fear"
     ],
     [
       "difficult",
@@ -238,9 +233,14 @@
       "anticipation"
     ],
     [
-      "rule",
+      "socialist",
       2,
-      "fear"
+      "anger"
+    ],
+    [
+      "ongoing",
+      1,
+      "anticipation"
     ],
     [
       "alarming",
@@ -381,11 +381,11 @@
   "emotion_totals": {
     "joy": 21,
     "trust": 67,
-    "fear": 51,
+    "fear": 50,
     "surprise": 12,
     "sadness": 11,
     "disgust": 3,
-    "anger": 98,
-    "anticipation": 34
+    "anger": 99,
+    "anticipation": 35
   }
 }
