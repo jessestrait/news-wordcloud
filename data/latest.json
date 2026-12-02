@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-02T14:59:26.458Z",
+  "generated_at": "2026-12-02T15:14:28.795Z",
   "article_count": 50,
   "top_words": [
     [
       "war",
-      11,
+      10,
       "anger"
     ],
     [
@@ -14,7 +14,7 @@
     ],
     [
       "attack",
-      7,
+      8,
       "anger"
     ],
     [
@@ -43,6 +43,11 @@
       "fear"
     ],
     [
+      "strike",
+      4,
+      "anger"
+    ],
+    [
       "people",
       4,
       "trust"
@@ -51,11 +56,6 @@
       "court",
       4,
       "anger"
-    ],
-    [
-      "risk",
-      3,
-      "fear"
     ],
     [
       "trump",
@@ -71,11 +71,6 @@
       "happened",
       3,
       "anticipation"
-    ],
-    [
-      "strike",
-      3,
-      "anger"
     ],
     [
       "opposition",
@@ -108,7 +103,7 @@
       "joy"
     ],
     [
-      "difficult",
+      "risk",
       2,
       "fear"
     ],
@@ -238,9 +233,9 @@
       "anger"
     ],
     [
-      "alarming",
+      "shattered",
       1,
-      "fear"
+      "sadness"
     ],
     [
       "gain",
@@ -376,16 +371,21 @@
       "motion",
       1,
       "anticipation"
+    ],
+    [
+      "ratify",
+      1,
+      "trust"
     ]
   ],
   "emotion_totals": {
     "joy": 22,
     "trust": 67,
-    "fear": 50,
+    "fear": 47,
     "surprise": 12,
-    "sadness": 10,
+    "sadness": 11,
     "disgust": 3,
-    "anger": 98,
+    "anger": 99,
     "anticipation": 33
   }
 }
