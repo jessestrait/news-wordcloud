@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T09:11:33.361Z",
+  "generated_at": "2026-12-02T09:26:35.595Z",
   "article_count": 50,
   "top_words": [
     [
@@ -123,6 +123,11 @@
       "fear"
     ],
     [
+      "difficult",
+      2,
+      "fear"
+    ],
+    [
       "world",
       2,
       "trust"
@@ -241,16 +246,6 @@
       "alarming",
       1,
       "fear"
-    ],
-    [
-      "growing",
-      1,
-      "joy"
-    ],
-    [
-      "tensions",
-      1,
-      "anger"
     ],
     [
       "history",
@@ -376,16 +371,21 @@
       "allegations",
       1,
       "anger"
+    ],
+    [
+      "global",
+      1,
+      "anticipation"
     ]
   ],
   "emotion_totals": {
-    "joy": 23,
+    "joy": 22,
     "trust": 68,
-    "fear": 47,
+    "fear": 48,
     "surprise": 13,
     "sadness": 11,
     "disgust": 3,
-    "anger": 95,
+    "anger": 94,
     "anticipation": 34
   }
 }
