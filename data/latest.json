@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T08:56:15.651Z",
+  "generated_at": "2026-12-02T09:11:17.879Z",
   "article_count": 50,
   "top_words": [
     [
@@ -8,14 +8,14 @@
       "trust"
     ],
     [
+      "war",
+      8,
+      "anger"
+    ],
+    [
       "government",
       8,
       "fear"
-    ],
-    [
-      "war",
-      7,
-      "anger"
     ],
     [
       "attack",
@@ -26,11 +26,6 @@
       "people",
       5,
       "trust"
-    ],
-    [
-      "trump",
-      4,
-      "anger"
     ],
     [
       "nation",
@@ -56,6 +51,11 @@
       "kill",
       4,
       "fear"
+    ],
+    [
+      "trump",
+      3,
+      "anger"
     ],
     [
       "power",
@@ -116,6 +116,16 @@
       "majority",
       3,
       "joy"
+    ],
+    [
+      "risk",
+      2,
+      "fear"
+    ],
+    [
+      "world",
+      2,
+      "trust"
     ],
     [
       "opportunity",
@@ -228,7 +238,7 @@
       "trust"
     ],
     [
-      "lines",
+      "alarming",
       1,
       "fear"
     ],
@@ -283,9 +293,19 @@
       "joy"
     ],
     [
-      "hope",
+      "mediator",
       1,
-      "surprise"
+      "trust"
+    ],
+    [
+      "diplomatic",
+      1,
+      "trust"
+    ],
+    [
+      "coup",
+      1,
+      "anger"
     ],
     [
       "rejects",
@@ -356,36 +376,16 @@
       "allegations",
       1,
       "anger"
-    ],
-    [
-      "global",
-      1,
-      "anticipation"
-    ],
-    [
-      "deal",
-      1,
-      "surprise"
-    ],
-    [
-      "young",
-      1,
-      "surprise"
-    ],
-    [
-      "disabled",
-      1,
-      "fear"
     ]
   ],
   "emotion_totals": {
     "joy": 23,
-    "trust": 65,
-    "fear": 46,
-    "surprise": 14,
+    "trust": 68,
+    "fear": 47,
+    "surprise": 13,
     "sadness": 11,
     "disgust": 3,
-    "anger": 94,
+    "anger": 95,
     "anticipation": 34
   }
 }
