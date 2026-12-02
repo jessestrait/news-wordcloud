@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T17:00:40.440Z",
+  "generated_at": "2026-12-02T17:15:42.829Z",
   "article_count": 50,
   "top_words": [
     [
@@ -23,14 +23,14 @@
       "fear"
     ],
     [
-      "people",
-      5,
-      "trust"
-    ],
-    [
       "strike",
       5,
       "anger"
+    ],
+    [
+      "people",
+      5,
+      "trust"
     ],
     [
       "warn",
@@ -48,6 +48,11 @@
       "anger"
     ],
     [
+      "damaged",
+      3,
+      "anger"
+    ],
+    [
       "general",
       3,
       "trust"
@@ -61,11 +66,6 @@
       "vow",
       3,
       "joy"
-    ],
-    [
-      "damaged",
-      3,
-      "anger"
     ],
     [
       "trump",
@@ -238,6 +238,26 @@
       "anticipation"
     ],
     [
+      "building",
+      1,
+      "anticipation"
+    ],
+    [
+      "calls",
+      1,
+      "trust"
+    ],
+    [
+      "leave",
+      1,
+      "sadness"
+    ],
+    [
+      "killed",
+      1,
+      "fear"
+    ],
+    [
       "alliance",
       1,
       "trust"
@@ -251,11 +271,6 @@
       "veto",
       1,
       "anger"
-    ],
-    [
-      "killed",
-      1,
-      "fear"
     ],
     [
       "iran",
@@ -336,21 +351,6 @@
       "endanger",
       1,
       "fear"
-    ],
-    [
-      "building",
-      1,
-      "anticipation"
-    ],
-    [
-      "calls",
-      1,
-      "trust"
-    ],
-    [
-      "leave",
-      1,
-      "sadness"
     ],
     [
       "history",
