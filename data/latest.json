@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-02T18:16:29.273Z",
+  "generated_at": "2026-12-02T18:31:31.806Z",
   "article_count": 50,
   "top_words": [
+    [
+      "leader",
+      11,
+      "trust"
+    ],
     [
       "attack",
       10,
       "anger"
-    ],
-    [
-      "leader",
-      10,
-      "trust"
     ],
     [
       "government",
@@ -78,11 +78,6 @@
       "anger"
     ],
     [
-      "power",
-      3,
-      "anticipation"
-    ],
-    [
       "missile",
       3,
       "fear"
@@ -106,6 +101,11 @@
       "court",
       3,
       "anger"
+    ],
+    [
+      "draft",
+      2,
+      "anticipation"
     ],
     [
       "rule",
@@ -133,12 +133,22 @@
       "anger"
     ],
     [
+      "deal",
+      2,
+      "surprise"
+    ],
+    [
       "world",
       2,
       "trust"
     ],
     [
       "opportunity",
+      2,
+      "anticipation"
+    ],
+    [
+      "power",
       2,
       "anticipation"
     ],
@@ -221,11 +231,6 @@
       "police",
       2,
       "fear"
-    ],
-    [
-      "draft",
-      1,
-      "anticipation"
     ],
     [
       "improved",
@@ -371,21 +376,16 @@
       "gaza",
       1,
       "anger"
-    ],
-    [
-      "endanger",
-      1,
-      "fear"
     ]
   ],
   "emotion_totals": {
     "joy": 22,
-    "trust": 70,
+    "trust": 72,
     "fear": 52,
-    "surprise": 13,
+    "surprise": 14,
     "sadness": 10,
     "disgust": 2,
-    "anger": 94,
+    "anger": 93,
     "anticipation": 36
   }
 }
