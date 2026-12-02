@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T12:58:30.313Z",
+  "generated_at": "2026-12-02T13:13:32.780Z",
   "article_count": 50,
   "top_words": [
     [
@@ -113,11 +113,6 @@
       "joy"
     ],
     [
-      "fears",
-      2,
-      "anger"
-    ],
-    [
       "risk",
       2,
       "fear"
@@ -126,6 +121,11 @@
       "difficult",
       2,
       "fear"
+    ],
+    [
+      "fears",
+      2,
+      "anger"
     ],
     [
       "rejects",
@@ -243,6 +243,11 @@
       "fear"
     ],
     [
+      "alarming",
+      1,
+      "fear"
+    ],
+    [
       "fired",
       1,
       "fear"
@@ -254,11 +259,6 @@
     ],
     [
       "endanger",
-      1,
-      "fear"
-    ],
-    [
-      "alarming",
       1,
       "fear"
     ],
