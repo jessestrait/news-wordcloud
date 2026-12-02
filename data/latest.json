@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-02T10:27:00.952Z",
+  "generated_at": "2026-12-02T10:42:03.513Z",
   "article_count": 50,
   "top_words": [
+    [
+      "war",
+      9,
+      "anger"
+    ],
     [
       "leader",
       9,
       "trust"
-    ],
-    [
-      "war",
-      8,
-      "anger"
     ],
     [
       "government",
@@ -23,19 +23,24 @@
       "anger"
     ],
     [
-      "people",
-      5,
-      "trust"
-    ],
-    [
       "nation",
       4,
       "trust"
     ],
     [
+      "missile",
+      4,
+      "fear"
+    ],
+    [
       "strike",
       4,
       "anger"
+    ],
+    [
+      "people",
+      4,
+      "trust"
     ],
     [
       "warn",
@@ -66,11 +71,6 @@
       "happened",
       3,
       "anticipation"
-    ],
-    [
-      "missile",
-      3,
-      "fear"
     ],
     [
       "opposition",
@@ -116,6 +116,11 @@
       "majority",
       3,
       "joy"
+    ],
+    [
+      "rejects",
+      2,
+      "anger"
     ],
     [
       "risk",
@@ -238,9 +243,24 @@
       "fear"
     ],
     [
-      "hail",
-      2,
-      "trust"
+      "shoot",
+      1,
+      "anger"
+    ],
+    [
+      "berlin",
+      1,
+      "joy"
+    ],
+    [
+      "rejection",
+      1,
+      "anger"
+    ],
+    [
+      "escalating",
+      1,
+      "anger"
     ],
     [
       "alarming",
@@ -303,11 +323,6 @@
       "anger"
     ],
     [
-      "rejects",
-      1,
-      "anger"
-    ],
-    [
       "independence",
       1,
       "surprise"
@@ -361,31 +376,16 @@
       "smuggling",
       1,
       "fear"
-    ],
-    [
-      "sneaks",
-      1,
-      "anger"
-    ],
-    [
-      "allegations",
-      1,
-      "anger"
-    ],
-    [
-      "global",
-      1,
-      "anticipation"
     ]
   ],
   "emotion_totals": {
     "joy": 22,
-    "trust": 68,
-    "fear": 48,
+    "trust": 66,
+    "fear": 49,
     "surprise": 13,
     "sadness": 11,
     "disgust": 3,
-    "anger": 94,
+    "anger": 99,
     "anticipation": 34
   }
 }
