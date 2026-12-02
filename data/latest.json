@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T23:34:27.767Z",
+  "generated_at": "2026-12-02T23:49:29.708Z",
   "article_count": 50,
   "top_words": [
     [
@@ -108,21 +108,6 @@
       "anger"
     ],
     [
-      "deportation",
-      2,
-      "anger"
-    ],
-    [
-      "good",
-      2,
-      "surprise"
-    ],
-    [
-      "draft",
-      2,
-      "anticipation"
-    ],
-    [
       "opera",
       2,
       "anger"
@@ -136,6 +121,21 @@
       "killed",
       2,
       "fear"
+    ],
+    [
+      "deportation",
+      2,
+      "anger"
+    ],
+    [
+      "good",
+      2,
+      "surprise"
+    ],
+    [
+      "draft",
+      2,
+      "anticipation"
     ],
     [
       "rule",
@@ -258,6 +258,21 @@
       "fear"
     ],
     [
+      "orchestra",
+      1,
+      "anger"
+    ],
+    [
+      "calls",
+      1,
+      "trust"
+    ],
+    [
+      "leave",
+      1,
+      "sadness"
+    ],
+    [
       "plans",
       1,
       "anticipation"
@@ -296,21 +311,6 @@
       "delays",
       1,
       "anger"
-    ],
-    [
-      "orchestra",
-      1,
-      "anger"
-    ],
-    [
-      "calls",
-      1,
-      "trust"
-    ],
-    [
-      "leave",
-      1,
-      "sadness"
     ],
     [
       "alliance",
