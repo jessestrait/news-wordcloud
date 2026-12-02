@@ -1,10 +1,15 @@
 {
-  "generated_at": "2026-12-02T15:29:46.920Z",
+  "generated_at": "2026-12-02T15:44:49.091Z",
   "article_count": 50,
   "top_words": [
     [
       "war",
       10,
+      "anger"
+    ],
+    [
+      "attack",
+      9,
       "anger"
     ],
     [
@@ -16,11 +21,6 @@
       "government",
       8,
       "fear"
-    ],
-    [
-      "attack",
-      7,
-      "anger"
     ],
     [
       "people",
@@ -51,16 +51,6 @@
       "court",
       4,
       "anger"
-    ],
-    [
-      "damaged",
-      3,
-      "anger"
-    ],
-    [
-      "ambassador",
-      3,
-      "trust"
     ],
     [
       "trump",
@@ -158,6 +148,16 @@
       "fear"
     ],
     [
+      "ambassador",
+      2,
+      "trust"
+    ],
+    [
+      "damaged",
+      2,
+      "anger"
+    ],
+    [
       "public",
       2,
       "anticipation"
@@ -228,9 +228,9 @@
       "anticipation"
     ],
     [
-      "incident",
+      "killed",
       1,
-      "surprise"
+      "fear"
     ],
     [
       "gain",
@@ -380,12 +380,12 @@
   ],
   "emotion_totals": {
     "joy": 22,
-    "trust": 66,
-    "fear": 48,
-    "surprise": 13,
+    "trust": 65,
+    "fear": 49,
+    "surprise": 12,
     "sadness": 10,
     "disgust": 3,
-    "anger": 98,
+    "anger": 99,
     "anticipation": 32
   }
 }
