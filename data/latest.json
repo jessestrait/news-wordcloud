@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T12:28:09.158Z",
+  "generated_at": "2026-12-02T12:43:11.293Z",
   "article_count": 50,
   "top_words": [
     [
@@ -21,6 +21,11 @@
       "attack",
       7,
       "anger"
+    ],
+    [
+      "general",
+      4,
+      "trust"
     ],
     [
       "nation",
@@ -98,16 +103,6 @@
       "anger"
     ],
     [
-      "law",
-      3,
-      "trust"
-    ],
-    [
-      "general",
-      3,
-      "trust"
-    ],
-    [
       "socialist",
       3,
       "anger"
@@ -116,6 +111,11 @@
       "majority",
       3,
       "joy"
+    ],
+    [
+      "fears",
+      2,
+      "anger"
     ],
     [
       "risk",
@@ -208,9 +208,9 @@
       "anger"
     ],
     [
-      "surge",
+      "law",
       2,
-      "surprise"
+      "trust"
     ],
     [
       "displaced",
@@ -243,6 +243,21 @@
       "fear"
     ],
     [
+      "fired",
+      1,
+      "fear"
+    ],
+    [
+      "gaza",
+      1,
+      "anger"
+    ],
+    [
+      "endanger",
+      1,
+      "fear"
+    ],
+    [
       "alarming",
       1,
       "fear"
@@ -253,14 +268,14 @@
       "anger"
     ],
     [
-      "berlin",
-      1,
-      "joy"
-    ],
-    [
       "rejection",
       1,
       "anger"
+    ],
+    [
+      "alliances",
+      1,
+      "trust"
     ],
     [
       "escalating",
@@ -361,31 +376,16 @@
       "flooding",
       1,
       "fear"
-    ],
-    [
-      "break",
-      1,
-      "surprise"
-    ],
-    [
-      "wounds",
-      1,
-      "anger"
-    ],
-    [
-      "smuggling",
-      1,
-      "fear"
     ]
   ],
   "emotion_totals": {
-    "joy": 22,
-    "trust": 66,
-    "fear": 49,
-    "surprise": 13,
+    "joy": 21,
+    "trust": 67,
+    "fear": 51,
+    "surprise": 12,
     "sadness": 11,
     "disgust": 3,
-    "anger": 99,
+    "anger": 98,
     "anticipation": 34
   }
 }
