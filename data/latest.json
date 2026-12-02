@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T01:06:58.425Z",
+  "generated_at": "2026-12-02T01:22:01.090Z",
   "article_count": 50,
   "top_words": [
     [
@@ -228,26 +228,6 @@
       "joy"
     ],
     [
-      "smuggling",
-      1,
-      "fear"
-    ],
-    [
-      "sneaks",
-      1,
-      "anger"
-    ],
-    [
-      "allegations",
-      1,
-      "anger"
-    ],
-    [
-      "global",
-      1,
-      "anticipation"
-    ],
-    [
       "storm",
       1,
       "anger"
@@ -276,6 +256,26 @@
       "officials",
       1,
       "trust"
+    ],
+    [
+      "smuggling",
+      1,
+      "fear"
+    ],
+    [
+      "sneaks",
+      1,
+      "anger"
+    ],
+    [
+      "allegations",
+      1,
+      "anger"
+    ],
+    [
+      "global",
+      1,
+      "anticipation"
     ],
     [
       "young",
