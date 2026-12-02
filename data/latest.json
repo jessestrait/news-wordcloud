@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T14:14:01.152Z",
+  "generated_at": "2026-12-02T14:29:03.472Z",
   "article_count": 50,
   "top_words": [
     [
@@ -238,6 +238,11 @@
       "anger"
     ],
     [
+      "alarming",
+      1,
+      "fear"
+    ],
+    [
       "gain",
       1,
       "joy"
@@ -264,11 +269,6 @@
     ],
     [
       "advances",
-      1,
-      "fear"
-    ],
-    [
-      "alarming",
       1,
       "fear"
     ],
