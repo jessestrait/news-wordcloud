@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T02:22:40.992Z",
+  "generated_at": "2026-12-02T02:37:43.887Z",
   "article_count": 50,
   "top_words": [
     [
@@ -118,14 +118,14 @@
       "fear"
     ],
     [
-      "attempt",
-      2,
-      "anticipation"
-    ],
-    [
       "powerful",
       2,
       "anger"
+    ],
+    [
+      "attempt",
+      2,
+      "anticipation"
     ],
     [
       "trump",
@@ -228,16 +228,6 @@
       "joy"
     ],
     [
-      "break",
-      1,
-      "surprise"
-    ],
-    [
-      "wounds",
-      1,
-      "anger"
-    ],
-    [
       "storm",
       1,
       "anger"
@@ -266,6 +256,16 @@
       "officials",
       1,
       "trust"
+    ],
+    [
+      "break",
+      1,
+      "surprise"
+    ],
+    [
+      "wounds",
+      1,
+      "anger"
     ],
     [
       "smuggling",
