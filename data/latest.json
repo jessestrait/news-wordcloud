@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T00:51:38.942Z",
+  "generated_at": "2026-12-02T00:51:55.250Z",
   "article_count": 50,
   "top_words": [
     [
@@ -23,11 +23,6 @@
       "anger"
     ],
     [
-      "socialist",
-      6,
-      "anger"
-    ],
-    [
       "people",
       5,
       "trust"
@@ -36,6 +31,11 @@
       "law",
       5,
       "trust"
+    ],
+    [
+      "socialist",
+      5,
+      "anger"
     ],
     [
       "warn",
@@ -91,11 +91,6 @@
       "crimes",
       3,
       "anger"
-    ],
-    [
-      "power",
-      3,
-      "anticipation"
     ],
     [
       "nations",
@@ -188,6 +183,11 @@
       "anger"
     ],
     [
+      "power",
+      2,
+      "anticipation"
+    ],
+    [
       "found",
       2,
       "joy"
@@ -226,6 +226,26 @@
       "triumph",
       2,
       "joy"
+    ],
+    [
+      "smuggling",
+      1,
+      "fear"
+    ],
+    [
+      "sneaks",
+      1,
+      "anger"
+    ],
+    [
+      "allegations",
+      1,
+      "anger"
+    ],
+    [
+      "global",
+      1,
+      "anticipation"
     ],
     [
       "storm",
@@ -356,32 +376,12 @@
       "life",
       1,
       "joy"
-    ],
-    [
-      "difficult",
-      1,
-      "fear"
-    ],
-    [
-      "collateral",
-      1,
-      "trust"
-    ],
-    [
-      "damage",
-      1,
-      "anger"
-    ],
-    [
-      "trip",
-      1,
-      "surprise"
     ]
   ],
   "emotion_totals": {
     "joy": 26,
     "trust": 70,
-    "fear": 46,
+    "fear": 47,
     "surprise": 13,
     "sadness": 11,
     "disgust": 5,
