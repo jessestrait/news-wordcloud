@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-02T16:45:38.067Z",
+  "generated_at": "2026-12-02T17:00:40.440Z",
   "article_count": 50,
   "top_words": [
     [
-      "war",
+      "attack",
       10,
       "anger"
     ],
@@ -13,19 +13,24 @@
       "trust"
     ],
     [
-      "government",
-      9,
-      "fear"
-    ],
-    [
-      "attack",
+      "war",
       9,
       "anger"
+    ],
+    [
+      "government",
+      8,
+      "fear"
     ],
     [
       "people",
       5,
       "trust"
+    ],
+    [
+      "strike",
+      5,
+      "anger"
     ],
     [
       "warn",
@@ -38,24 +43,29 @@
       "trust"
     ],
     [
-      "missile",
-      4,
-      "fear"
-    ],
-    [
-      "strike",
-      4,
-      "anger"
-    ],
-    [
       "court",
       4,
       "anger"
     ],
     [
+      "general",
+      3,
+      "trust"
+    ],
+    [
+      "attempt",
+      3,
+      "anticipation"
+    ],
+    [
       "vow",
       3,
       "joy"
+    ],
+    [
+      "damaged",
+      3,
+      "anger"
     ],
     [
       "trump",
@@ -71,6 +81,11 @@
       "happened",
       3,
       "anticipation"
+    ],
+    [
+      "missile",
+      3,
+      "fear"
     ],
     [
       "opposition",
@@ -98,6 +113,11 @@
       "anger"
     ],
     [
+      "rule",
+      2,
+      "fear"
+    ],
+    [
       "break",
       2,
       "surprise"
@@ -123,16 +143,6 @@
       "anger"
     ],
     [
-      "general",
-      2,
-      "trust"
-    ],
-    [
-      "rejects",
-      2,
-      "anger"
-    ],
-    [
       "world",
       2,
       "trust"
@@ -153,11 +163,6 @@
       "anger"
     ],
     [
-      "attempt",
-      2,
-      "anticipation"
-    ],
-    [
       "kills",
       2,
       "fear"
@@ -166,11 +171,6 @@
       "ambassador",
       2,
       "trust"
-    ],
-    [
-      "damaged",
-      2,
-      "anger"
     ],
     [
       "public",
@@ -238,9 +238,19 @@
       "anticipation"
     ],
     [
-      "majority",
-      2,
-      "joy"
+      "alliance",
+      1,
+      "trust"
+    ],
+    [
+      "hopes",
+      1,
+      "surprise"
+    ],
+    [
+      "veto",
+      1,
+      "anger"
     ],
     [
       "killed",
@@ -328,24 +338,19 @@
       "fear"
     ],
     [
-      "shoot",
+      "building",
       1,
-      "anger"
+      "anticipation"
     ],
     [
-      "rejection",
-      1,
-      "anger"
-    ],
-    [
-      "alliances",
+      "calls",
       1,
       "trust"
     ],
     [
-      "escalating",
+      "leave",
       1,
-      "anger"
+      "sadness"
     ],
     [
       "history",
@@ -371,21 +376,16 @@
       "store",
       1,
       "anticipation"
-    ],
-    [
-      "happening",
-      1,
-      "anticipation"
     ]
   ],
   "emotion_totals": {
-    "joy": 22,
-    "trust": 66,
-    "fear": 54,
-    "surprise": 12,
-    "sadness": 10,
+    "joy": 21,
+    "trust": 68,
+    "fear": 53,
+    "surprise": 13,
+    "sadness": 11,
     "disgust": 3,
-    "anger": 103,
-    "anticipation": 31
+    "anger": 102,
+    "anticipation": 33
   }
 }
