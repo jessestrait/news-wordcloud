@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T16:15:14.143Z",
+  "generated_at": "2026-12-02T16:30:17.183Z",
   "article_count": 50,
   "top_words": [
     [
@@ -243,6 +243,11 @@
       "joy"
     ],
     [
+      "killed",
+      1,
+      "fear"
+    ],
+    [
       "iran",
       1,
       "anger"
@@ -269,11 +274,6 @@
     ],
     [
       "hormuz",
-      1,
-      "fear"
-    ],
-    [
-      "killed",
       1,
       "fear"
     ],
