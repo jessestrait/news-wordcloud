@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T15:14:44.458Z",
+  "generated_at": "2026-12-02T15:29:46.920Z",
   "article_count": 50,
   "top_words": [
     [
@@ -13,24 +13,24 @@
       "trust"
     ],
     [
-      "attack",
+      "government",
       8,
+      "fear"
+    ],
+    [
+      "attack",
+      7,
       "anger"
     ],
     [
-      "government",
-      7,
-      "fear"
+      "people",
+      5,
+      "trust"
     ],
     [
       "warn",
       5,
       "fear"
-    ],
-    [
-      "general",
-      4,
-      "trust"
     ],
     [
       "nation",
@@ -48,14 +48,19 @@
       "anger"
     ],
     [
-      "people",
-      4,
-      "trust"
-    ],
-    [
       "court",
       4,
       "anger"
+    ],
+    [
+      "damaged",
+      3,
+      "anger"
+    ],
+    [
+      "ambassador",
+      3,
+      "trust"
     ],
     [
       "trump",
@@ -113,6 +118,11 @@
       "anger"
     ],
     [
+      "general",
+      2,
+      "trust"
+    ],
+    [
       "rejects",
       2,
       "anger"
@@ -146,16 +156,6 @@
       "kills",
       2,
       "fear"
-    ],
-    [
-      "ambassador",
-      2,
-      "trust"
-    ],
-    [
-      "damaged",
-      2,
-      "anger"
     ],
     [
       "public",
@@ -228,14 +228,9 @@
       "anticipation"
     ],
     [
-      "socialist",
-      2,
-      "anger"
-    ],
-    [
-      "shattered",
+      "incident",
       1,
-      "sadness"
+      "surprise"
     ],
     [
       "gain",
@@ -376,16 +371,21 @@
       "ratify",
       1,
       "trust"
+    ],
+    [
+      "defeated",
+      1,
+      "sadness"
     ]
   ],
   "emotion_totals": {
     "joy": 22,
-    "trust": 67,
-    "fear": 47,
-    "surprise": 12,
-    "sadness": 11,
+    "trust": 66,
+    "fear": 48,
+    "surprise": 13,
+    "sadness": 10,
     "disgust": 3,
-    "anger": 99,
-    "anticipation": 33
+    "anger": 98,
+    "anticipation": 32
   }
 }
