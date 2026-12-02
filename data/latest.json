@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T17:15:42.829Z",
+  "generated_at": "2026-12-02T17:30:45.088Z",
   "article_count": 50,
   "top_words": [
     [
@@ -13,14 +13,19 @@
       "trust"
     ],
     [
-      "war",
-      9,
-      "anger"
-    ],
-    [
       "government",
       8,
       "fear"
+    ],
+    [
+      "war",
+      7,
+      "anger"
+    ],
+    [
+      "people",
+      6,
+      "trust"
     ],
     [
       "strike",
@@ -28,24 +33,24 @@
       "anger"
     ],
     [
-      "people",
-      5,
-      "trust"
-    ],
-    [
       "warn",
       5,
       "fear"
     ],
     [
+      "letter",
+      4,
+      "anticipation"
+    ],
+    [
+      "happened",
+      4,
+      "anticipation"
+    ],
+    [
       "nation",
       4,
       "trust"
-    ],
-    [
-      "court",
-      4,
-      "anger"
     ],
     [
       "damaged",
@@ -78,11 +83,6 @@
       "anticipation"
     ],
     [
-      "happened",
-      3,
-      "anticipation"
-    ],
-    [
       "missile",
       3,
       "fear"
@@ -91,11 +91,6 @@
       "opposition",
       3,
       "anger"
-    ],
-    [
-      "president",
-      3,
-      "trust"
     ],
     [
       "bank",
@@ -108,7 +103,7 @@
       "anger"
     ],
     [
-      "crimes",
+      "court",
       3,
       "anger"
     ],
@@ -121,11 +116,6 @@
       "break",
       2,
       "surprise"
-    ],
-    [
-      "blockade",
-      2,
-      "anger"
     ],
     [
       "stalemate",
@@ -168,6 +158,11 @@
       "fear"
     ],
     [
+      "president",
+      2,
+      "trust"
+    ],
+    [
       "ambassador",
       2,
       "trust"
@@ -193,12 +188,7 @@
       "trust"
     ],
     [
-      "humanity",
-      2,
-      "joy"
-    ],
-    [
-      "killing",
+      "crimes",
       2,
       "anger"
     ],
@@ -233,9 +223,39 @@
       "fear"
     ],
     [
-      "letter",
-      2,
+      "draft",
+      1,
       "anticipation"
+    ],
+    [
+      "improved",
+      1,
+      "joy"
+    ],
+    [
+      "afraid",
+      1,
+      "fear"
+    ],
+    [
+      "showed",
+      1,
+      "trust"
+    ],
+    [
+      "dinner",
+      1,
+      "joy"
+    ],
+    [
+      "books",
+      1,
+      "trust"
+    ],
+    [
+      "delays",
+      1,
+      "anger"
     ],
     [
       "building",
@@ -274,6 +294,11 @@
     ],
     [
       "iran",
+      1,
+      "anger"
+    ],
+    [
+      "blockade",
       1,
       "anger"
     ],
@@ -351,41 +376,16 @@
       "endanger",
       1,
       "fear"
-    ],
-    [
-      "history",
-      1,
-      "trust"
-    ],
-    [
-      "abandon",
-      1,
-      "fear"
-    ],
-    [
-      "production",
-      1,
-      "anticipation"
-    ],
-    [
-      "opera",
-      1,
-      "anger"
-    ],
-    [
-      "store",
-      1,
-      "anticipation"
     ]
   ],
   "emotion_totals": {
-    "joy": 21,
-    "trust": 68,
-    "fear": 53,
+    "joy": 22,
+    "trust": 70,
+    "fear": 52,
     "surprise": 13,
-    "sadness": 11,
-    "disgust": 3,
-    "anger": 102,
-    "anticipation": 33
+    "sadness": 10,
+    "disgust": 2,
+    "anger": 94,
+    "anticipation": 36
   }
 }
