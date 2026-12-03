@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-03T22:32:36.392Z",
+  "generated_at": "2026-12-03T22:47:39.095Z",
   "article_count": 50,
   "top_words": [
     [
-      "attack",
+      "war",
       7,
       "anger"
     ],
     [
-      "war",
-      6,
+      "attack",
+      7,
       "anger"
     ],
     [
@@ -111,16 +111,6 @@
       "gaza",
       2,
       "anger"
-    ],
-    [
-      "transcript",
-      2,
-      "trust"
-    ],
-    [
-      "alleged",
-      2,
-      "fear"
     ],
     [
       "united",
@@ -263,7 +253,17 @@
       "fear"
     ],
     [
+      "transcript",
+      1,
+      "trust"
+    ],
+    [
       "embrace",
+      1,
+      "surprise"
+    ],
+    [
+      "bizarre",
       1,
       "surprise"
     ],
@@ -380,12 +380,12 @@
   ],
   "emotion_totals": {
     "joy": 24,
-    "trust": 55,
-    "fear": 63,
-    "surprise": 16,
+    "trust": 54,
+    "fear": 62,
+    "surprise": 17,
     "sadness": 8,
     "disgust": 4,
-    "anger": 86,
+    "anger": 87,
     "anticipation": 37
   }
 }
