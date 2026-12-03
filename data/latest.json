@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T03:06:06.203Z",
+  "generated_at": "2026-12-03T03:21:08.837Z",
   "article_count": 50,
   "top_words": [
     [
@@ -8,19 +8,14 @@
       "anger"
     ],
     [
-      "leader",
-      9,
-      "trust"
-    ],
-    [
-      "government",
-      7,
-      "fear"
-    ],
-    [
       "war",
-      7,
+      8,
       "anger"
+    ],
+    [
+      "leader",
+      8,
+      "trust"
     ],
     [
       "people",
@@ -28,9 +23,24 @@
       "trust"
     ],
     [
+      "government",
+      6,
+      "fear"
+    ],
+    [
       "warn",
       5,
       "fear"
+    ],
+    [
+      "trump",
+      4,
+      "anger"
+    ],
+    [
+      "deal",
+      4,
+      "surprise"
     ],
     [
       "police",
@@ -76,11 +86,6 @@
       "attempt",
       3,
       "anticipation"
-    ],
-    [
-      "vow",
-      3,
-      "joy"
     ],
     [
       "missile",
@@ -173,6 +178,11 @@
       "fear"
     ],
     [
+      "vow",
+      2,
+      "joy"
+    ],
+    [
       "break",
       2,
       "surprise"
@@ -193,19 +203,9 @@
       "anger"
     ],
     [
-      "deal",
-      2,
-      "surprise"
-    ],
-    [
       "world",
       2,
       "trust"
-    ],
-    [
-      "trump",
-      2,
-      "anger"
     ],
     [
       "opportunity",
@@ -216,11 +216,6 @@
       "power",
       2,
       "anticipation"
-    ],
-    [
-      "policies",
-      2,
-      "trust"
     ],
     [
       "powerful",
@@ -376,16 +371,21 @@
       "dinner",
       1,
       "joy"
+    ],
+    [
+      "books",
+      1,
+      "trust"
     ]
   ],
   "emotion_totals": {
-    "joy": 24,
-    "trust": 71,
-    "fear": 56,
-    "surprise": 14,
+    "joy": 23,
+    "trust": 69,
+    "fear": 55,
+    "surprise": 16,
     "sadness": 8,
     "disgust": 3,
-    "anger": 95,
-    "anticipation": 38
+    "anger": 97,
+    "anticipation": 37
   }
 }
