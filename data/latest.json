@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-02T23:49:29.708Z",
+  "generated_at": "2026-12-03T00:04:31.747Z",
   "article_count": 50,
   "top_words": [
-    [
-      "leader",
-      11,
-      "trust"
-    ],
     [
       "attack",
       10,
       "anger"
+    ],
+    [
+      "leader",
+      10,
+      "trust"
     ],
     [
       "government",
@@ -58,6 +58,11 @@
       "anger"
     ],
     [
+      "public",
+      3,
+      "anticipation"
+    ],
+    [
       "general",
       3,
       "trust"
@@ -71,11 +76,6 @@
       "vow",
       3,
       "joy"
-    ],
-    [
-      "trump",
-      3,
-      "anger"
     ],
     [
       "missile",
@@ -173,6 +173,11 @@
       "trust"
     ],
     [
+      "trump",
+      2,
+      "anger"
+    ],
+    [
       "opportunity",
       2,
       "anticipation"
@@ -206,11 +211,6 @@
       "ambassador",
       2,
       "trust"
-    ],
-    [
-      "public",
-      2,
-      "anticipation"
     ],
     [
       "soldiers",
@@ -271,6 +271,31 @@
       "leave",
       1,
       "sadness"
+    ],
+    [
+      "powered",
+      1,
+      "anticipation"
+    ],
+    [
+      "surveillance",
+      1,
+      "fear"
+    ],
+    [
+      "hurt",
+      1,
+      "anger"
+    ],
+    [
+      "outrage",
+      1,
+      "anger"
+    ],
+    [
+      "advocacy",
+      1,
+      "anger"
     ],
     [
       "plans",
@@ -351,41 +376,16 @@
       "fatal",
       1,
       "anger"
-    ],
-    [
-      "strait",
-      1,
-      "fear"
-    ],
-    [
-      "hormuz",
-      1,
-      "fear"
-    ],
-    [
-      "gain",
-      1,
-      "joy"
-    ],
-    [
-      "military",
-      1,
-      "fear"
-    ],
-    [
-      "simulation",
-      1,
-      "surprise"
     ]
   ],
   "emotion_totals": {
     "joy": 23,
-    "trust": 73,
+    "trust": 72,
     "fear": 53,
-    "surprise": 14,
+    "surprise": 13,
     "sadness": 9,
     "disgust": 2,
-    "anger": 96,
-    "anticipation": 35
+    "anger": 98,
+    "anticipation": 37
   }
 }
