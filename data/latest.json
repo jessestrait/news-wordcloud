@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T10:55:29.608Z",
+  "generated_at": "2026-12-03T11:10:32.044Z",
   "article_count": 50,
   "top_words": [
     [
@@ -298,6 +298,11 @@
       "anger"
     ],
     [
+      "announcement",
+      1,
+      "anticipation"
+    ],
+    [
       "authorities",
       1,
       "trust"
@@ -371,11 +376,6 @@
       "create",
       1,
       "joy"
-    ],
-    [
-      "investigation",
-      1,
-      "anticipation"
     ]
   ],
   "emotion_totals": {
@@ -386,6 +386,6 @@
     "sadness": 8,
     "disgust": 4,
     "anger": 95,
-    "anticipation": 37
+    "anticipation": 38
   }
 }
