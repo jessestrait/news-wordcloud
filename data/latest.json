@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T06:38:02.706Z",
+  "generated_at": "2026-12-03T06:53:05.298Z",
   "article_count": 50,
   "top_words": [
     [
@@ -9,17 +9,17 @@
     ],
     [
       "war",
-      9,
+      8,
       "anger"
-    ],
-    [
-      "people",
-      6,
-      "trust"
     ],
     [
       "leader",
       6,
+      "trust"
+    ],
+    [
+      "people",
+      5,
       "trust"
     ],
     [
@@ -53,11 +53,6 @@
       "surprise"
     ],
     [
-      "warn",
-      4,
-      "fear"
-    ],
-    [
       "letter",
       3,
       "anticipation"
@@ -83,6 +78,11 @@
       "anticipation"
     ],
     [
+      "warn",
+      3,
+      "fear"
+    ],
+    [
       "bank",
       3,
       "trust"
@@ -91,6 +91,11 @@
       "shortage",
       3,
       "anger"
+    ],
+    [
+      "promised",
+      2,
+      "joy"
     ],
     [
       "pollution",
@@ -273,8 +278,18 @@
       "trust"
     ],
     [
-      "displaced",
-      2,
+      "housing",
+      1,
+      "joy"
+    ],
+    [
+      "homes",
+      1,
+      "joy"
+    ],
+    [
+      "struggling",
+      1,
       "anger"
     ],
     [
@@ -361,31 +376,16 @@
       "mystery",
       1,
       "surprise"
-    ],
-    [
-      "orchestra",
-      1,
-      "anger"
-    ],
-    [
-      "calls",
-      1,
-      "trust"
-    ],
-    [
-      "leave",
-      1,
-      "sadness"
     ]
   ],
   "emotion_totals": {
-    "joy": 25,
-    "trust": 59,
-    "fear": 54,
+    "joy": 28,
+    "trust": 58,
+    "fear": 52,
     "surprise": 16,
-    "sadness": 8,
+    "sadness": 7,
     "disgust": 5,
-    "anger": 95,
+    "anger": 93,
     "anticipation": 38
   }
 }
