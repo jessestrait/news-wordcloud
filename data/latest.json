@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-03T16:59:09.395Z",
+  "generated_at": "2026-12-03T17:14:11.531Z",
   "article_count": 50,
   "top_words": [
     [
       "attack",
-      11,
+      10,
       "anger"
     ],
     [
@@ -333,7 +333,7 @@
       "surprise"
     ],
     [
-      "row",
+      "bombs",
       1,
       "anger"
     ],
@@ -385,7 +385,7 @@
     "surprise": 16,
     "sadness": 10,
     "disgust": 5,
-    "anger": 98,
+    "anger": 97,
     "anticipation": 32
   }
 }
