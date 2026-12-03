@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-03T19:15:34.607Z",
+  "generated_at": "2026-12-03T19:30:36.878Z",
   "article_count": 50,
   "top_words": [
     [
       "attack",
-      9,
+      8,
       "anger"
     ],
     [
@@ -16,6 +16,11 @@
       "leader",
       6,
       "trust"
+    ],
+    [
+      "government",
+      5,
+      "fear"
     ],
     [
       "letter",
@@ -46,11 +51,6 @@
       "happened",
       4,
       "anticipation"
-    ],
-    [
-      "government",
-      4,
-      "fear"
     ],
     [
       "deal",
@@ -183,11 +183,6 @@
       "anger"
     ],
     [
-      "good",
-      2,
-      "surprise"
-    ],
-    [
       "draft",
       2,
       "anticipation"
@@ -215,6 +210,26 @@
     [
       "opportunity",
       2,
+      "anticipation"
+    ],
+    [
+      "clashes",
+      1,
+      "anger"
+    ],
+    [
+      "seizure",
+      1,
+      "fear"
+    ],
+    [
+      "explosives",
+      1,
+      "anger"
+    ],
+    [
+      "destined",
+      1,
       "anticipation"
     ],
     [
@@ -361,31 +376,16 @@
       "officers",
       1,
       "trust"
-    ],
-    [
-      "family",
-      1,
-      "joy"
-    ],
-    [
-      "level",
-      1,
-      "trust"
-    ],
-    [
-      "dignity",
-      1,
-      "trust"
     ]
   ],
   "emotion_totals": {
-    "joy": 28,
-    "trust": 57,
-    "fear": 59,
-    "surprise": 17,
+    "joy": 27,
+    "trust": 56,
+    "fear": 61,
+    "surprise": 16,
     "sadness": 9,
     "disgust": 4,
-    "anger": 89,
-    "anticipation": 34
+    "anger": 88,
+    "anticipation": 35
   }
 }
