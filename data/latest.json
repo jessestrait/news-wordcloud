@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T08:54:10.643Z",
+  "generated_at": "2026-12-03T09:09:12.645Z",
   "article_count": 50,
   "top_words": [
     [
@@ -98,6 +98,16 @@
       "trust"
     ],
     [
+      "fears",
+      2,
+      "anger"
+    ],
+    [
+      "general",
+      2,
+      "trust"
+    ],
+    [
       "promised",
       2,
       "joy"
@@ -178,11 +188,6 @@
       "anticipation"
     ],
     [
-      "general",
-      2,
-      "trust"
-    ],
-    [
       "rule",
       2,
       "fear"
@@ -201,11 +206,6 @@
       "risk",
       2,
       "fear"
-    ],
-    [
-      "fears",
-      2,
-      "anger"
     ],
     [
       "world",
@@ -276,6 +276,21 @@
       "law",
       2,
       "trust"
+    ],
+    [
+      "fired",
+      1,
+      "fear"
+    ],
+    [
+      "gaza",
+      1,
+      "anger"
+    ],
+    [
+      "endanger",
+      1,
+      "fear"
     ],
     [
       "confirmed",
@@ -361,21 +376,6 @@
       "fighting",
       1,
       "anger"
-    ],
-    [
-      "flood",
-      1,
-      "fear"
-    ],
-    [
-      "vulgar",
-      1,
-      "disgust"
-    ],
-    [
-      "measures",
-      1,
-      "trust"
     ]
   ],
   "emotion_totals": {
