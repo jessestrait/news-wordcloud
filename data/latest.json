@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T14:57:42.471Z",
+  "generated_at": "2026-12-03T15:12:45.522Z",
   "article_count": 50,
   "top_words": [
     [
@@ -50,6 +50,11 @@
     [
       "government",
       4,
+      "fear"
+    ],
+    [
+      "police",
+      3,
       "fear"
     ],
     [
@@ -108,6 +113,16 @@
       "trust"
     ],
     [
+      "death",
+      2,
+      "sadness"
+    ],
+    [
+      "found",
+      2,
+      "joy"
+    ],
+    [
       "abortion",
       2,
       "fear"
@@ -161,11 +176,6 @@
       "launched",
       2,
       "anticipation"
-    ],
-    [
-      "police",
-      2,
-      "fear"
     ],
     [
       "appeal",
@@ -258,9 +268,19 @@
       "anger"
     ],
     [
-      "shortage",
-      2,
+      "suspicious",
+      1,
       "anger"
+    ],
+    [
+      "officers",
+      1,
+      "trust"
+    ],
+    [
+      "family",
+      1,
+      "joy"
     ],
     [
       "escalate",
@@ -323,11 +343,6 @@
       "trust"
     ],
     [
-      "death",
-      1,
-      "sadness"
-    ],
-    [
       "catastrophe",
       1,
       "anger"
@@ -361,31 +376,16 @@
       "struggling",
       1,
       "anger"
-    ],
-    [
-      "slave",
-      1,
-      "anger"
-    ],
-    [
-      "football",
-      1,
-      "joy"
-    ],
-    [
-      "star",
-      1,
-      "joy"
     ]
   ],
   "emotion_totals": {
-    "joy": 29,
-    "trust": 57,
-    "fear": 54,
+    "joy": 31,
+    "trust": 58,
+    "fear": 55,
     "surprise": 15,
-    "sadness": 8,
+    "sadness": 9,
     "disgust": 4,
     "anger": 96,
-    "anticipation": 35
+    "anticipation": 33
   }
 }
