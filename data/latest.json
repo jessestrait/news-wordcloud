@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T16:43:52.483Z",
+  "generated_at": "2026-12-03T16:58:54.873Z",
   "article_count": 50,
   "top_words": [
     [
@@ -33,11 +33,6 @@
       "fear"
     ],
     [
-      "damage",
-      4,
-      "anger"
-    ],
-    [
       "missile",
       4,
       "fear"
@@ -51,6 +46,11 @@
       "people",
       4,
       "trust"
+    ],
+    [
+      "damage",
+      3,
+      "anger"
     ],
     [
       "general",
@@ -313,9 +313,19 @@
       "trust"
     ],
     [
-      "expect",
+      "loss",
       1,
-      "surprise"
+      "anger"
+    ],
+    [
+      "worse",
+      1,
+      "fear"
+    ],
+    [
+      "expected",
+      1,
+      "anticipation"
     ],
     [
       "shopping",
@@ -366,26 +376,16 @@
       "intimate",
       1,
       "joy"
-    ],
-    [
-      "directors",
-      1,
-      "trust"
-    ],
-    [
-      "raped",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
     "joy": 29,
     "trust": 53,
-    "fear": 59,
-    "surprise": 17,
+    "fear": 60,
+    "surprise": 16,
     "sadness": 10,
     "disgust": 5,
     "anger": 98,
-    "anticipation": 31
+    "anticipation": 32
   }
 }
