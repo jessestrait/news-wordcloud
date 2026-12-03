@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T12:56:24.916Z",
+  "generated_at": "2026-12-03T13:11:27.442Z",
   "article_count": 50,
   "top_words": [
     [
@@ -21,11 +21,6 @@
       "people",
       5,
       "trust"
-    ],
-    [
-      "government",
-      5,
-      "fear"
     ],
     [
       "strike",
@@ -53,6 +48,16 @@
       "surprise"
     ],
     [
+      "government",
+      4,
+      "fear"
+    ],
+    [
+      "soldier",
+      3,
+      "anger"
+    ],
+    [
       "letter",
       3,
       "anticipation"
@@ -76,6 +81,11 @@
       "attempt",
       3,
       "anticipation"
+    ],
+    [
+      "break",
+      3,
+      "surprise"
     ],
     [
       "warn",
@@ -163,11 +173,6 @@
       "fear"
     ],
     [
-      "deportation",
-      2,
-      "anger"
-    ],
-    [
       "good",
       2,
       "surprise"
@@ -188,11 +193,6 @@
       "joy"
     ],
     [
-      "break",
-      2,
-      "surprise"
-    ],
-    [
       "risk",
       2,
       "fear"
@@ -204,11 +204,6 @@
     ],
     [
       "opportunity",
-      2,
-      "anticipation"
-    ],
-    [
-      "power",
       2,
       "anticipation"
     ],
@@ -243,11 +238,6 @@
       "anger"
     ],
     [
-      "soldiers",
-      2,
-      "anger"
-    ],
-    [
       "charity",
       2,
       "joy"
@@ -274,6 +264,36 @@
     ],
     [
       "escalate",
+      1,
+      "anger"
+    ],
+    [
+      "dignity",
+      1,
+      "trust"
+    ],
+    [
+      "violence",
+      1,
+      "anger"
+    ],
+    [
+      "tender",
+      1,
+      "joy"
+    ],
+    [
+      "intimate",
+      1,
+      "joy"
+    ],
+    [
+      "directors",
+      1,
+      "trust"
+    ],
+    [
+      "raped",
       1,
       "anger"
     ],
@@ -356,36 +376,16 @@
       "penal",
       1,
       "fear"
-    ],
-    [
-      "prison",
-      1,
-      "anger"
-    ],
-    [
-      "create",
-      1,
-      "joy"
-    ],
-    [
-      "investigation",
-      1,
-      "anticipation"
-    ],
-    [
-      "prepare",
-      1,
-      "anticipation"
     ]
   ],
   "emotion_totals": {
-    "joy": 27,
-    "trust": 57,
-    "fear": 52,
-    "surprise": 15,
+    "joy": 29,
+    "trust": 59,
+    "fear": 51,
+    "surprise": 16,
     "sadness": 8,
     "disgust": 4,
-    "anger": 97,
-    "anticipation": 37
+    "anger": 98,
+    "anticipation": 35
   }
 }
