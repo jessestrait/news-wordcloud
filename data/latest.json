@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-03T20:01:07.985Z",
+  "generated_at": "2026-12-03T20:16:10.803Z",
   "article_count": 50,
   "top_words": [
     [
       "attack",
-      8,
+      7,
       "anger"
     ],
     [
       "war",
-      7,
+      6,
       "anger"
     ],
     [
@@ -26,11 +26,6 @@
       "trump",
       5,
       "anger"
-    ],
-    [
-      "leader",
-      5,
-      "trust"
     ],
     [
       "strike",
@@ -58,14 +53,14 @@
       "surprise"
     ],
     [
+      "leader",
+      4,
+      "trust"
+    ],
+    [
       "killed",
       3,
       "fear"
-    ],
-    [
-      "damage",
-      3,
-      "anger"
     ],
     [
       "police",
@@ -108,12 +103,7 @@
       "fear"
     ],
     [
-      "military",
-      2,
-      "fear"
-    ],
-    [
-      "plan",
+      "plans",
       2,
       "anticipation"
     ],
@@ -123,9 +113,24 @@
       "anger"
     ],
     [
+      "transcript",
+      2,
+      "trust"
+    ],
+    [
+      "alleged",
+      2,
+      "fear"
+    ],
+    [
       "united",
       2,
       "trust"
+    ],
+    [
+      "damage",
+      2,
+      "anger"
     ],
     [
       "diplomatic",
@@ -156,11 +161,6 @@
       "highest",
       2,
       "fear"
-    ],
-    [
-      "fears",
-      2,
-      "anger"
     ],
     [
       "promised",
@@ -223,9 +223,59 @@
       "anticipation"
     ],
     [
+      "power",
+      2,
+      "anticipation"
+    ],
+    [
+      "ambassador",
+      2,
+      "trust"
+    ],
+    [
+      "resigns",
+      1,
+      "anger"
+    ],
+    [
+      "khan",
+      1,
+      "fear"
+    ],
+    [
+      "departure",
+      1,
+      "sadness"
+    ],
+    [
+      "criticism",
+      1,
+      "anger"
+    ],
+    [
       "establish",
       1,
       "trust"
+    ],
+    [
+      "dubious",
+      1,
+      "fear"
+    ],
+    [
+      "embrace",
+      1,
+      "surprise"
+    ],
+    [
+      "strategy",
+      1,
+      "anticipation"
+    ],
+    [
+      "hostile",
+      1,
+      "anger"
     ],
     [
       "clashes",
@@ -326,66 +376,16 @@
       "bias",
       1,
       "anger"
-    ],
-    [
-      "malign",
-      1,
-      "anger"
-    ],
-    [
-      "detention",
-      1,
-      "sadness"
-    ],
-    [
-      "law",
-      1,
-      "trust"
-    ],
-    [
-      "alleged",
-      1,
-      "fear"
-    ],
-    [
-      "corruption",
-      1,
-      "disgust"
-    ],
-    [
-      "remanded",
-      1,
-      "anger"
-    ],
-    [
-      "custody",
-      1,
-      "trust"
-    ],
-    [
-      "experts",
-      1,
-      "trust"
-    ],
-    [
-      "loss",
-      1,
-      "anger"
-    ],
-    [
-      "worse",
-      1,
-      "fear"
     ]
   ],
   "emotion_totals": {
-    "joy": 25,
-    "trust": 54,
-    "fear": 62,
+    "joy": 24,
+    "trust": 55,
+    "fear": 63,
     "surprise": 16,
-    "sadness": 9,
+    "sadness": 8,
     "disgust": 4,
-    "anger": 88,
-    "anticipation": 36
+    "anger": 86,
+    "anticipation": 37
   }
 }
