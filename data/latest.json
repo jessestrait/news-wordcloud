@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T02:05:40.656Z",
+  "generated_at": "2026-12-03T02:20:42.693Z",
   "article_count": 50,
   "top_words": [
     [
@@ -9,7 +9,7 @@
     ],
     [
       "leader",
-      10,
+      9,
       "trust"
     ],
     [
@@ -33,12 +33,12 @@
       "fear"
     ],
     [
-      "letter",
+      "police",
       4,
-      "anticipation"
+      "fear"
     ],
     [
-      "happened",
+      "letter",
       4,
       "anticipation"
     ],
@@ -59,6 +59,11 @@
     ],
     [
       "public",
+      3,
+      "anticipation"
+    ],
+    [
+      "happened",
       3,
       "anticipation"
     ],
@@ -106,6 +111,21 @@
       "shortage",
       3,
       "anger"
+    ],
+    [
+      "appeal",
+      2,
+      "anticipation"
+    ],
+    [
+      "found",
+      2,
+      "joy"
+    ],
+    [
+      "show",
+      2,
+      "trust"
     ],
     [
       "opera",
@@ -253,9 +273,9 @@
       "joy"
     ],
     [
-      "police",
-      2,
-      "fear"
+      "mystery",
+      1,
+      "surprise"
     ],
     [
       "orchestra",
@@ -356,36 +376,16 @@
       "iran",
       1,
       "anger"
-    ],
-    [
-      "blockade",
-      1,
-      "anger"
-    ],
-    [
-      "nervous",
-      1,
-      "fear"
-    ],
-    [
-      "unrest",
-      1,
-      "fear"
-    ],
-    [
-      "fatal",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
     "joy": 23,
     "trust": 72,
-    "fear": 53,
-    "surprise": 13,
-    "sadness": 9,
+    "fear": 55,
+    "surprise": 14,
+    "sadness": 8,
     "disgust": 2,
-    "anger": 98,
+    "anger": 96,
     "anticipation": 37
   }
 }
