@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T10:40:09.700Z",
+  "generated_at": "2026-12-03T10:55:12.423Z",
   "article_count": 50,
   "top_words": [
     [
@@ -278,6 +278,16 @@
       "trust"
     ],
     [
+      "confirmed",
+      1,
+      "trust"
+    ],
+    [
+      "building",
+      1,
+      "anticipation"
+    ],
+    [
       "missing",
       1,
       "fear"
@@ -301,16 +311,6 @@
       "catastrophe",
       1,
       "anger"
-    ],
-    [
-      "confirmed",
-      1,
-      "trust"
-    ],
-    [
-      "building",
-      1,
-      "anticipation"
     ],
     [
       "fired",
