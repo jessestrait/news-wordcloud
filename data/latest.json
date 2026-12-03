@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T05:52:36.648Z",
+  "generated_at": "2026-12-03T06:07:39.424Z",
   "article_count": 50,
   "top_words": [
     [
@@ -9,16 +9,16 @@
     ],
     [
       "war",
-      8,
+      9,
       "anger"
     ],
     [
-      "leader",
-      7,
+      "people",
+      6,
       "trust"
     ],
     [
-      "people",
+      "leader",
       6,
       "trust"
     ],
@@ -31,11 +31,6 @@
       "strike",
       5,
       "anger"
-    ],
-    [
-      "warn",
-      5,
-      "fear"
     ],
     [
       "public",
@@ -58,8 +53,18 @@
       "surprise"
     ],
     [
-      "nation",
+      "warn",
       4,
+      "fear"
+    ],
+    [
+      "letter",
+      3,
+      "anticipation"
+    ],
+    [
+      "president",
+      3,
       "trust"
     ],
     [
@@ -73,11 +78,6 @@
       "anticipation"
     ],
     [
-      "general",
-      3,
-      "trust"
-    ],
-    [
       "attempt",
       3,
       "anticipation"
@@ -86,11 +86,6 @@
       "bank",
       3,
       "trust"
-    ],
-    [
-      "vote",
-      3,
-      "anger"
     ],
     [
       "shortage",
@@ -173,9 +168,9 @@
       "anticipation"
     ],
     [
-      "letter",
+      "general",
       2,
-      "anticipation"
+      "trust"
     ],
     [
       "rule",
@@ -193,11 +188,6 @@
       "surprise"
     ],
     [
-      "stalemate",
-      2,
-      "anger"
-    ],
-    [
       "risk",
       2,
       "fear"
@@ -209,6 +199,11 @@
     ],
     [
       "world",
+      2,
+      "trust"
+    ],
+    [
+      "nation",
       2,
       "trust"
     ],
@@ -238,14 +233,14 @@
       "anger"
     ],
     [
-      "president",
+      "ambassador",
       2,
       "trust"
     ],
     [
-      "ambassador",
+      "vote",
       2,
-      "trust"
+      "anger"
     ],
     [
       "hit",
@@ -283,9 +278,29 @@
       "anger"
     ],
     [
-      "united",
-      2,
-      "trust"
+      "slave",
+      1,
+      "anger"
+    ],
+    [
+      "football",
+      1,
+      "joy"
+    ],
+    [
+      "star",
+      1,
+      "joy"
+    ],
+    [
+      "penal",
+      1,
+      "fear"
+    ],
+    [
+      "prison",
+      1,
+      "anger"
     ],
     [
       "create",
@@ -361,31 +376,16 @@
       "leave",
       1,
       "sadness"
-    ],
-    [
-      "powered",
-      1,
-      "anticipation"
-    ],
-    [
-      "surveillance",
-      1,
-      "fear"
-    ],
-    [
-      "hurt",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
-    "joy": 23,
-    "trust": 66,
+    "joy": 25,
+    "trust": 59,
     "fear": 54,
     "surprise": 16,
     "sadness": 8,
     "disgust": 5,
-    "anger": 94,
+    "anger": 95,
     "anticipation": 38
   }
 }
