@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-03T11:25:34.451Z",
+  "generated_at": "2026-12-03T11:40:36.968Z",
   "article_count": 50,
   "top_words": [
     [
       "attack",
-      10,
+      12,
       "anger"
     ],
     [
@@ -33,6 +33,11 @@
       "anger"
     ],
     [
+      "damaged",
+      4,
+      "anger"
+    ],
+    [
       "missile",
       4,
       "fear"
@@ -46,16 +51,6 @@
       "deal",
       4,
       "surprise"
-    ],
-    [
-      "ambassador",
-      3,
-      "trust"
-    ],
-    [
-      "damage",
-      3,
-      "anger"
     ],
     [
       "letter",
@@ -73,11 +68,6 @@
       "anticipation"
     ],
     [
-      "damaged",
-      3,
-      "anger"
-    ],
-    [
       "happened",
       3,
       "anticipation"
@@ -86,6 +76,11 @@
       "attempt",
       3,
       "anticipation"
+    ],
+    [
+      "warn",
+      3,
+      "fear"
     ],
     [
       "bank",
@@ -233,9 +228,9 @@
       "anger"
     ],
     [
-      "warn",
+      "ambassador",
       2,
-      "fear"
+      "trust"
     ],
     [
       "vote",
@@ -278,14 +273,9 @@
       "trust"
     ],
     [
-      "confirmed",
+      "escalate",
       1,
-      "trust"
-    ],
-    [
-      "building",
-      1,
-      "anticipation"
+      "anger"
     ],
     [
       "missing",
@@ -376,16 +366,26 @@
       "create",
       1,
       "joy"
+    ],
+    [
+      "investigation",
+      1,
+      "anticipation"
+    ],
+    [
+      "prepare",
+      1,
+      "anticipation"
     ]
   ],
   "emotion_totals": {
     "joy": 27,
-    "trust": 59,
-    "fear": 51,
+    "trust": 57,
+    "fear": 52,
     "surprise": 15,
     "sadness": 8,
     "disgust": 4,
-    "anger": 95,
-    "anticipation": 38
+    "anger": 97,
+    "anticipation": 37
   }
 }
