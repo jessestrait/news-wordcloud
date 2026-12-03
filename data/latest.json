@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-03T17:14:11.531Z",
+  "generated_at": "2026-12-03T17:29:13.729Z",
   "article_count": 50,
   "top_words": [
     [
       "attack",
-      10,
+      9,
       "anger"
     ],
     [
@@ -13,14 +13,14 @@
       "anger"
     ],
     [
-      "strike",
-      7,
-      "anger"
-    ],
-    [
       "leader",
       6,
       "trust"
+    ],
+    [
+      "strike",
+      6,
+      "anger"
     ],
     [
       "trump",
@@ -31,6 +31,11 @@
       "government",
       5,
       "fear"
+    ],
+    [
+      "happened",
+      4,
+      "anticipation"
     ],
     [
       "missile",
@@ -73,11 +78,6 @@
       "anger"
     ],
     [
-      "soldier",
-      3,
-      "anger"
-    ],
-    [
       "flood",
       3,
       "fear"
@@ -103,11 +103,6 @@
       "anger"
     ],
     [
-      "happened",
-      3,
-      "anticipation"
-    ],
-    [
       "attempt",
       3,
       "anticipation"
@@ -123,17 +118,17 @@
       "fear"
     ],
     [
-      "diplomatic",
-      2,
-      "trust"
-    ],
-    [
       "peace",
       2,
       "joy"
     ],
     [
       "second",
+      2,
+      "trust"
+    ],
+    [
+      "diplomatic",
       2,
       "trust"
     ],
@@ -181,11 +176,6 @@
       "pollution",
       2,
       "disgust"
-    ],
-    [
-      "injured",
-      2,
-      "fear"
     ],
     [
       "shrapnel",
@@ -238,11 +228,6 @@
       "anticipation"
     ],
     [
-      "kills",
-      2,
-      "fear"
-    ],
-    [
       "opposition",
       2,
       "anger"
@@ -258,17 +243,27 @@
       "anger"
     ],
     [
-      "malign",
+      "criminal",
       1,
       "anger"
     ],
     [
-      "ousts",
+      "strengthening",
       1,
-      "anger"
+      "joy"
     ],
     [
-      "bias",
+      "economy",
+      1,
+      "trust"
+    ],
+    [
+      "exposed",
+      1,
+      "fear"
+    ],
+    [
+      "crime",
       1,
       "anger"
     ],
@@ -276,6 +271,26 @@
       "ruling",
       1,
       "fear"
+    ],
+    [
+      "ousts",
+      1,
+      "anger"
+    ],
+    [
+      "unprecedented",
+      1,
+      "surprise"
+    ],
+    [
+      "bias",
+      1,
+      "anger"
+    ],
+    [
+      "malign",
+      1,
+      "anger"
     ],
     [
       "detention",
@@ -361,31 +376,16 @@
       "dignity",
       1,
       "trust"
-    ],
-    [
-      "violence",
-      1,
-      "anger"
-    ],
-    [
-      "tender",
-      1,
-      "joy"
-    ],
-    [
-      "intimate",
-      1,
-      "joy"
     ]
   ],
   "emotion_totals": {
-    "joy": 29,
+    "joy": 30,
     "trust": 53,
-    "fear": 60,
-    "surprise": 16,
+    "fear": 59,
+    "surprise": 17,
     "sadness": 10,
-    "disgust": 5,
-    "anger": 97,
-    "anticipation": 32
+    "disgust": 4,
+    "anger": 95,
+    "anticipation": 33
   }
 }
