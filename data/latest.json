@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T13:41:48.487Z",
+  "generated_at": "2026-12-03T13:56:50.648Z",
   "article_count": 50,
   "top_words": [
     [
@@ -15,11 +15,6 @@
     [
       "leader",
       6,
-      "trust"
-    ],
-    [
-      "people",
-      5,
       "trust"
     ],
     [
@@ -48,9 +43,19 @@
       "surprise"
     ],
     [
+      "people",
+      4,
+      "trust"
+    ],
+    [
       "government",
       4,
       "fear"
+    ],
+    [
+      "hit",
+      3,
+      "anger"
     ],
     [
       "soldier",
@@ -71,6 +76,11 @@
       "public",
       3,
       "anticipation"
+    ],
+    [
+      "show",
+      3,
+      "trust"
     ],
     [
       "happened",
@@ -96,6 +106,16 @@
       "bank",
       3,
       "trust"
+    ],
+    [
+      "abortion",
+      2,
+      "fear"
+    ],
+    [
+      "highest",
+      2,
+      "fear"
     ],
     [
       "flood",
@@ -153,11 +173,6 @@
       "anticipation"
     ],
     [
-      "show",
-      2,
-      "trust"
-    ],
-    [
       "opera",
       2,
       "anger"
@@ -208,11 +223,6 @@
       "anticipation"
     ],
     [
-      "powerful",
-      2,
-      "anger"
-    ],
-    [
       "kills",
       2,
       "fear"
@@ -229,11 +239,6 @@
     ],
     [
       "vote",
-      2,
-      "anger"
-    ],
-    [
-      "hit",
       2,
       "anger"
     ],
@@ -258,8 +263,8 @@
       "anger"
     ],
     [
-      "law",
-      2,
+      "level",
+      1,
       "trust"
     ],
     [
@@ -371,21 +376,16 @@
       "star",
       1,
       "joy"
-    ],
-    [
-      "penal",
-      1,
-      "fear"
     ]
   ],
   "emotion_totals": {
     "joy": 29,
-    "trust": 59,
-    "fear": 51,
-    "surprise": 16,
+    "trust": 57,
+    "fear": 54,
+    "surprise": 15,
     "sadness": 8,
     "disgust": 4,
-    "anger": 98,
+    "anger": 96,
     "anticipation": 35
   }
 }
