@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T14:11:38.958Z",
+  "generated_at": "2026-12-04T14:26:41.601Z",
   "article_count": 50,
   "top_words": [
     [
@@ -23,12 +23,12 @@
       "anger"
     ],
     [
-      "people",
+      "transcript",
       4,
       "trust"
     ],
     [
-      "transcript",
+      "people",
       4,
       "trust"
     ],
@@ -223,49 +223,9 @@
       "surprise"
     ],
     [
-      "dark",
-      1,
-      "sadness"
-    ],
-    [
-      "remains",
-      1,
-      "fear"
-    ],
-    [
-      "amusement",
-      1,
-      "joy"
-    ],
-    [
-      "truth",
-      1,
-      "trust"
-    ],
-    [
       "ridiculous",
       1,
       "anger"
-    ],
-    [
-      "fire",
-      1,
-      "fear"
-    ],
-    [
-      "emergency",
-      1,
-      "fear"
-    ],
-    [
-      "incident",
-      1,
-      "surprise"
-    ],
-    [
-      "danger",
-      1,
-      "fear"
     ],
     [
       "opposition",
@@ -299,6 +259,46 @@
     ],
     [
       "avoid",
+      1,
+      "fear"
+    ],
+    [
+      "dark",
+      1,
+      "sadness"
+    ],
+    [
+      "remains",
+      1,
+      "fear"
+    ],
+    [
+      "amusement",
+      1,
+      "joy"
+    ],
+    [
+      "truth",
+      1,
+      "trust"
+    ],
+    [
+      "fire",
+      1,
+      "fear"
+    ],
+    [
+      "emergency",
+      1,
+      "fear"
+    ],
+    [
+      "incident",
+      1,
+      "surprise"
+    ],
+    [
+      "danger",
       1,
       "fear"
     ],
