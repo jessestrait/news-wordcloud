@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T15:57:42.506Z",
+  "generated_at": "2026-12-04T16:12:45.286Z",
   "article_count": 50,
   "top_words": [
     [
@@ -28,7 +28,7 @@
       "anger"
     ],
     [
-      "police",
+      "killed",
       4,
       "fear"
     ],
@@ -38,14 +38,14 @@
       "anticipation"
     ],
     [
+      "police",
+      4,
+      "fear"
+    ],
+    [
       "people",
       4,
       "trust"
-    ],
-    [
-      "killed",
-      4,
-      "fear"
     ],
     [
       "strikes",
@@ -208,6 +208,26 @@
       "surprise"
     ],
     [
+      "fire",
+      1,
+      "fear"
+    ],
+    [
+      "emergency",
+      1,
+      "fear"
+    ],
+    [
+      "incident",
+      1,
+      "surprise"
+    ],
+    [
+      "danger",
+      1,
+      "fear"
+    ],
+    [
       "threatens",
       1,
       "anger"
@@ -301,26 +321,6 @@
       "truth",
       1,
       "trust"
-    ],
-    [
-      "fire",
-      1,
-      "fear"
-    ],
-    [
-      "emergency",
-      1,
-      "fear"
-    ],
-    [
-      "incident",
-      1,
-      "surprise"
-    ],
-    [
-      "danger",
-      1,
-      "fear"
     ],
     [
       "charity",
