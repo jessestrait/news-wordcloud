@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T09:54:02.377Z",
+  "generated_at": "2026-12-04T10:09:05.300Z",
   "article_count": 50,
   "top_words": [
     [
@@ -26,6 +26,11 @@
       "transcript",
       4,
       "trust"
+    ],
+    [
+      "killed",
+      4,
+      "fear"
     ],
     [
       "strikes",
@@ -63,19 +68,14 @@
       "anticipation"
     ],
     [
+      "public",
+      3,
+      "anticipation"
+    ],
+    [
       "people",
       3,
       "trust"
-    ],
-    [
-      "killed",
-      3,
-      "fear"
-    ],
-    [
-      "happened",
-      3,
-      "anticipation"
     ],
     [
       "police",
@@ -133,6 +133,11 @@
       "fear"
     ],
     [
+      "happened",
+      2,
+      "anticipation"
+    ],
+    [
       "damage",
       2,
       "anger"
@@ -178,11 +183,6 @@
       "disgust"
     ],
     [
-      "public",
-      2,
-      "anticipation"
-    ],
-    [
       "improve",
       2,
       "joy"
@@ -221,6 +221,26 @@
       "ridiculous",
       1,
       "anger"
+    ],
+    [
+      "fire",
+      1,
+      "fear"
+    ],
+    [
+      "emergency",
+      1,
+      "fear"
+    ],
+    [
+      "incident",
+      1,
+      "surprise"
+    ],
+    [
+      "danger",
+      1,
+      "fear"
     ],
     [
       "abuse",
@@ -356,36 +376,16 @@
       "seizure",
       1,
       "fear"
-    ],
-    [
-      "explosives",
-      1,
-      "anger"
-    ],
-    [
-      "destined",
-      1,
-      "anticipation"
-    ],
-    [
-      "shopping",
-      1,
-      "surprise"
-    ],
-    [
-      "bombs",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
     "joy": 30,
     "trust": 54,
-    "fear": 54,
-    "surprise": 15,
+    "fear": 57,
+    "surprise": 16,
     "sadness": 8,
     "disgust": 4,
-    "anger": 78,
+    "anger": 76,
     "anticipation": 36
   }
 }
