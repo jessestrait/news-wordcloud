@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T13:26:11.590Z",
+  "generated_at": "2026-12-04T13:41:14.441Z",
   "article_count": 50,
   "top_words": [
     [
@@ -23,14 +23,14 @@
       "anger"
     ],
     [
-      "transcript",
-      4,
-      "trust"
-    ],
-    [
       "killed",
       4,
       "fear"
+    ],
+    [
+      "transcript",
+      4,
+      "trust"
     ],
     [
       "strikes",
@@ -58,17 +58,17 @@
       "trust"
     ],
     [
+      "public",
+      3,
+      "anticipation"
+    ],
+    [
       "show",
       3,
       "trust"
     ],
     [
       "plans",
-      3,
-      "anticipation"
-    ],
-    [
-      "public",
       3,
       "anticipation"
     ],
@@ -218,6 +218,26 @@
       "surprise"
     ],
     [
+      "fire",
+      1,
+      "fear"
+    ],
+    [
+      "emergency",
+      1,
+      "fear"
+    ],
+    [
+      "incident",
+      1,
+      "surprise"
+    ],
+    [
+      "danger",
+      1,
+      "fear"
+    ],
+    [
       "ridiculous",
       1,
       "anger"
@@ -276,26 +296,6 @@
       "pledges",
       1,
       "joy"
-    ],
-    [
-      "fire",
-      1,
-      "fear"
-    ],
-    [
-      "emergency",
-      1,
-      "fear"
-    ],
-    [
-      "incident",
-      1,
-      "surprise"
-    ],
-    [
-      "danger",
-      1,
-      "fear"
     ],
     [
       "abuse",
