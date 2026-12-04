@@ -1,11 +1,16 @@
 {
-  "generated_at": "2026-12-04T15:12:07.770Z",
+  "generated_at": "2026-12-04T15:27:10.650Z",
   "article_count": 50,
   "top_words": [
     [
       "war",
       7,
       "anger"
+    ],
+    [
+      "transcript",
+      5,
+      "trust"
     ],
     [
       "government",
@@ -21,11 +26,6 @@
       "attack",
       5,
       "anger"
-    ],
-    [
-      "transcript",
-      4,
-      "trust"
     ],
     [
       "leader",
@@ -218,7 +218,12 @@
       "surprise"
     ],
     [
-      "ridiculous",
+      "threatens",
+      1,
+      "anger"
+    ],
+    [
+      "retaliatory",
       1,
       "anger"
     ],
@@ -371,21 +376,16 @@
       "global",
       1,
       "anticipation"
-    ],
-    [
-      "trip",
-      1,
-      "surprise"
     ]
   ],
   "emotion_totals": {
     "joy": 34,
-    "trust": 52,
+    "trust": 53,
     "fear": 60,
     "surprise": 17,
     "sadness": 10,
     "disgust": 4,
-    "anger": 76,
+    "anger": 77,
     "anticipation": 30
   }
 }
