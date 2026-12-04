@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-04T12:25:23.994Z",
+  "generated_at": "2026-12-04T12:40:26.358Z",
   "article_count": 50,
   "top_words": [
     [
       "war",
-      8,
+      7,
       "anger"
     ],
     [
@@ -123,6 +123,11 @@
       "anger"
     ],
     [
+      "explosives",
+      2,
+      "anger"
+    ],
+    [
       "vow",
       2,
       "joy"
@@ -218,14 +223,24 @@
       "trust"
     ],
     [
-      "opportunity",
-      2,
-      "anticipation"
+      "charity",
+      1,
+      "joy"
     ],
     [
-      "power",
-      2,
-      "anticipation"
+      "mothers",
+      1,
+      "sadness"
+    ],
+    [
+      "harvest",
+      1,
+      "joy"
+    ],
+    [
+      "pledges",
+      1,
+      "joy"
     ],
     [
       "ridiculous",
@@ -361,31 +376,16 @@
       "embrace",
       1,
       "surprise"
-    ],
-    [
-      "bizarre",
-      1,
-      "surprise"
-    ],
-    [
-      "strategy",
-      1,
-      "anticipation"
-    ],
-    [
-      "hostile",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
-    "joy": 31,
-    "trust": 55,
+    "joy": 34,
+    "trust": 53,
     "fear": 57,
     "surprise": 16,
-    "sadness": 8,
+    "sadness": 9,
     "disgust": 4,
     "anger": 77,
-    "anticipation": 36
+    "anticipation": 33
   }
 }
