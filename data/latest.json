@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T14:57:04.854Z",
+  "generated_at": "2026-12-04T15:12:07.770Z",
   "article_count": 50,
   "top_words": [
     [
@@ -24,6 +24,11 @@
     ],
     [
       "transcript",
+      4,
+      "trust"
+    ],
+    [
+      "leader",
       4,
       "trust"
     ],
@@ -53,12 +58,12 @@
       "trust"
     ],
     [
-      "show",
-      3,
-      "trust"
+      "deal",
+      4,
+      "surprise"
     ],
     [
-      "leaders",
+      "show",
       3,
       "trust"
     ],
@@ -86,11 +91,6 @@
       "flood",
       3,
       "fear"
-    ],
-    [
-      "deal",
-      3,
-      "surprise"
     ],
     [
       "history",
@@ -203,11 +203,6 @@
       "disgust"
     ],
     [
-      "improve",
-      2,
-      "joy"
-    ],
-    [
       "opera",
       2,
       "anger"
@@ -226,6 +221,11 @@
       "ridiculous",
       1,
       "anger"
+    ],
+    [
+      "unseat",
+      1,
+      "sadness"
     ],
     [
       "opposition",
@@ -379,13 +379,13 @@
     ]
   ],
   "emotion_totals": {
-    "joy": 35,
-    "trust": 51,
-    "fear": 61,
-    "surprise": 16,
-    "sadness": 9,
+    "joy": 34,
+    "trust": 52,
+    "fear": 60,
+    "surprise": 17,
+    "sadness": 10,
     "disgust": 4,
     "anger": 76,
-    "anticipation": 32
+    "anticipation": 30
   }
 }
