@@ -1,12 +1,7 @@
 {
-  "generated_at": "2026-12-04T18:44:37.962Z",
+  "generated_at": "2026-12-04T18:59:40.834Z",
   "article_count": 50,
   "top_words": [
-    [
-      "war",
-      7,
-      "anger"
-    ],
     [
       "transcript",
       5,
@@ -16,6 +11,11 @@
       "government",
       5,
       "fear"
+    ],
+    [
+      "war",
+      5,
+      "anger"
     ],
     [
       "letter",
@@ -36,6 +36,11 @@
       "public",
       4,
       "anticipation"
+    ],
+    [
+      "leader",
+      4,
+      "trust"
     ],
     [
       "people",
@@ -73,11 +78,6 @@
       "anticipation"
     ],
     [
-      "leader",
-      3,
-      "trust"
-    ],
-    [
       "trump",
       3,
       "anger"
@@ -109,11 +109,6 @@
     ],
     [
       "child",
-      2,
-      "joy"
-    ],
-    [
-      "growing",
       2,
       "joy"
     ],
@@ -156,11 +151,6 @@
       "united",
       2,
       "trust"
-    ],
-    [
-      "warns",
-      2,
-      "fear"
     ],
     [
       "damage",
@@ -206,6 +196,26 @@
       "break",
       2,
       "surprise"
+    ],
+    [
+      "crude",
+      1,
+      "disgust"
+    ],
+    [
+      "disinformation",
+      1,
+      "anger"
+    ],
+    [
+      "deny",
+      1,
+      "anger"
+    ],
+    [
+      "seized",
+      1,
+      "fear"
     ],
     [
       "academic",
@@ -358,33 +368,23 @@
       "anger"
     ],
     [
+      "growing",
+      1,
+      "joy"
+    ],
+    [
       "disabled",
       1,
       "fear"
-    ],
-    [
-      "broken",
-      1,
-      "anger"
-    ],
-    [
-      "poor",
-      1,
-      "sadness"
-    ],
-    [
-      "aspiring",
-      1,
-      "joy"
     ]
   ],
   "emotion_totals": {
-    "joy": 34,
-    "trust": 52,
-    "fear": 60,
+    "joy": 33,
+    "trust": 53,
+    "fear": 59,
     "surprise": 17,
     "sadness": 10,
-    "disgust": 5,
+    "disgust": 6,
     "anger": 76,
     "anticipation": 30
   }
