@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T12:40:44.453Z",
+  "generated_at": "2026-12-04T12:55:47.489Z",
   "article_count": 50,
   "top_words": [
     [
@@ -223,6 +223,11 @@
       "trust"
     ],
     [
+      "ridiculous",
+      1,
+      "anger"
+    ],
+    [
       "charity",
       1,
       "joy"
@@ -241,11 +246,6 @@
       "pledges",
       1,
       "joy"
-    ],
-    [
-      "ridiculous",
-      1,
-      "anger"
     ],
     [
       "fire",
