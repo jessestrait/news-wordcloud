@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T06:37:14.145Z",
+  "generated_at": "2026-12-04T06:52:16.055Z",
   "article_count": 50,
   "top_words": [
     [
@@ -88,6 +88,11 @@
       "trust"
     ],
     [
+      "child",
+      2,
+      "joy"
+    ],
+    [
       "growing",
       2,
       "joy"
@@ -101,11 +106,6 @@
       "housing",
       2,
       "joy"
-    ],
-    [
-      "global",
-      2,
-      "anticipation"
     ],
     [
       "alleged",
@@ -228,6 +228,21 @@
       "anticipation"
     ],
     [
+      "abuse",
+      1,
+      "anger"
+    ],
+    [
+      "forgotten",
+      1,
+      "sadness"
+    ],
+    [
+      "victims",
+      1,
+      "anger"
+    ],
+    [
       "disabled",
       1,
       "fear"
@@ -254,6 +269,11 @@
     ],
     [
       "game",
+      1,
+      "anticipation"
+    ],
+    [
+      "global",
       1,
       "anticipation"
     ],
@@ -356,36 +376,16 @@
       "shopping",
       1,
       "surprise"
-    ],
-    [
-      "bombs",
-      1,
-      "anger"
-    ],
-    [
-      "don",
-      1,
-      "trust"
-    ],
-    [
-      "doctors",
-      1,
-      "trust"
-    ],
-    [
-      "interrogating",
-      1,
-      "fear"
     ]
   ],
   "emotion_totals": {
-    "joy": 28,
+    "joy": 30,
     "trust": 51,
-    "fear": 57,
+    "fear": 56,
     "surprise": 16,
-    "sadness": 7,
+    "sadness": 8,
     "disgust": 4,
     "anger": 80,
-    "anticipation": 37
+    "anticipation": 36
   }
 }
