@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T13:56:17.477Z",
+  "generated_at": "2026-12-04T14:11:20.318Z",
   "article_count": 50,
   "top_words": [
     [
@@ -21,6 +21,11 @@
       "attack",
       5,
       "anger"
+    ],
+    [
+      "people",
+      4,
+      "trust"
     ],
     [
       "transcript",
@@ -48,17 +53,12 @@
       "trust"
     ],
     [
-      "trump",
-      4,
-      "anger"
-    ],
-    [
-      "leader",
-      4,
+      "show",
+      3,
       "trust"
     ],
     [
-      "show",
+      "leaders",
       3,
       "trust"
     ],
@@ -73,9 +73,9 @@
       "anticipation"
     ],
     [
-      "people",
+      "trump",
       3,
-      "trust"
+      "anger"
     ],
     [
       "police",
@@ -91,6 +91,16 @@
       "deal",
       3,
       "surprise"
+    ],
+    [
+      "history",
+      2,
+      "trust"
+    ],
+    [
+      "president",
+      2,
+      "trust"
     ],
     [
       "child",
@@ -158,11 +168,6 @@
       "anger"
     ],
     [
-      "diplomatic",
-      2,
-      "trust"
-    ],
-    [
       "outrage",
       2,
       "anger"
@@ -216,6 +221,26 @@
       "break",
       2,
       "surprise"
+    ],
+    [
+      "dark",
+      1,
+      "sadness"
+    ],
+    [
+      "remains",
+      1,
+      "fear"
+    ],
+    [
+      "amusement",
+      1,
+      "joy"
+    ],
+    [
+      "truth",
+      1,
+      "trust"
     ],
     [
       "ridiculous",
@@ -351,41 +376,16 @@
       "trip",
       1,
       "surprise"
-    ],
-    [
-      "daily",
-      1,
-      "anticipation"
-    ],
-    [
-      "friends",
-      1,
-      "joy"
-    ],
-    [
-      "ridicule",
-      1,
-      "anger"
-    ],
-    [
-      "resigns",
-      1,
-      "anger"
-    ],
-    [
-      "khan",
-      1,
-      "fear"
     ]
   ],
   "emotion_totals": {
-    "joy": 34,
+    "joy": 35,
     "trust": 51,
-    "fear": 60,
+    "fear": 61,
     "surprise": 16,
-    "sadness": 8,
+    "sadness": 9,
     "disgust": 4,
-    "anger": 78,
+    "anger": 76,
     "anticipation": 32
   }
 }
