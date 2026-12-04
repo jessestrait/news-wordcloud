@@ -1,16 +1,11 @@
 {
-  "generated_at": "2026-12-04T09:08:38.258Z",
+  "generated_at": "2026-12-04T09:23:41.025Z",
   "article_count": 50,
   "top_words": [
     [
       "war",
       7,
       "anger"
-    ],
-    [
-      "transcript",
-      5,
-      "trust"
     ],
     [
       "government",
@@ -26,6 +21,11 @@
       "attack",
       5,
       "anger"
+    ],
+    [
+      "transcript",
+      4,
+      "trust"
     ],
     [
       "strikes",
@@ -218,9 +218,9 @@
       "anticipation"
     ],
     [
-      "top",
+      "ridiculous",
       1,
-      "trust"
+      "anger"
     ],
     [
       "abuse",
@@ -380,12 +380,12 @@
   ],
   "emotion_totals": {
     "joy": 30,
-    "trust": 56,
+    "trust": 54,
     "fear": 54,
     "surprise": 15,
     "sadness": 8,
     "disgust": 4,
-    "anger": 77,
+    "anger": 78,
     "anticipation": 36
   }
 }
