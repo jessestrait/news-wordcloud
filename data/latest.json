@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T05:51:55.388Z",
+  "generated_at": "2026-12-04T06:06:57.452Z",
   "article_count": 50,
   "top_words": [
     [
@@ -16,11 +16,6 @@
       "letter",
       5,
       "anticipation"
-    ],
-    [
-      "trump",
-      5,
-      "anger"
     ],
     [
       "attack",
@@ -43,13 +38,13 @@
       "trust"
     ],
     [
-      "deal",
+      "trump",
       4,
-      "surprise"
+      "anger"
     ],
     [
-      "leader",
-      4,
+      "people",
+      3,
       "trust"
     ],
     [
@@ -78,9 +73,34 @@
       "fear"
     ],
     [
+      "deal",
+      3,
+      "surprise"
+    ],
+    [
       "break",
       3,
       "surprise"
+    ],
+    [
+      "leader",
+      3,
+      "trust"
+    ],
+    [
+      "growing",
+      2,
+      "joy"
+    ],
+    [
+      "home",
+      2,
+      "joy"
+    ],
+    [
+      "housing",
+      2,
+      "joy"
     ],
     [
       "global",
@@ -153,11 +173,6 @@
       "joy"
     ],
     [
-      "president",
-      2,
-      "trust"
-    ],
-    [
       "pollution",
       2,
       "disgust"
@@ -193,11 +208,6 @@
       "anticipation"
     ],
     [
-      "people",
-      2,
-      "trust"
-    ],
-    [
       "attempt",
       2,
       "anticipation"
@@ -216,6 +226,21 @@
       "power",
       2,
       "anticipation"
+    ],
+    [
+      "disabled",
+      1,
+      "fear"
+    ],
+    [
+      "broken",
+      1,
+      "anger"
+    ],
+    [
+      "poor",
+      1,
+      "sadness"
     ],
     [
       "aspiring",
@@ -351,41 +376,16 @@
       "interrogating",
       1,
       "fear"
-    ],
-    [
-      "criminal",
-      1,
-      "anger"
-    ],
-    [
-      "strengthening",
-      1,
-      "joy"
-    ],
-    [
-      "economy",
-      1,
-      "trust"
-    ],
-    [
-      "exposed",
-      1,
-      "fear"
-    ],
-    [
-      "crime",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
-    "joy": 25,
-    "trust": 53,
-    "fear": 56,
-    "surprise": 17,
-    "sadness": 6,
+    "joy": 28,
+    "trust": 51,
+    "fear": 57,
+    "surprise": 16,
+    "sadness": 7,
     "disgust": 4,
-    "anger": 81,
+    "anger": 80,
     "anticipation": 37
   }
 }
