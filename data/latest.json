@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T04:49:34.928Z",
+  "generated_at": "2026-12-05T05:04:36.959Z",
   "article_count": 50,
   "top_words": [
     [
@@ -11,11 +11,6 @@
       "transcript",
       5,
       "trust"
-    ],
-    [
-      "government",
-      5,
-      "fear"
     ],
     [
       "letter",
@@ -33,12 +28,12 @@
       "anticipation"
     ],
     [
-      "leader",
+      "government",
       4,
-      "trust"
+      "fear"
     ],
     [
-      "people",
+      "leader",
       4,
       "trust"
     ],
@@ -78,6 +73,11 @@
       "anticipation"
     ],
     [
+      "people",
+      3,
+      "trust"
+    ],
+    [
       "trump",
       3,
       "anger"
@@ -96,6 +96,11 @@
       "deal",
       3,
       "surprise"
+    ],
+    [
+      "system",
+      2,
+      "trust"
     ],
     [
       "intelligence",
@@ -201,6 +206,36 @@
       "break",
       2,
       "surprise"
+    ],
+    [
+      "rivalries",
+      1,
+      "anger"
+    ],
+    [
+      "chaotic",
+      1,
+      "anger"
+    ],
+    [
+      "demise",
+      1,
+      "fear"
+    ],
+    [
+      "anti",
+      1,
+      "anger"
+    ],
+    [
+      "fell",
+      1,
+      "sadness"
+    ],
+    [
+      "apart",
+      1,
+      "anger"
     ],
     [
       "incursion",
@@ -341,41 +376,6 @@
       "truth",
       1,
       "trust"
-    ],
-    [
-      "charity",
-      1,
-      "joy"
-    ],
-    [
-      "mothers",
-      1,
-      "sadness"
-    ],
-    [
-      "harvest",
-      1,
-      "joy"
-    ],
-    [
-      "pledges",
-      1,
-      "joy"
-    ],
-    [
-      "abuse",
-      1,
-      "anger"
-    ],
-    [
-      "forgotten",
-      1,
-      "sadness"
-    ],
-    [
-      "victims",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
@@ -383,9 +383,9 @@
     "trust": 52,
     "fear": 58,
     "surprise": 16,
-    "sadness": 10,
+    "sadness": 11,
     "disgust": 6,
-    "anger": 75,
+    "anger": 79,
     "anticipation": 30
   }
 }
