@@ -1,7 +1,12 @@
 {
-  "generated_at": "2026-12-05T03:33:55.411Z",
+  "generated_at": "2026-12-05T03:48:57.843Z",
   "article_count": 50,
   "top_words": [
+    [
+      "war",
+      5,
+      "anger"
+    ],
     [
       "transcript",
       5,
@@ -13,19 +18,9 @@
       "fear"
     ],
     [
-      "war",
-      5,
-      "anger"
-    ],
-    [
       "letter",
       5,
       "anticipation"
-    ],
-    [
-      "attack",
-      5,
-      "anger"
     ],
     [
       "killed",
@@ -61,6 +56,11 @@
       "general",
       4,
       "trust"
+    ],
+    [
+      "attack",
+      4,
+      "anger"
     ],
     [
       "happened",
@@ -193,9 +193,19 @@
       "disgust"
     ],
     [
+      "missile",
+      2,
+      "fear"
+    ],
+    [
       "break",
       2,
       "surprise"
+    ],
+    [
+      "incursion",
+      1,
+      "fear"
     ],
     [
       "crude",
@@ -366,26 +376,16 @@
       "victims",
       1,
       "anger"
-    ],
-    [
-      "growing",
-      1,
-      "joy"
-    ],
-    [
-      "disabled",
-      1,
-      "fear"
     ]
   ],
   "emotion_totals": {
-    "joy": 33,
-    "trust": 53,
-    "fear": 59,
-    "surprise": 17,
+    "joy": 32,
+    "trust": 52,
+    "fear": 58,
+    "surprise": 16,
     "sadness": 10,
     "disgust": 6,
-    "anger": 76,
+    "anger": 75,
     "anticipation": 30
   }
 }
