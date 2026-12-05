@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T06:20:17.265Z",
+  "generated_at": "2026-12-05T06:35:19.687Z",
   "article_count": 50,
   "top_words": [
     [
@@ -26,16 +26,6 @@
       "public",
       4,
       "anticipation"
-    ],
-    [
-      "government",
-      4,
-      "fear"
-    ],
-    [
-      "leader",
-      4,
-      "trust"
     ],
     [
       "strikes",
@@ -71,6 +61,16 @@
       "plans",
       3,
       "anticipation"
+    ],
+    [
+      "government",
+      3,
+      "fear"
+    ],
+    [
+      "leader",
+      3,
+      "trust"
     ],
     [
       "people",
@@ -143,11 +143,6 @@
       "anger"
     ],
     [
-      "vow",
-      2,
-      "joy"
-    ],
-    [
       "violence",
       2,
       "anger"
@@ -203,9 +198,29 @@
       "fear"
     ],
     [
-      "break",
-      2,
-      "surprise"
+      "pilot",
+      1,
+      "trust"
+    ],
+    [
+      "angers",
+      1,
+      "anger"
+    ],
+    [
+      "freedom",
+      1,
+      "joy"
+    ],
+    [
+      "buzzed",
+      1,
+      "fear"
+    ],
+    [
+      "airport",
+      1,
+      "anticipation"
     ],
     [
       "rivalries",
@@ -361,31 +376,16 @@
       "history",
       1,
       "trust"
-    ],
-    [
-      "remains",
-      1,
-      "fear"
-    ],
-    [
-      "amusement",
-      1,
-      "joy"
-    ],
-    [
-      "truth",
-      1,
-      "trust"
     ]
   ],
   "emotion_totals": {
     "joy": 32,
     "trust": 52,
-    "fear": 58,
-    "surprise": 16,
+    "fear": 54,
+    "surprise": 15,
     "sadness": 11,
     "disgust": 6,
-    "anger": 79,
-    "anticipation": 30
+    "anger": 76,
+    "anticipation": 31
   }
 }
