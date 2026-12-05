@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T23:29:05.772Z",
+  "generated_at": "2026-12-05T23:44:08.336Z",
   "article_count": 50,
   "top_words": [
     [
@@ -11,6 +11,11 @@
       "transcript",
       5,
       "trust"
+    ],
+    [
+      "government",
+      4,
+      "fear"
     ],
     [
       "general",
@@ -26,11 +31,6 @@
       "trump",
       4,
       "anger"
-    ],
-    [
-      "public",
-      4,
-      "anticipation"
     ],
     [
       "abortion",
@@ -53,14 +53,14 @@
       "fear"
     ],
     [
+      "public",
+      3,
+      "anticipation"
+    ],
+    [
       "show",
       3,
       "trust"
-    ],
-    [
-      "government",
-      3,
-      "fear"
     ],
     [
       "leader",
@@ -96,6 +96,11 @@
       "deal",
       3,
       "surprise"
+    ],
+    [
+      "detention",
+      2,
+      "sadness"
     ],
     [
       "truck",
@@ -198,11 +203,6 @@
       "anger"
     ],
     [
-      "outrage",
-      2,
-      "anger"
-    ],
-    [
       "death",
       2,
       "sadness"
@@ -236,6 +236,11 @@
       "missile",
       2,
       "fear"
+    ],
+    [
+      "imprisonment",
+      1,
+      "anger"
     ],
     [
       "iran",
@@ -371,11 +376,6 @@
       "disinformation",
       1,
       "anger"
-    ],
-    [
-      "deny",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
@@ -383,9 +383,9 @@
     "trust": 51,
     "fear": 59,
     "surprise": 16,
-    "sadness": 12,
+    "sadness": 13,
     "disgust": 7,
-    "anger": 79,
-    "anticipation": 26
+    "anger": 77,
+    "anticipation": 24
   }
 }
