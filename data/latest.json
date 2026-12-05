@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T11:37:55.439Z",
+  "generated_at": "2026-12-05T11:52:57.331Z",
   "article_count": 50,
   "top_words": [
     [
@@ -10,6 +10,11 @@
     [
       "transcript",
       5,
+      "trust"
+    ],
+    [
+      "general",
+      4,
       "trust"
     ],
     [
@@ -31,11 +36,6 @@
       "abortion",
       4,
       "fear"
-    ],
-    [
-      "letter",
-      4,
-      "anticipation"
     ],
     [
       "fire",
@@ -63,11 +63,6 @@
       "trust"
     ],
     [
-      "people",
-      3,
-      "trust"
-    ],
-    [
       "home",
       3,
       "joy"
@@ -78,9 +73,9 @@
       "anger"
     ],
     [
-      "general",
+      "letter",
       3,
-      "trust"
+      "anticipation"
     ],
     [
       "police",
@@ -146,6 +141,11 @@
       "intelligence",
       2,
       "fear"
+    ],
+    [
+      "people",
+      2,
+      "trust"
     ],
     [
       "president",
@@ -236,6 +236,26 @@
       "attack",
       2,
       "anger"
+    ],
+    [
+      "iran",
+      1,
+      "anger"
+    ],
+    [
+      "strait",
+      1,
+      "fear"
+    ],
+    [
+      "hormuz",
+      1,
+      "fear"
+    ],
+    [
+      "defend",
+      1,
+      "fear"
     ],
     [
       "media",
@@ -356,36 +376,16 @@
       "award",
       1,
       "surprise"
-    ],
-    [
-      "winning",
-      1,
-      "disgust"
-    ],
-    [
-      "author",
-      1,
-      "trust"
-    ],
-    [
-      "emergency",
-      1,
-      "fear"
-    ],
-    [
-      "incident",
-      1,
-      "surprise"
     ]
   ],
   "emotion_totals": {
-    "joy": 32,
+    "joy": 31,
     "trust": 51,
-    "fear": 57,
+    "fear": 59,
     "surprise": 17,
     "sadness": 12,
     "disgust": 7,
-    "anger": 76,
-    "anticipation": 29
+    "anger": 77,
+    "anticipation": 27
   }
 }
