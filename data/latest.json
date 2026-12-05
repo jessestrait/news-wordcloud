@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T11:07:36.272Z",
+  "generated_at": "2026-12-05T11:22:38.580Z",
   "article_count": 50,
   "top_words": [
     [
@@ -13,9 +13,9 @@
       "trust"
     ],
     [
-      "letter",
-      5,
-      "anticipation"
+      "killed",
+      4,
+      "fear"
     ],
     [
       "trump",
@@ -33,7 +33,12 @@
       "fear"
     ],
     [
-      "killed",
+      "letter",
+      4,
+      "anticipation"
+    ],
+    [
+      "fire",
       3,
       "fear"
     ],
@@ -91,6 +96,21 @@
       "deal",
       3,
       "surprise"
+    ],
+    [
+      "truck",
+      2,
+      "trust"
+    ],
+    [
+      "catches",
+      2,
+      "surprise"
+    ],
+    [
+      "victims",
+      2,
+      "anger"
     ],
     [
       "broken",
@@ -218,6 +238,11 @@
       "anger"
     ],
     [
+      "media",
+      1,
+      "disgust"
+    ],
+    [
       "lost",
       1,
       "sadness"
@@ -343,11 +368,6 @@
       "trust"
     ],
     [
-      "fire",
-      1,
-      "fear"
-    ],
-    [
       "emergency",
       1,
       "fear"
@@ -356,36 +376,16 @@
       "incident",
       1,
       "surprise"
-    ],
-    [
-      "danger",
-      1,
-      "fear"
-    ],
-    [
-      "threatens",
-      1,
-      "anger"
-    ],
-    [
-      "retaliatory",
-      1,
-      "anger"
-    ],
-    [
-      "unseat",
-      1,
-      "sadness"
     ]
   ],
   "emotion_totals": {
-    "joy": 33,
+    "joy": 32,
     "trust": 51,
-    "fear": 54,
-    "surprise": 15,
+    "fear": 57,
+    "surprise": 17,
     "sadness": 12,
-    "disgust": 6,
+    "disgust": 7,
     "anger": 76,
-    "anticipation": 30
+    "anticipation": 29
   }
 }
