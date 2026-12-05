@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T09:52:08.814Z",
+  "generated_at": "2026-12-05T10:07:11.072Z",
   "article_count": 50,
   "top_words": [
     [
@@ -18,9 +18,9 @@
       "anticipation"
     ],
     [
-      "killed",
+      "trump",
       4,
-      "fear"
+      "anger"
     ],
     [
       "public",
@@ -28,29 +28,14 @@
       "anticipation"
     ],
     [
-      "strikes",
-      4,
-      "anger"
-    ],
-    [
       "abortion",
       4,
       "fear"
     ],
     [
-      "general",
-      4,
-      "trust"
-    ],
-    [
-      "attack",
-      4,
-      "anger"
-    ],
-    [
-      "happened",
+      "killed",
       3,
-      "anticipation"
+      "fear"
     ],
     [
       "show",
@@ -78,9 +63,19 @@
       "trust"
     ],
     [
-      "trump",
+      "home",
+      3,
+      "joy"
+    ],
+    [
+      "strikes",
       3,
       "anger"
+    ],
+    [
+      "general",
+      3,
+      "trust"
     ],
     [
       "police",
@@ -98,9 +93,34 @@
       "surprise"
     ],
     [
+      "broken",
+      2,
+      "anger"
+    ],
+    [
+      "daily",
+      2,
+      "anticipation"
+    ],
+    [
+      "bombs",
+      2,
+      "anger"
+    ],
+    [
+      "remains",
+      2,
+      "fear"
+    ],
+    [
       "system",
       2,
       "trust"
+    ],
+    [
+      "happened",
+      2,
+      "anticipation"
     ],
     [
       "intelligence",
@@ -114,11 +134,6 @@
     ],
     [
       "child",
-      2,
-      "joy"
-    ],
-    [
-      "home",
       2,
       "joy"
     ],
@@ -196,6 +211,36 @@
       "missile",
       2,
       "fear"
+    ],
+    [
+      "attack",
+      2,
+      "anger"
+    ],
+    [
+      "lost",
+      1,
+      "sadness"
+    ],
+    [
+      "rubble",
+      1,
+      "fear"
+    ],
+    [
+      "fights",
+      1,
+      "anger"
+    ],
+    [
+      "world",
+      1,
+      "trust"
+    ],
+    [
+      "hope",
+      1,
+      "surprise"
     ],
     [
       "pilot",
@@ -331,61 +376,16 @@
       "unseat",
       1,
       "sadness"
-    ],
-    [
-      "opposition",
-      1,
-      "anger"
-    ],
-    [
-      "exile",
-      1,
-      "anger"
-    ],
-    [
-      "escaping",
-      1,
-      "fear"
-    ],
-    [
-      "crackdown",
-      1,
-      "anger"
-    ],
-    [
-      "winner",
-      1,
-      "surprise"
-    ],
-    [
-      "fled",
-      1,
-      "fear"
-    ],
-    [
-      "avoid",
-      1,
-      "fear"
-    ],
-    [
-      "dark",
-      1,
-      "sadness"
-    ],
-    [
-      "history",
-      1,
-      "trust"
     ]
   ],
   "emotion_totals": {
-    "joy": 32,
-    "trust": 52,
+    "joy": 33,
+    "trust": 51,
     "fear": 54,
     "surprise": 15,
-    "sadness": 11,
+    "sadness": 12,
     "disgust": 6,
     "anger": 76,
-    "anticipation": 31
+    "anticipation": 30
   }
 }
