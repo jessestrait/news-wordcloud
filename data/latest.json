@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T12:53:39.438Z",
+  "generated_at": "2026-12-05T13:08:41.988Z",
   "article_count": 50,
   "top_words": [
     [
@@ -13,14 +13,14 @@
       "trust"
     ],
     [
-      "general",
-      4,
-      "trust"
-    ],
-    [
       "killed",
       4,
       "fear"
+    ],
+    [
+      "general",
+      4,
+      "trust"
     ],
     [
       "trump",
@@ -238,6 +238,11 @@
       "anger"
     ],
     [
+      "media",
+      1,
+      "disgust"
+    ],
+    [
       "iran",
       1,
       "anger"
@@ -256,11 +261,6 @@
       "defend",
       1,
       "fear"
-    ],
-    [
-      "media",
-      1,
-      "disgust"
     ],
     [
       "lost",
