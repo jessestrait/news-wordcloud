@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T15:24:45.259Z",
+  "generated_at": "2026-12-05T15:39:48.201Z",
   "article_count": 50,
   "top_words": [
     [
@@ -38,6 +38,16 @@
       "fear"
     ],
     [
+      "people",
+      3,
+      "trust"
+    ],
+    [
+      "attack",
+      3,
+      "anger"
+    ],
+    [
       "fire",
       3,
       "fear"
@@ -46,11 +56,6 @@
       "show",
       3,
       "trust"
-    ],
-    [
-      "plans",
-      3,
-      "anticipation"
     ],
     [
       "government",
@@ -138,14 +143,14 @@
       "anticipation"
     ],
     [
+      "plans",
+      2,
+      "anticipation"
+    ],
+    [
       "intelligence",
       2,
       "fear"
-    ],
-    [
-      "people",
-      2,
-      "trust"
     ],
     [
       "president",
@@ -233,8 +238,18 @@
       "fear"
     ],
     [
-      "attack",
-      2,
+      "tree",
+      1,
+      "anger"
+    ],
+    [
+      "brutal",
+      1,
+      "anger"
+    ],
+    [
+      "injures",
+      1,
       "anger"
     ],
     [
@@ -361,31 +376,16 @@
       "deny",
       1,
       "anger"
-    ],
-    [
-      "seized",
-      1,
-      "fear"
-    ],
-    [
-      "academic",
-      1,
-      "trust"
-    ],
-    [
-      "award",
-      1,
-      "surprise"
     ]
   ],
   "emotion_totals": {
     "joy": 31,
     "trust": 51,
     "fear": 59,
-    "surprise": 17,
+    "surprise": 16,
     "sadness": 12,
     "disgust": 7,
-    "anger": 77,
-    "anticipation": 27
+    "anger": 79,
+    "anticipation": 26
   }
 }
