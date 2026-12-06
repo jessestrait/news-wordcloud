@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T23:11:40.067Z",
+  "generated_at": "2026-12-06T23:26:42.397Z",
   "article_count": 50,
   "top_words": [
     [
@@ -46,6 +46,11 @@
       "oust",
       3,
       "anger"
+    ],
+    [
+      "happened",
+      3,
+      "anticipation"
     ],
     [
       "vote",
@@ -189,11 +194,6 @@
     ],
     [
       "public",
-      2,
-      "anticipation"
-    ],
-    [
-      "happened",
       2,
       "anticipation"
     ],
@@ -386,6 +386,6 @@
     "sadness": 17,
     "disgust": 7,
     "anger": 72,
-    "anticipation": 22
+    "anticipation": 23
   }
 }
