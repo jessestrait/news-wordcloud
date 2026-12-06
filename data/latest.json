@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T10:49:52.350Z",
+  "generated_at": "2026-12-06T11:04:54.906Z",
   "article_count": 50,
   "top_words": [
     [
@@ -8,14 +8,19 @@
       "anger"
     ],
     [
+      "government",
+      5,
+      "fear"
+    ],
+    [
       "transcript",
       5,
       "trust"
     ],
     [
-      "government",
-      4,
-      "fear"
+      "leader",
+      5,
+      "trust"
     ],
     [
       "killed",
@@ -48,19 +53,9 @@
       "anticipation"
     ],
     [
-      "leader",
-      3,
-      "trust"
-    ],
-    [
       "home",
       3,
       "joy"
-    ],
-    [
-      "strikes",
-      3,
-      "anger"
     ],
     [
       "letter",
@@ -68,8 +63,8 @@
       "anticipation"
     ],
     [
-      "flood",
-      3,
+      "emergency",
+      2,
       "fear"
     ],
     [
@@ -91,16 +86,6 @@
       "experts",
       2,
       "trust"
-    ],
-    [
-      "injured",
-      2,
-      "fear"
-    ],
-    [
-      "attack",
-      2,
-      "anger"
     ],
     [
       "truck",
@@ -163,11 +148,6 @@
       "anticipation"
     ],
     [
-      "intelligence",
-      2,
-      "fear"
-    ],
-    [
       "president",
       2,
       "trust"
@@ -203,6 +183,11 @@
       "anger"
     ],
     [
+      "strikes",
+      2,
+      "anger"
+    ],
+    [
       "united",
       2,
       "trust"
@@ -218,12 +203,12 @@
       "sadness"
     ],
     [
-      "hit",
+      "highest",
       2,
-      "anger"
+      "fear"
     ],
     [
-      "highest",
+      "flood",
       2,
       "fear"
     ],
@@ -238,9 +223,39 @@
       "disgust"
     ],
     [
-      "missile",
-      2,
+      "breaking",
+      1,
+      "surprise"
+    ],
+    [
+      "america",
+      1,
+      "sadness"
+    ],
+    [
+      "surge",
+      1,
+      "surprise"
+    ],
+    [
+      "starting",
+      1,
+      "anticipation"
+    ],
+    [
+      "falter",
+      1,
       "fear"
+    ],
+    [
+      "vowed",
+      1,
+      "joy"
+    ],
+    [
+      "unsuccessful",
+      1,
+      "sadness"
     ],
     [
       "imprisonment",
@@ -298,6 +313,11 @@
       "trust"
     ],
     [
+      "injured",
+      1,
+      "fear"
+    ],
+    [
       "casualties",
       1,
       "anger"
@@ -333,6 +353,11 @@
       "anger"
     ],
     [
+      "attack",
+      1,
+      "anger"
+    ],
+    [
       "injures",
       1,
       "anger"
@@ -351,41 +376,16 @@
       "rubble",
       1,
       "fear"
-    ],
-    [
-      "fights",
-      1,
-      "anger"
-    ],
-    [
-      "world",
-      1,
-      "trust"
-    ],
-    [
-      "hope",
-      1,
-      "surprise"
-    ],
-    [
-      "pilot",
-      1,
-      "trust"
-    ],
-    [
-      "angers",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
     "joy": 29,
-    "trust": 53,
-    "fear": 62,
-    "surprise": 13,
-    "sadness": 13,
-    "disgust": 8,
-    "anger": 77,
+    "trust": 54,
+    "fear": 60,
+    "surprise": 15,
+    "sadness": 15,
+    "disgust": 7,
+    "anger": 73,
     "anticipation": 23
   }
 }
