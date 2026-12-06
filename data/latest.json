@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T11:50:16.892Z",
+  "generated_at": "2026-12-06T12:05:19.443Z",
   "article_count": 50,
   "top_words": [
     [
@@ -248,6 +248,11 @@
       "fear"
     ],
     [
+      "looms",
+      1,
+      "fear"
+    ],
+    [
       "vowed",
       1,
       "joy"
@@ -371,17 +376,12 @@
       "lost",
       1,
       "sadness"
-    ],
-    [
-      "rubble",
-      1,
-      "fear"
     ]
   ],
   "emotion_totals": {
     "joy": 29,
     "trust": 54,
-    "fear": 60,
+    "fear": 61,
     "surprise": 15,
     "sadness": 15,
     "disgust": 7,
