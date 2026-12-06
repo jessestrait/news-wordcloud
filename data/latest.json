@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T15:07:02.183Z",
+  "generated_at": "2026-12-06T15:22:04.514Z",
   "article_count": 50,
   "top_words": [
     [
@@ -223,21 +223,6 @@
       "disgust"
     ],
     [
-      "looms",
-      1,
-      "fear"
-    ],
-    [
-      "vowed",
-      1,
-      "joy"
-    ],
-    [
-      "unsuccessful",
-      1,
-      "sadness"
-    ],
-    [
       "breaking",
       1,
       "surprise"
@@ -261,6 +246,21 @@
       "falter",
       1,
       "fear"
+    ],
+    [
+      "looms",
+      1,
+      "fear"
+    ],
+    [
+      "vowed",
+      1,
+      "joy"
+    ],
+    [
+      "unsuccessful",
+      1,
+      "sadness"
     ],
     [
       "imprisonment",
