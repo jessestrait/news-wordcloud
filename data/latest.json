@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T08:18:29.902Z",
+  "generated_at": "2026-12-06T08:33:32.693Z",
   "article_count": 50,
   "top_words": [
     [
@@ -13,12 +13,12 @@
       "trust"
     ],
     [
-      "killed",
+      "government",
       4,
       "fear"
     ],
     [
-      "government",
+      "killed",
       4,
       "fear"
     ],
@@ -73,6 +73,11 @@
       "fear"
     ],
     [
+      "detention",
+      2,
+      "sadness"
+    ],
+    [
       "ambassador",
       2,
       "trust"
@@ -91,11 +96,6 @@
       "injured",
       2,
       "fear"
-    ],
-    [
-      "detention",
-      2,
-      "sadness"
     ],
     [
       "attack",
@@ -243,6 +243,11 @@
       "fear"
     ],
     [
+      "imprisonment",
+      1,
+      "anger"
+    ],
+    [
       "prosecution",
       1,
       "disgust"
@@ -294,11 +299,6 @@
     ],
     [
       "casualties",
-      1,
-      "anger"
-    ],
-    [
-      "imprisonment",
       1,
       "anger"
     ],
