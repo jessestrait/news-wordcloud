@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T21:55:47.815Z",
+  "generated_at": "2026-12-06T22:10:50.116Z",
   "article_count": 50,
   "top_words": [
     [
@@ -23,6 +23,11 @@
       "trust"
     ],
     [
+      "plan",
+      4,
+      "anticipation"
+    ],
+    [
       "general",
       4,
       "trust"
@@ -36,6 +41,11 @@
       "abortion",
       4,
       "fear"
+    ],
+    [
+      "vote",
+      3,
+      "anger"
     ],
     [
       "oust",
@@ -58,6 +68,11 @@
       "trust"
     ],
     [
+      "deal",
+      2,
+      "surprise"
+    ],
+    [
       "anti",
       2,
       "anger"
@@ -71,11 +86,6 @@
       "corruption",
       2,
       "disgust"
-    ],
-    [
-      "vote",
-      2,
-      "anger"
     ],
     [
       "expected",
@@ -188,11 +198,6 @@
       "anticipation"
     ],
     [
-      "plans",
-      2,
-      "anticipation"
-    ],
-    [
       "child",
       2,
       "joy"
@@ -209,11 +214,6 @@
     ],
     [
       "explosives",
-      2,
-      "anger"
-    ],
-    [
-      "violence",
       2,
       "anger"
     ],
@@ -241,6 +241,31 @@
       "highest",
       2,
       "fear"
+    ],
+    [
+      "risk",
+      1,
+      "fear"
+    ],
+    [
+      "grenade",
+      1,
+      "fear"
+    ],
+    [
+      "leave",
+      1,
+      "sadness"
+    ],
+    [
+      "good",
+      1,
+      "surprise"
+    ],
+    [
+      "agreement",
+      1,
+      "trust"
     ],
     [
       "uphill",
@@ -351,41 +376,16 @@
       "vowed",
       1,
       "joy"
-    ],
-    [
-      "unsuccessful",
-      1,
-      "sadness"
-    ],
-    [
-      "imprisonment",
-      1,
-      "anger"
-    ],
-    [
-      "prosecution",
-      1,
-      "disgust"
-    ],
-    [
-      "ousted",
-      1,
-      "anger"
-    ],
-    [
-      "case",
-      1,
-      "fear"
     ]
   ],
   "emotion_totals": {
-    "joy": 22,
-    "trust": 60,
-    "fear": 63,
-    "surprise": 15,
-    "sadness": 16,
+    "joy": 20,
+    "trust": 59,
+    "fear": 65,
+    "surprise": 16,
+    "sadness": 17,
     "disgust": 7,
-    "anger": 74,
-    "anticipation": 20
+    "anger": 72,
+    "anticipation": 22
   }
 }
