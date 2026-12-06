@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T08:48:49.772Z",
+  "generated_at": "2026-12-06T09:03:52.405Z",
   "article_count": 50,
   "top_words": [
     [
@@ -11,6 +11,11 @@
       "transcript",
       5,
       "trust"
+    ],
+    [
+      "public",
+      4,
+      "anticipation"
     ],
     [
       "government",
@@ -43,11 +48,6 @@
       "fear"
     ],
     [
-      "public",
-      3,
-      "anticipation"
-    ],
-    [
       "leader",
       3,
       "trust"
@@ -68,9 +68,9 @@
       "anticipation"
     ],
     [
-      "flood",
-      3,
-      "fear"
+      "forgotten",
+      2,
+      "sadness"
     ],
     [
       "detention",
@@ -163,11 +163,6 @@
       "anticipation"
     ],
     [
-      "intelligence",
-      2,
-      "fear"
-    ],
-    [
       "president",
       2,
       "trust"
@@ -228,6 +223,11 @@
       "fear"
     ],
     [
+      "flood",
+      2,
+      "fear"
+    ],
+    [
       "promised",
       2,
       "joy"
@@ -241,6 +241,21 @@
       "missile",
       2,
       "fear"
+    ],
+    [
+      "rescue",
+      1,
+      "surprise"
+    ],
+    [
+      "ruin",
+      1,
+      "fear"
+    ],
+    [
+      "patron",
+      1,
+      "trust"
     ],
     [
       "imprisonment",
@@ -361,30 +376,15 @@
       "world",
       1,
       "trust"
-    ],
-    [
-      "hope",
-      1,
-      "surprise"
-    ],
-    [
-      "pilot",
-      1,
-      "trust"
-    ],
-    [
-      "angers",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
-    "joy": 29,
+    "joy": 28,
     "trust": 53,
-    "fear": 62,
-    "surprise": 13,
-    "sadness": 13,
-    "disgust": 8,
+    "fear": 61,
+    "surprise": 14,
+    "sadness": 14,
+    "disgust": 7,
     "anger": 77,
     "anticipation": 23
   }
