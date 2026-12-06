@@ -1,16 +1,21 @@
 {
-  "generated_at": "2026-12-06T02:30:38.822Z",
+  "generated_at": "2026-12-06T02:45:41.433Z",
   "article_count": 50,
   "top_words": [
     [
       "war",
-      5,
+      7,
       "anger"
     ],
     [
       "transcript",
       5,
       "trust"
+    ],
+    [
+      "killed",
+      4,
+      "fear"
     ],
     [
       "government",
@@ -21,11 +26,6 @@
       "general",
       4,
       "trust"
-    ],
-    [
-      "killed",
-      4,
-      "fear"
     ],
     [
       "trump",
@@ -41,11 +41,6 @@
       "people",
       3,
       "trust"
-    ],
-    [
-      "attack",
-      3,
-      "anger"
     ],
     [
       "fire",
@@ -98,9 +93,19 @@
       "surprise"
     ],
     [
+      "injured",
+      2,
+      "fear"
+    ],
+    [
       "detention",
       2,
       "sadness"
+    ],
+    [
+      "attack",
+      2,
+      "anger"
     ],
     [
       "truck",
@@ -238,6 +243,11 @@
       "fear"
     ],
     [
+      "casualties",
+      1,
+      "anger"
+    ],
+    [
       "imprisonment",
       1,
       "anger"
@@ -366,26 +376,16 @@
       "incursion",
       1,
       "fear"
-    ],
-    [
-      "crude",
-      1,
-      "disgust"
-    ],
-    [
-      "disinformation",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
-    "joy": 31,
+    "joy": 30,
     "trust": 51,
-    "fear": 59,
+    "fear": 60,
     "surprise": 16,
-    "sadness": 13,
+    "sadness": 12,
     "disgust": 7,
-    "anger": 77,
+    "anger": 76,
     "anticipation": 24
   }
 }
