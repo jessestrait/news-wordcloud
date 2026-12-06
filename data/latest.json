@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T20:09:48.597Z",
+  "generated_at": "2026-12-06T20:24:51.175Z",
   "article_count": 50,
   "top_words": [
     [
@@ -238,19 +238,29 @@
       "anger"
     ],
     [
-      "death",
-      2,
-      "sadness"
-    ],
-    [
       "highest",
       2,
       "fear"
     ],
     [
-      "flood",
-      2,
+      "uphill",
+      1,
       "fear"
+    ],
+    [
+      "battle",
+      1,
+      "anger"
+    ],
+    [
+      "damaged",
+      1,
+      "anger"
+    ],
+    [
+      "toxic",
+      1,
+      "disgust"
     ],
     [
       "policy",
@@ -366,26 +376,16 @@
       "case",
       1,
       "fear"
-    ],
-    [
-      "refused",
-      1,
-      "sadness"
-    ],
-    [
-      "military",
-      1,
-      "fear"
     ]
   ],
   "emotion_totals": {
     "joy": 22,
-    "trust": 61,
-    "fear": 64,
+    "trust": 60,
+    "fear": 63,
     "surprise": 15,
-    "sadness": 17,
-    "disgust": 6,
+    "sadness": 16,
+    "disgust": 7,
     "anger": 74,
-    "anticipation": 21
+    "anticipation": 20
   }
 }
