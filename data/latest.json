@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-06T19:24:25.894Z",
+  "generated_at": "2026-12-06T19:39:28.608Z",
   "article_count": 50,
   "top_words": [
     [
-      "war",
-      6,
-      "anger"
-    ],
-    [
       "government",
-      5,
+      7,
       "fear"
     ],
     [
-      "transcript",
-      5,
+      "leader",
+      6,
       "trust"
     ],
     [
-      "leader",
+      "war",
+      5,
+      "anger"
+    ],
+    [
+      "transcript",
       5,
       "trust"
     ],
@@ -36,6 +36,11 @@
       "abortion",
       4,
       "fear"
+    ],
+    [
+      "united",
+      3,
+      "trust"
     ],
     [
       "people",
@@ -58,9 +63,19 @@
       "joy"
     ],
     [
-      "letter",
-      3,
-      "anticipation"
+      "corruption",
+      2,
+      "disgust"
+    ],
+    [
+      "military",
+      2,
+      "fear"
+    ],
+    [
+      "unseat",
+      2,
+      "sadness"
     ],
     [
       "police",
@@ -163,11 +178,6 @@
       "anticipation"
     ],
     [
-      "president",
-      2,
-      "trust"
-    ],
-    [
       "child",
       2,
       "joy"
@@ -203,9 +213,9 @@
       "anger"
     ],
     [
-      "united",
+      "letter",
       2,
-      "trust"
+      "anticipation"
     ],
     [
       "damage",
@@ -233,9 +243,44 @@
       "joy"
     ],
     [
-      "pollution",
-      2,
-      "disgust"
+      "career",
+      1,
+      "anticipation"
+    ],
+    [
+      "ousting",
+      1,
+      "anger"
+    ],
+    [
+      "promising",
+      1,
+      "joy"
+    ],
+    [
+      "change",
+      1,
+      "fear"
+    ],
+    [
+      "succeeds",
+      1,
+      "surprise"
+    ],
+    [
+      "forming",
+      1,
+      "anticipation"
+    ],
+    [
+      "uneasy",
+      1,
+      "fear"
+    ],
+    [
+      "allies",
+      1,
+      "trust"
     ],
     [
       "advise",
@@ -331,61 +376,16 @@
       "case",
       1,
       "fear"
-    ],
-    [
-      "refused",
-      1,
-      "sadness"
-    ],
-    [
-      "military",
-      1,
-      "fear"
-    ],
-    [
-      "coup",
-      1,
-      "anger"
-    ],
-    [
-      "torrent",
-      1,
-      "fear"
-    ],
-    [
-      "vote",
-      1,
-      "anger"
-    ],
-    [
-      "stolen",
-      1,
-      "anger"
-    ],
-    [
-      "trust",
-      1,
-      "trust"
-    ],
-    [
-      "injured",
-      1,
-      "fear"
-    ],
-    [
-      "casualties",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
-    "joy": 28,
-    "trust": 59,
-    "fear": 63,
-    "surprise": 15,
-    "sadness": 16,
-    "disgust": 7,
-    "anger": 75,
+    "joy": 26,
+    "trust": 61,
+    "fear": 67,
+    "surprise": 16,
+    "sadness": 17,
+    "disgust": 6,
+    "anger": 73,
     "anticipation": 21
   }
 }
