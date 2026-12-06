@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T19:54:46.079Z",
+  "generated_at": "2026-12-06T20:09:48.597Z",
   "article_count": 50,
   "top_words": [
     [
@@ -23,19 +23,24 @@
       "trust"
     ],
     [
-      "killed",
-      4,
-      "fear"
-    ],
-    [
       "general",
       4,
       "trust"
     ],
     [
+      "killed",
+      4,
+      "fear"
+    ],
+    [
       "abortion",
       4,
       "fear"
+    ],
+    [
+      "oust",
+      3,
+      "anger"
     ],
     [
       "people",
@@ -53,14 +58,19 @@
       "trust"
     ],
     [
+      "anti",
+      2,
+      "anger"
+    ],
+    [
+      "peace",
+      2,
+      "joy"
+    ],
+    [
       "corruption",
       2,
       "disgust"
-    ],
-    [
-      "oust",
-      2,
-      "anger"
     ],
     [
       "vote",
@@ -198,11 +208,6 @@
       "fear"
     ],
     [
-      "gaza",
-      2,
-      "anger"
-    ],
-    [
       "explosives",
       2,
       "anger"
@@ -248,9 +253,14 @@
       "fear"
     ],
     [
-      "ousting",
+      "policy",
       1,
-      "anger"
+      "trust"
+    ],
+    [
+      "retains",
+      1,
+      "trust"
     ],
     [
       "career",
@@ -366,26 +376,16 @@
       "military",
       1,
       "fear"
-    ],
-    [
-      "coup",
-      1,
-      "anger"
-    ],
-    [
-      "torrent",
-      1,
-      "fear"
     ]
   ],
   "emotion_totals": {
-    "joy": 21,
-    "trust": 59,
-    "fear": 66,
+    "joy": 22,
+    "trust": 61,
+    "fear": 64,
     "surprise": 15,
     "sadness": 17,
     "disgust": 6,
-    "anger": 75,
+    "anger": 74,
     "anticipation": 21
   }
 }
