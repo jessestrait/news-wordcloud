@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T19:09:23.219Z",
+  "generated_at": "2026-12-06T19:24:25.894Z",
   "article_count": 50,
   "top_words": [
     [
@@ -48,6 +48,11 @@
       "fear"
     ],
     [
+      "show",
+      3,
+      "trust"
+    ],
+    [
       "home",
       3,
       "joy"
@@ -56,6 +61,21 @@
       "letter",
       3,
       "anticipation"
+    ],
+    [
+      "police",
+      2,
+      "fear"
+    ],
+    [
+      "avoid",
+      2,
+      "fear"
+    ],
+    [
+      "officer",
+      2,
+      "trust"
     ],
     [
       "iran",
@@ -128,11 +148,6 @@
       "fear"
     ],
     [
-      "system",
-      2,
-      "trust"
-    ],
-    [
       "public",
       2,
       "anticipation"
@@ -141,11 +156,6 @@
       "happened",
       2,
       "anticipation"
-    ],
-    [
-      "show",
-      2,
-      "trust"
     ],
     [
       "plans",
@@ -226,6 +236,11 @@
       "pollution",
       2,
       "disgust"
+    ],
+    [
+      "advise",
+      1,
+      "trust"
     ],
     [
       "mediators",
@@ -361,31 +376,16 @@
       "casualties",
       1,
       "anger"
-    ],
-    [
-      "strait",
-      1,
-      "fear"
-    ],
-    [
-      "hormuz",
-      1,
-      "fear"
-    ],
-    [
-      "defend",
-      1,
-      "fear"
     ]
   ],
   "emotion_totals": {
     "joy": 28,
-    "trust": 57,
-    "fear": 61,
+    "trust": 59,
+    "fear": 63,
     "surprise": 15,
     "sadness": 16,
     "disgust": 7,
     "anger": 75,
-    "anticipation": 22
+    "anticipation": 21
   }
 }
