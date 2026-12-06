@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-06T19:39:28.608Z",
+  "generated_at": "2026-12-06T19:54:31.458Z",
   "article_count": 50,
   "top_words": [
     [
       "government",
-      7,
+      8,
       "fear"
     ],
     [
@@ -38,11 +38,6 @@
       "fear"
     ],
     [
-      "united",
-      3,
-      "trust"
-    ],
-    [
       "people",
       3,
       "trust"
@@ -58,19 +53,29 @@
       "trust"
     ],
     [
-      "home",
-      3,
-      "joy"
-    ],
-    [
       "corruption",
       2,
       "disgust"
     ],
     [
-      "military",
+      "oust",
       2,
-      "fear"
+      "anger"
+    ],
+    [
+      "vote",
+      2,
+      "anger"
+    ],
+    [
+      "expected",
+      2,
+      "anticipation"
+    ],
+    [
+      "opposition",
+      2,
+      "anger"
     ],
     [
       "unseat",
@@ -183,7 +188,7 @@
       "joy"
     ],
     [
-      "housing",
+      "home",
       2,
       "joy"
     ],
@@ -218,6 +223,11 @@
       "anticipation"
     ],
     [
+      "united",
+      2,
+      "trust"
+    ],
+    [
       "damage",
       2,
       "anger"
@@ -238,9 +248,9 @@
       "fear"
     ],
     [
-      "promised",
-      2,
-      "joy"
+      "ousting",
+      1,
+      "anger"
     ],
     [
       "career",
@@ -248,39 +258,9 @@
       "anticipation"
     ],
     [
-      "ousting",
-      1,
-      "anger"
-    ],
-    [
-      "promising",
-      1,
-      "joy"
-    ],
-    [
-      "change",
+      "confidence",
       1,
       "fear"
-    ],
-    [
-      "succeeds",
-      1,
-      "surprise"
-    ],
-    [
-      "forming",
-      1,
-      "anticipation"
-    ],
-    [
-      "uneasy",
-      1,
-      "fear"
-    ],
-    [
-      "allies",
-      1,
-      "trust"
     ],
     [
       "advise",
@@ -376,16 +356,36 @@
       "case",
       1,
       "fear"
+    ],
+    [
+      "refused",
+      1,
+      "sadness"
+    ],
+    [
+      "military",
+      1,
+      "fear"
+    ],
+    [
+      "coup",
+      1,
+      "anger"
+    ],
+    [
+      "torrent",
+      1,
+      "fear"
     ]
   ],
   "emotion_totals": {
-    "joy": 26,
-    "trust": 61,
-    "fear": 67,
-    "surprise": 16,
+    "joy": 21,
+    "trust": 59,
+    "fear": 66,
+    "surprise": 15,
     "sadness": 17,
     "disgust": 6,
-    "anger": 73,
+    "anger": 75,
     "anticipation": 21
   }
 }
