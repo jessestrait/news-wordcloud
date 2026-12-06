@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T15:37:21.350Z",
+  "generated_at": "2026-12-06T15:52:23.957Z",
   "article_count": 50,
   "top_words": [
     [
@@ -48,11 +48,6 @@
       "fear"
     ],
     [
-      "public",
-      3,
-      "anticipation"
-    ],
-    [
       "home",
       3,
       "joy"
@@ -61,6 +56,11 @@
       "letter",
       3,
       "anticipation"
+    ],
+    [
+      "iran",
+      2,
+      "anger"
     ],
     [
       "emergency",
@@ -131,6 +131,11 @@
       "system",
       2,
       "trust"
+    ],
+    [
+      "public",
+      2,
+      "anticipation"
     ],
     [
       "happened",
@@ -221,6 +226,36 @@
       "pollution",
       2,
       "disgust"
+    ],
+    [
+      "mediators",
+      1,
+      "trust"
+    ],
+    [
+      "think",
+      1,
+      "trust"
+    ],
+    [
+      "anxiety",
+      1,
+      "anger"
+    ],
+    [
+      "reassure",
+      1,
+      "trust"
+    ],
+    [
+      "blockade",
+      1,
+      "anger"
+    ],
+    [
+      "impossible",
+      1,
+      "sadness"
     ],
     [
       "breaking",
@@ -328,11 +363,6 @@
       "anger"
     ],
     [
-      "iran",
-      1,
-      "anger"
-    ],
-    [
       "strait",
       1,
       "fear"
@@ -346,46 +376,16 @@
       "defend",
       1,
       "fear"
-    ],
-    [
-      "tree",
-      1,
-      "anger"
-    ],
-    [
-      "brutal",
-      1,
-      "anger"
-    ],
-    [
-      "attack",
-      1,
-      "anger"
-    ],
-    [
-      "injures",
-      1,
-      "anger"
-    ],
-    [
-      "media",
-      1,
-      "disgust"
-    ],
-    [
-      "lost",
-      1,
-      "sadness"
     ]
   ],
   "emotion_totals": {
-    "joy": 29,
-    "trust": 54,
+    "joy": 28,
+    "trust": 57,
     "fear": 61,
     "surprise": 15,
-    "sadness": 15,
+    "sadness": 16,
     "disgust": 7,
-    "anger": 73,
-    "anticipation": 23
+    "anger": 75,
+    "anticipation": 22
   }
 }
