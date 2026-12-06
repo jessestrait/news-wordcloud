@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-06T06:47:44.152Z",
+  "generated_at": "2026-12-06T07:02:46.525Z",
   "article_count": 50,
   "top_words": [
     [
       "war",
-      7,
+      6,
       "anger"
     ],
     [
@@ -28,11 +28,6 @@
       "trust"
     ],
     [
-      "trump",
-      4,
-      "anger"
-    ],
-    [
       "abortion",
       4,
       "fear"
@@ -51,11 +46,6 @@
       "public",
       3,
       "anticipation"
-    ],
-    [
-      "show",
-      3,
-      "trust"
     ],
     [
       "leader",
@@ -78,19 +68,24 @@
       "anticipation"
     ],
     [
-      "police",
-      3,
-      "fear"
-    ],
-    [
       "flood",
       3,
       "fear"
     ],
     [
-      "deal",
-      3,
-      "surprise"
+      "ambassador",
+      2,
+      "trust"
+    ],
+    [
+      "ruling",
+      2,
+      "fear"
+    ],
+    [
+      "experts",
+      2,
+      "trust"
     ],
     [
       "injured",
@@ -138,6 +133,11 @@
       "anger"
     ],
     [
+      "trump",
+      2,
+      "anger"
+    ],
+    [
       "remains",
       2,
       "fear"
@@ -151,6 +151,11 @@
       "happened",
       2,
       "anticipation"
+    ],
+    [
+      "show",
+      2,
+      "trust"
     ],
     [
       "plans",
@@ -213,11 +218,6 @@
       "sadness"
     ],
     [
-      "found",
-      2,
-      "joy"
-    ],
-    [
       "hit",
       2,
       "anger"
@@ -241,6 +241,56 @@
       "missile",
       2,
       "fear"
+    ],
+    [
+      "prosecution",
+      1,
+      "disgust"
+    ],
+    [
+      "ousted",
+      1,
+      "anger"
+    ],
+    [
+      "case",
+      1,
+      "fear"
+    ],
+    [
+      "refused",
+      1,
+      "sadness"
+    ],
+    [
+      "military",
+      1,
+      "fear"
+    ],
+    [
+      "coup",
+      1,
+      "anger"
+    ],
+    [
+      "torrent",
+      1,
+      "fear"
+    ],
+    [
+      "vote",
+      1,
+      "anger"
+    ],
+    [
+      "stolen",
+      1,
+      "anger"
+    ],
+    [
+      "trust",
+      1,
+      "trust"
     ],
     [
       "casualties",
@@ -326,66 +376,16 @@
       "angers",
       1,
       "anger"
-    ],
-    [
-      "freedom",
-      1,
-      "joy"
-    ],
-    [
-      "buzzed",
-      1,
-      "fear"
-    ],
-    [
-      "airport",
-      1,
-      "anticipation"
-    ],
-    [
-      "rivalries",
-      1,
-      "anger"
-    ],
-    [
-      "chaotic",
-      1,
-      "anger"
-    ],
-    [
-      "demise",
-      1,
-      "fear"
-    ],
-    [
-      "anti",
-      1,
-      "anger"
-    ],
-    [
-      "fell",
-      1,
-      "sadness"
-    ],
-    [
-      "apart",
-      1,
-      "anger"
-    ],
-    [
-      "incursion",
-      1,
-      "fear"
     ]
   ],
   "emotion_totals": {
-    "joy": 30,
-    "trust": 51,
-    "fear": 60,
-    "surprise": 16,
-    "sadness": 12,
-    "disgust": 7,
-    "anger": 76,
-    "anticipation": 24
+    "joy": 29,
+    "trust": 53,
+    "fear": 62,
+    "surprise": 13,
+    "sadness": 13,
+    "disgust": 8,
+    "anger": 77,
+    "anticipation": 23
   }
 }
