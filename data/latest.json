@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T16:05:37.707Z",
+  "generated_at": "2026-12-07T16:20:40.206Z",
   "article_count": 50,
   "top_words": [
     [
@@ -8,14 +8,19 @@
       "fear"
     ],
     [
+      "leader",
+      7,
+      "trust"
+    ],
+    [
       "war",
       6,
       "anger"
     ],
     [
-      "leader",
-      6,
-      "trust"
+      "vote",
+      5,
+      "anger"
     ],
     [
       "people",
@@ -33,14 +38,19 @@
       "trust"
     ],
     [
-      "vote",
-      4,
-      "anger"
-    ],
-    [
       "killed",
       4,
       "fear"
+    ],
+    [
+      "oust",
+      3,
+      "anger"
+    ],
+    [
+      "opposition",
+      3,
+      "anger"
     ],
     [
       "detention",
@@ -65,6 +75,11 @@
     [
       "fire",
       3,
+      "fear"
+    ],
+    [
+      "confidence",
+      2,
       "fear"
     ],
     [
@@ -98,11 +113,6 @@
       "anticipation"
     ],
     [
-      "oust",
-      2,
-      "anger"
-    ],
-    [
       "happened",
       2,
       "anticipation"
@@ -116,11 +126,6 @@
       "general",
       2,
       "trust"
-    ],
-    [
-      "opposition",
-      2,
-      "anger"
     ],
     [
       "unseat",
@@ -178,6 +183,11 @@
       "anger"
     ],
     [
+      "hope",
+      2,
+      "surprise"
+    ],
+    [
       "remains",
       2,
       "fear"
@@ -208,9 +218,9 @@
       "anger"
     ],
     [
-      "abortion",
-      2,
-      "fear"
+      "grievances",
+      1,
+      "anger"
     ],
     [
       "countdown",
@@ -366,26 +376,16 @@
       "retains",
       1,
       "trust"
-    ],
-    [
-      "career",
-      1,
-      "anticipation"
-    ],
-    [
-      "corruption",
-      1,
-      "disgust"
     ]
   ],
   "emotion_totals": {
     "joy": 17,
-    "trust": 53,
-    "fear": 58,
-    "surprise": 15,
+    "trust": 52,
+    "fear": 56,
+    "surprise": 16,
     "sadness": 19,
     "disgust": 6,
-    "anger": 75,
-    "anticipation": 27
+    "anger": 79,
+    "anticipation": 26
   }
 }
