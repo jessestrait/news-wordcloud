@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-07T18:06:51.716Z",
+  "generated_at": "2026-12-07T18:21:54.226Z",
   "article_count": 50,
   "top_words": [
     [
       "government",
-      11,
+      10,
       "fear"
     ],
     [
@@ -76,6 +76,11 @@
       "fire",
       3,
       "fear"
+    ],
+    [
+      "gaza",
+      2,
+      "anger"
     ],
     [
       "looms",
@@ -213,8 +218,28 @@
       "joy"
     ],
     [
-      "explosives",
-      2,
+      "damages",
+      1,
+      "sadness"
+    ],
+    [
+      "sheltering",
+      1,
+      "trust"
+    ],
+    [
+      "displaced",
+      1,
+      "anger"
+    ],
+    [
+      "authorities",
+      1,
+      "trust"
+    ],
+    [
+      "disaster",
+      1,
       "anger"
     ],
     [
@@ -351,41 +376,16 @@
       "leave",
       1,
       "sadness"
-    ],
-    [
-      "good",
-      1,
-      "surprise"
-    ],
-    [
-      "agreement",
-      1,
-      "trust"
-    ],
-    [
-      "uphill",
-      1,
-      "fear"
-    ],
-    [
-      "battle",
-      1,
-      "anger"
-    ],
-    [
-      "damaged",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
-    "joy": 17,
-    "trust": 54,
-    "fear": 57,
+    "joy": 16,
+    "trust": 55,
+    "fear": 55,
     "surprise": 15,
-    "sadness": 19,
+    "sadness": 20,
     "disgust": 7,
-    "anger": 77,
-    "anticipation": 27
+    "anger": 76,
+    "anticipation": 26
   }
 }
