@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-07T09:32:03.335Z",
+  "generated_at": "2026-12-07T09:47:05.963Z",
   "article_count": 50,
   "top_words": [
     [
       "government",
-      9,
+      11,
       "fear"
+    ],
+    [
+      "leader",
+      7,
+      "trust"
     ],
     [
       "war",
       6,
       "anger"
-    ],
-    [
-      "leader",
-      6,
-      "trust"
     ],
     [
       "plan",
@@ -26,6 +26,11 @@
       "transcript",
       5,
       "trust"
+    ],
+    [
+      "vote",
+      4,
+      "anger"
     ],
     [
       "killed",
@@ -43,16 +48,6 @@
       "anger"
     ],
     [
-      "oust",
-      3,
-      "anger"
-    ],
-    [
-      "vote",
-      3,
-      "anger"
-    ],
-    [
       "general",
       3,
       "trust"
@@ -65,6 +60,16 @@
     [
       "fire",
       3,
+      "fear"
+    ],
+    [
+      "confidence",
+      2,
+      "fear"
+    ],
+    [
+      "looms",
+      2,
       "fear"
     ],
     [
@@ -93,6 +98,11 @@
       "anticipation"
     ],
     [
+      "oust",
+      2,
+      "anger"
+    ],
+    [
       "happened",
       2,
       "anticipation"
@@ -106,11 +116,6 @@
       "anti",
       2,
       "anger"
-    ],
-    [
-      "peace",
-      2,
-      "joy"
     ],
     [
       "opposition",
@@ -136,11 +141,6 @@
       "ambassador",
       2,
       "trust"
-    ],
-    [
-      "ruling",
-      2,
-      "fear"
     ],
     [
       "attack",
@@ -174,11 +174,6 @@
     ],
     [
       "bombs",
-      2,
-      "anger"
-    ],
-    [
-      "trump",
       2,
       "anger"
     ],
@@ -226,6 +221,31 @@
       "united",
       2,
       "trust"
+    ],
+    [
+      "chance",
+      1,
+      "surprise"
+    ],
+    [
+      "incoming",
+      1,
+      "sadness"
+    ],
+    [
+      "senate",
+      1,
+      "trust"
+    ],
+    [
+      "majority",
+      1,
+      "joy"
+    ],
+    [
+      "hurt",
+      1,
+      "anger"
     ],
     [
       "tackle",
@@ -323,6 +343,11 @@
       "disgust"
     ],
     [
+      "peace",
+      1,
+      "joy"
+    ],
+    [
       "policy",
       1,
       "trust"
@@ -343,11 +368,6 @@
       "disgust"
     ],
     [
-      "confidence",
-      1,
-      "fear"
-    ],
-    [
       "advise",
       1,
       "trust"
@@ -356,36 +376,16 @@
       "officer",
       1,
       "trust"
-    ],
-    [
-      "mediators",
-      1,
-      "trust"
-    ],
-    [
-      "think",
-      1,
-      "trust"
-    ],
-    [
-      "anxiety",
-      1,
-      "anger"
-    ],
-    [
-      "reassure",
-      1,
-      "trust"
     ]
   ],
   "emotion_totals": {
     "joy": 18,
-    "trust": 55,
-    "fear": 58,
+    "trust": 56,
+    "fear": 61,
     "surprise": 16,
-    "sadness": 16,
+    "sadness": 17,
     "disgust": 6,
-    "anger": 75,
+    "anger": 74,
     "anticipation": 25
   }
 }
