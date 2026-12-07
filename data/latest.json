@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T16:36:02.064Z",
+  "generated_at": "2026-12-07T16:51:04.837Z",
   "article_count": 50,
   "top_words": [
     [
@@ -218,6 +218,21 @@
       "anger"
     ],
     [
+      "countdown",
+      1,
+      "anticipation"
+    ],
+    [
+      "parliament",
+      1,
+      "trust"
+    ],
+    [
+      "ready",
+      1,
+      "anticipation"
+    ],
+    [
       "verge",
       1,
       "fear"
@@ -236,21 +251,6 @@
       "grievances",
       1,
       "anger"
-    ],
-    [
-      "countdown",
-      1,
-      "anticipation"
-    ],
-    [
-      "parliament",
-      1,
-      "trust"
-    ],
-    [
-      "ready",
-      1,
-      "anticipation"
     ],
     [
       "university",
