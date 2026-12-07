@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T00:57:27.501Z",
+  "generated_at": "2026-12-07T01:12:29.938Z",
   "article_count": 50,
   "top_words": [
     [
@@ -8,19 +8,24 @@
       "fear"
     ],
     [
+      "war",
+      6,
+      "anger"
+    ],
+    [
       "leader",
       6,
       "trust"
     ],
     [
-      "war",
-      5,
-      "anger"
-    ],
-    [
       "transcript",
       5,
       "trust"
+    ],
+    [
+      "strike",
+      4,
+      "anger"
     ],
     [
       "plan",
@@ -38,9 +43,9 @@
       "fear"
     ],
     [
-      "abortion",
-      4,
-      "fear"
+      "iran",
+      3,
+      "anger"
     ],
     [
       "oust",
@@ -68,9 +73,14 @@
       "fear"
     ],
     [
-      "show",
-      3,
-      "trust"
+      "power",
+      2,
+      "anticipation"
+    ],
+    [
+      "fight",
+      2,
+      "anger"
     ],
     [
       "deal",
@@ -108,24 +118,9 @@
       "sadness"
     ],
     [
-      "police",
-      2,
-      "fear"
-    ],
-    [
       "avoid",
       2,
       "fear"
-    ],
-    [
-      "officer",
-      2,
-      "trust"
-    ],
-    [
-      "iran",
-      2,
-      "anger"
     ],
     [
       "emergency",
@@ -151,6 +146,11 @@
       "experts",
       2,
       "trust"
+    ],
+    [
+      "attack",
+      2,
+      "anger"
     ],
     [
       "truck",
@@ -198,6 +198,11 @@
       "anticipation"
     ],
     [
+      "show",
+      2,
+      "trust"
+    ],
+    [
       "child",
       2,
       "joy"
@@ -218,9 +223,9 @@
       "anger"
     ],
     [
-      "strikes",
+      "abortion",
       2,
-      "anger"
+      "fear"
     ],
     [
       "letter",
@@ -238,9 +243,44 @@
       "anger"
     ],
     [
-      "highest",
-      2,
+      "militia",
+      1,
+      "anger"
+    ],
+    [
+      "launched",
+      1,
+      "anticipation"
+    ],
+    [
+      "shattering",
+      1,
+      "anger"
+    ],
+    [
+      "stalemate",
+      1,
+      "anger"
+    ],
+    [
+      "director",
+      1,
+      "trust"
+    ],
+    [
+      "forced",
+      1,
       "fear"
+    ],
+    [
+      "negotiate",
+      1,
+      "trust"
+    ],
+    [
+      "continue",
+      1,
+      "trust"
     ],
     [
       "risk",
@@ -308,7 +348,17 @@
       "fear"
     ],
     [
+      "police",
+      1,
+      "fear"
+    ],
+    [
       "advise",
+      1,
+      "trust"
+    ],
+    [
+      "officer",
       1,
       "trust"
     ],
@@ -326,66 +376,16 @@
       "anxiety",
       1,
       "anger"
-    ],
-    [
-      "reassure",
-      1,
-      "trust"
-    ],
-    [
-      "blockade",
-      1,
-      "anger"
-    ],
-    [
-      "impossible",
-      1,
-      "sadness"
-    ],
-    [
-      "breaking",
-      1,
-      "surprise"
-    ],
-    [
-      "america",
-      1,
-      "sadness"
-    ],
-    [
-      "surge",
-      1,
-      "surprise"
-    ],
-    [
-      "starting",
-      1,
-      "anticipation"
-    ],
-    [
-      "falter",
-      1,
-      "fear"
-    ],
-    [
-      "looms",
-      1,
-      "fear"
-    ],
-    [
-      "vowed",
-      1,
-      "joy"
     ]
   ],
   "emotion_totals": {
-    "joy": 20,
+    "joy": 18,
     "trust": 59,
-    "fear": 65,
+    "fear": 61,
     "surprise": 16,
-    "sadness": 17,
+    "sadness": 16,
     "disgust": 7,
-    "anger": 72,
-    "anticipation": 23
+    "anger": 79,
+    "anticipation": 25
   }
 }
