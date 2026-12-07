@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-07T06:45:31.524Z",
+  "generated_at": "2026-12-07T07:00:33.738Z",
   "article_count": 50,
   "top_words": [
     [
       "government",
-      8,
+      9,
       "fear"
     ],
     [
@@ -18,14 +18,14 @@
       "trust"
     ],
     [
+      "plan",
+      5,
+      "anticipation"
+    ],
+    [
       "transcript",
       5,
       "trust"
-    ],
-    [
-      "plan",
-      4,
-      "anticipation"
     ],
     [
       "killed",
@@ -48,11 +48,6 @@
       "anger"
     ],
     [
-      "happened",
-      3,
-      "anticipation"
-    ],
-    [
       "vote",
       3,
       "anger"
@@ -73,6 +68,11 @@
       "fear"
     ],
     [
+      "threat",
+      2,
+      "anger"
+    ],
+    [
       "police",
       2,
       "fear"
@@ -89,6 +89,11 @@
     ],
     [
       "power",
+      2,
+      "anticipation"
+    ],
+    [
+      "happened",
       2,
       "anticipation"
     ],
@@ -223,6 +228,11 @@
       "trust"
     ],
     [
+      "tackle",
+      1,
+      "anger"
+    ],
+    [
       "fear",
       1,
       "anger"
@@ -241,11 +251,6 @@
       "class",
       1,
       "sadness"
-    ],
-    [
-      "threat",
-      1,
-      "anger"
     ],
     [
       "riot",
@@ -371,16 +376,11 @@
       "reassure",
       1,
       "trust"
-    ],
-    [
-      "blockade",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
     "joy": 18,
-    "trust": 56,
+    "trust": 55,
     "fear": 58,
     "surprise": 16,
     "sadness": 16,
