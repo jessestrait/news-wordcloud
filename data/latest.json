@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T11:33:00.623Z",
+  "generated_at": "2026-12-07T11:48:02.818Z",
   "article_count": 50,
   "top_words": [
     [
@@ -66,11 +66,6 @@
       "fire",
       3,
       "fear"
-    ],
-    [
-      "accusing",
-      2,
-      "anger"
     ],
     [
       "threat",
@@ -218,14 +213,19 @@
       "trust"
     ],
     [
+      "accusing",
+      1,
+      "anger"
+    ],
+    [
       "lying",
       1,
       "anger"
     ],
     [
-      "statement",
+      "accused",
       1,
-      "trust"
+      "anger"
     ],
     [
       "announcement",
@@ -380,7 +380,7 @@
   ],
   "emotion_totals": {
     "joy": 17,
-    "trust": 56,
+    "trust": 55,
     "fear": 57,
     "surprise": 15,
     "sadness": 17,
