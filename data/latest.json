@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T17:51:49.512Z",
+  "generated_at": "2026-12-07T18:06:51.716Z",
   "article_count": 50,
   "top_words": [
     [
@@ -36,6 +36,11 @@
       "transcript",
       5,
       "trust"
+    ],
+    [
+      "happened",
+      3,
+      "anticipation"
     ],
     [
       "oust",
@@ -114,11 +119,6 @@
     ],
     [
       "power",
-      2,
-      "anticipation"
-    ],
-    [
-      "happened",
       2,
       "anticipation"
     ],
@@ -386,6 +386,6 @@
     "sadness": 19,
     "disgust": 7,
     "anger": 77,
-    "anticipation": 26
+    "anticipation": 27
   }
 }
