@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T18:21:54.226Z",
+  "generated_at": "2026-12-07T18:36:56.795Z",
   "article_count": 50,
   "top_words": [
     [
@@ -18,11 +18,6 @@
       "anger"
     ],
     [
-      "war",
-      6,
-      "anger"
-    ],
-    [
       "people",
       5,
       "trust"
@@ -33,9 +28,24 @@
       "anticipation"
     ],
     [
-      "transcript",
+      "war",
       5,
+      "anger"
+    ],
+    [
+      "killed",
+      4,
+      "fear"
+    ],
+    [
+      "transcript",
+      4,
       "trust"
+    ],
+    [
+      "police",
+      3,
+      "fear"
     ],
     [
       "happened",
@@ -68,14 +78,19 @@
       "anger"
     ],
     [
-      "killed",
+      "fire",
       3,
       "fear"
     ],
     [
-      "fire",
-      3,
-      "fear"
+      "prison",
+      2,
+      "anger"
+    ],
+    [
+      "launched",
+      2,
+      "anticipation"
     ],
     [
       "gaza",
@@ -108,22 +123,12 @@
       "anger"
     ],
     [
-      "police",
-      2,
-      "fear"
-    ],
-    [
       "president",
       2,
       "trust"
     ],
     [
       "expected",
-      2,
-      "anticipation"
-    ],
-    [
-      "power",
       2,
       "anticipation"
     ],
@@ -151,11 +156,6 @@
       "emergency",
       2,
       "fear"
-    ],
-    [
-      "ambassador",
-      2,
-      "trust"
     ],
     [
       "attack",
@@ -216,6 +216,26 @@
       "home",
       2,
       "joy"
+    ],
+    [
+      "escapes",
+      1,
+      "fear"
+    ],
+    [
+      "daughter",
+      1,
+      "joy"
+    ],
+    [
+      "investigation",
+      1,
+      "anticipation"
+    ],
+    [
+      "escaped",
+      1,
+      "fear"
     ],
     [
       "damages",
@@ -348,41 +368,21 @@
       "anger"
     ],
     [
-      "militia",
-      1,
-      "anger"
-    ],
-    [
-      "launched",
+      "power",
       1,
       "anticipation"
     ],
     [
-      "shattering",
+      "militia",
       1,
       "anger"
-    ],
-    [
-      "risk",
-      1,
-      "fear"
-    ],
-    [
-      "grenade",
-      1,
-      "fear"
-    ],
-    [
-      "leave",
-      1,
-      "sadness"
     ]
   ],
   "emotion_totals": {
-    "joy": 16,
-    "trust": 55,
-    "fear": 55,
-    "surprise": 15,
+    "joy": 17,
+    "trust": 53,
+    "fear": 58,
+    "surprise": 13,
     "sadness": 20,
     "disgust": 7,
     "anger": 76,
