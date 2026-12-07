@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T14:50:07.328Z",
+  "generated_at": "2026-12-07T15:05:09.856Z",
   "article_count": 50,
   "top_words": [
     [
@@ -43,6 +43,16 @@
       "fear"
     ],
     [
+      "detention",
+      3,
+      "sadness"
+    ],
+    [
+      "anti",
+      3,
+      "anger"
+    ],
+    [
       "strike",
       3,
       "anger"
@@ -53,14 +63,14 @@
       "anger"
     ],
     [
-      "general",
-      3,
-      "trust"
-    ],
-    [
       "fire",
       3,
       "fear"
+    ],
+    [
+      "crackdown",
+      2,
+      "anger"
     ],
     [
       "threat",
@@ -103,9 +113,9 @@
       "surprise"
     ],
     [
-      "anti",
+      "general",
       2,
-      "anger"
+      "trust"
     ],
     [
       "opposition",
@@ -203,16 +213,6 @@
       "fear"
     ],
     [
-      "letter",
-      2,
-      "anticipation"
-    ],
-    [
-      "united",
-      2,
-      "trust"
-    ],
-    [
       "countdown",
       1,
       "anticipation"
@@ -226,6 +226,26 @@
       "ready",
       1,
       "anticipation"
+    ],
+    [
+      "university",
+      1,
+      "anticipation"
+    ],
+    [
+      "court",
+      1,
+      "anger"
+    ],
+    [
+      "outcry",
+      1,
+      "anger"
+    ],
+    [
+      "administrative",
+      1,
+      "trust"
     ],
     [
       "black",
@@ -356,36 +376,16 @@
       "corruption",
       1,
       "disgust"
-    ],
-    [
-      "confidence",
-      1,
-      "fear"
-    ],
-    [
-      "advise",
-      1,
-      "trust"
-    ],
-    [
-      "officer",
-      1,
-      "trust"
-    ],
-    [
-      "mediators",
-      1,
-      "trust"
     ]
   ],
   "emotion_totals": {
     "joy": 17,
-    "trust": 56,
+    "trust": 53,
     "fear": 58,
     "surprise": 15,
-    "sadness": 17,
+    "sadness": 19,
     "disgust": 6,
-    "anger": 71,
+    "anger": 75,
     "anticipation": 27
   }
 }
