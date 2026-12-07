@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T01:42:51.460Z",
+  "generated_at": "2026-12-07T01:57:54.179Z",
   "article_count": 50,
   "top_words": [
     [
@@ -23,11 +23,6 @@
       "trust"
     ],
     [
-      "strike",
-      4,
-      "anger"
-    ],
-    [
       "plan",
       4,
       "anticipation"
@@ -41,6 +36,16 @@
       "killed",
       4,
       "fear"
+    ],
+    [
+      "expected",
+      3,
+      "anticipation"
+    ],
+    [
+      "strike",
+      3,
+      "anger"
     ],
     [
       "iran",
@@ -73,14 +78,14 @@
       "fear"
     ],
     [
+      "president",
+      2,
+      "trust"
+    ],
+    [
       "power",
       2,
       "anticipation"
-    ],
-    [
-      "fight",
-      2,
-      "anger"
     ],
     [
       "deal",
@@ -101,11 +106,6 @@
       "corruption",
       2,
       "disgust"
-    ],
-    [
-      "expected",
-      2,
-      "anticipation"
     ],
     [
       "opposition",
@@ -243,6 +243,11 @@
       "anger"
     ],
     [
+      "cooperation",
+      1,
+      "trust"
+    ],
+    [
       "militia",
       1,
       "anger"
@@ -256,31 +261,6 @@
       "shattering",
       1,
       "anger"
-    ],
-    [
-      "stalemate",
-      1,
-      "anger"
-    ],
-    [
-      "director",
-      1,
-      "trust"
-    ],
-    [
-      "forced",
-      1,
-      "fear"
-    ],
-    [
-      "negotiate",
-      1,
-      "trust"
-    ],
-    [
-      "continue",
-      1,
-      "trust"
     ],
     [
       "risk",
@@ -376,16 +356,36 @@
       "anxiety",
       1,
       "anger"
+    ],
+    [
+      "reassure",
+      1,
+      "trust"
+    ],
+    [
+      "blockade",
+      1,
+      "anger"
+    ],
+    [
+      "impossible",
+      1,
+      "sadness"
+    ],
+    [
+      "breaking",
+      1,
+      "surprise"
     ]
   ],
   "emotion_totals": {
     "joy": 18,
-    "trust": 59,
-    "fear": 61,
+    "trust": 58,
+    "fear": 60,
     "surprise": 16,
     "sadness": 16,
     "disgust": 7,
-    "anger": 79,
-    "anticipation": 25
+    "anger": 76,
+    "anticipation": 26
   }
 }
