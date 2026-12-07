@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T19:22:41.872Z",
+  "generated_at": "2026-12-07T19:37:45.023Z",
   "article_count": 50,
   "top_words": [
     [
@@ -23,14 +23,14 @@
       "trust"
     ],
     [
-      "plan",
-      5,
-      "anticipation"
-    ],
-    [
       "war",
       5,
       "anger"
+    ],
+    [
+      "police",
+      4,
+      "fear"
     ],
     [
       "killed",
@@ -38,14 +38,14 @@
       "fear"
     ],
     [
+      "plan",
+      4,
+      "anticipation"
+    ],
+    [
       "transcript",
       4,
       "trust"
-    ],
-    [
-      "police",
-      3,
-      "fear"
     ],
     [
       "happened",
@@ -83,6 +83,16 @@
       "fear"
     ],
     [
+      "academic",
+      2,
+      "trust"
+    ],
+    [
+      "authorities",
+      2,
+      "trust"
+    ],
+    [
       "prison",
       2,
       "anger"
@@ -91,11 +101,6 @@
       "launched",
       2,
       "anticipation"
-    ],
-    [
-      "gaza",
-      2,
-      "anger"
     ],
     [
       "looms",
@@ -218,6 +223,41 @@
       "joy"
     ],
     [
+      "deported",
+      1,
+      "fear"
+    ],
+    [
+      "slander",
+      1,
+      "anger"
+    ],
+    [
+      "fabrication",
+      1,
+      "trust"
+    ],
+    [
+      "accused",
+      1,
+      "anger"
+    ],
+    [
+      "supporting",
+      1,
+      "trust"
+    ],
+    [
+      "celebrating",
+      1,
+      "joy"
+    ],
+    [
+      "violence",
+      1,
+      "anger"
+    ],
+    [
       "escapes",
       1,
       "fear"
@@ -238,6 +278,11 @@
       "fear"
     ],
     [
+      "gaza",
+      1,
+      "anger"
+    ],
+    [
       "damages",
       1,
       "sadness"
@@ -251,11 +296,6 @@
       "displaced",
       1,
       "anger"
-    ],
-    [
-      "authorities",
-      1,
-      "trust"
     ],
     [
       "disaster",
@@ -336,56 +376,16 @@
       "fear",
       1,
       "anger"
-    ],
-    [
-      "school",
-      1,
-      "trust"
-    ],
-    [
-      "continue",
-      1,
-      "trust"
-    ],
-    [
-      "class",
-      1,
-      "sadness"
-    ],
-    [
-      "riot",
-      1,
-      "anger"
-    ],
-    [
-      "cooperation",
-      1,
-      "trust"
-    ],
-    [
-      "strike",
-      1,
-      "anger"
-    ],
-    [
-      "power",
-      1,
-      "anticipation"
-    ],
-    [
-      "militia",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
-    "joy": 17,
-    "trust": 53,
-    "fear": 58,
+    "joy": 18,
+    "trust": 56,
+    "fear": 60,
     "surprise": 13,
     "sadness": 20,
     "disgust": 7,
-    "anger": 76,
-    "anticipation": 26
+    "anger": 78,
+    "anticipation": 25
   }
 }
