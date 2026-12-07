@@ -1,20 +1,25 @@
 {
-  "generated_at": "2026-12-07T11:17:58.475Z",
+  "generated_at": "2026-12-07T11:33:00.623Z",
   "article_count": 50,
   "top_words": [
     [
       "government",
-      11,
+      9,
       "fear"
-    ],
-    [
-      "leader",
-      7,
-      "trust"
     ],
     [
       "war",
       6,
+      "anger"
+    ],
+    [
+      "leader",
+      6,
+      "trust"
+    ],
+    [
+      "iran",
+      5,
       "anger"
     ],
     [
@@ -33,7 +38,7 @@
       "trust"
     ],
     [
-      "vote",
+      "attack",
       4,
       "anger"
     ],
@@ -48,7 +53,7 @@
       "anger"
     ],
     [
-      "iran",
+      "vote",
       3,
       "anger"
     ],
@@ -63,14 +68,9 @@
       "fear"
     ],
     [
-      "confidence",
+      "accusing",
       2,
-      "fear"
-    ],
-    [
-      "looms",
-      2,
-      "fear"
+      "anger"
     ],
     [
       "threat",
@@ -141,11 +141,6 @@
       "ambassador",
       2,
       "trust"
-    ],
-    [
-      "attack",
-      2,
-      "anger"
     ],
     [
       "truck",
@@ -223,29 +218,24 @@
       "trust"
     ],
     [
-      "chance",
+      "lying",
       1,
-      "surprise"
+      "anger"
     ],
     [
-      "incoming",
-      1,
-      "sadness"
-    ],
-    [
-      "senate",
+      "statement",
       1,
       "trust"
     ],
     [
-      "majority",
+      "announcement",
       1,
-      "joy"
+      "anticipation"
     ],
     [
-      "hurt",
+      "prevent",
       1,
-      "anger"
+      "fear"
     ],
     [
       "black",
@@ -376,16 +366,26 @@
       "corruption",
       1,
       "disgust"
+    ],
+    [
+      "confidence",
+      1,
+      "fear"
+    ],
+    [
+      "advise",
+      1,
+      "trust"
     ]
   ],
   "emotion_totals": {
-    "joy": 18,
-    "trust": 57,
-    "fear": 60,
-    "surprise": 16,
-    "sadness": 18,
+    "joy": 17,
+    "trust": 56,
+    "fear": 57,
+    "surprise": 15,
+    "sadness": 17,
     "disgust": 6,
-    "anger": 72,
-    "anticipation": 25
+    "anger": 77,
+    "anticipation": 26
   }
 }
