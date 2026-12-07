@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T10:47:33.916Z",
+  "generated_at": "2026-12-07T11:02:36.381Z",
   "article_count": 50,
   "top_words": [
     [
@@ -16,6 +16,11 @@
       "war",
       6,
       "anger"
+    ],
+    [
+      "people",
+      5,
+      "trust"
     ],
     [
       "plan",
@@ -49,11 +54,6 @@
     ],
     [
       "general",
-      3,
-      "trust"
-    ],
-    [
-      "people",
       3,
       "trust"
     ],
@@ -248,6 +248,16 @@
       "anger"
     ],
     [
+      "black",
+      1,
+      "sadness"
+    ],
+    [
+      "white",
+      1,
+      "joy"
+    ],
+    [
       "tackle",
       1,
       "anger"
@@ -366,26 +376,16 @@
       "corruption",
       1,
       "disgust"
-    ],
-    [
-      "advise",
-      1,
-      "trust"
-    ],
-    [
-      "officer",
-      1,
-      "trust"
     ]
   ],
   "emotion_totals": {
     "joy": 18,
-    "trust": 56,
-    "fear": 61,
+    "trust": 57,
+    "fear": 60,
     "surprise": 16,
-    "sadness": 17,
+    "sadness": 18,
     "disgust": 6,
-    "anger": 74,
+    "anger": 72,
     "anticipation": 25
   }
 }
