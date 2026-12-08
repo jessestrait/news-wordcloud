@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T17:44:48.522Z",
+  "generated_at": "2026-12-08T17:59:50.896Z",
   "article_count": 50,
   "top_words": [
     [
@@ -8,9 +8,9 @@
       "fear"
     ],
     [
-      "war",
+      "power",
       6,
-      "anger"
+      "anticipation"
     ],
     [
       "leader",
@@ -23,9 +23,9 @@
       "anger"
     ],
     [
-      "power",
-      4,
-      "anticipation"
+      "war",
+      5,
+      "anger"
     ],
     [
       "people",
@@ -41,6 +41,11 @@
       "police",
       4,
       "fear"
+    ],
+    [
+      "opposition",
+      3,
+      "anger"
     ],
     [
       "school",
@@ -91,6 +96,16 @@
       "plan",
       3,
       "anticipation"
+    ],
+    [
+      "deal",
+      2,
+      "surprise"
+    ],
+    [
+      "parliament",
+      2,
+      "trust"
     ],
     [
       "ruins",
@@ -158,11 +173,6 @@
       "fear"
     ],
     [
-      "opposition",
-      2,
-      "anger"
-    ],
-    [
       "confidence",
       2,
       "fear"
@@ -211,6 +221,26 @@
       "hope",
       2,
       "surprise"
+    ],
+    [
+      "drafts",
+      1,
+      "anticipation"
+    ],
+    [
+      "majority",
+      1,
+      "joy"
+    ],
+    [
+      "ally",
+      1,
+      "trust"
+    ],
+    [
+      "united",
+      1,
+      "trust"
     ],
     [
       "share",
@@ -346,46 +376,16 @@
       "murders",
       1,
       "anger"
-    ],
-    [
-      "aggression",
-      1,
-      "anger"
-    ],
-    [
-      "escalates",
-      1,
-      "anger"
-    ],
-    [
-      "arrived",
-      1,
-      "anticipation"
-    ],
-    [
-      "seeking",
-      1,
-      "anticipation"
-    ],
-    [
-      "fighting",
-      1,
-      "anger"
-    ],
-    [
-      "endangered",
-      1,
-      "fear"
     ]
   ],
   "emotion_totals": {
-    "joy": 17,
-    "trust": 66,
-    "fear": 62,
-    "surprise": 11,
+    "joy": 18,
+    "trust": 69,
+    "fear": 60,
+    "surprise": 12,
     "sadness": 18,
     "disgust": 5,
     "anger": 78,
-    "anticipation": 27
+    "anticipation": 30
   }
 }
