@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T16:29:05.836Z",
+  "generated_at": "2026-12-08T16:44:08.117Z",
   "article_count": 50,
   "top_words": [
     [
@@ -33,9 +33,9 @@
       "fear"
     ],
     [
-      "killed",
-      4,
-      "fear"
+      "school",
+      3,
+      "trust"
     ],
     [
       "world",
@@ -58,6 +58,11 @@
       "anger"
     ],
     [
+      "killed",
+      3,
+      "fear"
+    ],
+    [
       "oust",
       3,
       "anger"
@@ -76,11 +81,6 @@
       "plan",
       3,
       "anticipation"
-    ],
-    [
-      "fire",
-      3,
-      "fear"
     ],
     [
       "author",
@@ -188,11 +188,6 @@
       "anger"
     ],
     [
-      "school",
-      2,
-      "trust"
-    ],
-    [
       "expected",
       2,
       "anticipation"
@@ -208,11 +203,6 @@
       "trust"
     ],
     [
-      "emergency",
-      2,
-      "fear"
-    ],
-    [
       "truck",
       2,
       "trust"
@@ -223,9 +213,44 @@
       "surprise"
     ],
     [
+      "fire",
+      2,
+      "fear"
+    ],
+    [
       "hope",
       2,
       "surprise"
+    ],
+    [
+      "ancient",
+      1,
+      "surprise"
+    ],
+    [
+      "gladiator",
+      1,
+      "fear"
+    ],
+    [
+      "public",
+      1,
+      "anticipation"
+    ],
+    [
+      "visitors",
+      1,
+      "joy"
+    ],
+    [
+      "explore",
+      1,
+      "anticipation"
+    ],
+    [
+      "ruins",
+      1,
+      "fear"
     ],
     [
       "second",
@@ -351,41 +376,16 @@
       "smuggling",
       1,
       "fear"
-    ],
-    [
-      "rated",
-      1,
-      "fear"
-    ],
-    [
-      "obstructed",
-      1,
-      "anger"
-    ],
-    [
-      "don",
-      1,
-      "trust"
-    ],
-    [
-      "angry",
-      1,
-      "anger"
-    ],
-    [
-      "struggle",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
-    "joy": 13,
-    "trust": 67,
-    "fear": 62,
+    "joy": 14,
+    "trust": 68,
+    "fear": 60,
     "surprise": 13,
     "sadness": 18,
     "disgust": 7,
     "anger": 78,
-    "anticipation": 23
+    "anticipation": 24
   }
 }
