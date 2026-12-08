@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T17:59:50.896Z",
+  "generated_at": "2026-12-08T18:14:53.346Z",
   "article_count": 50,
   "top_words": [
     [
@@ -28,14 +28,14 @@
       "anger"
     ],
     [
-      "people",
-      4,
-      "trust"
-    ],
-    [
       "anti",
       4,
       "anger"
+    ],
+    [
+      "people",
+      4,
+      "trust"
     ],
     [
       "police",
@@ -96,6 +96,11 @@
       "plan",
       3,
       "anticipation"
+    ],
+    [
+      "peace",
+      2,
+      "joy"
     ],
     [
       "deal",
@@ -221,6 +226,26 @@
       "hope",
       2,
       "surprise"
+    ],
+    [
+      "resisting",
+      1,
+      "anger"
+    ],
+    [
+      "letter",
+      1,
+      "anticipation"
+    ],
+    [
+      "explains",
+      1,
+      "trust"
+    ],
+    [
+      "equality",
+      1,
+      "joy"
     ],
     [
       "drafts",
@@ -351,41 +376,16 @@
       "council",
       1,
       "trust"
-    ],
-    [
-      "excluding",
-      1,
-      "sadness"
-    ],
-    [
-      "suspect",
-      1,
-      "fear"
-    ],
-    [
-      "death",
-      1,
-      "sadness"
-    ],
-    [
-      "found",
-      1,
-      "joy"
-    ],
-    [
-      "murders",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
-    "joy": 18,
+    "joy": 20,
     "trust": 69,
-    "fear": 60,
+    "fear": 59,
     "surprise": 12,
-    "sadness": 18,
+    "sadness": 17,
     "disgust": 5,
-    "anger": 78,
-    "anticipation": 30
+    "anger": 76,
+    "anticipation": 31
   }
 }
