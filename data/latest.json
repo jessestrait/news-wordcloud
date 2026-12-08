@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T10:10:40.255Z",
+  "generated_at": "2026-12-08T10:25:42.300Z",
   "article_count": 50,
   "top_words": [
     [
@@ -9,7 +9,7 @@
     ],
     [
       "vote",
-      7,
+      8,
       "anger"
     ],
     [
@@ -228,6 +228,16 @@
       "joy"
     ],
     [
+      "confident",
+      1,
+      "joy"
+    ],
+    [
+      "second",
+      1,
+      "trust"
+    ],
+    [
       "aggression",
       1,
       "anger"
@@ -366,26 +376,16 @@
       "accused",
       1,
       "anger"
-    ],
-    [
-      "supporting",
-      1,
-      "trust"
-    ],
-    [
-      "celebrating",
-      1,
-      "joy"
     ]
   ],
   "emotion_totals": {
-    "joy": 12,
-    "trust": 60,
+    "joy": 13,
+    "trust": 61,
     "fear": 65,
     "surprise": 15,
     "sadness": 18,
     "disgust": 7,
-    "anger": 81,
+    "anger": 82,
     "anticipation": 24
   }
 }
