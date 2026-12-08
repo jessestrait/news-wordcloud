@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T04:53:00.927Z",
+  "generated_at": "2026-12-08T05:08:03.330Z",
   "article_count": 50,
   "top_words": [
     [
@@ -78,6 +78,11 @@
       "anger"
     ],
     [
+      "crackdown",
+      3,
+      "anger"
+    ],
+    [
       "fire",
       3,
       "fear"
@@ -143,11 +148,6 @@
       "fear"
     ],
     [
-      "crackdown",
-      2,
-      "anger"
-    ],
-    [
       "threat",
       2,
       "anger"
@@ -203,11 +203,6 @@
       "anger"
     ],
     [
-      "daily",
-      2,
-      "anticipation"
-    ],
-    [
       "hope",
       2,
       "surprise"
@@ -241,6 +236,41 @@
       "home",
       2,
       "joy"
+    ],
+    [
+      "fighting",
+      1,
+      "anger"
+    ],
+    [
+      "endangered",
+      1,
+      "fear"
+    ],
+    [
+      "refugees",
+      1,
+      "sadness"
+    ],
+    [
+      "changed",
+      1,
+      "fear"
+    ],
+    [
+      "smuggling",
+      1,
+      "fear"
+    ],
+    [
+      "rated",
+      1,
+      "fear"
+    ],
+    [
+      "obstructed",
+      1,
+      "anger"
     ],
     [
       "don",
@@ -346,46 +376,16 @@
       "escapes",
       1,
       "fear"
-    ],
-    [
-      "daughter",
-      1,
-      "joy"
-    ],
-    [
-      "investigation",
-      1,
-      "anticipation"
-    ],
-    [
-      "launched",
-      1,
-      "anticipation"
-    ],
-    [
-      "escaped",
-      1,
-      "fear"
-    ],
-    [
-      "gaza",
-      1,
-      "anger"
-    ],
-    [
-      "damages",
-      1,
-      "sadness"
     ]
   ],
   "emotion_totals": {
-    "joy": 18,
-    "trust": 61,
-    "fear": 61,
-    "surprise": 16,
-    "sadness": 19,
+    "joy": 16,
+    "trust": 60,
+    "fear": 65,
+    "surprise": 15,
+    "sadness": 20,
     "disgust": 7,
-    "anger": 77,
-    "anticipation": 25
+    "anger": 80,
+    "anticipation": 22
   }
 }
