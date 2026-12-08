@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T16:44:08.117Z",
+  "generated_at": "2026-12-08T16:59:10.474Z",
   "article_count": 50,
   "top_words": [
     [
@@ -86,6 +86,11 @@
       "author",
       3,
       "trust"
+    ],
+    [
+      "ruins",
+      2,
+      "fear"
     ],
     [
       "power",
@@ -223,11 +228,6 @@
       "surprise"
     ],
     [
-      "ancient",
-      1,
-      "surprise"
-    ],
-    [
       "gladiator",
       1,
       "fear"
@@ -246,11 +246,6 @@
       "explore",
       1,
       "anticipation"
-    ],
-    [
-      "ruins",
-      1,
-      "fear"
     ],
     [
       "second",
@@ -376,13 +371,18 @@
       "smuggling",
       1,
       "fear"
+    ],
+    [
+      "rated",
+      1,
+      "fear"
     ]
   ],
   "emotion_totals": {
     "joy": 14,
     "trust": 68,
-    "fear": 60,
-    "surprise": 13,
+    "fear": 61,
+    "surprise": 12,
     "sadness": 18,
     "disgust": 7,
     "anger": 78,
