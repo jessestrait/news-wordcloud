@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-08T15:13:22.408Z",
+  "generated_at": "2026-12-08T15:28:24.941Z",
   "article_count": 50,
   "top_words": [
     [
       "government",
-      10,
+      9,
       "fear"
-    ],
-    [
-      "leader",
-      8,
-      "trust"
     ],
     [
       "vote",
       7,
       "anger"
+    ],
+    [
+      "leader",
+      7,
+      "trust"
     ],
     [
       "war",
@@ -103,6 +103,11 @@
       "trust"
     ],
     [
+      "case",
+      2,
+      "fear"
+    ],
+    [
       "home",
       2,
       "joy"
@@ -183,19 +188,14 @@
       "anticipation"
     ],
     [
-      "deal",
+      "agreement",
       2,
-      "surprise"
+      "trust"
     ],
     [
       "general",
       2,
       "trust"
-    ],
-    [
-      "unseat",
-      2,
-      "sadness"
     ],
     [
       "emergency",
@@ -241,6 +241,26 @@
       "chancellor",
       1,
       "trust"
+    ],
+    [
+      "abuse",
+      1,
+      "anger"
+    ],
+    [
+      "blanket",
+      1,
+      "trust"
+    ],
+    [
+      "coming",
+      1,
+      "anticipation"
+    ],
+    [
+      "rules",
+      1,
+      "fear"
     ],
     [
       "bursary",
@@ -356,36 +376,16 @@
       "cherished",
       1,
       "surprise"
-    ],
-    [
-      "fortune",
-      1,
-      "surprise"
-    ],
-    [
-      "strike",
-      1,
-      "anger"
-    ],
-    [
-      "rebel",
-      1,
-      "anger"
-    ],
-    [
-      "kill",
-      1,
-      "fear"
     ]
   ],
   "emotion_totals": {
     "joy": 9,
-    "trust": 67,
-    "fear": 62,
-    "surprise": 14,
-    "sadness": 18,
+    "trust": 68,
+    "fear": 63,
+    "surprise": 13,
+    "sadness": 17,
     "disgust": 7,
-    "anger": 79,
-    "anticipation": 25
+    "anger": 80,
+    "anticipation": 26
   }
 }
