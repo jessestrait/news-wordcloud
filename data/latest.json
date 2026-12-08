@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T14:12:53.673Z",
+  "generated_at": "2026-12-08T14:27:56.228Z",
   "article_count": 50,
   "top_words": [
     [
@@ -228,6 +228,11 @@
       "trust"
     ],
     [
+      "victory",
+      1,
+      "joy"
+    ],
+    [
       "chancellor",
       1,
       "trust"
@@ -371,15 +376,10 @@
       "ships",
       1,
       "anticipation"
-    ],
-    [
-      "deported",
-      1,
-      "fear"
     ]
   ],
   "emotion_totals": {
-    "joy": 9,
+    "joy": 10,
     "trust": 62,
     "fear": 64,
     "surprise": 15,
