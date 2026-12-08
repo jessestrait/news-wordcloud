@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T06:38:48.265Z",
+  "generated_at": "2026-12-08T06:53:50.783Z",
   "article_count": 50,
   "top_words": [
     [
@@ -23,8 +23,8 @@
       "anger"
     ],
     [
-      "people",
-      5,
+      "president",
+      4,
       "trust"
     ],
     [
@@ -38,6 +38,11 @@
       "fear"
     ],
     [
+      "people",
+      4,
+      "trust"
+    ],
+    [
       "plan",
       4,
       "anticipation"
@@ -46,11 +51,6 @@
       "iran",
       3,
       "anger"
-    ],
-    [
-      "president",
-      3,
-      "trust"
     ],
     [
       "happened",
@@ -198,11 +198,6 @@
       "anger"
     ],
     [
-      "broken",
-      2,
-      "anger"
-    ],
-    [
       "hope",
       2,
       "surprise"
@@ -233,9 +228,24 @@
       "joy"
     ],
     [
-      "home",
-      2,
-      "joy"
+      "aggression",
+      1,
+      "anger"
+    ],
+    [
+      "escalates",
+      1,
+      "anger"
+    ],
+    [
+      "arrived",
+      1,
+      "anticipation"
+    ],
+    [
+      "seeking",
+      1,
+      "anticipation"
     ],
     [
       "fighting",
@@ -366,26 +376,16 @@
       "celebrating",
       1,
       "joy"
-    ],
-    [
-      "violence",
-      1,
-      "anger"
-    ],
-    [
-      "escapes",
-      1,
-      "fear"
     ]
   ],
   "emotion_totals": {
-    "joy": 16,
+    "joy": 13,
     "trust": 60,
-    "fear": 65,
+    "fear": 64,
     "surprise": 15,
-    "sadness": 20,
+    "sadness": 19,
     "disgust": 7,
-    "anger": 80,
-    "anticipation": 22
+    "anger": 81,
+    "anticipation": 24
   }
 }
