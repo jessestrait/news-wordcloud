@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T12:11:35.379Z",
+  "generated_at": "2026-12-08T12:26:38.097Z",
   "article_count": 50,
   "top_words": [
     [
@@ -96,6 +96,11 @@
       "fire",
       3,
       "fear"
+    ],
+    [
+      "second",
+      2,
+      "trust"
     ],
     [
       "elected",
@@ -224,11 +229,6 @@
     ],
     [
       "secret",
-      1,
-      "trust"
-    ],
-    [
-      "second",
       1,
       "trust"
     ],
@@ -380,7 +380,7 @@
   ],
   "emotion_totals": {
     "joy": 10,
-    "trust": 62,
+    "trust": 63,
     "fear": 66,
     "surprise": 15,
     "sadness": 17,
