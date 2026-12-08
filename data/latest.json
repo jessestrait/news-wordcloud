@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T11:11:08.040Z",
+  "generated_at": "2026-12-08T11:26:10.361Z",
   "article_count": 50,
   "top_words": [
     [
@@ -9,7 +9,7 @@
     ],
     [
       "vote",
-      8,
+      7,
       "anger"
     ],
     [
@@ -86,6 +86,11 @@
       "fire",
       3,
       "fear"
+    ],
+    [
+      "second",
+      2,
+      "trust"
     ],
     [
       "good",
@@ -233,16 +238,6 @@
       "joy"
     ],
     [
-      "second",
-      1,
-      "trust"
-    ],
-    [
-      "begun",
-      1,
-      "anticipation"
-    ],
-    [
       "aggression",
       1,
       "anger"
@@ -376,16 +371,21 @@
       "fabrication",
       1,
       "trust"
+    ],
+    [
+      "accused",
+      1,
+      "anger"
     ]
   ],
   "emotion_totals": {
     "joy": 13,
-    "trust": 61,
+    "trust": 62,
     "fear": 65,
     "surprise": 15,
     "sadness": 18,
     "disgust": 7,
-    "anger": 82,
-    "anticipation": 25
+    "anger": 81,
+    "anticipation": 24
   }
 }
