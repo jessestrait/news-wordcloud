@@ -1,11 +1,16 @@
 {
-  "generated_at": "2026-12-08T08:24:39.570Z",
+  "generated_at": "2026-12-08T08:39:41.733Z",
   "article_count": 50,
   "top_words": [
     [
       "government",
-      10,
+      11,
       "fear"
+    ],
+    [
+      "vote",
+      7,
+      "anger"
     ],
     [
       "leader",
@@ -13,13 +18,8 @@
       "trust"
     ],
     [
-      "vote",
-      6,
-      "anger"
-    ],
-    [
       "war",
-      5,
+      6,
       "anger"
     ],
     [
@@ -46,6 +46,11 @@
       "plan",
       4,
       "anticipation"
+    ],
+    [
+      "world",
+      3,
+      "trust"
     ],
     [
       "iran",
@@ -109,11 +114,6 @@
     ],
     [
       "continue",
-      2,
-      "trust"
-    ],
-    [
-      "world",
       2,
       "trust"
     ],
@@ -193,11 +193,6 @@
       "surprise"
     ],
     [
-      "victims",
-      2,
-      "anger"
-    ],
-    [
       "hope",
       2,
       "surprise"
@@ -223,8 +218,13 @@
       "trust"
     ],
     [
-      "child",
-      2,
+      "second",
+      1,
+      "trust"
+    ],
+    [
+      "victory",
+      1,
       "joy"
     ],
     [
@@ -379,11 +379,11 @@
     ]
   ],
   "emotion_totals": {
-    "joy": 13,
-    "trust": 60,
-    "fear": 64,
+    "joy": 12,
+    "trust": 62,
+    "fear": 65,
     "surprise": 15,
-    "sadness": 19,
+    "sadness": 18,
     "disgust": 7,
     "anger": 81,
     "anticipation": 24
