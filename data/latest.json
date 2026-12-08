@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T16:14:03.505Z",
+  "generated_at": "2026-12-08T16:29:05.836Z",
   "article_count": 50,
   "top_words": [
     [
@@ -9,7 +9,7 @@
     ],
     [
       "leader",
-      8,
+      7,
       "trust"
     ],
     [
@@ -38,12 +38,12 @@
       "fear"
     ],
     [
-      "plan",
-      4,
-      "anticipation"
+      "world",
+      3,
+      "trust"
     ],
     [
-      "world",
+      "elected",
       3,
       "trust"
     ],
@@ -56,11 +56,6 @@
       "iran",
       3,
       "anger"
-    ],
-    [
-      "happened",
-      3,
-      "anticipation"
     ],
     [
       "oust",
@@ -76,6 +71,11 @@
       "people",
       3,
       "trust"
+    ],
+    [
+      "plan",
+      3,
+      "anticipation"
     ],
     [
       "fire",
@@ -98,9 +98,9 @@
       "trust"
     ],
     [
-      "elected",
+      "refugees",
       2,
-      "trust"
+      "sadness"
     ],
     [
       "case",
@@ -153,6 +153,11 @@
       "anger"
     ],
     [
+      "happened",
+      2,
+      "anticipation"
+    ],
+    [
       "looms",
       2,
       "fear"
@@ -181,6 +186,11 @@
       "threat",
       2,
       "anger"
+    ],
+    [
+      "school",
+      2,
+      "trust"
     ],
     [
       "expected",
@@ -218,16 +228,6 @@
       "surprise"
     ],
     [
-      "transcript",
-      2,
-      "trust"
-    ],
-    [
-      "show",
-      2,
-      "trust"
-    ],
-    [
       "second",
       1,
       "trust"
@@ -236,6 +236,11 @@
       "warns",
       1,
       "fear"
+    ],
+    [
+      "promised",
+      1,
+      "joy"
     ],
     [
       "smiling",
@@ -338,11 +343,6 @@
       "fear"
     ],
     [
-      "refugees",
-      1,
-      "sadness"
-    ],
-    [
       "changed",
       1,
       "fear"
@@ -379,13 +379,13 @@
     ]
   ],
   "emotion_totals": {
-    "joy": 12,
-    "trust": 69,
+    "joy": 13,
+    "trust": 67,
     "fear": 62,
     "surprise": 13,
-    "sadness": 17,
+    "sadness": 18,
     "disgust": 7,
-    "anger": 80,
-    "anticipation": 25
+    "anger": 78,
+    "anticipation": 23
   }
 }
