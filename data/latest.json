@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T13:42:30.087Z",
+  "generated_at": "2026-12-08T13:57:32.898Z",
   "article_count": 50,
   "top_words": [
     [
@@ -41,11 +41,6 @@
       "world",
       3,
       "trust"
-    ],
-    [
-      "winning",
-      3,
-      "disgust"
     ],
     [
       "president",
@@ -108,11 +103,6 @@
       "trust"
     ],
     [
-      "ballot",
-      2,
-      "trust"
-    ],
-    [
       "home",
       2,
       "joy"
@@ -161,6 +151,11 @@
       "looms",
       2,
       "fear"
+    ],
+    [
+      "winning",
+      2,
+      "disgust"
     ],
     [
       "confidence",
@@ -233,7 +228,7 @@
       "trust"
     ],
     [
-      "secret",
+      "chancellor",
       1,
       "trust"
     ],
@@ -376,15 +371,20 @@
       "ships",
       1,
       "anticipation"
+    ],
+    [
+      "deported",
+      1,
+      "fear"
     ]
   ],
   "emotion_totals": {
     "joy": 9,
-    "trust": 63,
+    "trust": 62,
     "fear": 64,
     "surprise": 15,
     "sadness": 17,
-    "disgust": 8,
+    "disgust": 7,
     "anger": 82,
     "anticipation": 24
   }
