@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T20:07:50.942Z",
+  "generated_at": "2026-12-08T01:51:23.871Z",
   "article_count": 50,
   "top_words": [
     [
@@ -13,6 +13,11 @@
       "trust"
     ],
     [
+      "war",
+      6,
+      "anger"
+    ],
+    [
       "vote",
       6,
       "anger"
@@ -21,11 +26,6 @@
       "people",
       5,
       "trust"
-    ],
-    [
-      "war",
-      5,
-      "anger"
     ],
     [
       "police",
@@ -46,6 +46,16 @@
       "transcript",
       4,
       "trust"
+    ],
+    [
+      "president",
+      3,
+      "trust"
+    ],
+    [
+      "iran",
+      3,
+      "anger"
     ],
     [
       "happened",
@@ -73,14 +83,24 @@
       "anger"
     ],
     [
-      "iran",
-      3,
-      "anger"
-    ],
-    [
       "fire",
       3,
       "fear"
+    ],
+    [
+      "continue",
+      2,
+      "trust"
+    ],
+    [
+      "world",
+      2,
+      "trust"
+    ],
+    [
+      "attack",
+      2,
+      "anger"
     ],
     [
       "academic",
@@ -96,11 +116,6 @@
       "prison",
       2,
       "anger"
-    ],
-    [
-      "launched",
-      2,
-      "anticipation"
     ],
     [
       "looms",
@@ -126,11 +141,6 @@
       "threat",
       2,
       "anger"
-    ],
-    [
-      "president",
-      2,
-      "trust"
     ],
     [
       "expected",
@@ -161,11 +171,6 @@
       "emergency",
       2,
       "fear"
-    ],
-    [
-      "attack",
-      2,
-      "anger"
     ],
     [
       "truck",
@@ -223,6 +228,41 @@
       "joy"
     ],
     [
+      "battlefield",
+      1,
+      "fear"
+    ],
+    [
+      "ships",
+      1,
+      "anticipation"
+    ],
+    [
+      "strike",
+      1,
+      "anger"
+    ],
+    [
+      "power",
+      1,
+      "anticipation"
+    ],
+    [
+      "rebel",
+      1,
+      "anger"
+    ],
+    [
+      "kill",
+      1,
+      "fear"
+    ],
+    [
+      "landmark",
+      1,
+      "trust"
+    ],
+    [
       "deported",
       1,
       "fear"
@@ -269,6 +309,11 @@
     ],
     [
       "investigation",
+      1,
+      "anticipation"
+    ],
+    [
+      "launched",
       1,
       "anticipation"
     ],
@@ -331,61 +376,16 @@
       "ballot",
       1,
       "trust"
-    ],
-    [
-      "grievances",
-      1,
-      "anger"
-    ],
-    [
-      "university",
-      1,
-      "anticipation"
-    ],
-    [
-      "court",
-      1,
-      "anger"
-    ],
-    [
-      "outcry",
-      1,
-      "anger"
-    ],
-    [
-      "administrative",
-      1,
-      "trust"
-    ],
-    [
-      "black",
-      1,
-      "sadness"
-    ],
-    [
-      "white",
-      1,
-      "joy"
-    ],
-    [
-      "tackle",
-      1,
-      "anger"
-    ],
-    [
-      "fear",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
     "joy": 18,
-    "trust": 56,
-    "fear": 60,
+    "trust": 60,
+    "fear": 61,
     "surprise": 13,
-    "sadness": 20,
+    "sadness": 19,
     "disgust": 7,
-    "anger": 78,
+    "anger": 76,
     "anticipation": 25
   }
 }
