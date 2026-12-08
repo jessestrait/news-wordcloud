@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T14:27:56.228Z",
+  "generated_at": "2026-12-08T14:42:58.701Z",
   "article_count": 50,
   "top_words": [
     [
@@ -8,14 +8,14 @@
       "fear"
     ],
     [
+      "leader",
+      8,
+      "trust"
+    ],
+    [
       "vote",
       7,
       "anger"
-    ],
-    [
-      "leader",
-      7,
-      "trust"
     ],
     [
       "war",
@@ -63,22 +63,12 @@
       "anger"
     ],
     [
-      "opposition",
-      3,
-      "anger"
-    ],
-    [
       "detention",
       3,
       "sadness"
     ],
     [
       "anti",
-      3,
-      "anger"
-    ],
-    [
-      "crackdown",
       3,
       "anger"
     ],
@@ -91,6 +81,11 @@
       "fire",
       3,
       "fear"
+    ],
+    [
+      "author",
+      3,
+      "trust"
     ],
     [
       "second",
@@ -158,9 +153,19 @@
       "disgust"
     ],
     [
+      "opposition",
+      2,
+      "anger"
+    ],
+    [
       "confidence",
       2,
       "fear"
+    ],
+    [
+      "crackdown",
+      2,
+      "anger"
     ],
     [
       "threat",
@@ -186,11 +191,6 @@
       "unseat",
       2,
       "sadness"
-    ],
-    [
-      "avoid",
-      2,
-      "fear"
     ],
     [
       "emergency",
@@ -226,6 +226,21 @@
       "show",
       2,
       "trust"
+    ],
+    [
+      "bursary",
+      1,
+      "trust"
+    ],
+    [
+      "council",
+      1,
+      "trust"
+    ],
+    [
+      "excluding",
+      1,
+      "sadness"
     ],
     [
       "victory",
@@ -361,31 +376,16 @@
       "kill",
       1,
       "fear"
-    ],
-    [
-      "landmark",
-      1,
-      "trust"
-    ],
-    [
-      "battlefield",
-      1,
-      "fear"
-    ],
-    [
-      "ships",
-      1,
-      "anticipation"
     ]
   ],
   "emotion_totals": {
     "joy": 10,
-    "trust": 62,
-    "fear": 64,
-    "surprise": 15,
-    "sadness": 17,
+    "trust": 67,
+    "fear": 61,
+    "surprise": 14,
+    "sadness": 18,
     "disgust": 7,
-    "anger": 82,
+    "anger": 79,
     "anticipation": 24
   }
 }
