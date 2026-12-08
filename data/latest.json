@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T14:58:19.783Z",
+  "generated_at": "2026-12-08T15:13:22.408Z",
   "article_count": 50,
   "top_words": [
     [
@@ -86,6 +86,11 @@
       "author",
       3,
       "trust"
+    ],
+    [
+      "power",
+      2,
+      "anticipation"
     ],
     [
       "second",
@@ -228,6 +233,16 @@
       "trust"
     ],
     [
+      "warns",
+      1,
+      "fear"
+    ],
+    [
+      "chancellor",
+      1,
+      "trust"
+    ],
+    [
       "bursary",
       1,
       "trust"
@@ -241,16 +256,6 @@
       "excluding",
       1,
       "sadness"
-    ],
-    [
-      "victory",
-      1,
-      "joy"
-    ],
-    [
-      "chancellor",
-      1,
-      "trust"
     ],
     [
       "suspect",
@@ -363,11 +368,6 @@
       "anger"
     ],
     [
-      "power",
-      1,
-      "anticipation"
-    ],
-    [
       "rebel",
       1,
       "anger"
@@ -379,13 +379,13 @@
     ]
   ],
   "emotion_totals": {
-    "joy": 10,
+    "joy": 9,
     "trust": 67,
-    "fear": 61,
+    "fear": 62,
     "surprise": 14,
     "sadness": 18,
     "disgust": 7,
     "anger": 79,
-    "anticipation": 24
+    "anticipation": 25
   }
 }
