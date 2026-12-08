@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T18:45:15.530Z",
+  "generated_at": "2026-12-08T19:00:18.250Z",
   "article_count": 50,
   "top_words": [
     [
@@ -28,6 +28,11 @@
       "anger"
     ],
     [
+      "president",
+      4,
+      "trust"
+    ],
+    [
       "anti",
       4,
       "anger"
@@ -41,6 +46,16 @@
       "police",
       4,
       "fear"
+    ],
+    [
+      "trump",
+      3,
+      "anger"
+    ],
+    [
+      "threat",
+      3,
+      "anger"
     ],
     [
       "opposition",
@@ -68,11 +83,6 @@
       "trust"
     ],
     [
-      "president",
-      3,
-      "trust"
-    ],
-    [
       "iran",
       3,
       "anger"
@@ -96,6 +106,16 @@
       "plan",
       3,
       "anticipation"
+    ],
+    [
+      "forces",
+      2,
+      "anger"
+    ],
+    [
+      "aggression",
+      2,
+      "anger"
     ],
     [
       "peace",
@@ -188,11 +208,6 @@
       "anger"
     ],
     [
-      "threat",
-      2,
-      "anger"
-    ],
-    [
       "expected",
       2,
       "anticipation"
@@ -226,6 +241,11 @@
       "hope",
       2,
       "surprise"
+    ],
+    [
+      "threatens",
+      1,
+      "anger"
     ],
     [
       "resisting",
@@ -356,36 +376,16 @@
       "blanket",
       1,
       "trust"
-    ],
-    [
-      "coming",
-      1,
-      "anticipation"
-    ],
-    [
-      "rules",
-      1,
-      "fear"
-    ],
-    [
-      "bursary",
-      1,
-      "trust"
-    ],
-    [
-      "council",
-      1,
-      "trust"
     ]
   ],
   "emotion_totals": {
-    "joy": 20,
+    "joy": 19,
     "trust": 69,
-    "fear": 59,
+    "fear": 58,
     "surprise": 12,
     "sadness": 17,
     "disgust": 5,
-    "anger": 76,
-    "anticipation": 31
+    "anger": 82,
+    "anticipation": 30
   }
 }
