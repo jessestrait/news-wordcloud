@@ -1,11 +1,16 @@
 {
-  "generated_at": "2026-12-08T11:56:32.776Z",
+  "generated_at": "2026-12-08T12:11:35.379Z",
   "article_count": 50,
   "top_words": [
     [
       "government",
       11,
       "fear"
+    ],
+    [
+      "vote",
+      7,
+      "anger"
     ],
     [
       "leader",
@@ -18,29 +23,14 @@
       "anger"
     ],
     [
-      "vote",
-      6,
-      "anger"
-    ],
-    [
       "police",
       5,
       "fear"
     ],
     [
-      "president",
-      4,
-      "trust"
-    ],
-    [
       "killed",
       4,
       "fear"
-    ],
-    [
-      "people",
-      4,
-      "trust"
     ],
     [
       "plan",
@@ -49,6 +39,16 @@
     ],
     [
       "world",
+      3,
+      "trust"
+    ],
+    [
+      "winning",
+      3,
+      "disgust"
+    ],
+    [
+      "president",
       3,
       "trust"
     ],
@@ -88,9 +88,24 @@
       "anger"
     ],
     [
+      "people",
+      3,
+      "trust"
+    ],
+    [
       "fire",
       3,
       "fear"
+    ],
+    [
+      "elected",
+      2,
+      "trust"
+    ],
+    [
+      "ballot",
+      2,
+      "trust"
     ],
     [
       "good",
@@ -136,11 +151,6 @@
       "looms",
       2,
       "fear"
-    ],
-    [
-      "winning",
-      2,
-      "disgust"
     ],
     [
       "confidence",
@@ -198,11 +208,6 @@
       "surprise"
     ],
     [
-      "remains",
-      2,
-      "fear"
-    ],
-    [
       "public",
       2,
       "anticipation"
@@ -218,7 +223,7 @@
       "trust"
     ],
     [
-      "elected",
+      "secret",
       1,
       "trust"
     ],
@@ -371,21 +376,16 @@
       "ships",
       1,
       "anticipation"
-    ],
-    [
-      "deported",
-      1,
-      "fear"
     ]
   ],
   "emotion_totals": {
-    "joy": 11,
-    "trust": 63,
-    "fear": 67,
+    "joy": 10,
+    "trust": 62,
+    "fear": 66,
     "surprise": 15,
-    "sadness": 18,
-    "disgust": 7,
-    "anger": 80,
+    "sadness": 17,
+    "disgust": 8,
+    "anger": 81,
     "anticipation": 24
   }
 }
