@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T09:25:19.516Z",
+  "generated_at": "2026-12-08T09:40:21.745Z",
   "article_count": 50,
   "top_words": [
     [
@@ -19,7 +19,7 @@
     ],
     [
       "war",
-      6,
+      5,
       "anger"
     ],
     [
@@ -46,11 +46,6 @@
       "plan",
       4,
       "anticipation"
-    ],
-    [
-      "world",
-      3,
-      "trust"
     ],
     [
       "iran",
@@ -114,6 +109,11 @@
     ],
     [
       "continue",
+      2,
+      "trust"
+    ],
+    [
+      "world",
       2,
       "trust"
     ],
@@ -218,12 +218,12 @@
       "trust"
     ],
     [
-      "second",
+      "voting",
       1,
-      "trust"
+      "anger"
     ],
     [
-      "victory",
+      "majority",
       1,
       "joy"
     ],
@@ -380,7 +380,7 @@
   ],
   "emotion_totals": {
     "joy": 12,
-    "trust": 62,
+    "trust": 60,
     "fear": 65,
     "surprise": 15,
     "sadness": 18,
