@@ -1,20 +1,25 @@
 {
-  "generated_at": "2026-12-09T18:28:15.594Z",
+  "generated_at": "2026-12-09T18:43:17.830Z",
   "article_count": 50,
   "top_words": [
-    [
-      "government",
-      9,
-      "fear"
-    ],
     [
       "power",
       9,
       "anticipation"
     ],
     [
+      "government",
+      9,
+      "fear"
+    ],
+    [
+      "people",
+      6,
+      "trust"
+    ],
+    [
       "vote",
-      7,
+      6,
       "anger"
     ],
     [
@@ -23,24 +28,14 @@
       "anger"
     ],
     [
+      "strike",
+      5,
+      "anger"
+    ],
+    [
       "president",
       5,
       "trust"
-    ],
-    [
-      "people",
-      5,
-      "trust"
-    ],
-    [
-      "plan",
-      5,
-      "anticipation"
-    ],
-    [
-      "happened",
-      4,
-      "anticipation"
     ],
     [
       "chancellor",
@@ -48,29 +43,29 @@
       "trust"
     ],
     [
+      "attack",
+      4,
+      "anger"
+    ],
+    [
+      "happened",
+      4,
+      "anticipation"
+    ],
+    [
       "school",
       4,
       "trust"
     ],
     [
-      "strike",
-      4,
-      "anger"
+      "second",
+      3,
+      "trust"
     ],
     [
       "opposition",
       3,
       "anger"
-    ],
-    [
-      "deal",
-      3,
-      "surprise"
-    ],
-    [
-      "agreement",
-      3,
-      "trust"
     ],
     [
       "refugee",
@@ -91,6 +86,11 @@
       "family",
       3,
       "joy"
+    ],
+    [
+      "plan",
+      3,
+      "anticipation"
     ],
     [
       "court",
@@ -133,21 +133,6 @@
       "anger"
     ],
     [
-      "victory",
-      2,
-      "joy"
-    ],
-    [
-      "obituary",
-      2,
-      "sadness"
-    ],
-    [
-      "home",
-      2,
-      "joy"
-    ],
-    [
       "threatens",
       2,
       "anger"
@@ -158,7 +143,32 @@
       "joy"
     ],
     [
-      "second",
+      "landmark",
+      2,
+      "trust"
+    ],
+    [
+      "victory",
+      2,
+      "joy"
+    ],
+    [
+      "obituary",
+      2,
+      "sadness"
+    ],
+    [
+      "deal",
+      2,
+      "surprise"
+    ],
+    [
+      "home",
+      2,
+      "joy"
+    ],
+    [
+      "agreement",
       2,
       "trust"
     ],
@@ -181,11 +191,6 @@
       "public",
       2,
       "anticipation"
-    ],
-    [
-      "leave",
-      2,
-      "sadness"
     ],
     [
       "trump",
@@ -213,22 +218,12 @@
       "trust"
     ],
     [
-      "good",
-      2,
-      "surprise"
-    ],
-    [
       "bank",
       2,
       "trust"
     ],
     [
       "rebel",
-      2,
-      "anger"
-    ],
-    [
-      "attack",
       2,
       "anger"
     ],
@@ -261,6 +256,31 @@
       "crackdown",
       2,
       "anger"
+    ],
+    [
+      "furiously",
+      1,
+      "anger"
+    ],
+    [
+      "seize",
+      1,
+      "fear"
+    ],
+    [
+      "expel",
+      1,
+      "anger"
+    ],
+    [
+      "hit",
+      1,
+      "anger"
+    ],
+    [
+      "injured",
+      1,
+      "fear"
     ],
     [
       "cabinet",
@@ -313,21 +333,6 @@
       "joy"
     ],
     [
-      "furiously",
-      1,
-      "anger"
-    ],
-    [
-      "seize",
-      1,
-      "fear"
-    ],
-    [
-      "expel",
-      1,
-      "anger"
-    ],
-    [
       "save",
       1,
       "joy"
@@ -371,21 +376,16 @@
       "fundamental",
       1,
       "trust"
-    ],
-    [
-      "massive",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
     "joy": 34,
-    "trust": 65,
-    "fear": 43,
-    "surprise": 9,
-    "sadness": 15,
+    "trust": 67,
+    "fear": 42,
+    "surprise": 7,
+    "sadness": 14,
     "disgust": 2,
-    "anger": 81,
-    "anticipation": 37
+    "anger": 84,
+    "anticipation": 35
   }
 }
