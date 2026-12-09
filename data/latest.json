@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T23:16:15.973Z",
+  "generated_at": "2026-12-09T23:31:18.329Z",
   "article_count": 50,
   "top_words": [
     [
@@ -13,6 +13,11 @@
       "fear"
     ],
     [
+      "attack",
+      6,
+      "anger"
+    ],
+    [
       "people",
       6,
       "trust"
@@ -23,29 +28,19 @@
       "anger"
     ],
     [
-      "strike",
-      5,
-      "anger"
-    ],
-    [
-      "war",
-      5,
-      "anger"
-    ],
-    [
       "president",
       5,
       "trust"
     ],
     [
+      "strike",
+      5,
+      "anger"
+    ],
+    [
       "plan",
       4,
       "anticipation"
-    ],
-    [
-      "attack",
-      4,
-      "anger"
     ],
     [
       "chancellor",
@@ -56,6 +51,11 @@
       "school",
       4,
       "trust"
+    ],
+    [
+      "war",
+      4,
+      "anger"
     ],
     [
       "opposition",
@@ -115,6 +115,11 @@
     [
       "police",
       3,
+      "fear"
+    ],
+    [
+      "killed",
+      2,
       "fear"
     ],
     [
@@ -263,6 +268,16 @@
       "anger"
     ],
     [
+      "incident",
+      1,
+      "surprise"
+    ],
+    [
+      "terrorist",
+      1,
+      "anger"
+    ],
+    [
       "star",
       1,
       "joy"
@@ -361,31 +376,16 @@
       "supplies",
       1,
       "fear"
-    ],
-    [
-      "ridiculed",
-      1,
-      "anger"
-    ],
-    [
-      "sleeping",
-      1,
-      "joy"
-    ],
-    [
-      "exposes",
-      1,
-      "fear"
     ]
   ],
   "emotion_totals": {
     "joy": 36,
-    "trust": 67,
-    "fear": 40,
-    "surprise": 7,
+    "trust": 66,
+    "fear": 41,
+    "surprise": 8,
     "sadness": 15,
     "disgust": 2,
-    "anger": 83,
-    "anticipation": 37
+    "anger": 85,
+    "anticipation": 36
   }
 }
