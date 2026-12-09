@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T17:12:39.769Z",
+  "generated_at": "2026-12-09T17:27:42.946Z",
   "article_count": 50,
   "top_words": [
     [
@@ -35,6 +35,11 @@
     [
       "plan",
       5,
+      "anticipation"
+    ],
+    [
+      "happened",
+      4,
       "anticipation"
     ],
     [
@@ -101,11 +106,6 @@
       "threat",
       3,
       "anger"
-    ],
-    [
-      "happened",
-      3,
-      "anticipation"
     ],
     [
       "elected",
@@ -386,6 +386,6 @@
     "sadness": 15,
     "disgust": 3,
     "anger": 81,
-    "anticipation": 35
+    "anticipation": 36
   }
 }
