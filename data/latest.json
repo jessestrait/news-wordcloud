@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T02:34:28.559Z",
+  "generated_at": "2026-12-09T02:49:31.114Z",
   "article_count": 50,
   "top_words": [
     [
@@ -48,6 +48,11 @@
       "fear"
     ],
     [
+      "parliament",
+      3,
+      "trust"
+    ],
+    [
       "threat",
       3,
       "anger"
@@ -83,11 +88,6 @@
       "anger"
     ],
     [
-      "killed",
-      3,
-      "fear"
-    ],
-    [
       "oust",
       3,
       "anger"
@@ -101,6 +101,11 @@
       "plan",
       3,
       "anticipation"
+    ],
+    [
+      "clean",
+      2,
+      "joy"
     ],
     [
       "public",
@@ -141,11 +146,6 @@
       "deal",
       2,
       "surprise"
-    ],
-    [
-      "parliament",
-      2,
-      "trust"
     ],
     [
       "ruins",
@@ -203,6 +203,11 @@
       "trust"
     ],
     [
+      "killed",
+      2,
+      "fear"
+    ],
+    [
       "prison",
       2,
       "anger"
@@ -238,19 +243,14 @@
       "trust"
     ],
     [
-      "truck",
-      2,
-      "trust"
+      "approved",
+      1,
+      "joy"
     ],
     [
-      "catches",
-      2,
-      "surprise"
-    ],
-    [
-      "fire",
-      2,
-      "fear"
+      "created",
+      1,
+      "joy"
     ],
     [
       "frets",
@@ -379,13 +379,13 @@
     ]
   ],
   "emotion_totals": {
-    "joy": 21,
-    "trust": 68,
-    "fear": 57,
-    "surprise": 11,
+    "joy": 25,
+    "trust": 67,
+    "fear": 54,
+    "surprise": 9,
     "sadness": 18,
-    "disgust": 5,
-    "anger": 81,
+    "disgust": 4,
+    "anger": 80,
     "anticipation": 32
   }
 }
