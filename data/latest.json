@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T18:43:35.590Z",
+  "generated_at": "2026-12-09T18:58:38.264Z",
   "article_count": 50,
   "top_words": [
     [
@@ -38,14 +38,14 @@
       "trust"
     ],
     [
-      "chancellor",
-      4,
-      "trust"
-    ],
-    [
       "attack",
       4,
       "anger"
+    ],
+    [
+      "chancellor",
+      4,
+      "trust"
     ],
     [
       "happened",
@@ -141,11 +141,6 @@
       "found",
       2,
       "joy"
-    ],
-    [
-      "landmark",
-      2,
-      "trust"
     ],
     [
       "victory",
@@ -258,6 +253,16 @@
       "anger"
     ],
     [
+      "hit",
+      1,
+      "anger"
+    ],
+    [
+      "injures",
+      1,
+      "anger"
+    ],
+    [
       "furiously",
       1,
       "anger"
@@ -271,16 +276,6 @@
       "expel",
       1,
       "anger"
-    ],
-    [
-      "hit",
-      1,
-      "anger"
-    ],
-    [
-      "injured",
-      1,
-      "fear"
     ],
     [
       "cabinet",
@@ -376,16 +371,21 @@
       "fundamental",
       1,
       "trust"
+    ],
+    [
+      "massive",
+      1,
+      "anger"
     ]
   ],
   "emotion_totals": {
     "joy": 34,
-    "trust": 67,
-    "fear": 42,
+    "trust": 66,
+    "fear": 41,
     "surprise": 7,
     "sadness": 14,
     "disgust": 2,
-    "anger": 84,
+    "anger": 85,
     "anticipation": 35
   }
 }
