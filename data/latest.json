@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-09T19:59:06.917Z",
+  "generated_at": "2026-12-09T20:14:09.655Z",
   "article_count": 50,
   "top_words": [
     [
       "power",
-      9,
+      10,
       "anticipation"
     ],
     [
@@ -23,12 +23,12 @@
       "anger"
     ],
     [
-      "war",
-      6,
+      "strike",
+      5,
       "anger"
     ],
     [
-      "strike",
+      "war",
       5,
       "anger"
     ],
@@ -58,11 +58,6 @@
       "trust"
     ],
     [
-      "second",
-      3,
-      "trust"
-    ],
-    [
       "opposition",
       3,
       "anger"
@@ -76,11 +71,6 @@
       "refugee",
       3,
       "sadness"
-    ],
-    [
-      "world",
-      3,
-      "trust"
     ],
     [
       "iran",
@@ -133,6 +123,11 @@
       "trust"
     ],
     [
+      "second",
+      2,
+      "trust"
+    ],
+    [
       "denies",
       2,
       "anger"
@@ -173,6 +168,16 @@
       "trust"
     ],
     [
+      "fall",
+      2,
+      "sadness"
+    ],
+    [
+      "gaining",
+      2,
+      "joy"
+    ],
+    [
       "escaped",
       2,
       "fear"
@@ -211,6 +216,11 @@
       "ruins",
       2,
       "fear"
+    ],
+    [
+      "world",
+      2,
+      "trust"
     ],
     [
       "authors",
@@ -366,26 +376,16 @@
       "exposes",
       1,
       "fear"
-    ],
-    [
-      "inflation",
-      1,
-      "fear"
-    ],
-    [
-      "friends",
-      1,
-      "joy"
     ]
   ],
   "emotion_totals": {
-    "joy": 35,
-    "trust": 69,
+    "joy": 36,
+    "trust": 67,
     "fear": 40,
     "surprise": 7,
-    "sadness": 14,
+    "sadness": 15,
     "disgust": 2,
-    "anger": 84,
-    "anticipation": 36
+    "anger": 83,
+    "anticipation": 37
   }
 }
