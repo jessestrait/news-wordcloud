@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T13:55:32.929Z",
+  "generated_at": "2026-12-09T14:10:35.826Z",
   "article_count": 50,
   "top_words": [
     [
@@ -123,6 +123,11 @@
       "anger"
     ],
     [
+      "home",
+      2,
+      "joy"
+    ],
+    [
       "escaped",
       2,
       "fear"
@@ -186,11 +191,6 @@
       "authors",
       2,
       "trust"
-    ],
-    [
-      "home",
-      2,
-      "joy"
     ],
     [
       "good",
