@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T13:40:30.142Z",
+  "generated_at": "2026-12-09T13:55:32.929Z",
   "article_count": 50,
   "top_words": [
     [
@@ -13,13 +13,18 @@
       "anticipation"
     ],
     [
-      "war",
+      "vote",
       6,
       "anger"
     ],
     [
+      "war",
+      5,
+      "anger"
+    ],
+    [
       "president",
-      6,
+      5,
       "trust"
     ],
     [
@@ -33,16 +38,6 @@
       "anticipation"
     ],
     [
-      "leader",
-      5,
-      "trust"
-    ],
-    [
-      "vote",
-      5,
-      "anger"
-    ],
-    [
       "iran",
       4,
       "anger"
@@ -53,14 +48,34 @@
       "anger"
     ],
     [
+      "leader",
+      4,
+      "trust"
+    ],
+    [
+      "strike",
+      4,
+      "anger"
+    ],
+    [
       "police",
       4,
       "fear"
     ],
     [
-      "trump",
+      "chancellor",
       3,
-      "anger"
+      "trust"
+    ],
+    [
+      "deal",
+      3,
+      "surprise"
+    ],
+    [
+      "agreement",
+      3,
+      "trust"
     ],
     [
       "family",
@@ -103,19 +118,9 @@
       "trust"
     ],
     [
-      "strike",
-      3,
-      "anger"
-    ],
-    [
       "oust",
       3,
       "anger"
-    ],
-    [
-      "white",
-      2,
-      "joy"
     ],
     [
       "escaped",
@@ -143,6 +148,11 @@
       "sadness"
     ],
     [
+      "trump",
+      2,
+      "anger"
+    ],
+    [
       "forces",
       2,
       "anger"
@@ -158,22 +168,12 @@
       "joy"
     ],
     [
-      "deal",
-      2,
-      "surprise"
-    ],
-    [
       "ruins",
       2,
       "fear"
     ],
     [
       "world",
-      2,
-      "trust"
-    ],
-    [
-      "chancellor",
       2,
       "trust"
     ],
@@ -188,6 +188,11 @@
       "trust"
     ],
     [
+      "home",
+      2,
+      "joy"
+    ],
+    [
       "good",
       2,
       "surprise"
@@ -196,6 +201,11 @@
       "bank",
       2,
       "trust"
+    ],
+    [
+      "rebel",
+      2,
+      "anger"
     ],
     [
       "attack",
@@ -238,19 +248,29 @@
       "anticipation"
     ],
     [
-      "agreement",
-      2,
-      "trust"
+      "denies",
+      1,
+      "anger"
     ],
     [
-      "house",
+      "victory",
       1,
       "joy"
     ],
     [
-      "suggests",
+      "build",
       1,
-      "trust"
+      "anticipation"
+    ],
+    [
+      "develop",
+      1,
+      "anticipation"
+    ],
+    [
+      "achievement",
+      1,
+      "joy"
     ],
     [
       "save",
@@ -356,36 +376,16 @@
       "pride",
       1,
       "joy"
-    ],
-    [
-      "threatens",
-      1,
-      "anger"
-    ],
-    [
-      "resisting",
-      1,
-      "anger"
-    ],
-    [
-      "letter",
-      1,
-      "anticipation"
-    ],
-    [
-      "explains",
-      1,
-      "trust"
     ]
   ],
   "emotion_totals": {
-    "joy": 31,
-    "trust": 68,
-    "fear": 48,
-    "surprise": 9,
-    "sadness": 15,
+    "joy": 32,
+    "trust": 67,
+    "fear": 47,
+    "surprise": 8,
+    "sadness": 14,
     "disgust": 4,
-    "anger": 80,
-    "anticipation": 35
+    "anger": 82,
+    "anticipation": 36
   }
 }
