@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T15:26:26.767Z",
+  "generated_at": "2026-12-09T15:41:29.573Z",
   "article_count": 50,
   "top_words": [
     [
@@ -19,7 +19,7 @@
     ],
     [
       "war",
-      5,
+      6,
       "anger"
     ],
     [
@@ -36,11 +36,6 @@
       "plan",
       5,
       "anticipation"
-    ],
-    [
-      "iran",
-      4,
-      "anger"
     ],
     [
       "anti",
@@ -68,6 +63,11 @@
       "trust"
     ],
     [
+      "world",
+      3,
+      "trust"
+    ],
+    [
       "deal",
       3,
       "surprise"
@@ -76,6 +76,11 @@
       "agreement",
       3,
       "trust"
+    ],
+    [
+      "iran",
+      3,
+      "anger"
     ],
     [
       "family",
@@ -121,6 +126,16 @@
       "oust",
       3,
       "anger"
+    ],
+    [
+      "victory",
+      2,
+      "joy"
+    ],
+    [
+      "second",
+      2,
+      "trust"
     ],
     [
       "home",
@@ -176,11 +191,6 @@
       "ruins",
       2,
       "fear"
-    ],
-    [
-      "world",
-      2,
-      "trust"
     ],
     [
       "refugees",
@@ -251,11 +261,6 @@
       "denies",
       1,
       "anger"
-    ],
-    [
-      "victory",
-      1,
-      "joy"
     ],
     [
       "build",
@@ -371,21 +376,16 @@
       "prepare",
       1,
       "anticipation"
-    ],
-    [
-      "pride",
-      1,
-      "joy"
     ]
   ],
   "emotion_totals": {
-    "joy": 32,
-    "trust": 67,
+    "joy": 33,
+    "trust": 66,
     "fear": 47,
     "surprise": 8,
-    "sadness": 14,
+    "sadness": 13,
     "disgust": 4,
-    "anger": 82,
+    "anger": 80,
     "anticipation": 36
   }
 }
