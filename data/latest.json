@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T04:50:46.617Z",
+  "generated_at": "2026-12-09T05:05:49.467Z",
   "article_count": 50,
   "top_words": [
     [
@@ -9,7 +9,7 @@
     ],
     [
       "power",
-      7,
+      8,
       "anticipation"
     ],
     [
@@ -31,6 +31,11 @@
       "plan",
       5,
       "anticipation"
+    ],
+    [
+      "people",
+      4,
+      "trust"
     ],
     [
       "president",
@@ -68,11 +73,6 @@
       "anger"
     ],
     [
-      "people",
-      3,
-      "trust"
-    ],
-    [
       "school",
       3,
       "trust"
@@ -88,7 +88,7 @@
       "trust"
     ],
     [
-      "iran",
+      "strike",
       3,
       "anger"
     ],
@@ -193,7 +193,7 @@
       "trust"
     ],
     [
-      "strike",
+      "iran",
       2,
       "anger"
     ],
@@ -248,9 +248,9 @@
       "trust"
     ],
     [
-      "general",
-      2,
-      "trust"
+      "hot",
+      1,
+      "anger"
     ],
     [
       "unlawful",
@@ -381,11 +381,11 @@
   "emotion_totals": {
     "joy": 26,
     "trust": 66,
-    "fear": 56,
+    "fear": 53,
     "surprise": 9,
     "sadness": 18,
     "disgust": 4,
-    "anger": 80,
-    "anticipation": 34
+    "anger": 81,
+    "anticipation": 35
   }
 }
