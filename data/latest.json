@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T18:58:38.264Z",
+  "generated_at": "2026-12-09T19:13:40.963Z",
   "article_count": 50,
   "top_words": [
     [
@@ -9,7 +9,7 @@
     ],
     [
       "government",
-      9,
+      8,
       "fear"
     ],
     [
@@ -38,6 +38,11 @@
       "trust"
     ],
     [
+      "plan",
+      4,
+      "anticipation"
+    ],
+    [
       "attack",
       4,
       "anger"
@@ -46,11 +51,6 @@
       "chancellor",
       4,
       "trust"
-    ],
-    [
-      "happened",
-      4,
-      "anticipation"
     ],
     [
       "school",
@@ -66,6 +66,11 @@
       "opposition",
       3,
       "anger"
+    ],
+    [
+      "happened",
+      3,
+      "anticipation"
     ],
     [
       "refugee",
@@ -86,11 +91,6 @@
       "family",
       3,
       "joy"
-    ],
-    [
-      "plan",
-      3,
-      "anticipation"
     ],
     [
       "court",
@@ -126,6 +126,11 @@
       "police",
       3,
       "fear"
+    ],
+    [
+      "policy",
+      2,
+      "trust"
     ],
     [
       "denies",
@@ -238,11 +243,6 @@
       "anger"
     ],
     [
-      "oust",
-      2,
-      "anger"
-    ],
-    [
       "detention",
       2,
       "sadness"
@@ -251,6 +251,26 @@
       "crackdown",
       2,
       "anger"
+    ],
+    [
+      "star",
+      1,
+      "joy"
+    ],
+    [
+      "reliance",
+      1,
+      "trust"
+    ],
+    [
+      "focuses",
+      1,
+      "trust"
+    ],
+    [
+      "importance",
+      1,
+      "anticipation"
     ],
     [
       "hit",
@@ -286,11 +306,6 @@
       "installing",
       1,
       "anticipation"
-    ],
-    [
-      "policies",
-      1,
-      "trust"
     ],
     [
       "independence",
@@ -361,31 +376,16 @@
       "friends",
       1,
       "joy"
-    ],
-    [
-      "important",
-      1,
-      "trust"
-    ],
-    [
-      "fundamental",
-      1,
-      "trust"
-    ],
-    [
-      "massive",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
-    "joy": 34,
-    "trust": 66,
-    "fear": 41,
+    "joy": 35,
+    "trust": 69,
+    "fear": 40,
     "surprise": 7,
     "sadness": 14,
     "disgust": 2,
-    "anger": 85,
-    "anticipation": 35
+    "anger": 84,
+    "anticipation": 36
   }
 }
