@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-09T17:27:42.946Z",
+  "generated_at": "2026-12-09T17:42:45.965Z",
   "article_count": 50,
   "top_words": [
+    [
+      "government",
+      9,
+      "fear"
+    ],
     [
       "power",
       9,
       "anticipation"
     ],
     [
-      "government",
-      8,
-      "fear"
+      "vote",
+      7,
+      "anger"
     ],
     [
       "war",
       6,
-      "anger"
-    ],
-    [
-      "vote",
-      5,
       "anger"
     ],
     [
@@ -53,13 +53,13 @@
       "trust"
     ],
     [
-      "anti",
+      "strike",
       4,
       "anger"
     ],
     [
-      "strike",
-      4,
+      "opposition",
+      3,
       "anger"
     ],
     [
@@ -104,6 +104,11 @@
     ],
     [
       "threat",
+      3,
+      "anger"
+    ],
+    [
+      "anti",
       3,
       "anger"
     ],
@@ -198,16 +203,6 @@
       "anger"
     ],
     [
-      "peace",
-      2,
-      "joy"
-    ],
-    [
-      "opposition",
-      2,
-      "anger"
-    ],
-    [
       "ruins",
       2,
       "fear"
@@ -266,6 +261,26 @@
       "crackdown",
       2,
       "anger"
+    ],
+    [
+      "installing",
+      1,
+      "anticipation"
+    ],
+    [
+      "attacking",
+      1,
+      "anger"
+    ],
+    [
+      "independence",
+      1,
+      "surprise"
+    ],
+    [
+      "judiciary",
+      1,
+      "trust"
     ],
     [
       "special",
@@ -361,31 +376,16 @@
       "media",
       1,
       "disgust"
-    ],
-    [
-      "hot",
-      1,
-      "anger"
-    ],
-    [
-      "unlawful",
-      1,
-      "anger"
-    ],
-    [
-      "lashing",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
-    "joy": 35,
-    "trust": 65,
-    "fear": 43,
-    "surprise": 8,
+    "joy": 34,
+    "trust": 63,
+    "fear": 44,
+    "surprise": 9,
     "sadness": 15,
     "disgust": 3,
-    "anger": 81,
-    "anticipation": 36
+    "anger": 84,
+    "anticipation": 37
   }
 }
