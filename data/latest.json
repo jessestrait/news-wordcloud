@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T17:42:45.965Z",
+  "generated_at": "2026-12-09T17:57:48.721Z",
   "article_count": 50,
   "top_words": [
     [
@@ -263,14 +263,19 @@
       "anger"
     ],
     [
+      "cabinet",
+      1,
+      "trust"
+    ],
+    [
       "installing",
       1,
       "anticipation"
     ],
     [
-      "attacking",
+      "policies",
       1,
-      "anger"
+      "trust"
     ],
     [
       "independence",
@@ -371,21 +376,16 @@
       "massive",
       1,
       "anger"
-    ],
-    [
-      "media",
-      1,
-      "disgust"
     ]
   ],
   "emotion_totals": {
     "joy": 34,
-    "trust": 63,
-    "fear": 44,
+    "trust": 65,
+    "fear": 43,
     "surprise": 9,
     "sadness": 15,
-    "disgust": 3,
-    "anger": 84,
+    "disgust": 2,
+    "anger": 81,
     "anticipation": 37
   }
 }
