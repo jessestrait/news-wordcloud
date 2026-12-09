@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T01:18:59.656Z",
+  "generated_at": "2026-12-09T01:34:02.013Z",
   "article_count": 50,
   "top_words": [
     [
@@ -9,8 +9,13 @@
     ],
     [
       "power",
-      6,
+      7,
       "anticipation"
+    ],
+    [
+      "war",
+      6,
+      "anger"
     ],
     [
       "leader",
@@ -20,11 +25,6 @@
     [
       "vote",
       6,
-      "anger"
-    ],
-    [
-      "war",
-      5,
       "anger"
     ],
     [
@@ -78,6 +78,11 @@
       "anger"
     ],
     [
+      "attack",
+      3,
+      "anger"
+    ],
+    [
       "killed",
       3,
       "fear"
@@ -96,6 +101,16 @@
       "plan",
       3,
       "anticipation"
+    ],
+    [
+      "public",
+      2,
+      "anticipation"
+    ],
+    [
+      "leave",
+      2,
+      "sadness"
     ],
     [
       "family",
@@ -163,11 +178,6 @@
       "trust"
     ],
     [
-      "home",
-      2,
-      "joy"
-    ],
-    [
       "good",
       2,
       "surprise"
@@ -178,7 +188,7 @@
       "trust"
     ],
     [
-      "attack",
+      "strike",
       2,
       "anger"
     ],
@@ -241,6 +251,16 @@
       "fire",
       2,
       "fear"
+    ],
+    [
+      "frets",
+      1,
+      "fear"
+    ],
+    [
+      "fall",
+      1,
+      "sadness"
     ],
     [
       "prepare",
@@ -308,11 +328,6 @@
       "fear"
     ],
     [
-      "public",
-      1,
-      "anticipation"
-    ],
-    [
       "visitors",
       1,
       "joy"
@@ -361,31 +376,16 @@
       "promised",
       1,
       "joy"
-    ],
-    [
-      "smiling",
-      1,
-      "joy"
-    ],
-    [
-      "achieved",
-      1,
-      "joy"
-    ],
-    [
-      "success",
-      1,
-      "joy"
     ]
   ],
   "emotion_totals": {
-    "joy": 22,
+    "joy": 21,
     "trust": 68,
-    "fear": 56,
+    "fear": 57,
     "surprise": 11,
-    "sadness": 17,
+    "sadness": 18,
     "disgust": 5,
-    "anger": 80,
-    "anticipation": 31
+    "anger": 81,
+    "anticipation": 32
   }
 }
