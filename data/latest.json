@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-09T16:57:21.457Z",
+  "generated_at": "2026-12-09T17:12:23.622Z",
   "article_count": 50,
   "top_words": [
     [
-      "government",
-      10,
-      "fear"
-    ],
-    [
       "power",
-      8,
+      9,
       "anticipation"
     ],
     [
-      "vote",
-      6,
-      "anger"
+      "government",
+      8,
+      "fear"
     ],
     [
       "war",
       6,
+      "anger"
+    ],
+    [
+      "vote",
+      5,
       "anger"
     ],
     [
@@ -38,34 +38,24 @@
       "anticipation"
     ],
     [
+      "chancellor",
+      4,
+      "trust"
+    ],
+    [
+      "school",
+      4,
+      "trust"
+    ],
+    [
       "anti",
       4,
       "anger"
     ],
     [
-      "leader",
-      4,
-      "trust"
-    ],
-    [
       "strike",
       4,
       "anger"
-    ],
-    [
-      "refugee",
-      3,
-      "sadness"
-    ],
-    [
-      "chancellor",
-      3,
-      "trust"
-    ],
-    [
-      "world",
-      3,
-      "trust"
     ],
     [
       "deal",
@@ -74,6 +64,16 @@
     ],
     [
       "agreement",
+      3,
+      "trust"
+    ],
+    [
+      "refugee",
+      3,
+      "sadness"
+    ],
+    [
+      "world",
       3,
       "trust"
     ],
@@ -103,16 +103,6 @@
       "anger"
     ],
     [
-      "opposition",
-      3,
-      "anger"
-    ],
-    [
-      "school",
-      3,
-      "trust"
-    ],
-    [
       "happened",
       3,
       "anticipation"
@@ -123,13 +113,18 @@
       "trust"
     ],
     [
+      "leader",
+      3,
+      "trust"
+    ],
+    [
       "police",
       3,
       "fear"
     ],
     [
-      "oust",
-      3,
+      "denies",
+      2,
       "anger"
     ],
     [
@@ -138,14 +133,29 @@
       "joy"
     ],
     [
-      "second",
+      "obituary",
       2,
-      "trust"
+      "sadness"
     ],
     [
       "home",
       2,
       "joy"
+    ],
+    [
+      "threatens",
+      2,
+      "anger"
+    ],
+    [
+      "found",
+      2,
+      "joy"
+    ],
+    [
+      "second",
+      2,
+      "trust"
     ],
     [
       "escaped",
@@ -193,6 +203,11 @@
       "joy"
     ],
     [
+      "opposition",
+      2,
+      "anger"
+    ],
+    [
       "ruins",
       2,
       "fear"
@@ -238,9 +253,9 @@
       "anger"
     ],
     [
-      "confidence",
+      "oust",
       2,
-      "fear"
+      "anger"
     ],
     [
       "detention",
@@ -253,19 +268,14 @@
       "anger"
     ],
     [
-      "expected",
-      2,
-      "anticipation"
+      "special",
+      1,
+      "joy"
     ],
     [
-      "obituary",
+      "teacher",
       1,
-      "sadness"
-    ],
-    [
-      "denies",
-      1,
-      "anger"
+      "trust"
     ],
     [
       "build",
@@ -281,6 +291,21 @@
       "achievement",
       1,
       "joy"
+    ],
+    [
+      "furiously",
+      1,
+      "anger"
+    ],
+    [
+      "seize",
+      1,
+      "fear"
+    ],
+    [
+      "expel",
+      1,
+      "anger"
     ],
     [
       "save",
@@ -351,41 +376,16 @@
       "lashing",
       1,
       "anger"
-    ],
-    [
-      "promises",
-      1,
-      "joy"
-    ],
-    [
-      "approved",
-      1,
-      "joy"
-    ],
-    [
-      "created",
-      1,
-      "joy"
-    ],
-    [
-      "frets",
-      1,
-      "fear"
-    ],
-    [
-      "fall",
-      1,
-      "sadness"
     ]
   ],
   "emotion_totals": {
-    "joy": 33,
-    "trust": 63,
-    "fear": 45,
+    "joy": 35,
+    "trust": 65,
+    "fear": 43,
     "surprise": 8,
     "sadness": 15,
-    "disgust": 4,
-    "anger": 80,
-    "anticipation": 36
+    "disgust": 3,
+    "anger": 81,
+    "anticipation": 35
   }
 }
