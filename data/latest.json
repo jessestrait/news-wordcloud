@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T12:38:24.419Z",
+  "generated_at": "2026-12-10T12:53:27.193Z",
   "article_count": 50,
   "top_words": [
     [
@@ -16,6 +16,16 @@
       "attack",
       7,
       "anger"
+    ],
+    [
+      "vote",
+      6,
+      "anger"
+    ],
+    [
+      "government",
+      6,
+      "fear"
     ],
     [
       "war",
@@ -43,14 +53,9 @@
       "trust"
     ],
     [
-      "vote",
-      4,
-      "anger"
-    ],
-    [
-      "government",
-      4,
-      "fear"
+      "parliament",
+      3,
+      "trust"
     ],
     [
       "public",
@@ -133,11 +138,6 @@
       "trust"
     ],
     [
-      "killed",
-      2,
-      "fear"
-    ],
-    [
       "policy",
       2,
       "trust"
@@ -203,11 +203,6 @@
       "joy"
     ],
     [
-      "escaped",
-      2,
-      "fear"
-    ],
-    [
       "court",
       2,
       "anger"
@@ -221,11 +216,6 @@
       "clean",
       2,
       "joy"
-    ],
-    [
-      "parliament",
-      2,
-      "trust"
     ],
     [
       "threat",
@@ -278,14 +268,9 @@
       "anger"
     ],
     [
-      "police",
-      2,
-      "fear"
-    ],
-    [
-      "prison",
-      2,
-      "anger"
+      "immediately",
+      1,
+      "anticipation"
     ],
     [
       "starvation",
@@ -376,16 +361,31 @@
       "moral",
       1,
       "anger"
+    ],
+    [
+      "fears",
+      1,
+      "anger"
+    ],
+    [
+      "true",
+      1,
+      "joy"
+    ],
+    [
+      "networks",
+      1,
+      "anticipation"
     ]
   ],
   "emotion_totals": {
-    "joy": 43,
-    "trust": 64,
-    "fear": 42,
+    "joy": 42,
+    "trust": 65,
+    "fear": 40,
     "surprise": 9,
     "sadness": 11,
     "disgust": 4,
     "anger": 84,
-    "anticipation": 38
+    "anticipation": 37
   }
 }
