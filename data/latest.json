@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T13:08:46.168Z",
+  "generated_at": "2026-12-10T13:23:48.862Z",
   "article_count": 50,
   "top_words": [
     [
@@ -33,6 +33,11 @@
       "anger"
     ],
     [
+      "people",
+      5,
+      "trust"
+    ],
+    [
       "strike",
       5,
       "anger"
@@ -41,11 +46,6 @@
       "iran",
       4,
       "anger"
-    ],
-    [
-      "people",
-      4,
-      "trust"
     ],
     [
       "chancellor",
@@ -116,11 +116,6 @@
       "suggest",
       2,
       "trust"
-    ],
-    [
-      "violence",
-      2,
-      "anger"
     ],
     [
       "military",
@@ -376,16 +371,21 @@
       "networks",
       1,
       "anticipation"
+    ],
+    [
+      "terror",
+      1,
+      "fear"
     ]
   ],
   "emotion_totals": {
-    "joy": 43,
-    "trust": 65,
-    "fear": 38,
+    "joy": 42,
+    "trust": 62,
+    "fear": 36,
     "surprise": 9,
     "sadness": 11,
     "disgust": 4,
-    "anger": 85,
+    "anger": 82,
     "anticipation": 37
   }
 }
