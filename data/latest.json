@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T12:53:43.574Z",
+  "generated_at": "2026-12-10T13:08:46.168Z",
   "article_count": 50,
   "top_words": [
     [
@@ -101,11 +101,6 @@
       "media",
       2,
       "disgust"
-    ],
-    [
-      "warn",
-      2,
-      "fear"
     ],
     [
       "food",
@@ -273,9 +268,14 @@
       "anticipation"
     ],
     [
-      "starvation",
+      "affront",
       1,
-      "fear"
+      "anger"
+    ],
+    [
+      "humanity",
+      1,
+      "joy"
     ],
     [
       "inflicted",
@@ -379,13 +379,13 @@
     ]
   ],
   "emotion_totals": {
-    "joy": 42,
+    "joy": 43,
     "trust": 65,
-    "fear": 40,
+    "fear": 38,
     "surprise": 9,
     "sadness": 11,
     "disgust": 4,
-    "anger": 84,
+    "anger": 85,
     "anticipation": 37
   }
 }
