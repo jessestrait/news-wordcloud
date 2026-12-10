@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T15:55:26.102Z",
+  "generated_at": "2026-12-10T16:10:28.927Z",
   "article_count": 50,
   "top_words": [
     [
@@ -223,6 +223,11 @@
       "joy"
     ],
     [
+      "prepare",
+      2,
+      "anticipation"
+    ],
+    [
       "forces",
       2,
       "anger"
@@ -256,6 +261,21 @@
       "bank",
       2,
       "trust"
+    ],
+    [
+      "pledges",
+      1,
+      "joy"
+    ],
+    [
+      "heal",
+      1,
+      "joy"
+    ],
+    [
+      "wounds",
+      1,
+      "anger"
     ],
     [
       "immediately",
@@ -356,36 +376,16 @@
       "exposed",
       1,
       "fear"
-    ],
-    [
-      "struggling",
-      1,
-      "anger"
-    ],
-    [
-      "catch",
-      1,
-      "surprise"
-    ],
-    [
-      "sleep",
-      1,
-      "joy"
-    ],
-    [
-      "history",
-      1,
-      "trust"
     ]
   ],
   "emotion_totals": {
-    "joy": 43,
+    "joy": 45,
     "trust": 60,
     "fear": 36,
     "surprise": 9,
     "sadness": 11,
     "disgust": 5,
-    "anger": 83,
-    "anticipation": 36
+    "anger": 84,
+    "anticipation": 37
   }
 }
