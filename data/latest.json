@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T07:50:44.100Z",
+  "generated_at": "2026-12-10T08:05:46.739Z",
   "article_count": 50,
   "top_words": [
     [
@@ -14,7 +14,7 @@
     ],
     [
       "vote",
-      7,
+      6,
       "anger"
     ],
     [
@@ -68,11 +68,6 @@
       "anticipation"
     ],
     [
-      "opposition",
-      3,
-      "anger"
-    ],
-    [
       "happened",
       3,
       "anticipation"
@@ -103,9 +98,9 @@
       "trust"
     ],
     [
-      "leader",
-      3,
-      "trust"
+      "food",
+      2,
+      "joy"
     ],
     [
       "hit",
@@ -156,6 +151,11 @@
       "found",
       2,
       "joy"
+    ],
+    [
+      "opposition",
+      2,
+      "anger"
     ],
     [
       "obituary",
@@ -243,6 +243,11 @@
       "trust"
     ],
     [
+      "leader",
+      2,
+      "trust"
+    ],
+    [
       "authors",
       2,
       "trust"
@@ -271,6 +276,11 @@
       "prison",
       2,
       "anger"
+    ],
+    [
+      "soil",
+      1,
+      "disgust"
     ],
     [
       "happens",
@@ -366,26 +376,16 @@
       "ungrateful",
       1,
       "anger"
-    ],
-    [
-      "show",
-      1,
-      "trust"
-    ],
-    [
-      "appreciation",
-      1,
-      "joy"
     ]
   ],
   "emotion_totals": {
-    "joy": 40,
-    "trust": 65,
-    "fear": 43,
-    "surprise": 10,
+    "joy": 42,
+    "trust": 64,
+    "fear": 42,
+    "surprise": 9,
     "sadness": 12,
-    "disgust": 3,
-    "anger": 89,
+    "disgust": 4,
+    "anger": 85,
     "anticipation": 39
   }
 }
