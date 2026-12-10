@@ -1,16 +1,11 @@
 {
-  "generated_at": "2026-12-10T13:54:12.399Z",
+  "generated_at": "2026-12-10T14:09:15.440Z",
   "article_count": 50,
   "top_words": [
     [
       "power",
       12,
       "anticipation"
-    ],
-    [
-      "president",
-      7,
-      "trust"
     ],
     [
       "attack",
@@ -28,14 +23,19 @@
       "fear"
     ],
     [
-      "war",
+      "president",
       6,
-      "anger"
+      "trust"
     ],
     [
       "people",
       5,
       "trust"
+    ],
+    [
+      "war",
+      5,
+      "anger"
     ],
     [
       "strike",
@@ -101,6 +101,11 @@
       "media",
       2,
       "disgust"
+    ],
+    [
+      "killed",
+      2,
+      "fear"
     ],
     [
       "food",
@@ -233,9 +238,9 @@
       "fear"
     ],
     [
-      "world",
+      "loss",
       2,
-      "trust"
+      "anger"
     ],
     [
       "leader",
@@ -259,6 +264,21 @@
     ],
     [
       "immediately",
+      1,
+      "anticipation"
+    ],
+    [
+      "harvest",
+      1,
+      "joy"
+    ],
+    [
+      "devastate",
+      1,
+      "anger"
+    ],
+    [
+      "farms",
       1,
       "anticipation"
     ],
@@ -356,36 +376,16 @@
       "moral",
       1,
       "anger"
-    ],
-    [
-      "fears",
-      1,
-      "anger"
-    ],
-    [
-      "true",
-      1,
-      "joy"
-    ],
-    [
-      "networks",
-      1,
-      "anticipation"
-    ],
-    [
-      "terror",
-      1,
-      "fear"
     ]
   ],
   "emotion_totals": {
-    "joy": 42,
-    "trust": 62,
+    "joy": 43,
+    "trust": 59,
     "fear": 36,
     "surprise": 9,
     "sadness": 11,
     "disgust": 4,
-    "anger": 82,
+    "anger": 83,
     "anticipation": 37
   }
 }
