@@ -1,11 +1,16 @@
 {
-  "generated_at": "2026-12-10T21:28:51.738Z",
+  "generated_at": "2026-12-10T21:43:54.350Z",
   "article_count": 50,
   "top_words": [
     [
       "power",
       13,
       "anticipation"
+    ],
+    [
+      "leader",
+      7,
+      "trust"
     ],
     [
       "government",
@@ -31,11 +36,6 @@
       "vote",
       5,
       "anger"
-    ],
-    [
-      "leader",
-      5,
-      "trust"
     ],
     [
       "people",
@@ -108,14 +108,9 @@
       "trust"
     ],
     [
-      "ousting",
+      "world",
       2,
-      "anger"
-    ],
-    [
-      "winning",
-      2,
-      "disgust"
+      "trust"
     ],
     [
       "letter",
@@ -243,6 +238,16 @@
       "anger"
     ],
     [
+      "ousts",
+      1,
+      "anger"
+    ],
+    [
+      "swearing",
+      1,
+      "trust"
+    ],
+    [
       "pledge",
       1,
       "joy"
@@ -253,9 +258,9 @@
       "trust"
     ],
     [
-      "swearing",
+      "ousting",
       1,
-      "trust"
+      "anger"
     ],
     [
       "heal",
@@ -328,6 +333,11 @@
       "anger"
     ],
     [
+      "winning",
+      1,
+      "disgust"
+    ],
+    [
       "battlefield",
       1,
       "fear"
@@ -366,25 +376,15 @@
       "inflicted",
       1,
       "anger"
-    ],
-    [
-      "innocent",
-      1,
-      "trust"
-    ],
-    [
-      "landslide",
-      1,
-      "fear"
     ]
   ],
   "emotion_totals": {
     "joy": 45,
-    "trust": 57,
+    "trust": 60,
     "fear": 29,
     "surprise": 6,
     "sadness": 9,
-    "disgust": 7,
+    "disgust": 6,
     "anger": 75,
     "anticipation": 40
   }
