@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T11:53:00.878Z",
+  "generated_at": "2026-12-10T12:08:03.838Z",
   "article_count": 50,
   "top_words": [
     [
@@ -19,7 +19,7 @@
     ],
     [
       "war",
-      5,
+      6,
       "anger"
     ],
     [
@@ -98,6 +98,11 @@
       "disgust"
     ],
     [
+      "warn",
+      2,
+      "fear"
+    ],
+    [
       "food",
       2,
       "joy"
@@ -121,6 +126,11 @@
       "military",
       2,
       "fear"
+    ],
+    [
+      "show",
+      2,
+      "trust"
     ],
     [
       "killed",
@@ -273,14 +283,24 @@
       "fear"
     ],
     [
-      "authorities",
-      2,
-      "trust"
-    ],
-    [
       "prison",
       2,
       "anger"
+    ],
+    [
+      "starvation",
+      1,
+      "fear"
+    ],
+    [
+      "inflicted",
+      1,
+      "anger"
+    ],
+    [
+      "innocent",
+      1,
+      "trust"
     ],
     [
       "landslide",
@@ -356,36 +376,16 @@
       "moral",
       1,
       "anger"
-    ],
-    [
-      "fears",
-      1,
-      "anger"
-    ],
-    [
-      "true",
-      1,
-      "joy"
-    ],
-    [
-      "networks",
-      1,
-      "anticipation"
-    ],
-    [
-      "terror",
-      1,
-      "fear"
     ]
   ],
   "emotion_totals": {
     "joy": 43,
     "trust": 64,
-    "fear": 40,
+    "fear": 42,
     "surprise": 9,
-    "sadness": 12,
+    "sadness": 11,
     "disgust": 4,
-    "anger": 85,
+    "anger": 84,
     "anticipation": 38
   }
 }
