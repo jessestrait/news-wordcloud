@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T22:14:17.864Z",
+  "generated_at": "2026-12-10T22:29:20.670Z",
   "article_count": 50,
   "top_words": [
     [
@@ -238,6 +238,21 @@
       "anger"
     ],
     [
+      "ousting",
+      1,
+      "anger"
+    ],
+    [
+      "heal",
+      1,
+      "joy"
+    ],
+    [
+      "rupture",
+      1,
+      "fear"
+    ],
+    [
       "ousts",
       1,
       "anger"
@@ -256,21 +271,6 @@
       "allegiance",
       1,
       "trust"
-    ],
-    [
-      "ousting",
-      1,
-      "anger"
-    ],
-    [
-      "heal",
-      1,
-      "joy"
-    ],
-    [
-      "rupture",
-      1,
-      "fear"
     ],
     [
       "career",
