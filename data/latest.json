@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T22:29:20.670Z",
+  "generated_at": "2026-12-10T22:44:23.177Z",
   "article_count": 50,
   "top_words": [
     [
@@ -238,6 +238,21 @@
       "anger"
     ],
     [
+      "ousts",
+      1,
+      "anger"
+    ],
+    [
+      "pledge",
+      1,
+      "joy"
+    ],
+    [
+      "allegiance",
+      1,
+      "trust"
+    ],
+    [
       "ousting",
       1,
       "anger"
@@ -251,26 +266,6 @@
       "rupture",
       1,
       "fear"
-    ],
-    [
-      "ousts",
-      1,
-      "anger"
-    ],
-    [
-      "swearing",
-      1,
-      "trust"
-    ],
-    [
-      "pledge",
-      1,
-      "joy"
-    ],
-    [
-      "allegiance",
-      1,
-      "trust"
     ],
     [
       "career",
@@ -376,11 +371,16 @@
       "inflicted",
       1,
       "anger"
+    ],
+    [
+      "innocent",
+      1,
+      "trust"
     ]
   ],
   "emotion_totals": {
     "joy": 45,
-    "trust": 60,
+    "trust": 59,
     "fear": 29,
     "surprise": 6,
     "sadness": 9,
