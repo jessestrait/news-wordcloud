@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T17:41:31.914Z",
+  "generated_at": "2026-12-10T17:56:35.291Z",
   "article_count": 50,
   "top_words": [
     [
@@ -318,16 +318,6 @@
       "sadness"
     ],
     [
-      "regret",
-      1,
-      "sadness"
-    ],
-    [
-      "nothing",
-      1,
-      "sadness"
-    ],
-    [
       "dispute",
       1,
       "anger"
@@ -376,6 +366,16 @@
       "inflicted",
       1,
       "anger"
+    ],
+    [
+      "innocent",
+      1,
+      "trust"
+    ],
+    [
+      "landslide",
+      1,
+      "fear"
     ]
   ],
   "emotion_totals": {
@@ -383,7 +383,7 @@
     "trust": 62,
     "fear": 32,
     "surprise": 6,
-    "sadness": 13,
+    "sadness": 11,
     "disgust": 5,
     "anger": 79,
     "anticipation": 38
