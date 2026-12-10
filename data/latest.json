@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T04:49:11.087Z",
+  "generated_at": "2026-12-10T05:04:13.412Z",
   "article_count": 50,
   "top_words": [
     [
@@ -8,24 +8,24 @@
       "anticipation"
     ],
     [
-      "vote",
+      "attack",
       7,
       "anger"
     ],
     [
-      "government",
+      "vote",
       7,
-      "fear"
-    ],
-    [
-      "attack",
-      6,
       "anger"
     ],
     [
       "people",
       6,
       "trust"
+    ],
+    [
+      "government",
+      6,
+      "fear"
     ],
     [
       "war",
@@ -43,9 +43,9 @@
       "anger"
     ],
     [
-      "plan",
+      "iran",
       4,
-      "anticipation"
+      "anger"
     ],
     [
       "chancellor",
@@ -56,6 +56,11 @@
       "trump",
       3,
       "anger"
+    ],
+    [
+      "plan",
+      3,
+      "anticipation"
     ],
     [
       "opposition",
@@ -78,11 +83,6 @@
       "sadness"
     ],
     [
-      "iran",
-      3,
-      "anger"
-    ],
-    [
       "family",
       3,
       "joy"
@@ -98,11 +98,6 @@
       "trust"
     ],
     [
-      "threat",
-      3,
-      "anger"
-    ],
-    [
       "anti",
       3,
       "anger"
@@ -116,6 +111,21 @@
       "leader",
       3,
       "trust"
+    ],
+    [
+      "hit",
+      2,
+      "anger"
+    ],
+    [
+      "suggest",
+      2,
+      "trust"
+    ],
+    [
+      "violence",
+      2,
+      "anger"
     ],
     [
       "military",
@@ -208,6 +218,11 @@
       "anticipation"
     ],
     [
+      "threat",
+      2,
+      "anger"
+    ],
+    [
       "forces",
       2,
       "anger"
@@ -268,6 +283,31 @@
       "anger"
     ],
     [
+      "fears",
+      1,
+      "anger"
+    ],
+    [
+      "true",
+      1,
+      "joy"
+    ],
+    [
+      "networks",
+      1,
+      "anticipation"
+    ],
+    [
+      "terror",
+      1,
+      "fear"
+    ],
+    [
+      "thought",
+      1,
+      "anticipation"
+    ],
+    [
       "swarm",
       1,
       "disgust"
@@ -286,11 +326,6 @@
       "seeks",
       1,
       "anticipation"
-    ],
-    [
-      "suggests",
-      1,
-      "trust"
     ],
     [
       "advances",
@@ -341,51 +376,16 @@
       "focuses",
       1,
       "trust"
-    ],
-    [
-      "importance",
-      1,
-      "anticipation"
-    ],
-    [
-      "hit",
-      1,
-      "anger"
-    ],
-    [
-      "injures",
-      1,
-      "anger"
-    ],
-    [
-      "furiously",
-      1,
-      "anger"
-    ],
-    [
-      "seize",
-      1,
-      "fear"
-    ],
-    [
-      "expel",
-      1,
-      "anger"
-    ],
-    [
-      "cabinet",
-      1,
-      "trust"
     ]
   ],
   "emotion_totals": {
-    "joy": 38,
-    "trust": 66,
+    "joy": 39,
+    "trust": 67,
     "fear": 42,
     "surprise": 9,
     "sadness": 14,
     "disgust": 3,
-    "anger": 88,
-    "anticipation": 37
+    "anger": 91,
+    "anticipation": 38
   }
 }
