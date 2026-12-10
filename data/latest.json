@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T17:26:29.248Z",
+  "generated_at": "2026-12-10T17:41:31.914Z",
   "article_count": 50,
   "top_words": [
     [
@@ -50,11 +50,6 @@
     [
       "chancellor",
       4,
-      "trust"
-    ],
-    [
-      "parliament",
-      3,
       "trust"
     ],
     [
@@ -233,9 +228,9 @@
       "joy"
     ],
     [
-      "prepare",
+      "parliament",
       2,
-      "anticipation"
+      "trust"
     ],
     [
       "forces",
@@ -268,11 +263,6 @@
       "trust"
     ],
     [
-      "berlin",
-      1,
-      "joy"
-    ],
-    [
       "pledges",
       1,
       "joy"
@@ -288,6 +278,11 @@
       "anger"
     ],
     [
+      "oust",
+      1,
+      "anger"
+    ],
+    [
       "collapse",
       1,
       "fear"
@@ -296,6 +291,11 @@
       "think",
       1,
       "trust"
+    ],
+    [
+      "berlin",
+      1,
+      "joy"
     ],
     [
       "michael",
@@ -380,12 +380,12 @@
   ],
   "emotion_totals": {
     "joy": 46,
-    "trust": 63,
+    "trust": 62,
     "fear": 32,
     "surprise": 6,
     "sadness": 13,
     "disgust": 5,
-    "anger": 78,
-    "anticipation": 39
+    "anger": 79,
+    "anticipation": 38
   }
 }
