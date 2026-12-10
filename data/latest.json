@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T16:25:31.618Z",
+  "generated_at": "2026-12-10T16:40:34.388Z",
   "article_count": 50,
   "top_words": [
     [
@@ -51,6 +51,11 @@
       "parliament",
       3,
       "trust"
+    ],
+    [
+      "happened",
+      3,
+      "anticipation"
     ],
     [
       "threat",
@@ -171,11 +176,6 @@
       "opposition",
       2,
       "anger"
-    ],
-    [
-      "happened",
-      2,
-      "anticipation"
     ],
     [
       "obituary",
@@ -386,6 +386,6 @@
     "sadness": 11,
     "disgust": 5,
     "anger": 84,
-    "anticipation": 37
+    "anticipation": 38
   }
 }
