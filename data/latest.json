@@ -1,26 +1,21 @@
 {
-  "generated_at": "2026-12-10T10:52:31.261Z",
+  "generated_at": "2026-12-10T11:07:33.681Z",
   "article_count": 50,
   "top_words": [
     [
       "power",
-      11,
+      12,
       "anticipation"
+    ],
+    [
+      "president",
+      7,
+      "trust"
     ],
     [
       "attack",
       7,
       "anger"
-    ],
-    [
-      "president",
-      6,
-      "trust"
-    ],
-    [
-      "government",
-      6,
-      "fear"
     ],
     [
       "war",
@@ -29,11 +24,6 @@
     ],
     [
       "strike",
-      5,
-      "anger"
-    ],
-    [
-      "vote",
       5,
       "anger"
     ],
@@ -53,6 +43,21 @@
       "trust"
     ],
     [
+      "vote",
+      4,
+      "anger"
+    ],
+    [
+      "government",
+      4,
+      "fear"
+    ],
+    [
+      "public",
+      3,
+      "anticipation"
+    ],
+    [
       "victory",
       3,
       "joy"
@@ -64,11 +69,6 @@
     ],
     [
       "plan",
-      3,
-      "anticipation"
-    ],
-    [
-      "happened",
       3,
       "anticipation"
     ],
@@ -86,11 +86,6 @@
       "family",
       3,
       "joy"
-    ],
-    [
-      "parliament",
-      3,
-      "trust"
     ],
     [
       "elected",
@@ -163,6 +158,11 @@
       "anger"
     ],
     [
+      "happened",
+      2,
+      "anticipation"
+    ],
+    [
       "obituary",
       2,
       "sadness"
@@ -213,9 +213,9 @@
       "joy"
     ],
     [
-      "public",
+      "parliament",
       2,
-      "anticipation"
+      "trust"
     ],
     [
       "threat",
@@ -283,6 +283,36 @@
       "anger"
     ],
     [
+      "landslide",
+      1,
+      "fear"
+    ],
+    [
+      "poll",
+      1,
+      "trust"
+    ],
+    [
+      "ratings",
+      1,
+      "anger"
+    ],
+    [
+      "plunged",
+      1,
+      "fear"
+    ],
+    [
+      "anger",
+      1,
+      "anger"
+    ],
+    [
+      "rising",
+      1,
+      "joy"
+    ],
+    [
       "soil",
       1,
       "disgust"
@@ -346,46 +376,16 @@
       "terror",
       1,
       "fear"
-    ],
-    [
-      "thought",
-      1,
-      "anticipation"
-    ],
-    [
-      "swarm",
-      1,
-      "disgust"
-    ],
-    [
-      "stealth",
-      1,
-      "surprise"
-    ],
-    [
-      "soldiers",
-      1,
-      "anger"
-    ],
-    [
-      "seeks",
-      1,
-      "anticipation"
-    ],
-    [
-      "advances",
-      1,
-      "fear"
     ]
   ],
   "emotion_totals": {
-    "joy": 42,
-    "trust": 63,
+    "joy": 43,
+    "trust": 64,
     "fear": 40,
     "surprise": 9,
     "sadness": 12,
     "disgust": 4,
-    "anger": 84,
-    "anticipation": 39
+    "anger": 85,
+    "anticipation": 38
   }
 }
