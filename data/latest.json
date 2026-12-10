@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T08:36:08.544Z",
+  "generated_at": "2026-12-10T08:51:11.474Z",
   "article_count": 50,
   "top_words": [
     [
@@ -13,9 +13,9 @@
       "anger"
     ],
     [
-      "vote",
+      "president",
       6,
-      "anger"
+      "trust"
     ],
     [
       "government",
@@ -28,12 +28,12 @@
       "anger"
     ],
     [
-      "president",
+      "strike",
       5,
-      "trust"
+      "anger"
     ],
     [
-      "strike",
+      "vote",
       5,
       "anger"
     ],
@@ -96,6 +96,11 @@
       "elected",
       3,
       "trust"
+    ],
+    [
+      "media",
+      2,
+      "disgust"
     ],
     [
       "food",
@@ -371,21 +376,16 @@
       "advances",
       1,
       "fear"
-    ],
-    [
-      "ungrateful",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
     "joy": 42,
-    "trust": 64,
-    "fear": 42,
+    "trust": 63,
+    "fear": 40,
     "surprise": 9,
     "sadness": 12,
     "disgust": 4,
-    "anger": 85,
+    "anger": 84,
     "anticipation": 39
   }
 }
