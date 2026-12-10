@@ -1,16 +1,11 @@
 {
-  "generated_at": "2026-12-10T19:57:55.291Z",
+  "generated_at": "2026-12-10T20:12:57.541Z",
   "article_count": 50,
   "top_words": [
     [
       "power",
       13,
       "anticipation"
-    ],
-    [
-      "government",
-      6,
-      "fear"
     ],
     [
       "president",
@@ -31,6 +26,11 @@
       "vote",
       5,
       "anger"
+    ],
+    [
+      "government",
+      5,
+      "fear"
     ],
     [
       "people",
@@ -258,22 +258,12 @@
       "trust"
     ],
     [
-      "pledges",
+      "verge",
       1,
-      "joy"
+      "fear"
     ],
     [
-      "heal",
-      1,
-      "joy"
-    ],
-    [
-      "wounds",
-      1,
-      "anger"
-    ],
-    [
-      "oust",
+      "ousting",
       1,
       "anger"
     ],
@@ -376,16 +366,26 @@
       "inflicted",
       1,
       "anger"
+    ],
+    [
+      "innocent",
+      1,
+      "trust"
+    ],
+    [
+      "landslide",
+      1,
+      "fear"
     ]
   ],
   "emotion_totals": {
-    "joy": 47,
+    "joy": 45,
     "trust": 62,
     "fear": 32,
     "surprise": 6,
     "sadness": 11,
     "disgust": 5,
-    "anger": 77,
+    "anger": 76,
     "anticipation": 39
   }
 }
