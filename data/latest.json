@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-10T18:57:20.370Z",
+  "generated_at": "2026-12-10T19:12:22.917Z",
   "article_count": 50,
   "top_words": [
     [
       "power",
-      11,
+      13,
       "anticipation"
-    ],
-    [
-      "president",
-      7,
-      "trust"
     ],
     [
       "government",
       6,
       "fear"
+    ],
+    [
+      "president",
+      6,
+      "trust"
     ],
     [
       "war",
@@ -238,11 +238,6 @@
       "anger"
     ],
     [
-      "aggression",
-      2,
-      "anger"
-    ],
-    [
       "anti",
       2,
       "anger"
@@ -261,6 +256,21 @@
       "authors",
       2,
       "trust"
+    ],
+    [
+      "green",
+      1,
+      "joy"
+    ],
+    [
+      "committed",
+      1,
+      "trust"
+    ],
+    [
+      "investing",
+      1,
+      "anticipation"
     ],
     [
       "pledges",
@@ -366,26 +376,16 @@
       "inflicted",
       1,
       "anger"
-    ],
-    [
-      "innocent",
-      1,
-      "trust"
-    ],
-    [
-      "landslide",
-      1,
-      "fear"
     ]
   ],
   "emotion_totals": {
-    "joy": 46,
+    "joy": 47,
     "trust": 62,
     "fear": 32,
     "surprise": 6,
     "sadness": 11,
     "disgust": 5,
-    "anger": 79,
-    "anticipation": 38
+    "anger": 77,
+    "anticipation": 39
   }
 }
