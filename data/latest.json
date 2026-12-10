@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T17:11:06.377Z",
+  "generated_at": "2026-12-10T17:26:08.827Z",
   "article_count": 50,
   "top_words": [
     [
@@ -11,11 +11,6 @@
       "president",
       7,
       "trust"
-    ],
-    [
-      "vote",
-      6,
-      "anger"
     ],
     [
       "government",
@@ -33,7 +28,17 @@
       "anger"
     ],
     [
+      "vote",
+      5,
+      "anger"
+    ],
+    [
       "people",
+      5,
+      "trust"
+    ],
+    [
+      "leader",
       5,
       "trust"
     ],
@@ -98,11 +103,6 @@
       "trust"
     ],
     [
-      "refugee",
-      3,
-      "sadness"
-    ],
-    [
       "family",
       3,
       "joy"
@@ -113,8 +113,13 @@
       "trust"
     ],
     [
-      "leader",
-      3,
+      "letter",
+      2,
+      "anticipation"
+    ],
+    [
+      "united",
+      2,
       "trust"
     ],
     [
@@ -198,6 +203,11 @@
       "trust"
     ],
     [
+      "refugee",
+      2,
+      "sadness"
+    ],
+    [
       "fall",
       2,
       "sadness"
@@ -258,9 +268,9 @@
       "trust"
     ],
     [
-      "bank",
-      2,
-      "trust"
+      "berlin",
+      1,
+      "joy"
     ],
     [
       "pledges",
@@ -278,9 +288,49 @@
       "anger"
     ],
     [
-      "immediately",
+      "collapse",
+      1,
+      "fear"
+    ],
+    [
+      "think",
+      1,
+      "trust"
+    ],
+    [
+      "michael",
+      1,
+      "trust"
+    ],
+    [
+      "opportunity",
       1,
       "anticipation"
+    ],
+    [
+      "nations",
+      1,
+      "trust"
+    ],
+    [
+      "middle",
+      1,
+      "sadness"
+    ],
+    [
+      "regret",
+      1,
+      "sadness"
+    ],
+    [
+      "nothing",
+      1,
+      "sadness"
+    ],
+    [
+      "dispute",
+      1,
+      "anger"
     ],
     [
       "winning",
@@ -326,66 +376,16 @@
       "inflicted",
       1,
       "anger"
-    ],
-    [
-      "innocent",
-      1,
-      "trust"
-    ],
-    [
-      "landslide",
-      1,
-      "fear"
-    ],
-    [
-      "poll",
-      1,
-      "trust"
-    ],
-    [
-      "ratings",
-      1,
-      "anger"
-    ],
-    [
-      "plunged",
-      1,
-      "fear"
-    ],
-    [
-      "anger",
-      1,
-      "anger"
-    ],
-    [
-      "rising",
-      1,
-      "joy"
-    ],
-    [
-      "soil",
-      1,
-      "disgust"
-    ],
-    [
-      "happens",
-      1,
-      "anticipation"
-    ],
-    [
-      "exposed",
-      1,
-      "fear"
     ]
   ],
   "emotion_totals": {
-    "joy": 45,
-    "trust": 60,
-    "fear": 36,
-    "surprise": 9,
-    "sadness": 11,
+    "joy": 46,
+    "trust": 63,
+    "fear": 32,
+    "surprise": 6,
+    "sadness": 13,
     "disgust": 5,
-    "anger": 84,
-    "anticipation": 38
+    "anger": 78,
+    "anticipation": 39
   }
 }
