@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T20:12:57.541Z",
+  "generated_at": "2026-12-10T20:27:59.994Z",
   "article_count": 50,
   "top_words": [
     [
@@ -38,17 +38,17 @@
       "trust"
     ],
     [
-      "leader",
-      5,
-      "trust"
-    ],
-    [
       "strike",
       4,
       "anger"
     ],
     [
       "chancellor",
+      4,
+      "trust"
+    ],
+    [
+      "leader",
       4,
       "trust"
     ],
@@ -106,6 +106,11 @@
       "elected",
       3,
       "trust"
+    ],
+    [
+      "winning",
+      2,
+      "disgust"
     ],
     [
       "letter",
@@ -168,11 +173,6 @@
       "anger"
     ],
     [
-      "found",
-      2,
-      "joy"
-    ],
-    [
       "opposition",
       2,
       "anger"
@@ -186,11 +186,6 @@
       "deal",
       2,
       "surprise"
-    ],
-    [
-      "home",
-      2,
-      "joy"
     ],
     [
       "agreement",
@@ -253,29 +248,34 @@
       "anger"
     ],
     [
-      "authors",
-      2,
-      "trust"
-    ],
-    [
-      "verge",
-      1,
-      "fear"
-    ],
-    [
-      "ousting",
+      "ousts",
       1,
       "anger"
     ],
     [
-      "collapse",
+      "vows",
       1,
-      "fear"
+      "joy"
     ],
     [
-      "think",
+      "heal",
       1,
-      "trust"
+      "joy"
+    ],
+    [
+      "career",
+      1,
+      "anticipation"
+    ],
+    [
+      "corruption",
+      1,
+      "disgust"
+    ],
+    [
+      "launches",
+      1,
+      "anticipation"
     ],
     [
       "green",
@@ -321,11 +321,6 @@
       "dispute",
       1,
       "anger"
-    ],
-    [
-      "winning",
-      1,
-      "disgust"
     ],
     [
       "battlefield",
@@ -376,16 +371,21 @@
       "landslide",
       1,
       "fear"
+    ],
+    [
+      "poll",
+      1,
+      "trust"
     ]
   ],
   "emotion_totals": {
     "joy": 45,
-    "trust": 62,
-    "fear": 32,
+    "trust": 56,
+    "fear": 29,
     "surprise": 6,
-    "sadness": 11,
-    "disgust": 5,
-    "anger": 76,
-    "anticipation": 39
+    "sadness": 9,
+    "disgust": 7,
+    "anger": 75,
+    "anticipation": 41
   }
 }
