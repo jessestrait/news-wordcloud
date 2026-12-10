@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T01:47:40.628Z",
+  "generated_at": "2026-12-10T02:02:42.996Z",
   "article_count": 50,
   "top_words": [
     [
@@ -116,6 +116,11 @@
       "leader",
       3,
       "trust"
+    ],
+    [
+      "military",
+      2,
+      "fear"
     ],
     [
       "killed",
@@ -263,6 +268,36 @@
       "anger"
     ],
     [
+      "swarm",
+      1,
+      "disgust"
+    ],
+    [
+      "stealth",
+      1,
+      "surprise"
+    ],
+    [
+      "soldiers",
+      1,
+      "anger"
+    ],
+    [
+      "seeks",
+      1,
+      "anticipation"
+    ],
+    [
+      "suggests",
+      1,
+      "trust"
+    ],
+    [
+      "advances",
+      1,
+      "fear"
+    ],
+    [
       "ungrateful",
       1,
       "anger"
@@ -281,11 +316,6 @@
       "gratitude",
       1,
       "joy"
-    ],
-    [
-      "military",
-      1,
-      "fear"
     ],
     [
       "incident",
@@ -346,46 +376,16 @@
       "cabinet",
       1,
       "trust"
-    ],
-    [
-      "installing",
-      1,
-      "anticipation"
-    ],
-    [
-      "independence",
-      1,
-      "surprise"
-    ],
-    [
-      "judiciary",
-      1,
-      "trust"
-    ],
-    [
-      "special",
-      1,
-      "joy"
-    ],
-    [
-      "teacher",
-      1,
-      "trust"
-    ],
-    [
-      "build",
-      1,
-      "anticipation"
     ]
   ],
   "emotion_totals": {
     "joy": 38,
-    "trust": 65,
-    "fear": 40,
-    "surprise": 8,
+    "trust": 66,
+    "fear": 42,
+    "surprise": 9,
     "sadness": 14,
-    "disgust": 2,
-    "anger": 87,
-    "anticipation": 36
+    "disgust": 3,
+    "anger": 88,
+    "anticipation": 37
   }
 }
