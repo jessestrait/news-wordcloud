@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T05:49:35.387Z",
+  "generated_at": "2026-12-10T06:04:37.574Z",
   "article_count": 50,
   "top_words": [
     [
@@ -16,11 +16,6 @@
       "vote",
       7,
       "anger"
-    ],
-    [
-      "people",
-      6,
-      "trust"
     ],
     [
       "government",
@@ -46,6 +41,11 @@
       "iran",
       4,
       "anger"
+    ],
+    [
+      "people",
+      4,
+      "trust"
     ],
     [
       "chancellor",
@@ -283,6 +283,36 @@
       "anger"
     ],
     [
+      "struggling",
+      1,
+      "anger"
+    ],
+    [
+      "catch",
+      1,
+      "surprise"
+    ],
+    [
+      "sleep",
+      1,
+      "joy"
+    ],
+    [
+      "history",
+      1,
+      "trust"
+    ],
+    [
+      "worried",
+      1,
+      "sadness"
+    ],
+    [
+      "moral",
+      1,
+      "anger"
+    ],
+    [
       "fears",
       1,
       "anger"
@@ -346,46 +376,16 @@
       "appreciation",
       1,
       "joy"
-    ],
-    [
-      "gratitude",
-      1,
-      "joy"
-    ],
-    [
-      "incident",
-      1,
-      "surprise"
-    ],
-    [
-      "terrorist",
-      1,
-      "anger"
-    ],
-    [
-      "star",
-      1,
-      "joy"
-    ],
-    [
-      "reliance",
-      1,
-      "trust"
-    ],
-    [
-      "focuses",
-      1,
-      "trust"
     ]
   ],
   "emotion_totals": {
     "joy": 39,
-    "trust": 67,
+    "trust": 66,
     "fear": 42,
-    "surprise": 9,
+    "surprise": 10,
     "sadness": 14,
     "disgust": 3,
-    "anger": 91,
+    "anger": 93,
     "anticipation": 38
   }
 }
