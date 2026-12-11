@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T16:54:59.849Z",
+  "generated_at": "2026-12-11T17:10:02.232Z",
   "article_count": 50,
   "top_words": [
     [
@@ -38,6 +38,11 @@
       "anger"
     ],
     [
+      "happened",
+      4,
+      "anticipation"
+    ],
+    [
       "vote",
       4,
       "anger"
@@ -63,11 +68,6 @@
       "trust"
     ],
     [
-      "happened",
-      3,
-      "anticipation"
-    ],
-    [
       "show",
       3,
       "trust"
@@ -91,6 +91,11 @@
       "plan",
       3,
       "anticipation"
+    ],
+    [
+      "remains",
+      2,
+      "fear"
     ],
     [
       "kill",
@@ -193,9 +198,9 @@
       "anger"
     ],
     [
-      "clean",
-      2,
-      "joy"
+      "birthday",
+      1,
+      "surprise"
     ],
     [
       "bombing",
@@ -298,11 +303,6 @@
       "surprise"
     ],
     [
-      "remains",
-      1,
-      "fear"
-    ],
-    [
       "achieve",
       1,
       "joy"
@@ -379,13 +379,13 @@
     ]
   ],
   "emotion_totals": {
-    "joy": 35,
-    "trust": 60,
-    "fear": 35,
-    "surprise": 10,
+    "joy": 31,
+    "trust": 59,
+    "fear": 36,
+    "surprise": 11,
     "sadness": 10,
     "disgust": 7,
     "anger": 82,
-    "anticipation": 33
+    "anticipation": 34
   }
 }
