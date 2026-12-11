@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T14:38:41.109Z",
+  "generated_at": "2026-12-11T14:53:43.899Z",
   "article_count": 50,
   "top_words": [
     [
@@ -8,8 +8,18 @@
       "anticipation"
     ],
     [
+      "attack",
+      7,
+      "anger"
+    ],
+    [
       "leader",
       7,
+      "trust"
+    ],
+    [
+      "president",
+      6,
       "trust"
     ],
     [
@@ -18,19 +28,14 @@
       "fear"
     ],
     [
-      "attack",
-      6,
-      "anger"
-    ],
-    [
       "war",
       5,
       "anger"
     ],
     [
-      "president",
-      5,
-      "trust"
+      "strike",
+      4,
+      "anger"
     ],
     [
       "killed",
@@ -90,16 +95,6 @@
     [
       "plan",
       3,
-      "anticipation"
-    ],
-    [
-      "strike",
-      3,
-      "anger"
-    ],
-    [
-      "thought",
-      2,
       "anticipation"
     ],
     [
@@ -183,24 +178,14 @@
       "joy"
     ],
     [
-      "explosion",
+      "slams",
       1,
-      "fear"
+      "anger"
     ],
     [
-      "deputy",
+      "savage",
       1,
-      "trust"
-    ],
-    [
-      "ground",
-      1,
-      "trust"
-    ],
-    [
-      "operations",
-      1,
-      "fear"
+      "anger"
     ],
     [
       "bombing",
@@ -376,16 +361,31 @@
       "tightens",
       1,
       "anger"
+    ],
+    [
+      "belt",
+      1,
+      "anger"
+    ],
+    [
+      "surging",
+      1,
+      "surprise"
+    ],
+    [
+      "stores",
+      1,
+      "anticipation"
     ]
   ],
   "emotion_totals": {
     "joy": 35,
-    "trust": 62,
-    "fear": 36,
+    "trust": 61,
+    "fear": 34,
     "surprise": 9,
     "sadness": 10,
     "disgust": 7,
-    "anger": 77,
-    "anticipation": 34
+    "anger": 81,
+    "anticipation": 33
   }
 }
