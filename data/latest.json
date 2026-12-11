@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-11T15:39:08.411Z",
+  "generated_at": "2026-12-11T15:54:11.034Z",
   "article_count": 50,
   "top_words": [
+    [
+      "attack",
+      8,
+      "anger"
+    ],
     [
       "power",
       8,
       "anticipation"
-    ],
-    [
-      "attack",
-      7,
-      "anger"
     ],
     [
       "leader",
@@ -28,18 +28,13 @@
       "fear"
     ],
     [
-      "killed",
-      5,
-      "fear"
-    ],
-    [
-      "war",
+      "strike",
       5,
       "anger"
     ],
     [
-      "strike",
-      4,
+      "war",
+      5,
       "anger"
     ],
     [
@@ -51,6 +46,11 @@
       "general",
       3,
       "trust"
+    ],
+    [
+      "killed",
+      3,
+      "fear"
     ],
     [
       "world",
@@ -94,6 +94,26 @@
     ],
     [
       "dies",
+      2,
+      "fear"
+    ],
+    [
+      "incident",
+      2,
+      "surprise"
+    ],
+    [
+      "insane",
+      2,
+      "anger"
+    ],
+    [
+      "savage",
+      2,
+      "anger"
+    ],
+    [
+      "kill",
       2,
       "fear"
     ],
@@ -178,27 +198,7 @@
       "joy"
     ],
     [
-      "slams",
-      1,
-      "anger"
-    ],
-    [
-      "savage",
-      1,
-      "anger"
-    ],
-    [
       "bombing",
-      1,
-      "anger"
-    ],
-    [
-      "blast",
-      1,
-      "anger"
-    ],
-    [
-      "intense",
       1,
       "anger"
     ],
@@ -382,10 +382,10 @@
     "joy": 35,
     "trust": 60,
     "fear": 35,
-    "surprise": 9,
+    "surprise": 10,
     "sadness": 10,
     "disgust": 7,
-    "anger": 80,
+    "anger": 82,
     "anticipation": 33
   }
 }
