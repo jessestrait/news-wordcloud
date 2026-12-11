@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T07:04:34.217Z",
+  "generated_at": "2026-12-11T07:19:36.933Z",
   "article_count": 50,
   "top_words": [
     [
@@ -223,14 +223,14 @@
       "anticipation"
     ],
     [
-      "real",
+      "damage",
       1,
-      "trust"
+      "anger"
     ],
     [
-      "change",
+      "hopes",
       1,
-      "fear"
+      "surprise"
     ],
     [
       "remains",
@@ -380,12 +380,12 @@
   ],
   "emotion_totals": {
     "joy": 40,
-    "trust": 58,
-    "fear": 30,
-    "surprise": 8,
+    "trust": 57,
+    "fear": 29,
+    "surprise": 9,
     "sadness": 11,
     "disgust": 7,
-    "anger": 79,
+    "anger": 80,
     "anticipation": 40
   }
 }
