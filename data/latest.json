@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T15:24:05.913Z",
+  "generated_at": "2026-12-11T15:39:08.411Z",
   "article_count": 50,
   "top_words": [
     [
@@ -43,11 +43,6 @@
       "anger"
     ],
     [
-      "people",
-      4,
-      "trust"
-    ],
-    [
       "vote",
       4,
       "anger"
@@ -83,14 +78,14 @@
       "anger"
     ],
     [
+      "people",
+      3,
+      "trust"
+    ],
+    [
       "victory",
       3,
       "joy"
-    ],
-    [
-      "iran",
-      3,
-      "anger"
     ],
     [
       "plan",
@@ -141,6 +136,11 @@
       "food",
       2,
       "joy"
+    ],
+    [
+      "iran",
+      2,
+      "anger"
     ],
     [
       "hit",
@@ -380,12 +380,12 @@
   ],
   "emotion_totals": {
     "joy": 35,
-    "trust": 61,
+    "trust": 60,
     "fear": 35,
     "surprise": 9,
     "sadness": 10,
     "disgust": 7,
-    "anger": 81,
+    "anger": 80,
     "anticipation": 33
   }
 }
