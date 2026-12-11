@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T11:37:02.399Z",
+  "generated_at": "2026-12-11T11:52:04.868Z",
   "article_count": 50,
   "top_words": [
     [
@@ -28,19 +28,14 @@
       "trust"
     ],
     [
-      "government",
-      5,
-      "fear"
-    ],
-    [
       "people",
-      4,
+      5,
       "trust"
     ],
     [
-      "plan",
-      4,
-      "anticipation"
+      "government",
+      5,
+      "fear"
     ],
     [
       "strike",
@@ -51,6 +46,11 @@
       "vote",
       4,
       "anger"
+    ],
+    [
+      "killed",
+      3,
+      "fear"
     ],
     [
       "world",
@@ -98,6 +98,16 @@
       "anger"
     ],
     [
+      "plan",
+      3,
+      "anticipation"
+    ],
+    [
+      "terrorist",
+      2,
+      "anger"
+    ],
+    [
       "exposed",
       2,
       "fear"
@@ -116,11 +126,6 @@
       "media",
       2,
       "disgust"
-    ],
-    [
-      "killed",
-      2,
-      "fear"
     ],
     [
       "public",
@@ -183,24 +188,19 @@
       "anger"
     ],
     [
-      "confidence",
+      "explosion",
       1,
       "fear"
     ],
     [
-      "motions",
+      "classified",
       1,
-      "anticipation"
+      "fear"
     ],
     [
-      "budget",
+      "blast",
       1,
-      "trust"
-    ],
-    [
-      "marine",
-      1,
-      "trust"
+      "anger"
     ],
     [
       "gained",
@@ -380,12 +380,12 @@
   ],
   "emotion_totals": {
     "joy": 37,
-    "trust": 57,
-    "fear": 31,
+    "trust": 56,
+    "fear": 33,
     "surprise": 8,
     "sadness": 12,
     "disgust": 7,
-    "anger": 82,
-    "anticipation": 38
+    "anger": 84,
+    "anticipation": 36
   }
 }
