@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T03:02:20.802Z",
+  "generated_at": "2026-12-11T03:17:23.095Z",
   "article_count": 50,
   "top_words": [
     [
@@ -38,6 +38,11 @@
       "trust"
     ],
     [
+      "happened",
+      4,
+      "anticipation"
+    ],
+    [
       "strike",
       4,
       "anger"
@@ -56,11 +61,6 @@
       "show",
       3,
       "trust"
-    ],
-    [
-      "happened",
-      3,
-      "anticipation"
     ],
     [
       "threat",
@@ -386,6 +386,6 @@
     "sadness": 9,
     "disgust": 7,
     "anger": 76,
-    "anticipation": 40
+    "anticipation": 41
   }
 }
