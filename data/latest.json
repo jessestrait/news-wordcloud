@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T10:36:22.386Z",
+  "generated_at": "2026-12-11T10:51:24.879Z",
   "article_count": 50,
   "top_words": [
     [
@@ -183,6 +183,26 @@
       "anger"
     ],
     [
+      "confidence",
+      1,
+      "fear"
+    ],
+    [
+      "motions",
+      1,
+      "anticipation"
+    ],
+    [
+      "budget",
+      1,
+      "trust"
+    ],
+    [
+      "marine",
+      1,
+      "trust"
+    ],
+    [
       "punch",
       1,
       "anger"
@@ -206,26 +226,6 @@
       "ill",
       1,
       "anger"
-    ],
-    [
-      "confidence",
-      1,
-      "fear"
-    ],
-    [
-      "motions",
-      1,
-      "anticipation"
-    ],
-    [
-      "budget",
-      1,
-      "trust"
-    ],
-    [
-      "marine",
-      1,
-      "trust"
     ],
     [
       "gained",
