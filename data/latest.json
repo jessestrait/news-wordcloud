@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-11T10:21:19.443Z",
+  "generated_at": "2026-12-11T10:36:22.386Z",
   "article_count": 50,
   "top_words": [
     [
       "power",
-      10,
+      9,
       "anticipation"
     ],
     [
@@ -113,11 +113,6 @@
       "anticipation"
     ],
     [
-      "united",
-      2,
-      "trust"
-    ],
-    [
       "media",
       2,
       "disgust"
@@ -168,19 +163,9 @@
       "anger"
     ],
     [
-      "opposition",
-      2,
-      "anger"
-    ],
-    [
       "obituary",
       2,
       "sadness"
-    ],
-    [
-      "deal",
-      2,
-      "surprise"
     ],
     [
       "court",
@@ -193,13 +178,33 @@
       "joy"
     ],
     [
-      "parliament",
-      2,
-      "trust"
-    ],
-    [
       "forces",
       2,
+      "anger"
+    ],
+    [
+      "punch",
+      1,
+      "anger"
+    ],
+    [
+      "hearts",
+      1,
+      "joy"
+    ],
+    [
+      "dies",
+      1,
+      "fear"
+    ],
+    [
+      "falling",
+      1,
+      "sadness"
+    ],
+    [
+      "ill",
+      1,
       "anger"
     ],
     [
@@ -371,21 +376,16 @@
       "missiles",
       1,
       "fear"
-    ],
-    [
-      "vows",
-      1,
-      "joy"
     ]
   ],
   "emotion_totals": {
     "joy": 37,
-    "trust": 60,
-    "fear": 30,
-    "surprise": 9,
-    "sadness": 11,
+    "trust": 57,
+    "fear": 31,
+    "surprise": 8,
+    "sadness": 12,
     "disgust": 7,
-    "anger": 81,
-    "anticipation": 40
+    "anger": 82,
+    "anticipation": 38
   }
 }
