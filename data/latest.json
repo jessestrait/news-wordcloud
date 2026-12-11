@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T10:51:40.471Z",
+  "generated_at": "2026-12-11T11:06:42.602Z",
   "article_count": 50,
   "top_words": [
     [
@@ -203,6 +203,16 @@
       "trust"
     ],
     [
+      "gained",
+      1,
+      "joy"
+    ],
+    [
+      "harry",
+      1,
+      "anger"
+    ],
+    [
       "punch",
       1,
       "anger"
@@ -224,16 +234,6 @@
     ],
     [
       "ill",
-      1,
-      "anger"
-    ],
-    [
-      "gained",
-      1,
-      "joy"
-    ],
-    [
-      "harry",
       1,
       "anger"
     ],
