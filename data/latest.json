@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T12:52:30.225Z",
+  "generated_at": "2026-12-11T13:07:32.353Z",
   "article_count": 50,
   "top_words": [
     [
@@ -98,11 +98,6 @@
       "anticipation"
     ],
     [
-      "exposed",
-      2,
-      "fear"
-    ],
-    [
       "explosion",
       2,
       "fear"
@@ -111,6 +106,11 @@
       "terrorist",
       2,
       "anger"
+    ],
+    [
+      "exposed",
+      2,
+      "fear"
     ],
     [
       "killing",
@@ -178,6 +178,16 @@
       "joy"
     ],
     [
+      "classified",
+      1,
+      "fear"
+    ],
+    [
+      "blast",
+      1,
+      "anger"
+    ],
+    [
       "gained",
       1,
       "joy"
@@ -204,16 +214,6 @@
     ],
     [
       "intense",
-      1,
-      "anger"
-    ],
-    [
-      "classified",
-      1,
-      "fear"
-    ],
-    [
-      "blast",
       1,
       "anger"
     ],
