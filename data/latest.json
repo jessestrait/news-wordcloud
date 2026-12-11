@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-11T04:48:25.657Z",
+  "generated_at": "2026-12-11T05:03:27.880Z",
   "article_count": 50,
   "top_words": [
     [
       "power",
-      13,
+      12,
       "anticipation"
     ],
     [
@@ -48,14 +48,14 @@
       "anger"
     ],
     [
-      "chancellor",
-      4,
-      "trust"
-    ],
-    [
       "vote",
       4,
       "anger"
+    ],
+    [
+      "world",
+      3,
+      "trust"
     ],
     [
       "show",
@@ -98,7 +98,7 @@
       "anticipation"
     ],
     [
-      "school",
+      "chancellor",
       3,
       "trust"
     ],
@@ -106,16 +106,6 @@
       "family",
       3,
       "joy"
-    ],
-    [
-      "elected",
-      3,
-      "trust"
-    ],
-    [
-      "world",
-      2,
-      "trust"
     ],
     [
       "letter",
@@ -183,14 +173,14 @@
       "sadness"
     ],
     [
+      "school",
+      2,
+      "trust"
+    ],
+    [
       "deal",
       2,
       "surprise"
-    ],
-    [
-      "refugee",
-      2,
-      "sadness"
     ],
     [
       "fall",
@@ -231,6 +221,56 @@
       "loss",
       2,
       "anger"
+    ],
+    [
+      "expected",
+      1,
+      "anticipation"
+    ],
+    [
+      "battle",
+      1,
+      "anger"
+    ],
+    [
+      "general",
+      1,
+      "trust"
+    ],
+    [
+      "break",
+      1,
+      "surprise"
+    ],
+    [
+      "tightens",
+      1,
+      "anger"
+    ],
+    [
+      "belt",
+      1,
+      "anger"
+    ],
+    [
+      "surging",
+      1,
+      "surprise"
+    ],
+    [
+      "stores",
+      1,
+      "anticipation"
+    ],
+    [
+      "economy",
+      1,
+      "trust"
+    ],
+    [
+      "offering",
+      1,
+      "trust"
     ],
     [
       "pledge",
@@ -336,56 +376,16 @@
       "middle",
       1,
       "sadness"
-    ],
-    [
-      "dispute",
-      1,
-      "anger"
-    ],
-    [
-      "winning",
-      1,
-      "disgust"
-    ],
-    [
-      "battlefield",
-      1,
-      "fear"
-    ],
-    [
-      "challenges",
-      1,
-      "anger"
-    ],
-    [
-      "harvest",
-      1,
-      "joy"
-    ],
-    [
-      "devastate",
-      1,
-      "anger"
-    ],
-    [
-      "farms",
-      1,
-      "anticipation"
-    ],
-    [
-      "affront",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
-    "joy": 43,
-    "trust": 59,
+    "joy": 42,
+    "trust": 60,
     "fear": 30,
-    "surprise": 6,
-    "sadness": 9,
+    "surprise": 8,
+    "sadness": 8,
     "disgust": 7,
-    "anger": 76,
-    "anticipation": 41
+    "anger": 79,
+    "anticipation": 42
   }
 }
