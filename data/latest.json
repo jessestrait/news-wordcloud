@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T01:15:58.752Z",
+  "generated_at": "2026-12-11T01:31:00.626Z",
   "article_count": 50,
   "top_words": [
     [
@@ -8,8 +8,18 @@
       "anticipation"
     ],
     [
-      "leader",
+      "war",
       7,
+      "anger"
+    ],
+    [
+      "attack",
+      7,
+      "anger"
+    ],
+    [
+      "leader",
+      6,
       "trust"
     ],
     [
@@ -21,16 +31,6 @@
       "president",
       6,
       "trust"
-    ],
-    [
-      "war",
-      6,
-      "anger"
-    ],
-    [
-      "attack",
-      6,
-      "anger"
     ],
     [
       "vote",
@@ -50,6 +50,11 @@
     [
       "chancellor",
       4,
+      "trust"
+    ],
+    [
+      "show",
+      3,
       "trust"
     ],
     [
@@ -153,11 +158,6 @@
       "fear"
     ],
     [
-      "show",
-      2,
-      "trust"
-    ],
-    [
       "policy",
       2,
       "trust"
@@ -223,11 +223,6 @@
       "anger"
     ],
     [
-      "anti",
-      2,
-      "anger"
-    ],
-    [
       "ruins",
       2,
       "fear"
@@ -251,6 +246,31 @@
       "allegiance",
       1,
       "trust"
+    ],
+    [
+      "missiles",
+      1,
+      "fear"
+    ],
+    [
+      "vows",
+      1,
+      "joy"
+    ],
+    [
+      "fight",
+      1,
+      "anger"
+    ],
+    [
+      "interested",
+      1,
+      "disgust"
+    ],
+    [
+      "killing",
+      1,
+      "anger"
     ],
     [
       "ousting",
@@ -356,36 +376,16 @@
       "farms",
       1,
       "anticipation"
-    ],
-    [
-      "affront",
-      1,
-      "anger"
-    ],
-    [
-      "humanity",
-      1,
-      "joy"
-    ],
-    [
-      "inflicted",
-      1,
-      "anger"
-    ],
-    [
-      "innocent",
-      1,
-      "trust"
     ]
   ],
   "emotion_totals": {
-    "joy": 45,
+    "joy": 43,
     "trust": 59,
-    "fear": 29,
+    "fear": 30,
     "surprise": 6,
     "sadness": 9,
-    "disgust": 6,
-    "anger": 75,
+    "disgust": 7,
+    "anger": 78,
     "anticipation": 40
   }
 }
