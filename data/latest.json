@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T12:22:25.904Z",
+  "generated_at": "2026-12-11T12:37:28.032Z",
   "article_count": 50,
   "top_words": [
     [
@@ -18,6 +18,11 @@
       "anger"
     ],
     [
+      "government",
+      6,
+      "fear"
+    ],
+    [
       "war",
       6,
       "anger"
@@ -33,11 +38,6 @@
       "trust"
     ],
     [
-      "government",
-      5,
-      "fear"
-    ],
-    [
       "strike",
       4,
       "anger"
@@ -51,6 +51,11 @@
       "killed",
       3,
       "fear"
+    ],
+    [
+      "policy",
+      3,
+      "trust"
     ],
     [
       "world",
@@ -108,6 +113,11 @@
       "anger"
     ],
     [
+      "killing",
+      2,
+      "anger"
+    ],
+    [
       "exposed",
       2,
       "fear"
@@ -116,11 +126,6 @@
       "anger",
       2,
       "anger"
-    ],
-    [
-      "letter",
-      2,
-      "anticipation"
     ],
     [
       "media",
@@ -151,11 +156,6 @@
       "military",
       2,
       "fear"
-    ],
-    [
-      "policy",
-      2,
-      "trust"
     ],
     [
       "chancellor",
@@ -201,6 +201,21 @@
       "blast",
       1,
       "anger"
+    ],
+    [
+      "allegations",
+      1,
+      "anger"
+    ],
+    [
+      "dissident",
+      1,
+      "anger"
+    ],
+    [
+      "partnership",
+      1,
+      "trust"
     ],
     [
       "gained",
@@ -361,31 +376,16 @@
       "offering",
       1,
       "trust"
-    ],
-    [
-      "pledge",
-      1,
-      "joy"
-    ],
-    [
-      "allegiance",
-      1,
-      "trust"
-    ],
-    [
-      "missiles",
-      1,
-      "fear"
     ]
   ],
   "emotion_totals": {
-    "joy": 37,
-    "trust": 56,
-    "fear": 33,
+    "joy": 35,
+    "trust": 57,
+    "fear": 34,
     "surprise": 8,
     "sadness": 12,
     "disgust": 7,
-    "anger": 84,
-    "anticipation": 36
+    "anger": 85,
+    "anticipation": 35
   }
 }
