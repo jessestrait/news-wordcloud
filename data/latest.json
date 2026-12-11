@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T13:07:47.270Z",
+  "generated_at": "2026-12-11T13:22:49.640Z",
   "article_count": 50,
   "top_words": [
     [
@@ -28,11 +28,6 @@
       "anger"
     ],
     [
-      "people",
-      5,
-      "trust"
-    ],
-    [
       "president",
       5,
       "trust"
@@ -41,6 +36,11 @@
       "killed",
       4,
       "fear"
+    ],
+    [
+      "people",
+      4,
+      "trust"
     ],
     [
       "strike",
@@ -98,14 +98,19 @@
       "anticipation"
     ],
     [
+      "general",
+      2,
+      "trust"
+    ],
+    [
       "explosion",
       2,
       "fear"
     ],
     [
-      "terrorist",
+      "thought",
       2,
-      "anger"
+      "anticipation"
     ],
     [
       "exposed",
@@ -178,14 +183,19 @@
       "joy"
     ],
     [
-      "classified",
+      "deputy",
       1,
-      "fear"
+      "trust"
     ],
     [
-      "blast",
+      "ground",
       1,
-      "anger"
+      "trust"
+    ],
+    [
+      "operations",
+      1,
+      "fear"
     ],
     [
       "gained",
@@ -343,11 +353,6 @@
       "anger"
     ],
     [
-      "general",
-      1,
-      "trust"
-    ],
-    [
       "break",
       1,
       "surprise"
@@ -371,21 +376,16 @@
       "stores",
       1,
       "anticipation"
-    ],
-    [
-      "economy",
-      1,
-      "trust"
     ]
   ],
   "emotion_totals": {
     "joy": 35,
-    "trust": 56,
+    "trust": 58,
     "fear": 38,
     "surprise": 8,
     "sadness": 12,
     "disgust": 7,
-    "anger": 80,
-    "anticipation": 35
+    "anger": 78,
+    "anticipation": 36
   }
 }
