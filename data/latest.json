@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T14:53:43.899Z",
+  "generated_at": "2026-12-11T15:08:46.413Z",
   "article_count": 50,
   "top_words": [
     [
@@ -28,6 +28,11 @@
       "fear"
     ],
     [
+      "killed",
+      5,
+      "fear"
+    ],
+    [
       "war",
       5,
       "anger"
@@ -36,11 +41,6 @@
       "strike",
       4,
       "anger"
-    ],
-    [
-      "killed",
-      4,
-      "fear"
     ],
     [
       "people",
@@ -381,7 +381,7 @@
   "emotion_totals": {
     "joy": 35,
     "trust": 61,
-    "fear": 34,
+    "fear": 35,
     "surprise": 9,
     "sadness": 10,
     "disgust": 7,
