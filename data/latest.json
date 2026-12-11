@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T07:49:57.138Z",
+  "generated_at": "2026-12-11T08:04:59.539Z",
   "article_count": 50,
   "top_words": [
     [
@@ -73,6 +73,11 @@
       "anger"
     ],
     [
+      "public",
+      3,
+      "anticipation"
+    ],
+    [
       "victory",
       3,
       "joy"
@@ -91,11 +96,6 @@
       "plan",
       3,
       "anticipation"
-    ],
-    [
-      "family",
-      3,
-      "joy"
     ],
     [
       "anger",
@@ -126,11 +126,6 @@
       "killed",
       2,
       "fear"
-    ],
-    [
-      "public",
-      2,
-      "anticipation"
     ],
     [
       "food",
@@ -178,6 +173,11 @@
       "sadness"
     ],
     [
+      "school",
+      2,
+      "trust"
+    ],
+    [
       "deal",
       2,
       "surprise"
@@ -201,6 +201,11 @@
       "forces",
       2,
       "anger"
+    ],
+    [
+      "ruins",
+      2,
+      "fear"
     ],
     [
       "experts",
@@ -371,21 +376,16 @@
       "heal",
       1,
       "joy"
-    ],
-    [
-      "rupture",
-      1,
-      "fear"
     ]
   ],
   "emotion_totals": {
-    "joy": 40,
-    "trust": 57,
-    "fear": 29,
+    "joy": 38,
+    "trust": 58,
+    "fear": 32,
     "surprise": 9,
     "sadness": 11,
     "disgust": 7,
     "anger": 80,
-    "anticipation": 40
+    "anticipation": 41
   }
 }
