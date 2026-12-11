@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T12:37:28.032Z",
+  "generated_at": "2026-12-11T12:52:30.225Z",
   "article_count": 50,
   "top_words": [
     [
@@ -28,14 +28,19 @@
       "anger"
     ],
     [
-      "president",
-      6,
-      "trust"
-    ],
-    [
       "people",
       5,
       "trust"
+    ],
+    [
+      "president",
+      5,
+      "trust"
+    ],
+    [
+      "killed",
+      4,
+      "fear"
     ],
     [
       "strike",
@@ -48,17 +53,12 @@
       "anger"
     ],
     [
-      "killed",
-      3,
-      "fear"
-    ],
-    [
-      "policy",
+      "world",
       3,
       "trust"
     ],
     [
-      "world",
+      "policy",
       3,
       "trust"
     ],
@@ -78,11 +78,6 @@
       "trust"
     ],
     [
-      "threat",
-      3,
-      "anger"
-    ],
-    [
       "deny",
       3,
       "anger"
@@ -98,14 +93,19 @@
       "anger"
     ],
     [
-      "trump",
-      3,
-      "anger"
-    ],
-    [
       "plan",
       3,
       "anticipation"
+    ],
+    [
+      "exposed",
+      2,
+      "fear"
+    ],
+    [
+      "explosion",
+      2,
+      "fear"
     ],
     [
       "terrorist",
@@ -118,11 +118,6 @@
       "anger"
     ],
     [
-      "exposed",
-      2,
-      "fear"
-    ],
-    [
       "anger",
       2,
       "anger"
@@ -131,6 +126,11 @@
       "media",
       2,
       "disgust"
+    ],
+    [
+      "threat",
+      2,
+      "anger"
     ],
     [
       "public",
@@ -163,11 +163,6 @@
       "trust"
     ],
     [
-      "threatens",
-      2,
-      "anger"
-    ],
-    [
       "obituary",
       2,
       "sadness"
@@ -183,14 +178,34 @@
       "joy"
     ],
     [
-      "forces",
-      2,
+      "gained",
+      1,
+      "joy"
+    ],
+    [
+      "harry",
+      1,
       "anger"
     ],
     [
-      "explosion",
+      "injured",
       1,
       "fear"
+    ],
+    [
+      "suspected",
+      1,
+      "fear"
+    ],
+    [
+      "bombing",
+      1,
+      "anger"
+    ],
+    [
+      "intense",
+      1,
+      "anger"
     ],
     [
       "classified",
@@ -216,16 +231,6 @@
       "partnership",
       1,
       "trust"
-    ],
-    [
-      "gained",
-      1,
-      "joy"
-    ],
-    [
-      "harry",
-      1,
-      "anger"
     ],
     [
       "punch",
@@ -371,21 +376,16 @@
       "economy",
       1,
       "trust"
-    ],
-    [
-      "offering",
-      1,
-      "trust"
     ]
   ],
   "emotion_totals": {
     "joy": 35,
-    "trust": 57,
-    "fear": 34,
+    "trust": 56,
+    "fear": 38,
     "surprise": 8,
     "sadness": 12,
     "disgust": 7,
-    "anger": 85,
+    "anger": 80,
     "anticipation": 35
   }
 }
