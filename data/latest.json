@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T13:37:52.064Z",
+  "generated_at": "2026-12-11T13:52:54.722Z",
   "article_count": 50,
   "top_words": [
     [
@@ -48,6 +48,11 @@
       "anger"
     ],
     [
+      "general",
+      3,
+      "trust"
+    ],
+    [
       "world",
       3,
       "trust"
@@ -93,12 +98,7 @@
       "anger"
     ],
     [
-      "general",
-      2,
-      "trust"
-    ],
-    [
-      "explosion",
+      "dies",
       2,
       "fear"
     ],
@@ -183,6 +183,26 @@
       "joy"
     ],
     [
+      "bombing",
+      1,
+      "anger"
+    ],
+    [
+      "blast",
+      1,
+      "anger"
+    ],
+    [
+      "intense",
+      1,
+      "anger"
+    ],
+    [
+      "explosion",
+      1,
+      "fear"
+    ],
+    [
       "deputy",
       1,
       "trust"
@@ -233,26 +253,6 @@
       "anger"
     ],
     [
-      "injured",
-      1,
-      "fear"
-    ],
-    [
-      "suspected",
-      1,
-      "fear"
-    ],
-    [
-      "bombing",
-      1,
-      "anger"
-    ],
-    [
-      "intense",
-      1,
-      "anger"
-    ],
-    [
       "allegations",
       1,
       "anger"
@@ -276,11 +276,6 @@
       "hearts",
       1,
       "joy"
-    ],
-    [
-      "dies",
-      1,
-      "fear"
     ],
     [
       "falling",
@@ -376,16 +371,21 @@
       "break",
       1,
       "surprise"
+    ],
+    [
+      "tightens",
+      1,
+      "anger"
     ]
   ],
   "emotion_totals": {
     "joy": 35,
-    "trust": 61,
-    "fear": 38,
+    "trust": 62,
+    "fear": 36,
     "surprise": 9,
     "sadness": 10,
     "disgust": 7,
-    "anger": 76,
+    "anger": 77,
     "anticipation": 34
   }
 }
