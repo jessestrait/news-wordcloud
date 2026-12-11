@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T15:54:11.034Z",
+  "generated_at": "2026-12-11T16:09:13.539Z",
   "article_count": 50,
   "top_words": [
     [
@@ -93,14 +93,9 @@
       "anticipation"
     ],
     [
-      "dies",
+      "kill",
       2,
       "fear"
-    ],
-    [
-      "incident",
-      2,
-      "surprise"
     ],
     [
       "insane",
@@ -113,9 +108,14 @@
       "anger"
     ],
     [
-      "kill",
+      "dies",
       2,
       "fear"
+    ],
+    [
+      "incident",
+      2,
+      "surprise"
     ],
     [
       "experts",
