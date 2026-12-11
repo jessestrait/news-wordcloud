@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T13:53:16.936Z",
+  "generated_at": "2026-12-11T14:08:19.396Z",
   "article_count": 50,
   "top_words": [
     [
@@ -98,14 +98,14 @@
       "anger"
     ],
     [
-      "dies",
-      2,
-      "fear"
-    ],
-    [
       "thought",
       2,
       "anticipation"
+    ],
+    [
+      "dies",
+      2,
+      "fear"
     ],
     [
       "experts",
@@ -183,21 +183,6 @@
       "joy"
     ],
     [
-      "bombing",
-      1,
-      "anger"
-    ],
-    [
-      "blast",
-      1,
-      "anger"
-    ],
-    [
-      "intense",
-      1,
-      "anger"
-    ],
-    [
       "explosion",
       1,
       "fear"
@@ -216,6 +201,21 @@
       "operations",
       1,
       "fear"
+    ],
+    [
+      "bombing",
+      1,
+      "anger"
+    ],
+    [
+      "blast",
+      1,
+      "anger"
+    ],
+    [
+      "intense",
+      1,
+      "anger"
     ],
     [
       "accused",
