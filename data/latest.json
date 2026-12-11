@@ -1,7 +1,12 @@
 {
-  "generated_at": "2026-12-11T17:25:04.646Z",
+  "generated_at": "2026-12-11T17:40:06.934Z",
   "article_count": 50,
   "top_words": [
+    [
+      "leader",
+      8,
+      "trust"
+    ],
     [
       "attack",
       8,
@@ -13,24 +18,24 @@
       "anticipation"
     ],
     [
-      "leader",
-      7,
-      "trust"
-    ],
-    [
       "president",
       6,
       "trust"
     ],
     [
-      "government",
-      6,
-      "fear"
+      "vote",
+      5,
+      "anger"
     ],
     [
       "strike",
       5,
       "anger"
+    ],
+    [
+      "government",
+      5,
+      "fear"
     ],
     [
       "war",
@@ -41,11 +46,6 @@
       "happened",
       4,
       "anticipation"
-    ],
-    [
-      "vote",
-      4,
-      "anger"
     ],
     [
       "general",
@@ -88,8 +88,13 @@
       "joy"
     ],
     [
-      "plan",
-      3,
+      "expel",
+      2,
+      "anger"
+    ],
+    [
+      "seek",
+      2,
       "anticipation"
     ],
     [
@@ -191,11 +196,6 @@
       "obituary",
       2,
       "sadness"
-    ],
-    [
-      "court",
-      2,
-      "anger"
     ],
     [
       "birthday",
@@ -379,13 +379,13 @@
     ]
   ],
   "emotion_totals": {
-    "joy": 31,
-    "trust": 59,
-    "fear": 36,
+    "joy": 30,
+    "trust": 60,
+    "fear": 34,
     "surprise": 11,
     "sadness": 10,
     "disgust": 7,
-    "anger": 82,
-    "anticipation": 34
+    "anger": 80,
+    "anticipation": 33
   }
 }
