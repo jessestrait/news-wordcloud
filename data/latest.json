@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-12T07:47:37.207Z",
+  "generated_at": "2026-12-12T08:02:39.344Z",
   "article_count": 50,
   "top_words": [
     [
       "leader",
-      8,
+      9,
       "trust"
     ],
     [
@@ -208,6 +208,26 @@
       "sadness"
     ],
     [
+      "praises",
+      1,
+      "joy"
+    ],
+    [
+      "momentum",
+      1,
+      "anticipation"
+    ],
+    [
+      "supporters",
+      1,
+      "joy"
+    ],
+    [
+      "visionary",
+      1,
+      "joy"
+    ],
+    [
       "promises",
       1,
       "joy"
@@ -356,36 +376,16 @@
       "damage",
       1,
       "anger"
-    ],
-    [
-      "hopes",
-      1,
-      "surprise"
-    ],
-    [
-      "achieve",
-      1,
-      "joy"
-    ],
-    [
-      "feuds",
-      1,
-      "anger"
-    ],
-    [
-      "fault",
-      1,
-      "sadness"
     ]
   ],
   "emotion_totals": {
-    "joy": 33,
-    "trust": 62,
-    "fear": 36,
+    "joy": 34,
+    "trust": 63,
+    "fear": 35,
     "surprise": 11,
     "sadness": 12,
     "disgust": 6,
     "anger": 81,
-    "anticipation": 33
+    "anticipation": 34
   }
 }
