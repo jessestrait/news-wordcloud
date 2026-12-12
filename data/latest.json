@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T17:07:38.862Z",
+  "generated_at": "2026-12-12T17:22:41.134Z",
   "article_count": 50,
   "top_words": [
     [
@@ -78,16 +78,6 @@
       "trust"
     ],
     [
-      "trump",
-      2,
-      "anger"
-    ],
-    [
-      "deal",
-      2,
-      "surprise"
-    ],
-    [
       "injured",
       2,
       "fear"
@@ -96,6 +86,16 @@
       "explosives",
       2,
       "anger"
+    ],
+    [
+      "trump",
+      2,
+      "anger"
+    ],
+    [
+      "deal",
+      2,
+      "surprise"
     ],
     [
       "gaza",
@@ -238,6 +238,16 @@
       "fear"
     ],
     [
+      "authorities",
+      1,
+      "trust"
+    ],
+    [
+      "sabotage",
+      1,
+      "anger"
+    ],
+    [
       "debt",
       1,
       "sadness"
@@ -251,16 +261,6 @@
       "develop",
       1,
       "anticipation"
-    ],
-    [
-      "authorities",
-      1,
-      "trust"
-    ],
-    [
-      "sabotage",
-      1,
-      "anger"
     ],
     [
       "saved",
