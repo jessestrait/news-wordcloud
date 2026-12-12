@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T11:19:24.650Z",
+  "generated_at": "2026-12-12T11:34:27.133Z",
   "article_count": 50,
   "top_words": [
     [
@@ -223,21 +223,6 @@
       "trust"
     ],
     [
-      "older",
-      1,
-      "sadness"
-    ],
-    [
-      "impossible",
-      1,
-      "sadness"
-    ],
-    [
-      "young",
-      1,
-      "surprise"
-    ],
-    [
       "injured",
       1,
       "fear"
@@ -256,6 +241,31 @@
       "official",
       1,
       "trust"
+    ],
+    [
+      "authorities",
+      1,
+      "trust"
+    ],
+    [
+      "sabotage",
+      1,
+      "anger"
+    ],
+    [
+      "older",
+      1,
+      "sadness"
+    ],
+    [
+      "impossible",
+      1,
+      "sadness"
+    ],
+    [
+      "young",
+      1,
+      "surprise"
     ],
     [
       "unknown",
@@ -366,26 +376,16 @@
       "birthday",
       1,
       "surprise"
-    ],
-    [
-      "bombing",
-      1,
-      "anger"
-    ],
-    [
-      "accused",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
     "joy": 34,
-    "trust": 66,
+    "trust": 67,
     "fear": 35,
     "surprise": 12,
     "sadness": 11,
     "disgust": 6,
-    "anger": 83,
+    "anger": 84,
     "anticipation": 34
   }
 }
