@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T10:34:02.062Z",
+  "generated_at": "2026-12-12T10:49:04.443Z",
   "article_count": 50,
   "top_words": [
     [
@@ -30,6 +30,11 @@
     [
       "president",
       5,
+      "trust"
+    ],
+    [
+      "people",
+      4,
       "trust"
     ],
     [
@@ -80,6 +85,26 @@
     [
       "deny",
       3,
+      "anger"
+    ],
+    [
+      "home",
+      3,
+      "joy"
+    ],
+    [
+      "blast",
+      2,
+      "anger"
+    ],
+    [
+      "explosives",
+      2,
+      "anger"
+    ],
+    [
+      "injures",
+      2,
       "anger"
     ],
     [
@@ -168,11 +193,6 @@
       "anger"
     ],
     [
-      "people",
-      2,
-      "trust"
-    ],
-    [
       "poll",
       2,
       "trust"
@@ -208,29 +228,9 @@
       "trust"
     ],
     [
-      "obituary",
-      2,
-      "sadness"
-    ],
-    [
-      "home",
-      2,
-      "joy"
-    ],
-    [
       "injured",
       1,
       "fear"
-    ],
-    [
-      "blast",
-      1,
-      "anger"
-    ],
-    [
-      "explosives",
-      1,
-      "anger"
     ],
     [
       "house",
@@ -246,6 +246,16 @@
       "official",
       1,
       "trust"
+    ],
+    [
+      "unknown",
+      1,
+      "fear"
+    ],
+    [
+      "explosion",
+      1,
+      "fear"
     ],
     [
       "attempting",
@@ -366,26 +376,16 @@
       "doubt",
       1,
       "fear"
-    ],
-    [
-      "trip",
-      1,
-      "surprise"
-    ],
-    [
-      "gained",
-      1,
-      "joy"
     ]
   ],
   "emotion_totals": {
-    "joy": 34,
-    "trust": 64,
-    "fear": 33,
+    "joy": 35,
+    "trust": 66,
+    "fear": 35,
     "surprise": 12,
-    "sadness": 11,
+    "sadness": 9,
     "disgust": 6,
-    "anger": 81,
+    "anger": 84,
     "anticipation": 36
   }
 }
