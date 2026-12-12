@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T08:32:58.138Z",
+  "generated_at": "2026-12-12T08:48:00.284Z",
   "article_count": 50,
   "top_words": [
     [
@@ -18,11 +18,6 @@
       "anticipation"
     ],
     [
-      "president",
-      6,
-      "trust"
-    ],
-    [
       "strike",
       6,
       "anger"
@@ -33,14 +28,9 @@
       "anger"
     ],
     [
-      "government",
+      "president",
       5,
-      "fear"
-    ],
-    [
-      "war",
-      5,
-      "anger"
+      "trust"
     ],
     [
       "killed",
@@ -51,6 +41,16 @@
       "happened",
       4,
       "anticipation"
+    ],
+    [
+      "government",
+      4,
+      "fear"
+    ],
+    [
+      "war",
+      4,
+      "anger"
     ],
     [
       "fall",
@@ -158,6 +158,11 @@
       "anger"
     ],
     [
+      "building",
+      2,
+      "anticipation"
+    ],
+    [
       "threat",
       2,
       "anger"
@@ -176,11 +181,6 @@
       "food",
       2,
       "joy"
-    ],
-    [
-      "iran",
-      2,
-      "anger"
     ],
     [
       "hit",
@@ -206,6 +206,41 @@
       "obituary",
       2,
       "sadness"
+    ],
+    [
+      "home",
+      2,
+      "joy"
+    ],
+    [
+      "injured",
+      1,
+      "fear"
+    ],
+    [
+      "blast",
+      1,
+      "anger"
+    ],
+    [
+      "explosives",
+      1,
+      "anger"
+    ],
+    [
+      "house",
+      1,
+      "joy"
+    ],
+    [
+      "damaged",
+      1,
+      "anger"
+    ],
+    [
+      "official",
+      1,
+      "trust"
     ],
     [
       "praises",
@@ -341,51 +376,16 @@
       "punch",
       1,
       "anger"
-    ],
-    [
-      "hearts",
-      1,
-      "joy"
-    ],
-    [
-      "falling",
-      1,
-      "sadness"
-    ],
-    [
-      "ill",
-      1,
-      "anger"
-    ],
-    [
-      "blame",
-      1,
-      "anger"
-    ],
-    [
-      "hungry",
-      1,
-      "anticipation"
-    ],
-    [
-      "building",
-      1,
-      "anticipation"
-    ],
-    [
-      "damage",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
     "joy": 34,
     "trust": 63,
-    "fear": 35,
+    "fear": 33,
     "surprise": 11,
     "sadness": 12,
     "disgust": 6,
     "anger": 81,
-    "anticipation": 34
+    "anticipation": 35
   }
 }
