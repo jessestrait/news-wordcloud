@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-12T14:51:25.007Z",
+  "generated_at": "2026-12-12T15:06:27.232Z",
   "article_count": 50,
   "top_words": [
     [
       "leader",
-      9,
+      10,
       "trust"
     ],
     [
@@ -21,11 +21,6 @@
       "people",
       5,
       "trust"
-    ],
-    [
-      "vote",
-      5,
-      "anger"
     ],
     [
       "president",
@@ -53,9 +48,9 @@
       "trust"
     ],
     [
-      "happened",
+      "vote",
       4,
-      "anticipation"
+      "anger"
     ],
     [
       "government",
@@ -73,6 +68,11 @@
       "trust"
     ],
     [
+      "happened",
+      3,
+      "anticipation"
+    ],
+    [
       "policy",
       3,
       "trust"
@@ -83,16 +83,6 @@
       "trust"
     ],
     [
-      "deny",
-      3,
-      "anger"
-    ],
-    [
-      "victory",
-      3,
-      "joy"
-    ],
-    [
       "injured",
       2,
       "fear"
@@ -101,6 +91,11 @@
       "explosives",
       2,
       "anger"
+    ],
+    [
+      "supporters",
+      2,
+      "joy"
     ],
     [
       "blast",
@@ -188,12 +183,22 @@
       "anger"
     ],
     [
+      "deny",
+      2,
+      "anger"
+    ],
+    [
       "poll",
       2,
       "trust"
     ],
     [
       "food",
+      2,
+      "joy"
+    ],
+    [
+      "victory",
       2,
       "joy"
     ],
@@ -213,11 +218,6 @@
       "fear"
     ],
     [
-      "chancellor",
-      2,
-      "trust"
-    ],
-    [
       "authorities",
       1,
       "trust"
@@ -226,6 +226,21 @@
       "sabotage",
       1,
       "anger"
+    ],
+    [
+      "separatist",
+      1,
+      "anger"
+    ],
+    [
+      "exile",
+      1,
+      "anger"
+    ],
+    [
+      "carles",
+      1,
+      "trust"
     ],
     [
       "explosion",
@@ -318,11 +333,6 @@
       "anticipation"
     ],
     [
-      "supporters",
-      1,
-      "joy"
-    ],
-    [
       "visionary",
       1,
       "joy"
@@ -366,26 +376,16 @@
       "accused",
       1,
       "anger"
-    ],
-    [
-      "book",
-      1,
-      "trust"
-    ],
-    [
-      "account",
-      1,
-      "trust"
     ]
   ],
   "emotion_totals": {
     "joy": 32,
-    "trust": 63,
+    "trust": 64,
     "fear": 37,
     "surprise": 12,
     "sadness": 9,
     "disgust": 6,
-    "anger": 83,
-    "anticipation": 33
+    "anger": 82,
+    "anticipation": 32
   }
 }
