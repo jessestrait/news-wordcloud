@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T05:46:40.279Z",
+  "generated_at": "2026-12-12T06:01:42.614Z",
   "article_count": 50,
   "top_words": [
     [
@@ -51,6 +51,11 @@
       "happened",
       4,
       "anticipation"
+    ],
+    [
+      "fall",
+      3,
+      "sadness"
     ],
     [
       "kill",
@@ -153,11 +158,6 @@
       "anger"
     ],
     [
-      "fall",
-      2,
-      "sadness"
-    ],
-    [
       "threat",
       2,
       "anger"
@@ -206,6 +206,21 @@
       "obituary",
       2,
       "sadness"
+    ],
+    [
+      "promises",
+      1,
+      "joy"
+    ],
+    [
+      "change",
+      1,
+      "fear"
+    ],
+    [
+      "illegal",
+      1,
+      "anger"
     ],
     [
       "david",
@@ -361,31 +376,16 @@
       "fault",
       1,
       "sadness"
-    ],
-    [
-      "lines",
-      1,
-      "fear"
-    ],
-    [
-      "crumbling",
-      1,
-      "sadness"
-    ],
-    [
-      "guide",
-      1,
-      "trust"
     ]
   ],
   "emotion_totals": {
-    "joy": 32,
-    "trust": 64,
-    "fear": 35,
+    "joy": 33,
+    "trust": 62,
+    "fear": 36,
     "surprise": 11,
-    "sadness": 11,
+    "sadness": 12,
     "disgust": 6,
-    "anger": 80,
+    "anger": 81,
     "anticipation": 33
   }
 }
