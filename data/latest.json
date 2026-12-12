@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T16:22:11.476Z",
+  "generated_at": "2026-12-12T16:37:13.515Z",
   "article_count": 50,
   "top_words": [
     [
@@ -23,6 +23,11 @@
       "trust"
     ],
     [
+      "kill",
+      5,
+      "fear"
+    ],
+    [
       "president",
       5,
       "trust"
@@ -33,11 +38,6 @@
       "anger"
     ],
     [
-      "kill",
-      4,
-      "fear"
-    ],
-    [
       "killed",
       4,
       "fear"
@@ -46,16 +46,6 @@
       "world",
       4,
       "trust"
-    ],
-    [
-      "vote",
-      4,
-      "anger"
-    ],
-    [
-      "government",
-      4,
-      "fear"
     ],
     [
       "war",
@@ -73,14 +63,29 @@
       "anticipation"
     ],
     [
-      "policy",
+      "government",
       3,
-      "trust"
+      "fear"
     ],
     [
       "show",
       3,
       "trust"
+    ],
+    [
+      "gaza",
+      2,
+      "anger"
+    ],
+    [
+      "baby",
+      2,
+      "joy"
+    ],
+    [
+      "mother",
+      2,
+      "sadness"
     ],
     [
       "injured",
@@ -128,6 +133,11 @@
       "fear"
     ],
     [
+      "vote",
+      2,
+      "anger"
+    ],
+    [
       "expel",
       2,
       "anger"
@@ -171,6 +181,11 @@
       "killing",
       2,
       "anger"
+    ],
+    [
+      "policy",
+      2,
+      "trust"
     ],
     [
       "anger",
@@ -218,6 +233,31 @@
       "fear"
     ],
     [
+      "saved",
+      1,
+      "joy"
+    ],
+    [
+      "doctors",
+      1,
+      "trust"
+    ],
+    [
+      "emergency",
+      1,
+      "fear"
+    ],
+    [
+      "surgery",
+      1,
+      "fear"
+    ],
+    [
+      "hospital",
+      1,
+      "fear"
+    ],
+    [
       "authorities",
       1,
       "trust"
@@ -259,11 +299,6 @@
     ],
     [
       "rejects",
-      1,
-      "anger"
-    ],
-    [
-      "gaza",
       1,
       "anger"
     ],
@@ -341,51 +376,16 @@
       "promises",
       1,
       "joy"
-    ],
-    [
-      "change",
-      1,
-      "fear"
-    ],
-    [
-      "illegal",
-      1,
-      "anger"
-    ],
-    [
-      "david",
-      1,
-      "trust"
-    ],
-    [
-      "marine",
-      1,
-      "trust"
-    ],
-    [
-      "birthday",
-      1,
-      "surprise"
-    ],
-    [
-      "bombing",
-      1,
-      "anger"
-    ],
-    [
-      "accused",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
-    "joy": 32,
-    "trust": 64,
-    "fear": 37,
-    "surprise": 12,
-    "sadness": 9,
+    "joy": 35,
+    "trust": 63,
+    "fear": 40,
+    "surprise": 11,
+    "sadness": 11,
     "disgust": 6,
-    "anger": 82,
-    "anticipation": 32
+    "anger": 80,
+    "anticipation": 31
   }
 }
