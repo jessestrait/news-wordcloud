@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T09:48:39.553Z",
+  "generated_at": "2026-12-12T10:03:41.642Z",
   "article_count": 50,
   "top_words": [
     [
@@ -13,14 +13,14 @@
       "anger"
     ],
     [
-      "power",
-      7,
-      "anticipation"
-    ],
-    [
       "strike",
       6,
       "anger"
+    ],
+    [
+      "power",
+      6,
+      "anticipation"
     ],
     [
       "vote",
@@ -30,6 +30,11 @@
     [
       "president",
       5,
+      "trust"
+    ],
+    [
+      "world",
+      4,
       "trust"
     ],
     [
@@ -53,22 +58,12 @@
       "anger"
     ],
     [
-      "fall",
-      3,
-      "sadness"
-    ],
-    [
       "kill",
       3,
       "fear"
     ],
     [
       "general",
-      3,
-      "trust"
-    ],
-    [
-      "world",
       3,
       "trust"
     ],
@@ -88,9 +83,14 @@
       "anger"
     ],
     [
-      "victory",
-      3,
-      "joy"
+      "deal",
+      2,
+      "surprise"
+    ],
+    [
+      "fall",
+      2,
+      "sadness"
     ],
     [
       "rising",
@@ -183,6 +183,11 @@
       "joy"
     ],
     [
+      "victory",
+      2,
+      "joy"
+    ],
+    [
       "hit",
       2,
       "anger"
@@ -211,6 +216,26 @@
       "home",
       2,
       "joy"
+    ],
+    [
+      "attempting",
+      1,
+      "anticipation"
+    ],
+    [
+      "growing",
+      1,
+      "joy"
+    ],
+    [
+      "families",
+      1,
+      "joy"
+    ],
+    [
+      "seeking",
+      1,
+      "anticipation"
     ],
     [
       "injured",
@@ -351,41 +376,16 @@
       "gained",
       1,
       "joy"
-    ],
-    [
-      "harry",
-      1,
-      "anger"
-    ],
-    [
-      "allegations",
-      1,
-      "anger"
-    ],
-    [
-      "dissident",
-      1,
-      "anger"
-    ],
-    [
-      "partnership",
-      1,
-      "trust"
-    ],
-    [
-      "punch",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
     "joy": 34,
-    "trust": 63,
+    "trust": 64,
     "fear": 33,
-    "surprise": 11,
-    "sadness": 12,
+    "surprise": 12,
+    "sadness": 11,
     "disgust": 6,
     "anger": 81,
-    "anticipation": 35
+    "anticipation": 36
   }
 }
