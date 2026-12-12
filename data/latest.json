@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T11:49:42.646Z",
+  "generated_at": "2026-12-12T12:04:44.823Z",
   "article_count": 50,
   "top_words": [
     [
@@ -38,14 +38,14 @@
       "anger"
     ],
     [
-      "world",
-      4,
-      "trust"
-    ],
-    [
       "killed",
       4,
       "fear"
+    ],
+    [
+      "world",
+      4,
+      "trust"
     ],
     [
       "happened",
@@ -253,6 +253,26 @@
       "anger"
     ],
     [
+      "gaza",
+      1,
+      "anger"
+    ],
+    [
+      "basketball",
+      1,
+      "joy"
+    ],
+    [
+      "team",
+      1,
+      "trust"
+    ],
+    [
+      "series",
+      1,
+      "trust"
+    ],
+    [
       "older",
       1,
       "sadness"
@@ -348,34 +368,14 @@
       "trust"
     ],
     [
-      "gaza",
-      1,
-      "anger"
-    ],
-    [
-      "basketball",
-      1,
-      "joy"
-    ],
-    [
-      "team",
-      1,
-      "trust"
-    ],
-    [
-      "series",
-      1,
-      "trust"
-    ],
-    [
-      "strip",
-      1,
-      "sadness"
-    ],
-    [
       "birthday",
       1,
       "surprise"
+    ],
+    [
+      "bombing",
+      1,
+      "anger"
     ]
   ],
   "emotion_totals": {
@@ -383,7 +383,7 @@
     "trust": 67,
     "fear": 35,
     "surprise": 12,
-    "sadness": 11,
+    "sadness": 10,
     "disgust": 6,
     "anger": 84,
     "anticipation": 34
