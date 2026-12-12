@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T20:09:11.398Z",
+  "generated_at": "2026-12-12T20:24:13.797Z",
   "article_count": 50,
   "top_words": [
     [
@@ -38,6 +38,11 @@
       "anticipation"
     ],
     [
+      "deal",
+      4,
+      "surprise"
+    ],
+    [
       "happened",
       4,
       "anticipation"
@@ -58,9 +63,9 @@
       "anger"
     ],
     [
-      "deal",
+      "killing",
       3,
-      "surprise"
+      "anger"
     ],
     [
       "seek",
@@ -108,11 +113,6 @@
       "joy"
     ],
     [
-      "supporters",
-      2,
-      "joy"
-    ],
-    [
       "blast",
       2,
       "anger"
@@ -121,6 +121,11 @@
       "green",
       2,
       "joy"
+    ],
+    [
+      "expected",
+      2,
+      "anticipation"
     ],
     [
       "fall",
@@ -176,11 +181,6 @@
       "exposed",
       2,
       "fear"
-    ],
-    [
-      "killing",
-      2,
-      "anger"
     ],
     [
       "policy",
@@ -363,6 +363,11 @@
       "trust"
     ],
     [
+      "supporters",
+      1,
+      "joy"
+    ],
+    [
       "explosion",
       1,
       "fear"
@@ -371,21 +376,16 @@
       "homes",
       1,
       "joy"
-    ],
-    [
-      "shame",
-      1,
-      "fear"
     ]
   ],
   "emotion_totals": {
-    "joy": 34,
-    "trust": 64,
+    "joy": 31,
+    "trust": 67,
     "fear": 41,
-    "surprise": 13,
+    "surprise": 14,
     "sadness": 12,
     "disgust": 7,
-    "anger": 80,
-    "anticipation": 34
+    "anger": 82,
+    "anticipation": 35
   }
 }
