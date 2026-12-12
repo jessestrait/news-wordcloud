@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T12:19:46.776Z",
+  "generated_at": "2026-12-12T12:34:49.026Z",
   "article_count": 50,
   "top_words": [
     [
@@ -93,19 +93,14 @@
       "joy"
     ],
     [
-      "blast",
-      2,
-      "anger"
-    ],
-    [
       "explosives",
       2,
       "anger"
     ],
     [
-      "homes",
+      "blast",
       2,
-      "joy"
+      "anger"
     ],
     [
       "injures",
@@ -181,11 +176,6 @@
       "anger",
       2,
       "anger"
-    ],
-    [
-      "building",
-      2,
-      "anticipation"
     ],
     [
       "threat",
@@ -298,6 +288,11 @@
       "fear"
     ],
     [
+      "homes",
+      1,
+      "joy"
+    ],
+    [
       "attempting",
       1,
       "anticipation"
@@ -376,16 +371,21 @@
       "bombing",
       1,
       "anger"
+    ],
+    [
+      "accused",
+      1,
+      "anger"
     ]
   ],
   "emotion_totals": {
-    "joy": 34,
+    "joy": 33,
     "trust": 67,
     "fear": 35,
     "surprise": 12,
     "sadness": 10,
     "disgust": 6,
     "anger": 84,
-    "anticipation": 34
+    "anticipation": 33
   }
 }
