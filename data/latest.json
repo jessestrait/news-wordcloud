@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T12:35:04.582Z",
+  "generated_at": "2026-12-12T12:50:06.919Z",
   "article_count": 50,
   "top_words": [
     [
@@ -13,14 +13,14 @@
       "anger"
     ],
     [
-      "people",
-      6,
-      "trust"
-    ],
-    [
       "power",
       6,
       "anticipation"
+    ],
+    [
+      "people",
+      5,
+      "trust"
     ],
     [
       "vote",
@@ -36,6 +36,11 @@
       "strike",
       5,
       "anger"
+    ],
+    [
+      "kill",
+      4,
+      "fear"
     ],
     [
       "killed",
@@ -63,11 +68,6 @@
       "anger"
     ],
     [
-      "kill",
-      3,
-      "fear"
-    ],
-    [
       "general",
       3,
       "trust"
@@ -93,17 +93,17 @@
       "joy"
     ],
     [
+      "injured",
+      2,
+      "fear"
+    ],
+    [
       "explosives",
       2,
       "anger"
     ],
     [
       "blast",
-      2,
-      "anger"
-    ],
-    [
-      "injures",
       2,
       "anger"
     ],
@@ -213,11 +213,6 @@
       "trust"
     ],
     [
-      "injured",
-      1,
-      "fear"
-    ],
-    [
       "house",
       1,
       "joy"
@@ -276,11 +271,6 @@
       "young",
       1,
       "surprise"
-    ],
-    [
-      "unknown",
-      1,
-      "fear"
     ],
     [
       "explosion",
@@ -376,16 +366,26 @@
       "accused",
       1,
       "anger"
+    ],
+    [
+      "book",
+      1,
+      "trust"
+    ],
+    [
+      "account",
+      1,
+      "trust"
     ]
   ],
   "emotion_totals": {
     "joy": 33,
-    "trust": 67,
-    "fear": 35,
+    "trust": 66,
+    "fear": 36,
     "surprise": 12,
     "sadness": 10,
     "disgust": 6,
-    "anger": 84,
+    "anger": 83,
     "anticipation": 33
   }
 }
