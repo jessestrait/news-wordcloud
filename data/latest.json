@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T16:52:15.451Z",
+  "generated_at": "2026-12-12T17:07:17.454Z",
   "article_count": 50,
   "top_words": [
     [
@@ -9,13 +9,18 @@
     ],
     [
       "attack",
-      8,
+      9,
       "anger"
     ],
     [
       "power",
       6,
       "anticipation"
+    ],
+    [
+      "killed",
+      5,
+      "fear"
     ],
     [
       "people",
@@ -38,11 +43,6 @@
       "anger"
     ],
     [
-      "killed",
-      4,
-      "fear"
-    ],
-    [
       "world",
       4,
       "trust"
@@ -51,6 +51,11 @@
       "war",
       4,
       "anger"
+    ],
+    [
+      "seek",
+      3,
+      "anticipation"
     ],
     [
       "general",
@@ -73,19 +78,14 @@
       "trust"
     ],
     [
-      "gaza",
+      "trump",
       2,
       "anger"
     ],
     [
-      "baby",
+      "deal",
       2,
-      "joy"
-    ],
-    [
-      "mother",
-      2,
-      "sadness"
+      "surprise"
     ],
     [
       "injured",
@@ -96,6 +96,16 @@
       "explosives",
       2,
       "anger"
+    ],
+    [
+      "gaza",
+      2,
+      "anger"
+    ],
+    [
+      "baby",
+      2,
+      "joy"
     ],
     [
       "supporters",
@@ -141,11 +151,6 @@
       "expel",
       2,
       "anger"
-    ],
-    [
-      "seek",
-      2,
-      "anticipation"
     ],
     [
       "insane",
@@ -233,9 +238,39 @@
       "fear"
     ],
     [
+      "debt",
+      1,
+      "sadness"
+    ],
+    [
+      "officials",
+      1,
+      "trust"
+    ],
+    [
+      "develop",
+      1,
+      "anticipation"
+    ],
+    [
+      "authorities",
+      1,
+      "trust"
+    ],
+    [
+      "sabotage",
+      1,
+      "anger"
+    ],
+    [
       "saved",
       1,
       "joy"
+    ],
+    [
+      "mother",
+      1,
+      "sadness"
     ],
     [
       "doctors",
@@ -253,19 +288,9 @@
       "fear"
     ],
     [
-      "hospital",
-      1,
-      "fear"
-    ],
-    [
-      "authorities",
+      "father",
       1,
       "trust"
-    ],
-    [
-      "sabotage",
-      1,
-      "anger"
     ],
     [
       "separatist",
@@ -351,41 +376,16 @@
       "seeking",
       1,
       "anticipation"
-    ],
-    [
-      "deal",
-      1,
-      "surprise"
-    ],
-    [
-      "praises",
-      1,
-      "joy"
-    ],
-    [
-      "momentum",
-      1,
-      "anticipation"
-    ],
-    [
-      "visionary",
-      1,
-      "joy"
-    ],
-    [
-      "promises",
-      1,
-      "joy"
     ]
   ],
   "emotion_totals": {
     "joy": 35,
-    "trust": 63,
+    "trust": 64,
     "fear": 40,
-    "surprise": 11,
+    "surprise": 12,
     "sadness": 11,
     "disgust": 6,
-    "anger": 80,
-    "anticipation": 31
+    "anger": 82,
+    "anticipation": 33
   }
 }
