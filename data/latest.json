@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T13:05:08.828Z",
+  "generated_at": "2026-12-12T13:20:10.778Z",
   "article_count": 50,
   "top_words": [
     [
@@ -93,6 +93,16 @@
       "joy"
     ],
     [
+      "injured",
+      2,
+      "fear"
+    ],
+    [
+      "explosives",
+      2,
+      "anger"
+    ],
+    [
       "green",
       2,
       "joy"
@@ -101,16 +111,6 @@
       "blast",
       2,
       "anger"
-    ],
-    [
-      "explosives",
-      2,
-      "anger"
-    ],
-    [
-      "injured",
-      2,
-      "fear"
     ],
     [
       "fall",
@@ -218,26 +218,6 @@
       "trust"
     ],
     [
-      "shame",
-      1,
-      "fear"
-    ],
-    [
-      "rejects",
-      1,
-      "anger"
-    ],
-    [
-      "explosion",
-      1,
-      "fear"
-    ],
-    [
-      "homes",
-      1,
-      "joy"
-    ],
-    [
       "house",
       1,
       "joy"
@@ -261,6 +241,26 @@
       "sabotage",
       1,
       "anger"
+    ],
+    [
+      "shame",
+      1,
+      "fear"
+    ],
+    [
+      "rejects",
+      1,
+      "anger"
+    ],
+    [
+      "explosion",
+      1,
+      "fear"
+    ],
+    [
+      "homes",
+      1,
+      "joy"
     ],
     [
       "gaza",
