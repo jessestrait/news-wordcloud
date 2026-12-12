@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T19:38:51.393Z",
+  "generated_at": "2026-12-12T19:53:53.868Z",
   "article_count": 50,
   "top_words": [
     [
@@ -38,11 +38,6 @@
       "anticipation"
     ],
     [
-      "government",
-      4,
-      "fear"
-    ],
-    [
       "happened",
       4,
       "anticipation"
@@ -76,6 +71,11 @@
       "general",
       3,
       "trust"
+    ],
+    [
+      "government",
+      3,
+      "fear"
     ],
     [
       "show",
@@ -288,6 +288,11 @@
       "trust"
     ],
     [
+      "unable",
+      1,
+      "sadness"
+    ],
+    [
       "authorities",
       1,
       "trust"
@@ -371,19 +376,14 @@
       "shame",
       1,
       "fear"
-    ],
-    [
-      "rejects",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
     "joy": 34,
     "trust": 64,
-    "fear": 42,
+    "fear": 41,
     "surprise": 13,
-    "sadness": 11,
+    "sadness": 12,
     "disgust": 7,
     "anger": 80,
     "anticipation": 34
