@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T12:50:06.919Z",
+  "generated_at": "2026-12-12T13:05:08.828Z",
   "article_count": 50,
   "top_words": [
     [
@@ -93,9 +93,14 @@
       "joy"
     ],
     [
-      "injured",
+      "green",
       2,
-      "fear"
+      "joy"
+    ],
+    [
+      "blast",
+      2,
+      "anger"
     ],
     [
       "explosives",
@@ -103,9 +108,9 @@
       "anger"
     ],
     [
-      "blast",
+      "injured",
       2,
-      "anger"
+      "fear"
     ],
     [
       "fall",
@@ -213,6 +218,26 @@
       "trust"
     ],
     [
+      "shame",
+      1,
+      "fear"
+    ],
+    [
+      "rejects",
+      1,
+      "anger"
+    ],
+    [
+      "explosion",
+      1,
+      "fear"
+    ],
+    [
+      "homes",
+      1,
+      "joy"
+    ],
+    [
       "house",
       1,
       "joy"
@@ -271,16 +296,6 @@
       "young",
       1,
       "surprise"
-    ],
-    [
-      "explosion",
-      1,
-      "fear"
-    ],
-    [
-      "homes",
-      1,
-      "joy"
     ],
     [
       "attempting",
@@ -361,31 +376,16 @@
       "bombing",
       1,
       "anger"
-    ],
-    [
-      "accused",
-      1,
-      "anger"
-    ],
-    [
-      "book",
-      1,
-      "trust"
-    ],
-    [
-      "account",
-      1,
-      "trust"
     ]
   ],
   "emotion_totals": {
     "joy": 33,
-    "trust": 66,
-    "fear": 36,
+    "trust": 64,
+    "fear": 37,
     "surprise": 12,
-    "sadness": 10,
+    "sadness": 9,
     "disgust": 6,
-    "anger": 83,
+    "anger": 84,
     "anticipation": 33
   }
 }
