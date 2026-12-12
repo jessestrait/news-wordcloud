@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T13:20:27.189Z",
+  "generated_at": "2026-12-12T13:35:29.778Z",
   "article_count": 50,
   "top_words": [
     [
@@ -218,21 +218,6 @@
       "trust"
     ],
     [
-      "house",
-      1,
-      "joy"
-    ],
-    [
-      "damaged",
-      1,
-      "anger"
-    ],
-    [
-      "official",
-      1,
-      "trust"
-    ],
-    [
       "authorities",
       1,
       "trust"
@@ -376,16 +361,31 @@
       "bombing",
       1,
       "anger"
+    ],
+    [
+      "accused",
+      1,
+      "anger"
+    ],
+    [
+      "book",
+      1,
+      "trust"
+    ],
+    [
+      "account",
+      1,
+      "trust"
     ]
   ],
   "emotion_totals": {
-    "joy": 33,
-    "trust": 64,
+    "joy": 32,
+    "trust": 63,
     "fear": 37,
     "surprise": 12,
     "sadness": 9,
     "disgust": 6,
-    "anger": 84,
+    "anger": 83,
     "anticipation": 33
   }
 }
