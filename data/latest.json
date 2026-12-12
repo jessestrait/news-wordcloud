@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T10:49:04.443Z",
+  "generated_at": "2026-12-12T11:04:06.762Z",
   "article_count": 50,
   "top_words": [
     [
@@ -13,9 +13,9 @@
       "anger"
     ],
     [
-      "strike",
+      "people",
       6,
-      "anger"
+      "trust"
     ],
     [
       "power",
@@ -33,9 +33,9 @@
       "trust"
     ],
     [
-      "people",
-      4,
-      "trust"
+      "strike",
+      5,
+      "anger"
     ],
     [
       "world",
@@ -88,7 +88,7 @@
       "anger"
     ],
     [
-      "home",
+      "victory",
       3,
       "joy"
     ],
@@ -103,14 +103,14 @@
       "anger"
     ],
     [
+      "homes",
+      2,
+      "joy"
+    ],
+    [
       "injures",
       2,
       "anger"
-    ],
-    [
-      "deal",
-      2,
-      "surprise"
     ],
     [
       "fall",
@@ -203,11 +203,6 @@
       "joy"
     ],
     [
-      "victory",
-      2,
-      "joy"
-    ],
-    [
       "hit",
       2,
       "anger"
@@ -226,6 +221,21 @@
       "chancellor",
       2,
       "trust"
+    ],
+    [
+      "older",
+      1,
+      "sadness"
+    ],
+    [
+      "impossible",
+      1,
+      "sadness"
+    ],
+    [
+      "young",
+      1,
+      "surprise"
     ],
     [
       "injured",
@@ -276,6 +286,11 @@
       "seeking",
       1,
       "anticipation"
+    ],
+    [
+      "deal",
+      1,
+      "surprise"
     ],
     [
       "praises",
@@ -361,31 +376,16 @@
       "accused",
       1,
       "anger"
-    ],
-    [
-      "book",
-      1,
-      "trust"
-    ],
-    [
-      "account",
-      1,
-      "trust"
-    ],
-    [
-      "doubt",
-      1,
-      "fear"
     ]
   ],
   "emotion_totals": {
-    "joy": 35,
+    "joy": 34,
     "trust": 66,
     "fear": 35,
     "surprise": 12,
-    "sadness": 9,
+    "sadness": 11,
     "disgust": 6,
-    "anger": 84,
-    "anticipation": 36
+    "anger": 83,
+    "anticipation": 34
   }
 }
