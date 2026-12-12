@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T05:01:18.003Z",
+  "generated_at": "2026-12-12T05:16:20.207Z",
   "article_count": 50,
   "top_words": [
     [
@@ -88,6 +88,16 @@
       "joy"
     ],
     [
+      "rising",
+      2,
+      "joy"
+    ],
+    [
+      "public",
+      2,
+      "anticipation"
+    ],
+    [
       "remains",
       2,
       "fear"
@@ -148,17 +158,17 @@
       "sadness"
     ],
     [
-      "media",
-      2,
-      "disgust"
-    ],
-    [
       "threat",
       2,
       "anger"
     ],
     [
       "people",
+      2,
+      "trust"
+    ],
+    [
+      "poll",
       2,
       "trust"
     ],
@@ -196,6 +206,16 @@
       "obituary",
       2,
       "sadness"
+    ],
+    [
+      "david",
+      1,
+      "trust"
+    ],
+    [
+      "marine",
+      1,
+      "trust"
     ],
     [
       "gaza",
@@ -356,36 +376,16 @@
       "guide",
       1,
       "trust"
-    ],
-    [
-      "advancing",
-      1,
-      "fear"
-    ],
-    [
-      "preventing",
-      1,
-      "fear"
-    ],
-    [
-      "expected",
-      1,
-      "anticipation"
-    ],
-    [
-      "battle",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
-    "joy": 31,
-    "trust": 61,
-    "fear": 36,
+    "joy": 32,
+    "trust": 64,
+    "fear": 35,
     "surprise": 11,
     "sadness": 11,
-    "disgust": 7,
-    "anger": 81,
-    "anticipation": 32
+    "disgust": 6,
+    "anger": 80,
+    "anticipation": 33
   }
 }
