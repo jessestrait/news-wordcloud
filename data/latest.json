@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T17:04:39.532Z",
+  "generated_at": "2026-12-13T17:19:41.790Z",
   "article_count": 50,
   "top_words": [
     [
@@ -58,6 +58,11 @@
       "anger"
     ],
     [
+      "public",
+      4,
+      "anticipation"
+    ],
+    [
       "injured",
       4,
       "fear"
@@ -66,11 +71,6 @@
       "government",
       4,
       "fear"
-    ],
-    [
-      "public",
-      4,
-      "anticipation"
     ],
     [
       "trump",
@@ -113,7 +113,7 @@
       "trust"
     ],
     [
-      "death",
+      "mourning",
       2,
       "sadness"
     ],
@@ -123,7 +123,7 @@
       "anger"
     ],
     [
-      "mourning",
+      "death",
       2,
       "sadness"
     ],
@@ -218,6 +218,21 @@
       "trust"
     ],
     [
+      "rescue",
+      1,
+      "surprise"
+    ],
+    [
+      "operation",
+      1,
+      "fear"
+    ],
+    [
+      "continues",
+      1,
+      "trust"
+    ],
+    [
       "fatal",
       1,
       "anger"
@@ -271,21 +286,6 @@
       "examination",
       1,
       "fear"
-    ],
-    [
-      "rescue",
-      1,
-      "surprise"
-    ],
-    [
-      "operation",
-      1,
-      "fear"
-    ],
-    [
-      "continues",
-      1,
-      "trust"
     ],
     [
       "prepares",
