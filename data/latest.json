@@ -1,16 +1,11 @@
 {
-  "generated_at": "2026-12-13T05:59:14.957Z",
+  "generated_at": "2026-12-13T06:14:17.119Z",
   "article_count": 50,
   "top_words": [
     [
       "leader",
       11,
       "trust"
-    ],
-    [
-      "attack",
-      7,
-      "anger"
     ],
     [
       "war",
@@ -23,19 +18,14 @@
       "trust"
     ],
     [
-      "killed",
+      "attack",
       5,
-      "fear"
+      "anger"
     ],
     [
       "kill",
       5,
       "fear"
-    ],
-    [
-      "president",
-      5,
-      "trust"
     ],
     [
       "power",
@@ -63,8 +53,23 @@
       "anticipation"
     ],
     [
+      "killed",
+      4,
+      "fear"
+    ],
+    [
+      "president",
+      4,
+      "trust"
+    ],
+    [
       "strike",
       4,
+      "anger"
+    ],
+    [
+      "gaza",
+      3,
       "anger"
     ],
     [
@@ -93,6 +98,16 @@
       "trust"
     ],
     [
+      "hope",
+      2,
+      "surprise"
+    ],
+    [
+      "violence",
+      2,
+      "anger"
+    ],
+    [
       "blast",
       2,
       "anger"
@@ -116,11 +131,6 @@
       "trade",
       2,
       "trust"
-    ],
-    [
-      "gaza",
-      2,
-      "anger"
     ],
     [
       "baby",
@@ -183,11 +193,6 @@
       "fear"
     ],
     [
-      "incident",
-      2,
-      "surprise"
-    ],
-    [
       "experts",
       2,
       "trust"
@@ -231,6 +236,26 @@
       "military",
       2,
       "fear"
+    ],
+    [
+      "leaves",
+      1,
+      "sadness"
+    ],
+    [
+      "resignation",
+      1,
+      "sadness"
+    ],
+    [
+      "bank",
+      1,
+      "trust"
+    ],
+    [
+      "optimism",
+      1,
+      "surprise"
     ],
     [
       "explosion",
@@ -351,41 +376,16 @@
       "supporters",
       1,
       "joy"
-    ],
-    [
-      "shame",
-      1,
-      "fear"
-    ],
-    [
-      "rejects",
-      1,
-      "anger"
-    ],
-    [
-      "basketball",
-      1,
-      "joy"
-    ],
-    [
-      "team",
-      1,
-      "trust"
-    ],
-    [
-      "series",
-      1,
-      "trust"
     ]
   ],
   "emotion_totals": {
     "joy": 32,
     "trust": 65,
-    "fear": 40,
-    "surprise": 14,
-    "sadness": 12,
+    "fear": 39,
+    "surprise": 15,
+    "sadness": 14,
     "disgust": 6,
-    "anger": 85,
+    "anger": 84,
     "anticipation": 34
   }
 }
