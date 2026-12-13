@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T17:34:59.169Z",
+  "generated_at": "2026-12-13T17:50:01.600Z",
   "article_count": 50,
   "top_words": [
     [
@@ -113,6 +113,11 @@
       "trust"
     ],
     [
+      "rising",
+      2,
+      "joy"
+    ],
+    [
       "mourning",
       2,
       "sadness"
@@ -168,11 +173,6 @@
       "sadness"
     ],
     [
-      "rising",
-      2,
-      "joy"
-    ],
-    [
       "opportunity",
       2,
       "anticipation"
@@ -215,6 +215,16 @@
     [
       "poll",
       2,
+      "trust"
+    ],
+    [
+      "david",
+      1,
+      "trust"
+    ],
+    [
+      "marine",
+      1,
       "trust"
     ],
     [
@@ -366,16 +376,6 @@
       "homes",
       1,
       "joy"
-    ],
-    [
-      "resigns",
-      1,
-      "anger"
-    ],
-    [
-      "failure",
-      1,
-      "fear"
     ]
   ],
   "emotion_totals": {
