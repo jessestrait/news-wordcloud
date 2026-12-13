@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T10:01:15.771Z",
+  "generated_at": "2026-12-13T10:16:18.093Z",
   "article_count": 50,
   "top_words": [
     [
@@ -8,14 +8,14 @@
       "trust"
     ],
     [
+      "kill",
+      6,
+      "fear"
+    ],
+    [
       "war",
       6,
       "anger"
-    ],
-    [
-      "killed",
-      5,
-      "fear"
     ],
     [
       "people",
@@ -38,11 +38,6 @@
       "anger"
     ],
     [
-      "kill",
-      5,
-      "fear"
-    ],
-    [
       "power",
       5,
       "anticipation"
@@ -56,6 +51,11 @@
       "happened",
       4,
       "anticipation"
+    ],
+    [
+      "killed",
+      4,
+      "fear"
     ],
     [
       "president",
@@ -233,6 +233,11 @@
       "anger"
     ],
     [
+      "mourning",
+      1,
+      "sadness"
+    ],
+    [
       "exploring",
       1,
       "anticipation"
@@ -371,11 +376,6 @@
       "surgery",
       1,
       "fear"
-    ],
-    [
-      "father",
-      1,
-      "trust"
     ]
   ],
   "emotion_totals": {
@@ -383,7 +383,7 @@
     "trust": 65,
     "fear": 40,
     "surprise": 16,
-    "sadness": 14,
+    "sadness": 15,
     "disgust": 5,
     "anger": 84,
     "anticipation": 35
