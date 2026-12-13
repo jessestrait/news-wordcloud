@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T10:31:36.965Z",
+  "generated_at": "2026-12-13T10:46:39.138Z",
   "article_count": 50,
   "top_words": [
     [
@@ -8,19 +8,9 @@
       "trust"
     ],
     [
-      "kill",
-      6,
-      "fear"
-    ],
-    [
       "war",
       6,
       "anger"
-    ],
-    [
-      "people",
-      5,
-      "trust"
     ],
     [
       "deal",
@@ -38,6 +28,11 @@
       "anger"
     ],
     [
+      "kill",
+      5,
+      "fear"
+    ],
+    [
       "power",
       5,
       "anticipation"
@@ -46,6 +41,16 @@
       "blast",
       4,
       "anger"
+    ],
+    [
+      "explosive",
+      4,
+      "anger"
+    ],
+    [
+      "people",
+      4,
+      "trust"
     ],
     [
       "happened",
@@ -65,11 +70,6 @@
     [
       "strike",
       4,
-      "anger"
-    ],
-    [
-      "explosives",
-      3,
       "anger"
     ],
     [
@@ -223,9 +223,9 @@
       "joy"
     ],
     [
-      "rubble",
+      "death",
       1,
-      "fear"
+      "sadness"
     ],
     [
       "deadly",
@@ -236,6 +236,11 @@
       "mourning",
       1,
       "sadness"
+    ],
+    [
+      "fatal",
+      1,
+      "anger"
     ],
     [
       "exploring",
@@ -371,21 +376,16 @@
       "emergency",
       1,
       "fear"
-    ],
-    [
-      "surgery",
-      1,
-      "fear"
     ]
   ],
   "emotion_totals": {
     "joy": 30,
-    "trust": 65,
-    "fear": 40,
+    "trust": 64,
+    "fear": 38,
     "surprise": 16,
-    "sadness": 15,
+    "sadness": 16,
     "disgust": 5,
-    "anger": 84,
+    "anger": 86,
     "anticipation": 35
   }
 }
