@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T12:17:26.062Z",
+  "generated_at": "2026-12-13T12:32:28.612Z",
   "article_count": 50,
   "top_words": [
     [
@@ -43,21 +43,6 @@
       "anticipation"
     ],
     [
-      "trump",
-      4,
-      "anger"
-    ],
-    [
-      "government",
-      4,
-      "fear"
-    ],
-    [
-      "injured",
-      4,
-      "fear"
-    ],
-    [
       "blast",
       4,
       "anger"
@@ -66,6 +51,21 @@
       "explosive",
       4,
       "anger"
+    ],
+    [
+      "injured",
+      4,
+      "fear"
+    ],
+    [
+      "trump",
+      4,
+      "anger"
+    ],
+    [
+      "government",
+      4,
+      "fear"
     ],
     [
       "people",
@@ -108,14 +108,14 @@
       "trust"
     ],
     [
-      "violence",
-      2,
-      "anger"
-    ],
-    [
       "death",
       2,
       "sadness"
+    ],
+    [
+      "violence",
+      2,
+      "anger"
     ],
     [
       "break",
@@ -228,6 +228,21 @@
       "joy"
     ],
     [
+      "deadly",
+      1,
+      "anger"
+    ],
+    [
+      "mourning",
+      1,
+      "sadness"
+    ],
+    [
+      "fatal",
+      1,
+      "anger"
+    ],
+    [
       "prepares",
       1,
       "anticipation"
@@ -254,21 +269,6 @@
     ],
     [
       "threaten",
-      1,
-      "anger"
-    ],
-    [
-      "deadly",
-      1,
-      "anger"
-    ],
-    [
-      "mourning",
-      1,
-      "sadness"
-    ],
-    [
-      "fatal",
       1,
       "anger"
     ],
