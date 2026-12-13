@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T12:32:28.612Z",
+  "generated_at": "2026-12-13T12:47:30.915Z",
   "article_count": 50,
   "top_words": [
     [
@@ -11,6 +11,16 @@
       "president",
       7,
       "trust"
+    ],
+    [
+      "blast",
+      5,
+      "anger"
+    ],
+    [
+      "explosive",
+      5,
+      "anger"
     ],
     [
       "attack",
@@ -35,21 +45,6 @@
     [
       "war",
       5,
-      "anger"
-    ],
-    [
-      "power",
-      5,
-      "anticipation"
-    ],
-    [
-      "blast",
-      4,
-      "anger"
-    ],
-    [
-      "explosive",
-      4,
       "anger"
     ],
     [
@@ -88,6 +83,21 @@
       "anger"
     ],
     [
+      "power",
+      4,
+      "anticipation"
+    ],
+    [
+      "death",
+      3,
+      "sadness"
+    ],
+    [
+      "public",
+      3,
+      "anticipation"
+    ],
+    [
       "gaza",
       3,
       "anger"
@@ -108,9 +118,19 @@
       "trust"
     ],
     [
-      "death",
+      "mourning",
       2,
       "sadness"
+    ],
+    [
+      "deadly",
+      2,
+      "anger"
+    ],
+    [
+      "explosion",
+      2,
+      "fear"
     ],
     [
       "violence",
@@ -163,11 +183,6 @@
       "joy"
     ],
     [
-      "public",
-      2,
-      "anticipation"
-    ],
-    [
       "opportunity",
       2,
       "anticipation"
@@ -198,11 +213,6 @@
       "trust"
     ],
     [
-      "exposed",
-      2,
-      "fear"
-    ],
-    [
       "anger",
       2,
       "anger"
@@ -223,19 +233,19 @@
       "joy"
     ],
     [
-      "victory",
-      2,
-      "joy"
+      "rescue",
+      1,
+      "surprise"
     ],
     [
-      "deadly",
+      "operation",
       1,
-      "anger"
+      "fear"
     ],
     [
-      "mourning",
+      "continues",
       1,
-      "sadness"
+      "trust"
     ],
     [
       "fatal",
@@ -333,11 +343,6 @@
       "surprise"
     ],
     [
-      "explosion",
-      1,
-      "fear"
-    ],
-    [
       "homes",
       1,
       "joy"
@@ -371,21 +376,16 @@
       "authorities",
       1,
       "trust"
-    ],
-    [
-      "sabotage",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
-    "joy": 28,
-    "trust": 64,
-    "fear": 40,
-    "surprise": 18,
-    "sadness": 17,
+    "joy": 27,
+    "trust": 65,
+    "fear": 41,
+    "surprise": 19,
+    "sadness": 19,
     "disgust": 5,
-    "anger": 83,
-    "anticipation": 35
+    "anger": 86,
+    "anticipation": 34
   }
 }
