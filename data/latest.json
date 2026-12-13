@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T11:32:03.022Z",
+  "generated_at": "2026-12-13T11:47:05.331Z",
   "article_count": 50,
   "top_words": [
     [
@@ -13,13 +13,8 @@
       "trust"
     ],
     [
-      "war",
-      6,
-      "anger"
-    ],
-    [
       "president",
-      5,
+      6,
       "trust"
     ],
     [
@@ -33,9 +28,19 @@
       "fear"
     ],
     [
+      "war",
+      5,
+      "anger"
+    ],
+    [
       "power",
       5,
       "anticipation"
+    ],
+    [
+      "trump",
+      4,
+      "anger"
     ],
     [
       "blast",
@@ -44,11 +49,6 @@
     ],
     [
       "explosive",
-      4,
-      "anger"
-    ],
-    [
-      "trump",
       4,
       "anger"
     ],
@@ -121,11 +121,6 @@
       "hope",
       2,
       "surprise"
-    ],
-    [
-      "trade",
-      2,
-      "trust"
     ],
     [
       "baby",
@@ -216,6 +211,16 @@
       "victory",
       2,
       "joy"
+    ],
+    [
+      "arrive",
+      1,
+      "anticipation"
+    ],
+    [
+      "invited",
+      1,
+      "surprise"
     ],
     [
       "death",
@@ -313,21 +318,6 @@
       "joy"
     ],
     [
-      "arrive",
-      1,
-      "anticipation"
-    ],
-    [
-      "iran",
-      1,
-      "anger"
-    ],
-    [
-      "tariffs",
-      1,
-      "anger"
-    ],
-    [
       "resigns",
       1,
       "anger"
@@ -376,16 +366,26 @@
       "develop",
       1,
       "anticipation"
+    ],
+    [
+      "saved",
+      1,
+      "joy"
+    ],
+    [
+      "mother",
+      1,
+      "sadness"
     ]
   ],
   "emotion_totals": {
     "joy": 29,
     "trust": 66,
     "fear": 37,
-    "surprise": 17,
+    "surprise": 18,
     "sadness": 17,
     "disgust": 5,
-    "anger": 83,
+    "anger": 80,
     "anticipation": 35
   }
 }
