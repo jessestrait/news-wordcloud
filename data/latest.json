@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-13T04:13:09.367Z",
+  "generated_at": "2026-12-13T04:28:11.445Z",
   "article_count": 50,
   "top_words": [
     [
       "leader",
-      12,
+      11,
       "trust"
     ],
     [
       "attack",
-      8,
+      7,
       "anger"
     ],
     [
-      "president",
-      6,
-      "trust"
+      "war",
+      7,
+      "anger"
     ],
     [
       "world",
@@ -33,24 +33,24 @@
       "fear"
     ],
     [
+      "president",
+      5,
+      "trust"
+    ],
+    [
       "power",
       5,
       "anticipation"
     ],
     [
-      "war",
-      5,
-      "anger"
+      "people",
+      4,
+      "trust"
     ],
     [
       "trump",
       4,
       "anger"
-    ],
-    [
-      "people",
-      4,
-      "trust"
     ],
     [
       "deal",
@@ -149,6 +149,11 @@
     ],
     [
       "public",
+      2,
+      "anticipation"
+    ],
+    [
+      "opportunity",
       2,
       "anticipation"
     ],
@@ -371,21 +376,16 @@
       "series",
       1,
       "trust"
-    ],
-    [
-      "older",
-      1,
-      "sadness"
     ]
   ],
   "emotion_totals": {
-    "joy": 30,
-    "trust": 67,
+    "joy": 32,
+    "trust": 65,
     "fear": 40,
     "surprise": 14,
     "sadness": 12,
     "disgust": 6,
-    "anger": 83,
-    "anticipation": 33
+    "anger": 85,
+    "anticipation": 34
   }
 }
