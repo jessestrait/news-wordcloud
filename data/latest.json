@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T15:03:53.864Z",
+  "generated_at": "2026-12-13T15:18:56.425Z",
   "article_count": 50,
   "top_words": [
     [
@@ -93,11 +93,6 @@
       "anticipation"
     ],
     [
-      "death",
-      3,
-      "sadness"
-    ],
-    [
       "gaza",
       3,
       "anger"
@@ -118,6 +113,11 @@
       "trust"
     ],
     [
+      "death",
+      2,
+      "sadness"
+    ],
+    [
       "deadly",
       2,
       "anger"
@@ -126,16 +126,6 @@
       "mourning",
       2,
       "sadness"
-    ],
-    [
-      "violence",
-      2,
-      "anger"
-    ],
-    [
-      "break",
-      2,
-      "surprise"
     ],
     [
       "explosion",
@@ -233,7 +223,7 @@
       "anger"
     ],
     [
-      "chants",
+      "violent",
       1,
       "anger"
     ],
@@ -363,6 +353,11 @@
       "trust"
     ],
     [
+      "violence",
+      1,
+      "anger"
+    ],
+    [
       "optimism",
       1,
       "surprise"
@@ -376,16 +371,21 @@
       "resigns",
       1,
       "anger"
+    ],
+    [
+      "failure",
+      1,
+      "fear"
     ]
   ],
   "emotion_totals": {
     "joy": 25,
     "trust": 66,
     "fear": 44,
-    "surprise": 19,
-    "sadness": 19,
+    "surprise": 18,
+    "sadness": 18,
     "disgust": 4,
-    "anger": 88,
+    "anger": 87,
     "anticipation": 36
   }
 }
