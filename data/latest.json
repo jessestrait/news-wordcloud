@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T08:30:23.754Z",
+  "generated_at": "2026-12-13T08:45:26.142Z",
   "article_count": 50,
   "top_words": [
     [
@@ -9,8 +9,13 @@
     ],
     [
       "war",
-      7,
+      6,
       "anger"
+    ],
+    [
+      "deal",
+      5,
+      "surprise"
     ],
     [
       "world",
@@ -38,16 +43,6 @@
       "trust"
     ],
     [
-      "trump",
-      4,
-      "anger"
-    ],
-    [
-      "deal",
-      4,
-      "surprise"
-    ],
-    [
       "happened",
       4,
       "anticipation"
@@ -73,6 +68,11 @@
       "anger"
     ],
     [
+      "trump",
+      3,
+      "anger"
+    ],
+    [
       "killing",
       3,
       "anger"
@@ -93,9 +93,9 @@
       "fear"
     ],
     [
-      "show",
-      3,
-      "trust"
+      "young",
+      2,
+      "surprise"
     ],
     [
       "hope",
@@ -173,11 +173,6 @@
       "fear"
     ],
     [
-      "vote",
-      2,
-      "anger"
-    ],
-    [
       "insane",
       2,
       "anger"
@@ -208,9 +203,9 @@
       "anger"
     ],
     [
-      "threat",
+      "show",
       2,
-      "anger"
+      "trust"
     ],
     [
       "poll",
@@ -233,9 +228,29 @@
       "trust"
     ],
     [
-      "military",
-      2,
+      "exploring",
+      1,
+      "anticipation"
+    ],
+    [
+      "youth",
+      1,
+      "anger"
+    ],
+    [
+      "exclusion",
+      1,
       "fear"
+    ],
+    [
+      "restrictions",
+      1,
+      "anger"
+    ],
+    [
+      "agreement",
+      1,
+      "trust"
     ],
     [
       "leaves",
@@ -361,31 +376,16 @@
       "separatist",
       1,
       "anger"
-    ],
-    [
-      "exile",
-      1,
-      "anger"
-    ],
-    [
-      "carles",
-      1,
-      "trust"
-    ],
-    [
-      "supporters",
-      1,
-      "joy"
     ]
   ],
   "emotion_totals": {
-    "joy": 32,
+    "joy": 30,
     "trust": 65,
     "fear": 39,
-    "surprise": 15,
+    "surprise": 17,
     "sadness": 14,
     "disgust": 6,
-    "anger": 84,
-    "anticipation": 34
+    "anger": 81,
+    "anticipation": 35
   }
 }
