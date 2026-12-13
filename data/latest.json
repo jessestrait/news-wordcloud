@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T01:11:31.346Z",
+  "generated_at": "2026-12-13T01:26:33.187Z",
   "article_count": 50,
   "top_words": [
     [
@@ -43,6 +43,11 @@
       "anger"
     ],
     [
+      "people",
+      4,
+      "trust"
+    ],
+    [
       "deal",
       4,
       "surprise"
@@ -51,11 +56,6 @@
       "happened",
       4,
       "anticipation"
-    ],
-    [
-      "people",
-      4,
-      "trust"
     ],
     [
       "strike",
@@ -93,6 +93,21 @@
       "trust"
     ],
     [
+      "blast",
+      2,
+      "anger"
+    ],
+    [
+      "explosives",
+      2,
+      "anger"
+    ],
+    [
+      "injured",
+      2,
+      "fear"
+    ],
+    [
       "iran",
       2,
       "anger"
@@ -103,16 +118,6 @@
       "trust"
     ],
     [
-      "injured",
-      2,
-      "fear"
-    ],
-    [
-      "explosives",
-      2,
-      "anger"
-    ],
-    [
       "gaza",
       2,
       "anger"
@@ -121,11 +126,6 @@
       "baby",
       2,
       "joy"
-    ],
-    [
-      "blast",
-      2,
-      "anger"
     ],
     [
       "green",
@@ -231,6 +231,16 @@
       "military",
       2,
       "fear"
+    ],
+    [
+      "explosion",
+      1,
+      "fear"
+    ],
+    [
+      "homes",
+      1,
+      "joy"
     ],
     [
       "arrive",
@@ -339,16 +349,6 @@
     ],
     [
       "supporters",
-      1,
-      "joy"
-    ],
-    [
-      "explosion",
-      1,
-      "fear"
-    ],
-    [
-      "homes",
       1,
       "joy"
     ],
