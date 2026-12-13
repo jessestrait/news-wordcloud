@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T11:47:05.331Z",
+  "generated_at": "2026-12-13T12:02:07.721Z",
   "article_count": 50,
   "top_words": [
     [
@@ -16,6 +16,11 @@
       "president",
       6,
       "trust"
+    ],
+    [
+      "attack",
+      5,
+      "anger"
     ],
     [
       "deal",
@@ -38,9 +43,14 @@
       "anticipation"
     ],
     [
-      "trump",
+      "government",
       4,
-      "anger"
+      "fear"
+    ],
+    [
+      "injured",
+      4,
+      "fear"
     ],
     [
       "blast",
@@ -49,6 +59,11 @@
     ],
     [
       "explosive",
+      4,
+      "anger"
+    ],
+    [
+      "trump",
       4,
       "anger"
     ],
@@ -68,19 +83,9 @@
       "fear"
     ],
     [
-      "attack",
-      4,
-      "anger"
-    ],
-    [
       "strike",
       4,
       "anger"
-    ],
-    [
-      "injured",
-      3,
-      "fear"
     ],
     [
       "gaza",
@@ -103,9 +108,19 @@
       "trust"
     ],
     [
-      "government",
-      3,
-      "fear"
+      "violence",
+      2,
+      "anger"
+    ],
+    [
+      "death",
+      2,
+      "sadness"
+    ],
+    [
+      "break",
+      2,
+      "surprise"
     ],
     [
       "game",
@@ -213,19 +228,24 @@
       "joy"
     ],
     [
-      "arrive",
+      "chants",
       1,
-      "anticipation"
+      "anger"
     ],
     [
-      "invited",
+      "anti",
       1,
-      "surprise"
+      "anger"
     ],
     [
-      "death",
+      "police",
       1,
-      "sadness"
+      "fear"
+    ],
+    [
+      "threaten",
+      1,
+      "anger"
     ],
     [
       "deadly",
@@ -241,6 +261,16 @@
       "fatal",
       1,
       "anger"
+    ],
+    [
+      "arrive",
+      1,
+      "anticipation"
+    ],
+    [
+      "invited",
+      1,
+      "surprise"
     ],
     [
       "reality",
@@ -298,11 +328,6 @@
       "trust"
     ],
     [
-      "violence",
-      1,
-      "anger"
-    ],
-    [
       "optimism",
       1,
       "surprise"
@@ -351,41 +376,16 @@
       "sabotage",
       1,
       "anger"
-    ],
-    [
-      "debt",
-      1,
-      "sadness"
-    ],
-    [
-      "officials",
-      1,
-      "trust"
-    ],
-    [
-      "develop",
-      1,
-      "anticipation"
-    ],
-    [
-      "saved",
-      1,
-      "joy"
-    ],
-    [
-      "mother",
-      1,
-      "sadness"
     ]
   ],
   "emotion_totals": {
-    "joy": 29,
-    "trust": 66,
-    "fear": 37,
+    "joy": 28,
+    "trust": 65,
+    "fear": 40,
     "surprise": 18,
     "sadness": 17,
     "disgust": 5,
-    "anger": 80,
+    "anger": 83,
     "anticipation": 35
   }
 }
