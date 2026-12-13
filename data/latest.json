@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T15:49:15.698Z",
+  "generated_at": "2026-12-13T16:04:17.893Z",
   "article_count": 50,
   "top_words": [
     [
@@ -18,9 +18,14 @@
       "anger"
     ],
     [
-      "explosive",
+      "explosives",
       5,
       "anger"
+    ],
+    [
+      "happened",
+      5,
+      "anticipation"
     ],
     [
       "attack",
@@ -76,11 +81,6 @@
       "people",
       4,
       "trust"
-    ],
-    [
-      "happened",
-      4,
-      "anticipation"
     ],
     [
       "strike",
@@ -386,6 +386,6 @@
     "sadness": 18,
     "disgust": 4,
     "anger": 87,
-    "anticipation": 36
+    "anticipation": 37
   }
 }
