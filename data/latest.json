@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T09:15:52.734Z",
+  "generated_at": "2026-12-13T09:30:55.070Z",
   "article_count": 50,
   "top_words": [
     [
@@ -11,6 +11,16 @@
       "war",
       6,
       "anger"
+    ],
+    [
+      "killed",
+      5,
+      "fear"
+    ],
+    [
+      "people",
+      5,
+      "trust"
     ],
     [
       "deal",
@@ -38,19 +48,14 @@
       "anticipation"
     ],
     [
-      "people",
+      "blast",
       4,
-      "trust"
+      "anger"
     ],
     [
       "happened",
       4,
       "anticipation"
-    ],
-    [
-      "killed",
-      4,
-      "fear"
     ],
     [
       "president",
@@ -61,6 +66,16 @@
       "strike",
       4,
       "anger"
+    ],
+    [
+      "explosives",
+      3,
+      "anger"
+    ],
+    [
+      "injured",
+      3,
+      "fear"
     ],
     [
       "gaza",
@@ -106,21 +121,6 @@
       "violence",
       2,
       "anger"
-    ],
-    [
-      "blast",
-      2,
-      "anger"
-    ],
-    [
-      "explosives",
-      2,
-      "anger"
-    ],
-    [
-      "injured",
-      2,
-      "fear"
     ],
     [
       "iran",
@@ -223,9 +223,14 @@
       "joy"
     ],
     [
-      "suggest",
-      2,
-      "trust"
+      "rubble",
+      1,
+      "fear"
+    ],
+    [
+      "deadly",
+      1,
+      "anger"
     ],
     [
       "exploring",
@@ -371,21 +376,16 @@
       "father",
       1,
       "trust"
-    ],
-    [
-      "separatist",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
     "joy": 30,
     "trust": 65,
-    "fear": 39,
-    "surprise": 17,
+    "fear": 40,
+    "surprise": 16,
     "sadness": 14,
-    "disgust": 6,
-    "anger": 81,
+    "disgust": 5,
+    "anger": 84,
     "anticipation": 35
   }
 }
