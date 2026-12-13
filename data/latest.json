@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T13:02:48.480Z",
+  "generated_at": "2026-12-13T13:17:50.843Z",
   "article_count": 50,
   "top_words": [
     [
@@ -11,6 +11,11 @@
       "president",
       7,
       "trust"
+    ],
+    [
+      "attack",
+      5,
+      "anger"
     ],
     [
       "blast",
@@ -26,11 +31,6 @@
       "killed",
       5,
       "fear"
-    ],
-    [
-      "attack",
-      5,
-      "anger"
     ],
     [
       "world",
@@ -53,6 +53,11 @@
       "anger"
     ],
     [
+      "government",
+      4,
+      "fear"
+    ],
+    [
       "injured",
       4,
       "fear"
@@ -66,11 +71,6 @@
       "trump",
       4,
       "anger"
-    ],
-    [
-      "government",
-      4,
-      "fear"
     ],
     [
       "people",
@@ -118,6 +118,16 @@
       "trust"
     ],
     [
+      "violence",
+      2,
+      "anger"
+    ],
+    [
+      "break",
+      2,
+      "surprise"
+    ],
+    [
       "deadly",
       2,
       "anger"
@@ -131,16 +141,6 @@
       "explosion",
       2,
       "fear"
-    ],
-    [
-      "violence",
-      2,
-      "anger"
-    ],
-    [
-      "break",
-      2,
-      "surprise"
     ],
     [
       "game",
@@ -228,6 +228,26 @@
       "trust"
     ],
     [
+      "chants",
+      1,
+      "anger"
+    ],
+    [
+      "anti",
+      1,
+      "anger"
+    ],
+    [
+      "police",
+      1,
+      "fear"
+    ],
+    [
+      "threaten",
+      1,
+      "anger"
+    ],
+    [
       "fatal",
       1,
       "anger"
@@ -286,26 +306,6 @@
       "invited",
       1,
       "surprise"
-    ],
-    [
-      "chants",
-      1,
-      "anger"
-    ],
-    [
-      "anti",
-      1,
-      "anger"
-    ],
-    [
-      "police",
-      1,
-      "fear"
-    ],
-    [
-      "threaten",
-      1,
-      "anger"
     ],
     [
       "reality",
