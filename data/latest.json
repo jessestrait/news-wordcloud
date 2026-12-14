@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-14T01:24:10.582Z",
+  "generated_at": "2026-12-14T01:39:13.020Z",
   "article_count": 50,
   "top_words": [
     [
       "leader",
-      13,
+      14,
       "trust"
     ],
     [
@@ -73,14 +73,14 @@
       "fear"
     ],
     [
-      "people",
-      4,
-      "trust"
-    ],
-    [
       "strike",
       4,
       "anger"
+    ],
+    [
+      "dies",
+      3,
+      "fear"
     ],
     [
       "public",
@@ -96,6 +96,11 @@
       "gaza",
       3,
       "anger"
+    ],
+    [
+      "people",
+      3,
+      "trust"
     ],
     [
       "killing",
@@ -116,6 +121,11 @@
       "power",
       3,
       "anticipation"
+    ],
+    [
+      "father",
+      2,
+      "trust"
     ],
     [
       "invited",
@@ -193,14 +203,14 @@
       "anger"
     ],
     [
-      "dies",
-      2,
-      "fear"
-    ],
-    [
       "experts",
       2,
       "trust"
+    ],
+    [
+      "force",
+      1,
+      "anger"
     ],
     [
       "warns",
@@ -366,26 +376,16 @@
       "violence",
       1,
       "anger"
-    ],
-    [
-      "optimism",
-      1,
-      "surprise"
-    ],
-    [
-      "homes",
-      1,
-      "joy"
     ]
   ],
   "emotion_totals": {
     "joy": 23,
-    "trust": 65,
-    "fear": 43,
+    "trust": 66,
+    "fear": 44,
     "surprise": 21,
     "sadness": 18,
     "disgust": 4,
-    "anger": 85,
+    "anger": 86,
     "anticipation": 35
   }
 }
