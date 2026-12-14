@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T08:43:11.068Z",
+  "generated_at": "2026-12-14T08:58:13.270Z",
   "article_count": 50,
   "top_words": [
     [
@@ -11,6 +11,11 @@
       "trump",
       7,
       "anger"
+    ],
+    [
+      "president",
+      6,
+      "trust"
     ],
     [
       "war",
@@ -36,11 +41,6 @@
       "injured",
       5,
       "fear"
-    ],
-    [
-      "president",
-      5,
-      "trust"
     ],
     [
       "blast",
@@ -81,6 +81,11 @@
       "strike",
       4,
       "anger"
+    ],
+    [
+      "invited",
+      3,
+      "surprise"
     ],
     [
       "system",
@@ -141,11 +146,6 @@
       "father",
       2,
       "trust"
-    ],
-    [
-      "invited",
-      2,
-      "surprise"
     ],
     [
       "mourning",
@@ -380,12 +380,12 @@
   ],
   "emotion_totals": {
     "joy": 22,
-    "trust": 64,
+    "trust": 65,
     "fear": 51,
-    "surprise": 21,
+    "surprise": 22,
     "sadness": 17,
     "disgust": 2,
     "anger": 93,
-    "anticipation": 31
+    "anticipation": 30
   }
 }
