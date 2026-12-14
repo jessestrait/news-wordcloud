@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T06:11:45.987Z",
+  "generated_at": "2026-12-14T06:26:48.402Z",
   "article_count": 50,
   "top_words": [
     [
@@ -21,6 +21,11 @@
       "deal",
       6,
       "surprise"
+    ],
+    [
+      "kill",
+      6,
+      "fear"
     ],
     [
       "injured",
@@ -51,11 +56,6 @@
       "world",
       5,
       "trust"
-    ],
-    [
-      "kill",
-      5,
-      "fear"
     ],
     [
       "people",
@@ -91,11 +91,6 @@
       "experts",
       3,
       "trust"
-    ],
-    [
-      "death",
-      3,
-      "sadness"
     ],
     [
       "dies",
@@ -159,6 +154,11 @@
     ],
     [
       "mourning",
+      2,
+      "sadness"
+    ],
+    [
+      "death",
       2,
       "sadness"
     ],
@@ -381,9 +381,9 @@
   "emotion_totals": {
     "joy": 22,
     "trust": 63,
-    "fear": 48,
+    "fear": 49,
     "surprise": 21,
-    "sadness": 18,
+    "sadness": 17,
     "disgust": 2,
     "anger": 92,
     "anticipation": 32
