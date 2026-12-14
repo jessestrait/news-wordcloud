@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T22:50:53.487Z",
+  "generated_at": "2026-12-14T23:05:55.950Z",
   "article_count": 50,
   "top_words": [
     [
@@ -223,6 +223,16 @@
       "fear"
     ],
     [
+      "challenge",
+      1,
+      "anger"
+    ],
+    [
+      "crucial",
+      1,
+      "trust"
+    ],
+    [
       "criticism",
       1,
       "anger"
@@ -251,16 +261,6 @@
       "destruction",
       1,
       "anger"
-    ],
-    [
-      "challenge",
-      1,
-      "anger"
-    ],
-    [
-      "crucial",
-      1,
-      "trust"
     ],
     [
       "devastated",
