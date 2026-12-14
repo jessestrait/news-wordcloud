@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T17:17:58.514Z",
+  "generated_at": "2026-12-14T17:33:00.917Z",
   "article_count": 50,
   "top_words": [
     [
@@ -8,14 +8,14 @@
       "trust"
     ],
     [
-      "deal",
-      8,
-      "surprise"
-    ],
-    [
       "trump",
       8,
       "anger"
+    ],
+    [
+      "deal",
+      8,
+      "surprise"
     ],
     [
       "president",
@@ -23,7 +23,17 @@
       "trust"
     ],
     [
+      "killed",
+      6,
+      "fear"
+    ],
+    [
       "war",
+      6,
+      "anger"
+    ],
+    [
+      "blast",
       6,
       "anger"
     ],
@@ -38,16 +48,6 @@
       "sadness"
     ],
     [
-      "killed",
-      5,
-      "fear"
-    ],
-    [
-      "blast",
-      5,
-      "anger"
-    ],
-    [
       "explosives",
       5,
       "anger"
@@ -59,6 +59,16 @@
     ],
     [
       "world",
+      4,
+      "trust"
+    ],
+    [
+      "deadly",
+      4,
+      "anger"
+    ],
+    [
+      "people",
       4,
       "trust"
     ],
@@ -108,29 +118,34 @@
       "trust"
     ],
     [
-      "deadly",
-      3,
-      "anger"
-    ],
-    [
-      "dies",
-      3,
-      "fear"
-    ],
-    [
       "public",
       3,
       "anticipation"
     ],
     [
-      "people",
+      "explosion",
       3,
-      "trust"
+      "fear"
     ],
     [
       "seek",
       3,
       "anticipation"
+    ],
+    [
+      "homes",
+      2,
+      "joy"
+    ],
+    [
+      "police",
+      2,
+      "fear"
+    ],
+    [
+      "continues",
+      2,
+      "trust"
     ],
     [
       "agreement",
@@ -168,6 +183,11 @@
       "trust"
     ],
     [
+      "dies",
+      2,
+      "fear"
+    ],
+    [
       "invited",
       2,
       "surprise"
@@ -176,11 +196,6 @@
       "mourning",
       2,
       "sadness"
-    ],
-    [
-      "explosion",
-      2,
-      "fear"
     ],
     [
       "game",
@@ -218,16 +233,6 @@
       "anger"
     ],
     [
-      "global",
-      1,
-      "anticipation"
-    ],
-    [
-      "challenge",
-      1,
-      "anger"
-    ],
-    [
       "addresses",
       1,
       "anticipation"
@@ -236,6 +241,31 @@
       "peace",
       1,
       "joy"
+    ],
+    [
+      "devastated",
+      1,
+      "anger"
+    ],
+    [
+      "escort",
+      1,
+      "trust"
+    ],
+    [
+      "investigation",
+      1,
+      "anticipation"
+    ],
+    [
+      "global",
+      1,
+      "anticipation"
+    ],
+    [
+      "challenge",
+      1,
+      "anger"
     ],
     [
       "approves",
@@ -346,46 +376,16 @@
       "exposes",
       1,
       "fear"
-    ],
-    [
-      "legal",
-      1,
-      "trust"
-    ],
-    [
-      "earthquake",
-      1,
-      "anger"
-    ],
-    [
-      "rubble",
-      1,
-      "fear"
-    ],
-    [
-      "quake",
-      1,
-      "fear"
-    ],
-    [
-      "graves",
-      1,
-      "fear"
-    ],
-    [
-      "mafia",
-      1,
-      "fear"
     ]
   ],
   "emotion_totals": {
     "joy": 23,
-    "trust": 61,
-    "fear": 52,
+    "trust": 64,
+    "fear": 54,
     "surprise": 24,
-    "sadness": 18,
+    "sadness": 17,
     "disgust": 1,
-    "anger": 97,
-    "anticipation": 30
+    "anger": 98,
+    "anticipation": 31
   }
 }
