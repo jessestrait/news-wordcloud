@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T18:03:21.398Z",
+  "generated_at": "2026-12-14T18:18:23.784Z",
   "article_count": 50,
   "top_words": [
     [
@@ -18,14 +18,14 @@
       "anger"
     ],
     [
-      "attack",
-      6,
-      "anger"
-    ],
-    [
       "killed",
       6,
       "fear"
+    ],
+    [
+      "attack",
+      6,
+      "anger"
     ],
     [
       "war",
@@ -58,17 +58,17 @@
       "anger"
     ],
     [
-      "world",
-      4,
-      "trust"
-    ],
-    [
       "deadly",
       4,
       "anger"
     ],
     [
       "people",
+      4,
+      "trust"
+    ],
+    [
+      "world",
       4,
       "trust"
     ],
@@ -133,11 +133,6 @@
       "anticipation"
     ],
     [
-      "peace",
-      2,
-      "joy"
-    ],
-    [
       "homes",
       2,
       "joy"
@@ -151,6 +146,11 @@
       "continues",
       2,
       "trust"
+    ],
+    [
+      "peace",
+      2,
+      "joy"
     ],
     [
       "inquiry",
@@ -228,6 +228,41 @@
       "anger"
     ],
     [
+      "devastated",
+      1,
+      "anger"
+    ],
+    [
+      "escort",
+      1,
+      "trust"
+    ],
+    [
+      "wearing",
+      1,
+      "trust"
+    ],
+    [
+      "investigation",
+      1,
+      "anticipation"
+    ],
+    [
+      "denies",
+      1,
+      "anger"
+    ],
+    [
+      "invasion",
+      1,
+      "anger"
+    ],
+    [
+      "achieved",
+      1,
+      "joy"
+    ],
+    [
       "academic",
       1,
       "trust"
@@ -256,36 +291,6 @@
       "threat",
       1,
       "anger"
-    ],
-    [
-      "denies",
-      1,
-      "anger"
-    ],
-    [
-      "invasion",
-      1,
-      "anger"
-    ],
-    [
-      "achieved",
-      1,
-      "joy"
-    ],
-    [
-      "devastated",
-      1,
-      "anger"
-    ],
-    [
-      "escort",
-      1,
-      "trust"
-    ],
-    [
-      "investigation",
-      1,
-      "anticipation"
     ],
     [
       "challenge",
@@ -371,16 +376,11 @@
       "ruling",
       1,
       "fear"
-    ],
-    [
-      "row",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
     "joy": 26,
-    "trust": 64,
+    "trust": 65,
     "fear": 53,
     "surprise": 26,
     "sadness": 17,
