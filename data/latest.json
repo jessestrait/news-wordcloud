@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T17:02:56.413Z",
+  "generated_at": "2026-12-14T17:17:58.514Z",
   "article_count": 50,
   "top_words": [
     [
@@ -8,14 +8,14 @@
       "trust"
     ],
     [
-      "trump",
-      8,
-      "anger"
-    ],
-    [
       "deal",
       8,
       "surprise"
+    ],
+    [
+      "trump",
+      8,
+      "anger"
     ],
     [
       "president",
@@ -218,16 +218,6 @@
       "anger"
     ],
     [
-      "addresses",
-      1,
-      "anticipation"
-    ],
-    [
-      "peace",
-      1,
-      "joy"
-    ],
-    [
       "global",
       1,
       "anticipation"
@@ -236,6 +226,16 @@
       "challenge",
       1,
       "anger"
+    ],
+    [
+      "addresses",
+      1,
+      "anticipation"
+    ],
+    [
+      "peace",
+      1,
+      "joy"
     ],
     [
       "approves",
