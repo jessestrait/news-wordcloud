@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T15:32:04.601Z",
+  "generated_at": "2026-12-14T15:47:07.003Z",
   "article_count": 50,
   "top_words": [
     [
@@ -58,6 +58,11 @@
       "anger"
     ],
     [
+      "happened",
+      4,
+      "anticipation"
+    ],
+    [
       "government",
       4,
       "fear"
@@ -109,11 +114,6 @@
     ],
     [
       "public",
-      3,
-      "anticipation"
-    ],
-    [
-      "happened",
       3,
       "anticipation"
     ],
@@ -386,6 +386,6 @@
     "sadness": 18,
     "disgust": 1,
     "anger": 97,
-    "anticipation": 30
+    "anticipation": 31
   }
 }
