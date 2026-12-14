@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T12:30:16.215Z",
+  "generated_at": "2026-12-14T12:45:18.789Z",
   "article_count": 50,
   "top_words": [
     [
@@ -218,6 +218,11 @@
       "anger"
     ],
     [
+      "focus",
+      1,
+      "trust"
+    ],
+    [
       "ruling",
       1,
       "fear"
@@ -259,11 +264,6 @@
     ],
     [
       "legal",
-      1,
-      "trust"
-    ],
-    [
-      "focus",
       1,
       "trust"
     ],
