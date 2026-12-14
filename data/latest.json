@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T11:59:53.329Z",
+  "generated_at": "2026-12-14T12:14:55.777Z",
   "article_count": 50,
   "top_words": [
     [
@@ -33,11 +33,6 @@
       "fear"
     ],
     [
-      "injured",
-      5,
-      "fear"
-    ],
-    [
       "blast",
       5,
       "anger"
@@ -53,14 +48,14 @@
       "trust"
     ],
     [
-      "people",
-      4,
-      "trust"
-    ],
-    [
       "happened",
       4,
       "anticipation"
+    ],
+    [
+      "injured",
+      4,
+      "fear"
     ],
     [
       "attack",
@@ -116,6 +111,11 @@
       "gaza",
       3,
       "anger"
+    ],
+    [
+      "people",
+      3,
+      "trust"
     ],
     [
       "seek",
@@ -218,6 +218,21 @@
       "anger"
     ],
     [
+      "earthquake",
+      1,
+      "anger"
+    ],
+    [
+      "rubble",
+      1,
+      "fear"
+    ],
+    [
+      "quake",
+      1,
+      "fear"
+    ],
+    [
       "focus",
       1,
       "trust"
@@ -231,6 +246,16 @@
       "mafia",
       1,
       "fear"
+    ],
+    [
+      "birthplace",
+      1,
+      "anger"
+    ],
+    [
+      "mob",
+      1,
+      "anger"
     ],
     [
       "ceremony",
@@ -318,16 +343,6 @@
       "trust"
     ],
     [
-      "earthquake",
-      1,
-      "anger"
-    ],
-    [
-      "quake",
-      1,
-      "fear"
-    ],
-    [
       "force",
       1,
       "anger"
@@ -361,30 +376,15 @@
       "polls",
       1,
       "trust"
-    ],
-    [
-      "rescue",
-      1,
-      "surprise"
-    ],
-    [
-      "operation",
-      1,
-      "fear"
-    ],
-    [
-      "continues",
-      1,
-      "trust"
     ]
   ],
   "emotion_totals": {
     "joy": 20,
-    "trust": 65,
+    "trust": 64,
     "fear": 49,
     "surprise": 22,
     "sadness": 17,
-    "anger": 89,
+    "anger": 91,
     "anticipation": 32
   }
 }
