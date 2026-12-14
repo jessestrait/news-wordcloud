@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T16:47:54.020Z",
+  "generated_at": "2026-12-14T17:02:56.413Z",
   "article_count": 50,
   "top_words": [
     [
@@ -13,14 +13,14 @@
       "anger"
     ],
     [
-      "president",
-      7,
-      "trust"
+      "deal",
+      8,
+      "surprise"
     ],
     [
-      "deal",
-      7,
-      "surprise"
+      "president",
+      6,
+      "trust"
     ],
     [
       "war",
@@ -83,6 +83,11 @@
       "fear"
     ],
     [
+      "hope",
+      4,
+      "surprise"
+    ],
+    [
       "strike",
       4,
       "anger"
@@ -108,11 +113,6 @@
       "anger"
     ],
     [
-      "experts",
-      3,
-      "trust"
-    ],
-    [
       "dies",
       3,
       "fear"
@@ -123,11 +123,6 @@
       "anticipation"
     ],
     [
-      "hope",
-      3,
-      "surprise"
-    ],
-    [
       "people",
       3,
       "trust"
@@ -136,6 +131,11 @@
       "seek",
       3,
       "anticipation"
+    ],
+    [
+      "agreement",
+      2,
+      "trust"
     ],
     [
       "inquiry",
@@ -156,6 +156,11 @@
       "violent",
       2,
       "anger"
+    ],
+    [
+      "experts",
+      2,
+      "trust"
     ],
     [
       "father",
@@ -213,9 +218,24 @@
       "anger"
     ],
     [
+      "addresses",
+      1,
+      "anticipation"
+    ],
+    [
       "peace",
       1,
       "joy"
+    ],
+    [
+      "global",
+      1,
+      "anticipation"
+    ],
+    [
+      "challenge",
+      1,
+      "anger"
     ],
     [
       "approves",
@@ -356,36 +376,16 @@
       "mafia",
       1,
       "fear"
-    ],
-    [
-      "birthplace",
-      1,
-      "anger"
-    ],
-    [
-      "mob",
-      1,
-      "anger"
-    ],
-    [
-      "ceremony",
-      1,
-      "surprise"
-    ],
-    [
-      "airport",
-      1,
-      "anticipation"
     ]
   ],
   "emotion_totals": {
     "joy": 23,
-    "trust": 62,
+    "trust": 61,
     "fear": 52,
-    "surprise": 22,
+    "surprise": 24,
     "sadness": 18,
     "disgust": 1,
-    "anger": 98,
-    "anticipation": 31
+    "anger": 97,
+    "anticipation": 30
   }
 }
