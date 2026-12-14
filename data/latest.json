@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T11:29:48.287Z",
+  "generated_at": "2026-12-14T11:44:50.563Z",
   "article_count": 50,
   "top_words": [
     [
@@ -218,6 +218,11 @@
       "anger"
     ],
     [
+      "focus",
+      1,
+      "trust"
+    ],
+    [
       "graves",
       1,
       "fear"
@@ -226,11 +231,6 @@
       "mafia",
       1,
       "fear"
-    ],
-    [
-      "focus",
-      1,
-      "trust"
     ],
     [
       "ceremony",
