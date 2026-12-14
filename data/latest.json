@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-14T20:49:47.441Z",
+  "generated_at": "2026-12-14T21:04:49.686Z",
   "article_count": 50,
   "top_words": [
     [
       "leader",
-      12,
+      13,
       "trust"
+    ],
+    [
+      "trump",
+      11,
+      "anger"
     ],
     [
       "deal",
       10,
       "surprise"
-    ],
-    [
-      "trump",
-      9,
-      "anger"
     ],
     [
       "president",
@@ -28,11 +28,6 @@
       "fear"
     ],
     [
-      "attack",
-      6,
-      "anger"
-    ],
-    [
       "war",
       6,
       "anger"
@@ -43,9 +38,9 @@
       "anger"
     ],
     [
-      "kill",
-      6,
-      "fear"
+      "attack",
+      5,
+      "anger"
     ],
     [
       "death",
@@ -56,6 +51,16 @@
       "explosives",
       5,
       "anger"
+    ],
+    [
+      "kill",
+      5,
+      "fear"
+    ],
+    [
+      "world",
+      4,
+      "trust"
     ],
     [
       "deadly",
@@ -88,29 +93,9 @@
       "surprise"
     ],
     [
-      "strike",
-      4,
-      "anger"
-    ],
-    [
-      "world",
-      3,
-      "trust"
-    ],
-    [
-      "dies",
-      3,
-      "fear"
-    ],
-    [
       "government",
       3,
       "fear"
-    ],
-    [
-      "general",
-      3,
-      "trust"
     ],
     [
       "change",
@@ -133,6 +118,11 @@
       "fear"
     ],
     [
+      "strikes",
+      3,
+      "anger"
+    ],
+    [
       "seek",
       3,
       "anticipation"
@@ -141,6 +131,11 @@
       "peace",
       2,
       "joy"
+    ],
+    [
+      "dies",
+      2,
+      "fear"
     ],
     [
       "confront",
@@ -166,6 +161,11 @@
       "inquiry",
       2,
       "anticipation"
+    ],
+    [
+      "general",
+      2,
+      "trust"
     ],
     [
       "gang",
@@ -218,16 +218,6 @@
       "anger"
     ],
     [
-      "insane",
-      2,
-      "anger"
-    ],
-    [
-      "savage",
-      2,
-      "anger"
-    ],
-    [
       "denies",
       1,
       "anger"
@@ -239,6 +229,16 @@
     ],
     [
       "achieved",
+      1,
+      "joy"
+    ],
+    [
+      "criticism",
+      1,
+      "anger"
+    ],
+    [
+      "dinner",
       1,
       "joy"
     ],
@@ -379,13 +379,13 @@
     ]
   ],
   "emotion_totals": {
-    "joy": 26,
-    "trust": 65,
-    "fear": 52,
-    "surprise": 25,
+    "joy": 27,
+    "trust": 66,
+    "fear": 50,
+    "surprise": 24,
     "sadness": 17,
     "disgust": 1,
-    "anger": 100,
+    "anger": 98,
     "anticipation": 31
   }
 }
