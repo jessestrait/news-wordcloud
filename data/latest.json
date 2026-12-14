@@ -1,7 +1,12 @@
 {
-  "generated_at": "2026-12-14T17:48:19.021Z",
+  "generated_at": "2026-12-14T18:03:21.398Z",
   "article_count": 50,
   "top_words": [
+    [
+      "deal",
+      10,
+      "surprise"
+    ],
     [
       "leader",
       10,
@@ -13,9 +18,9 @@
       "anger"
     ],
     [
-      "deal",
-      9,
-      "surprise"
+      "attack",
+      6,
+      "anger"
     ],
     [
       "killed",
@@ -53,11 +58,6 @@
       "anger"
     ],
     [
-      "attack",
-      5,
-      "anger"
-    ],
-    [
       "world",
       4,
       "trust"
@@ -78,11 +78,6 @@
       "anticipation"
     ],
     [
-      "government",
-      4,
-      "fear"
-    ],
-    [
       "gaza",
       4,
       "anger"
@@ -101,6 +96,11 @@
       "strike",
       4,
       "anger"
+    ],
+    [
+      "government",
+      3,
+      "fear"
     ],
     [
       "general",
@@ -149,11 +149,6 @@
     ],
     [
       "continues",
-      2,
-      "trust"
-    ],
-    [
-      "agreement",
       2,
       "trust"
     ],
@@ -218,11 +213,6 @@
       "joy"
     ],
     [
-      "killing",
-      2,
-      "anger"
-    ],
-    [
       "prisoner",
       2,
       "anger"
@@ -235,6 +225,36 @@
     [
       "savage",
       2,
+      "anger"
+    ],
+    [
+      "academic",
+      1,
+      "trust"
+    ],
+    [
+      "freedom",
+      1,
+      "joy"
+    ],
+    [
+      "letters",
+      1,
+      "anticipation"
+    ],
+    [
+      "measure",
+      1,
+      "trust"
+    ],
+    [
+      "professor",
+      1,
+      "trust"
+    ],
+    [
+      "threat",
+      1,
       "anger"
     ],
     [
@@ -268,14 +288,14 @@
       "anticipation"
     ],
     [
-      "global",
-      1,
-      "anticipation"
-    ],
-    [
       "challenge",
       1,
       "anger"
+    ],
+    [
+      "crucial",
+      1,
+      "trust"
     ],
     [
       "approves",
@@ -356,36 +376,16 @@
       "row",
       1,
       "anger"
-    ],
-    [
-      "supplies",
-      1,
-      "fear"
-    ],
-    [
-      "berlin",
-      1,
-      "joy"
-    ],
-    [
-      "abrupt",
-      1,
-      "surprise"
-    ],
-    [
-      "found",
-      1,
-      "joy"
     ]
   ],
   "emotion_totals": {
-    "joy": 25,
-    "trust": 63,
-    "fear": 54,
-    "surprise": 25,
+    "joy": 26,
+    "trust": 64,
+    "fear": 53,
+    "surprise": 26,
     "sadness": 17,
     "disgust": 1,
-    "anger": 101,
+    "anger": 100,
     "anticipation": 30
   }
 }
