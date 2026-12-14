@@ -1,16 +1,11 @@
 {
-  "generated_at": "2026-12-14T11:14:29.362Z",
+  "generated_at": "2026-12-14T11:29:31.887Z",
   "article_count": 50,
   "top_words": [
     [
       "leader",
       10,
       "trust"
-    ],
-    [
-      "war",
-      7,
-      "anger"
     ],
     [
       "trump",
@@ -21,6 +16,11 @@
       "president",
       6,
       "trust"
+    ],
+    [
+      "war",
+      6,
+      "anger"
     ],
     [
       "deal",
@@ -48,11 +48,6 @@
       "anger"
     ],
     [
-      "attack",
-      5,
-      "anger"
-    ],
-    [
       "world",
       5,
       "trust"
@@ -66,6 +61,11 @@
       "happened",
       4,
       "anticipation"
+    ],
+    [
+      "attack",
+      4,
+      "anger"
     ],
     [
       "killed",
@@ -114,11 +114,6 @@
     ],
     [
       "gaza",
-      3,
-      "anger"
-    ],
-    [
-      "killing",
       3,
       "anger"
     ],
@@ -188,6 +183,11 @@
       "anticipation"
     ],
     [
+      "killing",
+      2,
+      "anger"
+    ],
+    [
       "fall",
       2,
       "sadness"
@@ -216,6 +216,16 @@
       "savage",
       2,
       "anger"
+    ],
+    [
+      "graves",
+      1,
+      "fear"
+    ],
+    [
+      "mafia",
+      1,
+      "fear"
     ],
     [
       "focus",
@@ -366,26 +376,15 @@
       "continues",
       1,
       "trust"
-    ],
-    [
-      "fatal",
-      1,
-      "anger"
-    ],
-    [
-      "violent",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
-    "joy": 21,
-    "trust": 66,
-    "fear": 48,
+    "joy": 20,
+    "trust": 65,
+    "fear": 49,
     "surprise": 22,
     "sadness": 17,
-    "disgust": 1,
-    "anger": 93,
+    "anger": 89,
     "anticipation": 32
   }
 }
