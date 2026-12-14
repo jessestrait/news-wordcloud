@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-14T21:50:12.548Z",
+  "generated_at": "2026-12-14T22:05:14.917Z",
   "article_count": 50,
   "top_words": [
     [
       "leader",
-      13,
+      12,
       "trust"
     ],
     [
@@ -14,8 +14,13 @@
     ],
     [
       "deal",
-      10,
+      9,
       "surprise"
+    ],
+    [
+      "war",
+      8,
+      "anger"
     ],
     [
       "president",
@@ -26,11 +31,6 @@
       "killed",
       6,
       "fear"
-    ],
-    [
-      "war",
-      6,
-      "anger"
     ],
     [
       "blast",
@@ -58,11 +58,6 @@
       "fear"
     ],
     [
-      "world",
-      4,
-      "trust"
-    ],
-    [
       "deadly",
       4,
       "anger"
@@ -88,9 +83,9 @@
       "fear"
     ],
     [
-      "hope",
-      4,
-      "surprise"
+      "world",
+      3,
+      "trust"
     ],
     [
       "government",
@@ -118,6 +113,11 @@
       "fear"
     ],
     [
+      "hope",
+      3,
+      "surprise"
+    ],
+    [
       "strikes",
       3,
       "anger"
@@ -128,9 +128,9 @@
       "anticipation"
     ],
     [
-      "peace",
+      "allies",
       2,
-      "joy"
+      "trust"
     ],
     [
       "dies",
@@ -218,19 +218,9 @@
       "anger"
     ],
     [
-      "denies",
+      "broke",
       1,
-      "anger"
-    ],
-    [
-      "invasion",
-      1,
-      "anger"
-    ],
-    [
-      "achieved",
-      1,
-      "joy"
+      "fear"
     ],
     [
       "criticism",
@@ -376,13 +366,23 @@
       "media",
       1,
       "disgust"
+    ],
+    [
+      "robberies",
+      1,
+      "anger"
+    ],
+    [
+      "hire",
+      1,
+      "joy"
     ]
   ],
   "emotion_totals": {
-    "joy": 27,
+    "joy": 24,
     "trust": 66,
-    "fear": 50,
-    "surprise": 24,
+    "fear": 51,
+    "surprise": 22,
     "sadness": 17,
     "disgust": 1,
     "anger": 98,
