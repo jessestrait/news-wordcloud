@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T13:30:42.609Z",
+  "generated_at": "2026-12-14T13:45:44.830Z",
   "article_count": 50,
   "top_words": [
     [
@@ -223,6 +223,21 @@
       "trust"
     ],
     [
+      "hire",
+      1,
+      "joy"
+    ],
+    [
+      "gangs",
+      1,
+      "anger"
+    ],
+    [
+      "intimidate",
+      1,
+      "fear"
+    ],
+    [
       "ruling",
       1,
       "fear"
@@ -341,21 +356,6 @@
       "times",
       1,
       "anticipation"
-    ],
-    [
-      "hire",
-      1,
-      "joy"
-    ],
-    [
-      "gangs",
-      1,
-      "anger"
-    ],
-    [
-      "intimidate",
-      1,
-      "fear"
     ],
     [
       "save",
