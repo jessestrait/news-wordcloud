@@ -1,21 +1,26 @@
 {
-  "generated_at": "2026-12-14T19:34:06.108Z",
+  "generated_at": "2026-12-14T19:49:08.643Z",
   "article_count": 50,
   "top_words": [
+    [
+      "leader",
+      11,
+      "trust"
+    ],
     [
       "deal",
       10,
       "surprise"
     ],
     [
-      "leader",
-      10,
-      "trust"
-    ],
-    [
       "trump",
       9,
       "anger"
+    ],
+    [
+      "president",
+      6,
+      "trust"
     ],
     [
       "killed",
@@ -48,19 +53,9 @@
       "sadness"
     ],
     [
-      "president",
-      5,
-      "trust"
-    ],
-    [
       "explosives",
       5,
       "anger"
-    ],
-    [
-      "world",
-      4,
-      "trust"
     ],
     [
       "deadly",
@@ -96,6 +91,11 @@
       "strike",
       4,
       "anger"
+    ],
+    [
+      "world",
+      3,
+      "trust"
     ],
     [
       "government",
@@ -136,6 +136,11 @@
       "peace",
       2,
       "joy"
+    ],
+    [
+      "confront",
+      2,
+      "anger"
     ],
     [
       "homes",
@@ -371,17 +376,12 @@
       "intimidate",
       1,
       "fear"
-    ],
-    [
-      "ruling",
-      1,
-      "fear"
     ]
   ],
   "emotion_totals": {
-    "joy": 26,
-    "trust": 65,
-    "fear": 53,
+    "joy": 25,
+    "trust": 66,
+    "fear": 52,
     "surprise": 26,
     "sadness": 17,
     "disgust": 1,
