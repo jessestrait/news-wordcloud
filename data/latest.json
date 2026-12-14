@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T17:33:00.917Z",
+  "generated_at": "2026-12-14T17:33:16.765Z",
   "article_count": 50,
   "top_words": [
     [
@@ -9,18 +9,13 @@
     ],
     [
       "trump",
-      8,
+      9,
       "anger"
     ],
     [
       "deal",
-      8,
+      9,
       "surprise"
-    ],
-    [
-      "president",
-      6,
-      "trust"
     ],
     [
       "killed",
@@ -46,6 +41,11 @@
       "death",
       5,
       "sadness"
+    ],
+    [
+      "president",
+      5,
+      "trust"
     ],
     [
       "explosives",
@@ -131,6 +131,11 @@
       "seek",
       3,
       "anticipation"
+    ],
+    [
+      "peace",
+      2,
+      "joy"
     ],
     [
       "homes",
@@ -233,12 +238,17 @@
       "anger"
     ],
     [
-      "addresses",
+      "denies",
       1,
-      "anticipation"
+      "anger"
     ],
     [
-      "peace",
+      "invasion",
+      1,
+      "anger"
+    ],
+    [
+      "achieved",
       1,
       "joy"
     ],
@@ -366,26 +376,16 @@
       "found",
       1,
       "joy"
-    ],
-    [
-      "prevent",
-      1,
-      "fear"
-    ],
-    [
-      "exposes",
-      1,
-      "fear"
     ]
   ],
   "emotion_totals": {
-    "joy": 23,
-    "trust": 64,
+    "joy": 25,
+    "trust": 63,
     "fear": 54,
-    "surprise": 24,
+    "surprise": 25,
     "sadness": 17,
     "disgust": 1,
-    "anger": 98,
-    "anticipation": 31
+    "anger": 101,
+    "anticipation": 30
   }
 }
