@@ -1,11 +1,16 @@
 {
-  "generated_at": "2026-12-14T09:58:56.648Z",
+  "generated_at": "2026-12-14T10:13:58.946Z",
   "article_count": 50,
   "top_words": [
     [
       "leader",
       11,
       "trust"
+    ],
+    [
+      "war",
+      7,
+      "anger"
     ],
     [
       "trump",
@@ -18,11 +23,6 @@
       "trust"
     ],
     [
-      "war",
-      6,
-      "anger"
-    ],
-    [
       "deal",
       6,
       "surprise"
@@ -30,11 +30,6 @@
     [
       "kill",
       6,
-      "fear"
-    ],
-    [
-      "government",
-      5,
       "fear"
     ],
     [
@@ -61,6 +56,11 @@
       "world",
       5,
       "trust"
+    ],
+    [
+      "government",
+      4,
+      "fear"
     ],
     [
       "people",
@@ -213,6 +213,26 @@
       "anger"
     ],
     [
+      "ceremony",
+      1,
+      "surprise"
+    ],
+    [
+      "airport",
+      1,
+      "anticipation"
+    ],
+    [
+      "inaugural",
+      1,
+      "anticipation"
+    ],
+    [
+      "passenger",
+      1,
+      "anticipation"
+    ],
+    [
       "broken",
       1,
       "anger"
@@ -356,36 +376,16 @@
       "police",
       1,
       "fear"
-    ],
-    [
-      "threaten",
-      1,
-      "anger"
-    ],
-    [
-      "inquiry",
-      1,
-      "anticipation"
-    ],
-    [
-      "raids",
-      1,
-      "anger"
-    ],
-    [
-      "establish",
-      1,
-      "trust"
     ]
   ],
   "emotion_totals": {
     "joy": 22,
     "trust": 65,
-    "fear": 51,
-    "surprise": 22,
+    "fear": 50,
+    "surprise": 23,
     "sadness": 17,
-    "disgust": 2,
-    "anger": 93,
-    "anticipation": 30
+    "disgust": 1,
+    "anger": 94,
+    "anticipation": 32
   }
 }
