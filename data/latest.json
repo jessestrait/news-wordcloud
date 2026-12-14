@@ -1,11 +1,16 @@
 {
-  "generated_at": "2026-12-14T14:01:03.748Z",
+  "generated_at": "2026-12-14T14:16:06.366Z",
   "article_count": 50,
   "top_words": [
     [
       "leader",
-      8,
+      9,
       "trust"
+    ],
+    [
+      "deal",
+      7,
+      "surprise"
     ],
     [
       "trump",
@@ -23,14 +28,14 @@
       "anger"
     ],
     [
-      "deal",
-      6,
-      "surprise"
-    ],
-    [
       "kill",
       6,
       "fear"
+    ],
+    [
+      "death",
+      5,
+      "sadness"
     ],
     [
       "killed",
@@ -48,6 +53,16 @@
       "anger"
     ],
     [
+      "attack",
+      5,
+      "anger"
+    ],
+    [
+      "government",
+      4,
+      "fear"
+    ],
+    [
       "gaza",
       4,
       "anger"
@@ -58,19 +73,14 @@
       "fear"
     ],
     [
-      "attack",
-      4,
-      "anger"
-    ],
-    [
       "strike",
       4,
       "anger"
     ],
     [
-      "death",
+      "general",
       3,
-      "sadness"
+      "trust"
     ],
     [
       "change",
@@ -81,11 +91,6 @@
       "system",
       3,
       "trust"
-    ],
-    [
-      "government",
-      3,
-      "fear"
     ],
     [
       "deadly",
@@ -118,11 +123,6 @@
       "trust"
     ],
     [
-      "hope",
-      3,
-      "surprise"
-    ],
-    [
       "people",
       3,
       "trust"
@@ -133,9 +133,9 @@
       "anticipation"
     ],
     [
-      "general",
-      3,
-      "trust"
+      "inquiry",
+      2,
+      "anticipation"
     ],
     [
       "gang",
@@ -149,11 +149,6 @@
     ],
     [
       "violent",
-      2,
-      "anger"
-    ],
-    [
-      "battle",
       2,
       "anger"
     ],
@@ -188,14 +183,14 @@
       "surprise"
     ],
     [
+      "hope",
+      2,
+      "surprise"
+    ],
+    [
       "baby",
       2,
       "joy"
-    ],
-    [
-      "expected",
-      2,
-      "anticipation"
     ],
     [
       "killing",
@@ -203,19 +198,9 @@
       "anger"
     ],
     [
-      "fall",
-      2,
-      "sadness"
-    ],
-    [
       "prisoner",
       2,
       "anger"
-    ],
-    [
-      "remains",
-      2,
-      "fear"
     ],
     [
       "insane",
@@ -236,6 +221,36 @@
       "economy",
       1,
       "trust"
+    ],
+    [
+      "approves",
+      1,
+      "joy"
+    ],
+    [
+      "intense",
+      1,
+      "anger"
+    ],
+    [
+      "class",
+      1,
+      "sadness"
+    ],
+    [
+      "dignity",
+      1,
+      "trust"
+    ],
+    [
+      "sentenced",
+      1,
+      "anger"
+    ],
+    [
+      "stolen",
+      1,
+      "anger"
     ],
     [
       "sentences",
@@ -361,31 +376,16 @@
       "ceremony",
       1,
       "surprise"
-    ],
-    [
-      "airport",
-      1,
-      "anticipation"
-    ],
-    [
-      "inaugural",
-      1,
-      "anticipation"
-    ],
-    [
-      "passenger",
-      1,
-      "anticipation"
     ]
   ],
   "emotion_totals": {
     "joy": 22,
-    "trust": 60,
-    "fear": 55,
-    "surprise": 22,
+    "trust": 61,
+    "fear": 52,
+    "surprise": 21,
     "sadness": 18,
     "disgust": 1,
-    "anger": 96,
+    "anger": 97,
     "anticipation": 30
   }
 }
