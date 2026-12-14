@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T05:11:05.476Z",
+  "generated_at": "2026-12-14T05:26:07.796Z",
   "article_count": 50,
   "top_words": [
     [
@@ -21,11 +21,6 @@
       "deal",
       6,
       "surprise"
-    ],
-    [
-      "kill",
-      6,
-      "fear"
     ],
     [
       "injured",
@@ -56,6 +51,11 @@
       "world",
       5,
       "trust"
+    ],
+    [
+      "kill",
+      5,
+      "fear"
     ],
     [
       "people",
@@ -91,6 +91,11 @@
       "experts",
       3,
       "trust"
+    ],
+    [
+      "death",
+      3,
+      "sadness"
     ],
     [
       "dies",
@@ -144,11 +149,6 @@
     ],
     [
       "mourning",
-      2,
-      "sadness"
-    ],
-    [
-      "death",
       2,
       "sadness"
     ],
@@ -213,11 +213,6 @@
       "anger"
     ],
     [
-      "building",
-      2,
-      "anticipation"
-    ],
-    [
       "dealings",
       1,
       "trust"
@@ -248,12 +243,7 @@
       "anger"
     ],
     [
-      "tremor",
-      1,
-      "anger"
-    ],
-    [
-      "collapsed",
+      "quake",
       1,
       "fear"
     ],
@@ -376,16 +366,26 @@
       "hit",
       1,
       "anger"
+    ],
+    [
+      "nothing",
+      1,
+      "sadness"
+    ],
+    [
+      "exploring",
+      1,
+      "anticipation"
     ]
   ],
   "emotion_totals": {
     "joy": 22,
     "trust": 68,
-    "fear": 48,
+    "fear": 47,
     "surprise": 21,
-    "sadness": 18,
+    "sadness": 19,
     "disgust": 2,
-    "anger": 90,
-    "anticipation": 34
+    "anger": 89,
+    "anticipation": 33
   }
 }
