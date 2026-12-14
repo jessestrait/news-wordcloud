@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T18:18:39.638Z",
+  "generated_at": "2026-12-14T18:33:41.929Z",
   "article_count": 50,
   "top_words": [
     [
@@ -58,17 +58,17 @@
       "anger"
     ],
     [
+      "world",
+      4,
+      "trust"
+    ],
+    [
       "deadly",
       4,
       "anger"
     ],
     [
       "people",
-      4,
-      "trust"
-    ],
-    [
-      "world",
       4,
       "trust"
     ],
@@ -133,6 +133,11 @@
       "anticipation"
     ],
     [
+      "peace",
+      2,
+      "joy"
+    ],
+    [
       "homes",
       2,
       "joy"
@@ -146,11 +151,6 @@
       "continues",
       2,
       "trust"
-    ],
-    [
-      "peace",
-      2,
-      "joy"
     ],
     [
       "inquiry",
@@ -228,6 +228,21 @@
       "anger"
     ],
     [
+      "denies",
+      1,
+      "anger"
+    ],
+    [
+      "invasion",
+      1,
+      "anger"
+    ],
+    [
+      "achieved",
+      1,
+      "joy"
+    ],
+    [
       "devastated",
       1,
       "anger"
@@ -246,21 +261,6 @@
       "investigation",
       1,
       "anticipation"
-    ],
-    [
-      "denies",
-      1,
-      "anger"
-    ],
-    [
-      "invasion",
-      1,
-      "anger"
-    ],
-    [
-      "achieved",
-      1,
-      "joy"
     ],
     [
       "academic",
