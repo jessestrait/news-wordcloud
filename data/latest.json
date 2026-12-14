@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T13:46:01.327Z",
+  "generated_at": "2026-12-14T14:01:03.748Z",
   "article_count": 50,
   "top_words": [
     [
@@ -33,6 +33,11 @@
       "fear"
     ],
     [
+      "killed",
+      5,
+      "fear"
+    ],
+    [
       "blast",
       5,
       "anger"
@@ -58,19 +63,14 @@
       "anger"
     ],
     [
-      "killed",
-      4,
-      "fear"
-    ],
-    [
-      "world",
-      4,
-      "trust"
-    ],
-    [
       "strike",
       4,
       "anger"
+    ],
+    [
+      "death",
+      3,
+      "sadness"
     ],
     [
       "change",
@@ -113,6 +113,11 @@
       "anticipation"
     ],
     [
+      "world",
+      3,
+      "trust"
+    ],
+    [
       "hope",
       3,
       "surprise"
@@ -133,9 +138,19 @@
       "trust"
     ],
     [
-      "economy",
+      "gang",
+      2,
+      "anger"
+    ],
+    [
+      "series",
       2,
       "trust"
+    ],
+    [
+      "violent",
+      2,
+      "anger"
     ],
     [
       "battle",
@@ -154,11 +169,6 @@
     ],
     [
       "mourning",
-      2,
-      "sadness"
-    ],
-    [
-      "death",
       2,
       "sadness"
     ],
@@ -223,14 +233,44 @@
       "trust"
     ],
     [
-      "hire",
+      "economy",
+      1,
+      "trust"
+    ],
+    [
+      "sentences",
+      1,
+      "anger"
+    ],
+    [
+      "crime",
+      1,
+      "anger"
+    ],
+    [
+      "hired",
       1,
       "joy"
     ],
     [
-      "gangs",
+      "pawns",
+      1,
+      "trust"
+    ],
+    [
+      "media",
+      1,
+      "disgust"
+    ],
+    [
+      "robberies",
       1,
       "anger"
+    ],
+    [
+      "hire",
+      1,
+      "joy"
     ],
     [
       "intimidate",
@@ -336,55 +376,16 @@
       "passenger",
       1,
       "anticipation"
-    ],
-    [
-      "broken",
-      1,
-      "anger"
-    ],
-    [
-      "interim",
-      1,
-      "anticipation"
-    ],
-    [
-      "unfair",
-      1,
-      "anger"
-    ],
-    [
-      "times",
-      1,
-      "anticipation"
-    ],
-    [
-      "save",
-      1,
-      "joy"
-    ],
-    [
-      "build",
-      1,
-      "anticipation"
-    ],
-    [
-      "dealings",
-      1,
-      "trust"
-    ],
-    [
-      "plight",
-      1,
-      "fear"
     ]
   ],
   "emotion_totals": {
-    "joy": 21,
-    "trust": 61,
-    "fear": 54,
-    "surprise": 23,
-    "sadness": 17,
-    "anger": 93,
-    "anticipation": 31
+    "joy": 22,
+    "trust": 60,
+    "fear": 55,
+    "surprise": 22,
+    "sadness": 18,
+    "disgust": 1,
+    "anger": 96,
+    "anticipation": 30
   }
 }
