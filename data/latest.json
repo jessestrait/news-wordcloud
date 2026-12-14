@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-14T16:17:34.136Z",
+  "generated_at": "2026-12-14T16:32:36.629Z",
   "article_count": 50,
   "top_words": [
     [
       "leader",
-      9,
+      10,
+      "trust"
+    ],
+    [
+      "trump",
+      8,
+      "anger"
+    ],
+    [
+      "president",
+      7,
       "trust"
     ],
     [
       "deal",
       7,
       "surprise"
-    ],
-    [
-      "trump",
-      7,
-      "anger"
-    ],
-    [
-      "president",
-      6,
-      "trust"
     ],
     [
       "war",
@@ -56,6 +56,11 @@
       "attack",
       5,
       "anger"
+    ],
+    [
+      "world",
+      4,
+      "trust"
     ],
     [
       "happened",
@@ -118,9 +123,9 @@
       "anticipation"
     ],
     [
-      "world",
+      "hope",
       3,
-      "trust"
+      "surprise"
     ],
     [
       "people",
@@ -183,11 +188,6 @@
       "surprise"
     ],
     [
-      "hope",
-      2,
-      "surprise"
-    ],
-    [
       "baby",
       2,
       "joy"
@@ -213,14 +213,9 @@
       "anger"
     ],
     [
-      "focus",
+      "peace",
       1,
-      "trust"
-    ],
-    [
-      "economy",
-      1,
-      "trust"
+      "joy"
     ],
     [
       "approves",
@@ -376,16 +371,21 @@
       "ceremony",
       1,
       "surprise"
+    ],
+    [
+      "airport",
+      1,
+      "anticipation"
     ]
   ],
   "emotion_totals": {
-    "joy": 22,
-    "trust": 61,
+    "joy": 23,
+    "trust": 62,
     "fear": 52,
-    "surprise": 21,
+    "surprise": 22,
     "sadness": 18,
     "disgust": 1,
-    "anger": 97,
+    "anger": 98,
     "anticipation": 31
   }
 }
