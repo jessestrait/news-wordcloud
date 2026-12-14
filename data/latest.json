@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-14T10:44:24.512Z",
+  "generated_at": "2026-12-14T10:59:26.884Z",
   "article_count": 50,
   "top_words": [
     [
       "leader",
-      11,
+      10,
       "trust"
     ],
     [
@@ -58,11 +58,6 @@
       "trust"
     ],
     [
-      "government",
-      4,
-      "fear"
-    ],
-    [
       "people",
       4,
       "trust"
@@ -83,14 +78,14 @@
       "anger"
     ],
     [
-      "invited",
-      3,
-      "surprise"
-    ],
-    [
       "system",
       3,
       "trust"
+    ],
+    [
+      "government",
+      3,
+      "fear"
     ],
     [
       "deadly",
@@ -138,6 +133,11 @@
       "trust"
     ],
     [
+      "economy",
+      2,
+      "trust"
+    ],
+    [
       "battle",
       2,
       "anger"
@@ -146,6 +146,11 @@
       "father",
       2,
       "trust"
+    ],
+    [
+      "invited",
+      2,
+      "surprise"
     ],
     [
       "mourning",
@@ -211,6 +216,11 @@
       "savage",
       2,
       "anger"
+    ],
+    [
+      "focus",
+      1,
+      "trust"
     ],
     [
       "ceremony",
@@ -366,26 +376,16 @@
       "violent",
       1,
       "anger"
-    ],
-    [
-      "anti",
-      1,
-      "anger"
-    ],
-    [
-      "police",
-      1,
-      "fear"
     ]
   ],
   "emotion_totals": {
-    "joy": 22,
-    "trust": 65,
-    "fear": 50,
-    "surprise": 23,
+    "joy": 21,
+    "trust": 66,
+    "fear": 48,
+    "surprise": 22,
     "sadness": 17,
     "disgust": 1,
-    "anger": 94,
+    "anger": 93,
     "anticipation": 32
   }
 }
