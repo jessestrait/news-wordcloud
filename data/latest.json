@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T09:41:51.770Z",
+  "generated_at": "2026-12-15T09:56:54.078Z",
   "article_count": 50,
   "top_words": [
     [
@@ -238,6 +238,21 @@
       "joy"
     ],
     [
+      "present",
+      1,
+      "surprise"
+    ],
+    [
+      "expected",
+      1,
+      "anticipation"
+    ],
+    [
+      "victory",
+      1,
+      "joy"
+    ],
+    [
       "result",
       1,
       "anticipation"
@@ -266,21 +281,6 @@
       "invasion",
       1,
       "anger"
-    ],
-    [
-      "present",
-      1,
-      "surprise"
-    ],
-    [
-      "expected",
-      1,
-      "anticipation"
-    ],
-    [
-      "victory",
-      1,
-      "joy"
     ],
     [
       "landmark",
