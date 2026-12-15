@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T14:29:23.034Z",
+  "generated_at": "2026-12-15T14:44:25.470Z",
   "article_count": 50,
   "top_words": [
     [
@@ -133,6 +133,16 @@
       "fear"
     ],
     [
+      "confront",
+      2,
+      "anger"
+    ],
+    [
+      "rescue",
+      2,
+      "surprise"
+    ],
+    [
       "exchange",
       2,
       "trust"
@@ -168,11 +178,6 @@
       "anticipation"
     ],
     [
-      "confront",
-      2,
-      "anger"
-    ],
-    [
       "escalating",
       2,
       "anger"
@@ -191,11 +196,6 @@
       "poll",
       2,
       "trust"
-    ],
-    [
-      "rescue",
-      2,
-      "surprise"
     ],
     [
       "challenge",
@@ -261,6 +261,41 @@
       "asylum",
       1,
       "fear"
+    ],
+    [
+      "teams",
+      1,
+      "trust"
+    ],
+    [
+      "deep",
+      1,
+      "joy"
+    ],
+    [
+      "filled",
+      1,
+      "trust"
+    ],
+    [
+      "toxic",
+      1,
+      "disgust"
+    ],
+    [
+      "relatives",
+      1,
+      "trust"
+    ],
+    [
+      "missing",
+      1,
+      "fear"
+    ],
+    [
+      "clash",
+      1,
+      "anger"
     ],
     [
       "expected",
@@ -341,41 +376,6 @@
       "worried",
       1,
       "sadness"
-    ],
-    [
-      "defend",
-      1,
-      "fear"
-    ],
-    [
-      "iran",
-      1,
-      "anger"
-    ],
-    [
-      "advocate",
-      1,
-      "trust"
-    ],
-    [
-      "crackdown",
-      1,
-      "anger"
-    ],
-    [
-      "perceived",
-      1,
-      "trust"
-    ],
-    [
-      "growing",
-      1,
-      "joy"
-    ],
-    [
-      "tumult",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
