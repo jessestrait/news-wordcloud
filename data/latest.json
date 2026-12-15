@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T09:11:24.939Z",
+  "generated_at": "2026-12-15T09:26:26.846Z",
   "article_count": 50,
   "top_words": [
     [
@@ -98,11 +98,6 @@
       "anticipation"
     ],
     [
-      "gang",
-      3,
-      "anger"
-    ],
-    [
       "gaza",
       3,
       "anger"
@@ -139,6 +134,16 @@
     ],
     [
       "criticism",
+      2,
+      "anger"
+    ],
+    [
+      "conflict",
+      2,
+      "anger"
+    ],
+    [
+      "violence",
       2,
       "anger"
     ],
@@ -186,6 +191,11 @@
       "inquiry",
       2,
       "anticipation"
+    ],
+    [
+      "gang",
+      2,
+      "anger"
     ],
     [
       "violent",
@@ -288,9 +298,9 @@
       "joy"
     ],
     [
-      "conflict",
+      "result",
       1,
-      "anger"
+      "anticipation"
     ],
     [
       "officer",
@@ -366,16 +376,6 @@
       "clash",
       1,
       "anger"
-    ],
-    [
-      "crucial",
-      1,
-      "trust"
-    ],
-    [
-      "dinner",
-      1,
-      "joy"
     ]
   ],
   "emotion_totals": {
@@ -385,7 +385,7 @@
     "surprise": 21,
     "sadness": 15,
     "disgust": 2,
-    "anger": 95,
-    "anticipation": 31
+    "anger": 96,
+    "anticipation": 32
   }
 }
