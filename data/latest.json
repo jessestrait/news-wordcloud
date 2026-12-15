@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T10:12:17.283Z",
+  "generated_at": "2026-12-15T10:27:19.469Z",
   "article_count": 50,
   "top_words": [
     [
@@ -38,6 +38,11 @@
       "anger"
     ],
     [
+      "public",
+      5,
+      "anticipation"
+    ],
+    [
       "war",
       5,
       "anger"
@@ -64,11 +69,6 @@
     ],
     [
       "happened",
-      4,
-      "anticipation"
-    ],
-    [
-      "public",
       4,
       "anticipation"
     ],
@@ -238,19 +238,19 @@
       "joy"
     ],
     [
-      "present",
+      "pledges",
       1,
-      "surprise"
+      "joy"
     ],
     [
-      "expected",
+      "start",
       1,
       "anticipation"
     ],
     [
-      "victory",
+      "withdrawing",
       1,
-      "joy"
+      "sadness"
     ],
     [
       "result",
@@ -382,10 +382,10 @@
     "joy": 21,
     "trust": 69,
     "fear": 53,
-    "surprise": 21,
-    "sadness": 15,
+    "surprise": 20,
+    "sadness": 16,
     "disgust": 2,
     "anger": 100,
-    "anticipation": 32
+    "anticipation": 33
   }
 }
