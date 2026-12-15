@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T02:37:56.087Z",
+  "generated_at": "2026-12-15T02:52:58.565Z",
   "article_count": 50,
   "top_words": [
     [
@@ -123,14 +123,14 @@
       "surprise"
     ],
     [
-      "poll",
-      2,
-      "trust"
-    ],
-    [
       "tensions",
       2,
       "anger"
+    ],
+    [
+      "poll",
+      2,
+      "trust"
     ],
     [
       "rescue",
@@ -228,6 +228,21 @@
       "anger"
     ],
     [
+      "dominate",
+      1,
+      "anger"
+    ],
+    [
+      "broke",
+      1,
+      "fear"
+    ],
+    [
+      "allies",
+      1,
+      "trust"
+    ],
+    [
       "tumult",
       1,
       "anger"
@@ -251,21 +266,6 @@
       "inflation",
       1,
       "fear"
-    ],
-    [
-      "dominate",
-      1,
-      "anger"
-    ],
-    [
-      "broke",
-      1,
-      "fear"
-    ],
-    [
-      "allies",
-      1,
-      "trust"
     ],
     [
       "create",
