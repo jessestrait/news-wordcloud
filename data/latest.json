@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T20:17:41.309Z",
+  "generated_at": "2026-12-15T20:32:43.827Z",
   "article_count": 50,
   "top_words": [
     [
@@ -48,6 +48,11 @@
       "sadness"
     ],
     [
+      "hopes",
+      4,
+      "surprise"
+    ],
+    [
       "war",
       4,
       "anger"
@@ -56,11 +61,6 @@
       "row",
       4,
       "anger"
-    ],
-    [
-      "hopes",
-      4,
-      "surprise"
     ],
     [
       "happened",
@@ -118,6 +118,11 @@
       "anger"
     ],
     [
+      "promises",
+      2,
+      "joy"
+    ],
+    [
       "policy",
       2,
       "trust"
@@ -134,11 +139,6 @@
     ],
     [
       "found",
-      2,
-      "joy"
-    ],
-    [
-      "promises",
       2,
       "joy"
     ],
