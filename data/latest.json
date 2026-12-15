@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T16:30:35.241Z",
+  "generated_at": "2026-12-15T16:45:37.717Z",
   "article_count": 50,
   "top_words": [
     [
@@ -63,6 +63,11 @@
       "fear"
     ],
     [
+      "prisoner",
+      4,
+      "anger"
+    ],
+    [
       "public",
       4,
       "anticipation"
@@ -76,11 +81,6 @@
       "hope",
       4,
       "surprise"
-    ],
-    [
-      "prisoners",
-      3,
-      "anger"
     ],
     [
       "row",
@@ -131,11 +131,6 @@
       "rescue",
       2,
       "surprise"
-    ],
-    [
-      "exchange",
-      2,
-      "trust"
     ],
     [
       "invasion",
@@ -318,6 +313,11 @@
       "anger"
     ],
     [
+      "exchange",
+      1,
+      "trust"
+    ],
+    [
       "expected",
       1,
       "anticipation"
@@ -380,12 +380,12 @@
   ],
   "emotion_totals": {
     "joy": 18,
-    "trust": 73,
+    "trust": 72,
     "fear": 48,
     "surprise": 18,
     "sadness": 12,
     "disgust": 2,
-    "anger": 97,
+    "anger": 98,
     "anticipation": 33
   }
 }
