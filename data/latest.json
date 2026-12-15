@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T13:28:59.003Z",
+  "generated_at": "2026-12-15T13:44:01.132Z",
   "article_count": 50,
   "top_words": [
     [
@@ -18,14 +18,14 @@
       "fear"
     ],
     [
-      "blast",
-      7,
-      "anger"
-    ],
-    [
       "president",
       6,
       "trust"
+    ],
+    [
+      "blast",
+      6,
+      "anger"
     ],
     [
       "deal",
@@ -53,19 +53,9 @@
       "sadness"
     ],
     [
-      "explosives",
-      5,
-      "anger"
-    ],
-    [
       "police",
       4,
       "fear"
-    ],
-    [
-      "happened",
-      4,
-      "anticipation"
     ],
     [
       "public",
@@ -78,9 +68,9 @@
       "anger"
     ],
     [
-      "injured",
+      "explosives",
       4,
-      "fear"
+      "anger"
     ],
     [
       "hope",
@@ -108,6 +98,11 @@
       "anger"
     ],
     [
+      "happened",
+      3,
+      "anticipation"
+    ],
+    [
       "killed",
       3,
       "fear"
@@ -121,6 +116,26 @@
       "explosion",
       3,
       "fear"
+    ],
+    [
+      "injured",
+      3,
+      "fear"
+    ],
+    [
+      "exchange",
+      2,
+      "trust"
+    ],
+    [
+      "prisoners",
+      2,
+      "anger"
+    ],
+    [
+      "invasion",
+      2,
+      "anger"
     ],
     [
       "word",
@@ -238,6 +253,16 @@
       "anticipation"
     ],
     [
+      "asylum",
+      1,
+      "fear"
+    ],
+    [
+      "expected",
+      1,
+      "anticipation"
+    ],
+    [
       "chant",
       1,
       "anger"
@@ -246,11 +271,6 @@
       "council",
       1,
       "trust"
-    ],
-    [
-      "asylum",
-      1,
-      "fear"
     ],
     [
       "shame",
@@ -291,11 +311,6 @@
       "policy",
       1,
       "trust"
-    ],
-    [
-      "invasion",
-      1,
-      "anger"
     ],
     [
       "landmark",
@@ -361,31 +376,16 @@
       "rain",
       1,
       "joy"
-    ],
-    [
-      "inflation",
-      1,
-      "fear"
-    ],
-    [
-      "create",
-      1,
-      "joy"
-    ],
-    [
-      "network",
-      1,
-      "anticipation"
     ]
   ],
   "emotion_totals": {
     "joy": 17,
-    "trust": 69,
-    "fear": 52,
+    "trust": 70,
+    "fear": 51,
     "surprise": 19,
     "sadness": 13,
     "disgust": 2,
-    "anger": 100,
+    "anger": 99,
     "anticipation": 30
   }
 }
