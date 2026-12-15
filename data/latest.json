@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T09:26:49.485Z",
+  "generated_at": "2026-12-15T09:41:51.770Z",
   "article_count": 50,
   "top_words": [
     [
@@ -58,6 +58,11 @@
       "trust"
     ],
     [
+      "police",
+      4,
+      "fear"
+    ],
+    [
       "happened",
       4,
       "anticipation"
@@ -66,11 +71,6 @@
       "public",
       4,
       "anticipation"
-    ],
-    [
-      "police",
-      4,
-      "fear"
     ],
     [
       "deadly",
@@ -91,6 +91,11 @@
       "hope",
       4,
       "surprise"
+    ],
+    [
+      "threat",
+      3,
+      "anger"
     ],
     [
       "seek",
@@ -118,26 +123,6 @@
       "fear"
     ],
     [
-      "confront",
-      2,
-      "anger"
-    ],
-    [
-      "escalating",
-      2,
-      "anger"
-    ],
-    [
-      "threat",
-      2,
-      "anger"
-    ],
-    [
-      "criticism",
-      2,
-      "anger"
-    ],
-    [
       "conflict",
       2,
       "anger"
@@ -151,6 +136,26 @@
       "plan",
       2,
       "anticipation"
+    ],
+    [
+      "row",
+      2,
+      "anger"
+    ],
+    [
+      "confront",
+      2,
+      "anger"
+    ],
+    [
+      "escalating",
+      2,
+      "anger"
+    ],
+    [
+      "criticism",
+      2,
+      "anger"
     ],
     [
       "poll",
@@ -233,6 +238,36 @@
       "joy"
     ],
     [
+      "result",
+      1,
+      "anticipation"
+    ],
+    [
+      "officer",
+      1,
+      "trust"
+    ],
+    [
+      "accused",
+      1,
+      "anger"
+    ],
+    [
+      "rowing",
+      1,
+      "anger"
+    ],
+    [
+      "policy",
+      1,
+      "trust"
+    ],
+    [
+      "invasion",
+      1,
+      "anger"
+    ],
+    [
       "present",
       1,
       "surprise"
@@ -298,16 +333,6 @@
       "joy"
     ],
     [
-      "result",
-      1,
-      "anticipation"
-    ],
-    [
-      "officer",
-      1,
-      "trust"
-    ],
-    [
       "tumult",
       1,
       "anger"
@@ -351,41 +376,16 @@
       "deep",
       1,
       "joy"
-    ],
-    [
-      "filled",
-      1,
-      "trust"
-    ],
-    [
-      "toxic",
-      1,
-      "disgust"
-    ],
-    [
-      "relatives",
-      1,
-      "trust"
-    ],
-    [
-      "missing",
-      1,
-      "fear"
-    ],
-    [
-      "clash",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
-    "joy": 22,
-    "trust": 68,
-    "fear": 52,
+    "joy": 21,
+    "trust": 69,
+    "fear": 53,
     "surprise": 21,
     "sadness": 15,
     "disgust": 2,
-    "anger": 96,
+    "anger": 100,
     "anticipation": 32
   }
 }
