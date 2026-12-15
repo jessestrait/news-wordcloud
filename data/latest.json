@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T18:01:30.228Z",
+  "generated_at": "2026-12-15T18:16:32.938Z",
   "article_count": 50,
   "top_words": [
     [
@@ -28,17 +28,17 @@
       "fear"
     ],
     [
-      "attack",
-      6,
-      "anger"
-    ],
-    [
       "deal",
       5,
       "surprise"
     ],
     [
       "blast",
+      5,
+      "anger"
+    ],
+    [
+      "attack",
       5,
       "anger"
     ],
@@ -88,6 +88,11 @@
       "anger"
     ],
     [
+      "continues",
+      3,
+      "trust"
+    ],
+    [
       "threat",
       3,
       "anger"
@@ -128,9 +133,9 @@
       "joy"
     ],
     [
-      "violence",
+      "promises",
       2,
-      "anger"
+      "joy"
     ],
     [
       "asylum",
@@ -208,11 +213,6 @@
       "fear"
     ],
     [
-      "continues",
-      2,
-      "trust"
-    ],
-    [
       "inquiry",
       2,
       "anticipation"
@@ -278,16 +278,6 @@
       "trust"
     ],
     [
-      "bank",
-      1,
-      "trust"
-    ],
-    [
-      "shame",
-      1,
-      "fear"
-    ],
-    [
       "focused",
       1,
       "trust"
@@ -306,11 +296,6 @@
       "deportations",
       1,
       "anger"
-    ],
-    [
-      "promises",
-      1,
-      "joy"
     ],
     [
       "parliament",
@@ -376,16 +361,31 @@
       "council",
       1,
       "trust"
+    ],
+    [
+      "opposition",
+      1,
+      "anger"
+    ],
+    [
+      "violence",
+      1,
+      "anger"
+    ],
+    [
+      "result",
+      1,
+      "anticipation"
     ]
   ],
   "emotion_totals": {
-    "joy": 19,
+    "joy": 20,
     "trust": 82,
-    "fear": 45,
+    "fear": 44,
     "surprise": 16,
     "sadness": 12,
     "disgust": 2,
-    "anger": 91,
+    "anger": 89,
     "anticipation": 31
   }
 }
