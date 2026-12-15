@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-15T14:44:42.163Z",
+  "generated_at": "2026-12-15T14:59:44.723Z",
   "article_count": 50,
   "top_words": [
     [
       "leader",
-      14,
+      15,
       "trust"
     ],
     [
@@ -23,13 +23,13 @@
       "trust"
     ],
     [
-      "blast",
+      "attack",
       6,
       "anger"
     ],
     [
-      "attack",
-      6,
+      "blast",
+      5,
       "anger"
     ],
     [
@@ -68,11 +68,6 @@
       "anger"
     ],
     [
-      "explosives",
-      4,
-      "anger"
-    ],
-    [
       "hope",
       4,
       "surprise"
@@ -83,11 +78,6 @@
       "anger"
     ],
     [
-      "people",
-      3,
-      "trust"
-    ],
-    [
       "row",
       3,
       "anger"
@@ -96,11 +86,6 @@
       "violence",
       3,
       "anger"
-    ],
-    [
-      "home",
-      3,
-      "joy"
     ],
     [
       "threat",
@@ -123,14 +108,19 @@
       "trust"
     ],
     [
-      "explosion",
+      "explosives",
       3,
+      "anger"
+    ],
+    [
+      "asylum",
+      2,
       "fear"
     ],
     [
-      "injured",
-      3,
-      "fear"
+      "inaugural",
+      2,
+      "anticipation"
     ],
     [
       "confront",
@@ -158,6 +148,11 @@
       "anticipation"
     ],
     [
+      "people",
+      2,
+      "trust"
+    ],
+    [
       "word",
       2,
       "trust"
@@ -166,6 +161,11 @@
       "bank",
       2,
       "trust"
+    ],
+    [
+      "home",
+      2,
+      "joy"
     ],
     [
       "conflict",
@@ -238,11 +238,6 @@
       "anger"
     ],
     [
-      "kills",
-      2,
-      "fear"
-    ],
-    [
       "invited",
       2,
       "surprise"
@@ -253,14 +248,39 @@
       "sadness"
     ],
     [
+      "explosion",
+      2,
+      "fear"
+    ],
+    [
+      "injured",
+      2,
+      "fear"
+    ],
+    [
       "game",
       2,
       "anticipation"
     ],
     [
-      "asylum",
+      "vows",
       1,
-      "fear"
+      "joy"
+    ],
+    [
+      "deportations",
+      1,
+      "anger"
+    ],
+    [
+      "promises",
+      1,
+      "joy"
+    ],
+    [
+      "parliament",
+      1,
+      "trust"
     ],
     [
       "teams",
@@ -356,36 +376,16 @@
       "policy",
       1,
       "trust"
-    ],
-    [
-      "landmark",
-      1,
-      "trust"
-    ],
-    [
-      "controversial",
-      1,
-      "anger"
-    ],
-    [
-      "allegiances",
-      1,
-      "trust"
-    ],
-    [
-      "worried",
-      1,
-      "sadness"
     ]
   ],
   "emotion_totals": {
-    "joy": 17,
-    "trust": 72,
-    "fear": 50,
+    "joy": 18,
+    "trust": 73,
+    "fear": 48,
     "surprise": 18,
     "sadness": 12,
     "disgust": 2,
-    "anger": 98,
-    "anticipation": 31
+    "anger": 97,
+    "anticipation": 32
   }
 }
