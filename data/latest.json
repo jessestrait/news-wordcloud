@@ -1,10 +1,25 @@
 {
-  "generated_at": "2026-12-15T17:31:07.231Z",
+  "generated_at": "2026-12-15T17:46:09.818Z",
   "article_count": 50,
   "top_words": [
     [
       "leader",
-      15,
+      18,
+      "trust"
+    ],
+    [
+      "trump",
+      8,
+      "anger"
+    ],
+    [
+      "world",
+      7,
+      "trust"
+    ],
+    [
+      "president",
+      7,
       "trust"
     ],
     [
@@ -13,24 +28,14 @@
       "fear"
     ],
     [
-      "trump",
-      7,
+      "attack",
+      6,
       "anger"
     ],
     [
       "deal",
-      6,
+      5,
       "surprise"
-    ],
-    [
-      "president",
-      6,
-      "trust"
-    ],
-    [
-      "attack",
-      6,
-      "anger"
     ],
     [
       "blast",
@@ -38,18 +43,23 @@
       "anger"
     ],
     [
-      "world",
-      5,
-      "trust"
-    ],
-    [
       "death",
       5,
       "sadness"
     ],
     [
-      "hope",
-      5,
+      "row",
+      4,
+      "anger"
+    ],
+    [
+      "war",
+      4,
+      "anger"
+    ],
+    [
+      "hopes",
+      4,
       "surprise"
     ],
     [
@@ -78,22 +88,7 @@
       "anger"
     ],
     [
-      "violence",
-      3,
-      "anger"
-    ],
-    [
-      "row",
-      3,
-      "anger"
-    ],
-    [
       "threat",
-      3,
-      "anger"
-    ],
-    [
-      "war",
       3,
       "anger"
     ],
@@ -113,9 +108,29 @@
       "anger"
     ],
     [
-      "bank",
+      "policy",
       2,
       "trust"
+    ],
+    [
+      "invasion",
+      2,
+      "anger"
+    ],
+    [
+      "extinct",
+      2,
+      "sadness"
+    ],
+    [
+      "found",
+      2,
+      "joy"
+    ],
+    [
+      "violence",
+      2,
+      "anger"
     ],
     [
       "asylum",
@@ -136,11 +151,6 @@
       "rescue",
       2,
       "surprise"
-    ],
-    [
-      "invasion",
-      2,
-      "anger"
     ],
     [
       "interim",
@@ -171,11 +181,6 @@
       "plan",
       2,
       "anticipation"
-    ],
-    [
-      "policy",
-      2,
-      "trust"
     ],
     [
       "criticism",
@@ -228,11 +233,6 @@
       "fear"
     ],
     [
-      "gaza",
-      2,
-      "anger"
-    ],
-    [
       "invited",
       2,
       "surprise"
@@ -256,6 +256,31 @@
       "game",
       2,
       "anticipation"
+    ],
+    [
+      "suggesting",
+      1,
+      "trust"
+    ],
+    [
+      "rejects",
+      1,
+      "anger"
+    ],
+    [
+      "second",
+      1,
+      "trust"
+    ],
+    [
+      "focuses",
+      1,
+      "trust"
+    ],
+    [
+      "bank",
+      1,
+      "trust"
     ],
     [
       "shame",
@@ -351,41 +376,16 @@
       "council",
       1,
       "trust"
-    ],
-    [
-      "opposition",
-      1,
-      "anger"
-    ],
-    [
-      "result",
-      1,
-      "anticipation"
-    ],
-    [
-      "officer",
-      1,
-      "trust"
-    ],
-    [
-      "accused",
-      1,
-      "anger"
-    ],
-    [
-      "rowing",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
-    "joy": 18,
-    "trust": 75,
-    "fear": 46,
-    "surprise": 20,
+    "joy": 19,
+    "trust": 82,
+    "fear": 45,
+    "surprise": 16,
     "sadness": 12,
     "disgust": 2,
-    "anger": 93,
-    "anticipation": 32
+    "anger": 91,
+    "anticipation": 31
   }
 }
