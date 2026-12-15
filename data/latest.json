@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T07:40:28.793Z",
+  "generated_at": "2026-12-15T07:55:31.250Z",
   "article_count": 50,
   "top_words": [
     [
@@ -23,24 +23,19 @@
       "surprise"
     ],
     [
+      "president",
+      6,
+      "trust"
+    ],
+    [
       "government",
       6,
       "fear"
     ],
     [
-      "death",
-      6,
-      "sadness"
-    ],
-    [
       "attack",
       6,
       "anger"
-    ],
-    [
-      "president",
-      5,
-      "trust"
     ],
     [
       "war",
@@ -53,9 +48,19 @@
       "fear"
     ],
     [
+      "death",
+      5,
+      "sadness"
+    ],
+    [
       "explosives",
       5,
       "anger"
+    ],
+    [
+      "world",
+      4,
+      "trust"
     ],
     [
       "happened",
@@ -78,11 +83,6 @@
       "anger"
     ],
     [
-      "people",
-      4,
-      "trust"
-    ],
-    [
       "gaza",
       4,
       "anger"
@@ -101,11 +101,6 @@
       "kill",
       4,
       "fear"
-    ],
-    [
-      "world",
-      3,
-      "trust"
     ],
     [
       "seek",
@@ -148,11 +143,6 @@
       "anger"
     ],
     [
-      "hit",
-      2,
-      "anger"
-    ],
-    [
       "poll",
       2,
       "trust"
@@ -179,6 +169,11 @@
     ],
     [
       "continues",
+      2,
+      "trust"
+    ],
+    [
+      "people",
       2,
       "trust"
     ],
@@ -223,11 +218,6 @@
       "anticipation"
     ],
     [
-      "young",
-      2,
-      "surprise"
-    ],
-    [
       "baby",
       2,
       "joy"
@@ -240,6 +230,21 @@
     [
       "team",
       2,
+      "trust"
+    ],
+    [
+      "landmark",
+      1,
+      "trust"
+    ],
+    [
+      "controversial",
+      1,
+      "anger"
+    ],
+    [
+      "allegiances",
+      1,
       "trust"
     ],
     [
@@ -371,19 +376,14 @@
       "revered",
       1,
       "joy"
-    ],
-    [
-      "elder",
-      1,
-      "trust"
     ]
   ],
   "emotion_totals": {
-    "joy": 23,
-    "trust": 67,
+    "joy": 22,
+    "trust": 69,
     "fear": 54,
-    "surprise": 21,
-    "sadness": 18,
+    "surprise": 20,
+    "sadness": 15,
     "disgust": 2,
     "anger": 98,
     "anticipation": 29
