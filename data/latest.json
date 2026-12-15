@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T20:48:02.016Z",
+  "generated_at": "2026-12-15T21:03:04.334Z",
   "article_count": 50,
   "top_words": [
     [
@@ -9,7 +9,7 @@
     ],
     [
       "trump",
-      8,
+      7,
       "anger"
     ],
     [
@@ -26,6 +26,11 @@
       "president",
       6,
       "trust"
+    ],
+    [
+      "war",
+      5,
+      "anger"
     ],
     [
       "deal",
@@ -46,11 +51,6 @@
       "death",
       5,
       "sadness"
-    ],
-    [
-      "war",
-      4,
-      "anger"
     ],
     [
       "hopes",
@@ -258,6 +258,16 @@
       "fear"
     ],
     [
+      "white",
+      1,
+      "joy"
+    ],
+    [
+      "house",
+      1,
+      "joy"
+    ],
+    [
       "rejects",
       1,
       "anger"
@@ -271,11 +281,6 @@
       "focuses",
       1,
       "trust"
-    ],
-    [
-      "track",
-      1,
-      "anticipation"
     ],
     [
       "suggesting",
@@ -371,21 +376,16 @@
       "opposition",
       1,
       "anger"
-    ],
-    [
-      "result",
-      1,
-      "anticipation"
     ]
   ],
   "emotion_totals": {
-    "joy": 20,
+    "joy": 22,
     "trust": 78,
     "fear": 44,
     "surprise": 15,
     "sadness": 11,
     "disgust": 2,
     "anger": 90,
-    "anticipation": 30
+    "anticipation": 29
   }
 }
