@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T10:27:19.469Z",
+  "generated_at": "2026-12-15T10:42:21.689Z",
   "article_count": 50,
   "top_words": [
     [
@@ -38,11 +38,6 @@
       "anger"
     ],
     [
-      "public",
-      5,
-      "anticipation"
-    ],
-    [
       "war",
       5,
       "anger"
@@ -69,6 +64,11 @@
     ],
     [
       "happened",
+      4,
+      "anticipation"
+    ],
+    [
+      "public",
       4,
       "anticipation"
     ],
@@ -238,19 +238,9 @@
       "joy"
     ],
     [
-      "pledges",
+      "asylum",
       1,
-      "joy"
-    ],
-    [
-      "start",
-      1,
-      "anticipation"
-    ],
-    [
-      "withdrawing",
-      1,
-      "sadness"
+      "fear"
     ],
     [
       "result",
@@ -376,16 +366,26 @@
       "deep",
       1,
       "joy"
+    ],
+    [
+      "filled",
+      1,
+      "trust"
+    ],
+    [
+      "toxic",
+      1,
+      "disgust"
     ]
   ],
   "emotion_totals": {
-    "joy": 21,
+    "joy": 20,
     "trust": 69,
-    "fear": 53,
+    "fear": 54,
     "surprise": 20,
-    "sadness": 16,
+    "sadness": 15,
     "disgust": 2,
     "anger": 100,
-    "anticipation": 33
+    "anticipation": 31
   }
 }
