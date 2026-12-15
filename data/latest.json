@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T21:33:26.568Z",
+  "generated_at": "2026-12-15T21:48:29.340Z",
   "article_count": 50,
   "top_words": [
     [
@@ -258,16 +258,6 @@
       "fear"
     ],
     [
-      "white",
-      1,
-      "joy"
-    ],
-    [
-      "house",
-      1,
-      "joy"
-    ],
-    [
       "rejects",
       1,
       "anger"
@@ -281,6 +271,16 @@
       "focuses",
       1,
       "trust"
+    ],
+    [
+      "white",
+      1,
+      "joy"
+    ],
+    [
+      "house",
+      1,
+      "joy"
     ],
     [
       "suggesting",
