@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-15T01:52:34.380Z",
+  "generated_at": "2026-12-15T02:07:36.376Z",
   "article_count": 50,
   "top_words": [
+    [
+      "leader",
+      12,
+      "trust"
+    ],
     [
       "trump",
       11,
       "anger"
-    ],
-    [
-      "leader",
-      11,
-      "trust"
     ],
     [
       "war",
@@ -48,6 +48,11 @@
       "anger"
     ],
     [
+      "world",
+      4,
+      "trust"
+    ],
+    [
       "deadly",
       4,
       "anger"
@@ -81,11 +86,6 @@
       "police",
       3,
       "fear"
-    ],
-    [
-      "world",
-      3,
-      "trust"
     ],
     [
       "happened",
@@ -123,9 +123,9 @@
       "surprise"
     ],
     [
-      "allies",
+      "tensions",
       2,
-      "trust"
+      "anger"
     ],
     [
       "rescue",
@@ -223,9 +223,19 @@
       "anger"
     ],
     [
+      "dominate",
+      1,
+      "anger"
+    ],
+    [
       "broke",
       1,
       "fear"
+    ],
+    [
+      "allies",
+      1,
+      "trust"
     ],
     [
       "create",
@@ -366,26 +376,16 @@
       "intense",
       1,
       "anger"
-    ],
-    [
-      "class",
-      1,
-      "sadness"
-    ],
-    [
-      "dignity",
-      1,
-      "trust"
     ]
   ],
   "emotion_totals": {
     "joy": 26,
-    "trust": 66,
+    "trust": 67,
     "fear": 51,
     "surprise": 23,
     "sadness": 17,
     "disgust": 2,
-    "anger": 95,
+    "anger": 97,
     "anticipation": 30
   }
 }
