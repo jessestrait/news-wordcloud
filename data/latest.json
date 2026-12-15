@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-15T22:03:31.873Z",
+  "generated_at": "2026-12-15T22:18:34.471Z",
   "article_count": 50,
   "top_words": [
     [
       "leader",
-      17,
+      14,
       "trust"
     ],
     [
@@ -13,24 +13,14 @@
       "anger"
     ],
     [
+      "president",
+      7,
+      "trust"
+    ],
+    [
       "government",
       7,
       "fear"
-    ],
-    [
-      "world",
-      6,
-      "trust"
-    ],
-    [
-      "president",
-      6,
-      "trust"
-    ],
-    [
-      "war",
-      5,
-      "anger"
     ],
     [
       "deal",
@@ -51,6 +41,11 @@
       "death",
       5,
       "sadness"
+    ],
+    [
+      "war",
+      4,
+      "anger"
     ],
     [
       "hopes",
@@ -76,6 +71,11 @@
       "prisoner",
       4,
       "anger"
+    ],
+    [
+      "world",
+      4,
+      "trust"
     ],
     [
       "public",
@@ -258,19 +258,9 @@
       "fear"
     ],
     [
-      "rejects",
+      "respected",
       1,
-      "anger"
-    ],
-    [
-      "second",
-      1,
-      "trust"
-    ],
-    [
-      "focuses",
-      1,
-      "trust"
+      "joy"
     ],
     [
       "white",
@@ -376,16 +366,26 @@
       "opposition",
       1,
       "anger"
+    ],
+    [
+      "result",
+      1,
+      "anticipation"
+    ],
+    [
+      "officer",
+      1,
+      "trust"
     ]
   ],
   "emotion_totals": {
-    "joy": 22,
-    "trust": 78,
+    "joy": 23,
+    "trust": 72,
     "fear": 44,
     "surprise": 15,
     "sadness": 11,
     "disgust": 2,
-    "anger": 90,
+    "anger": 88,
     "anticipation": 29
   }
 }
