@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T06:40:03.278Z",
+  "generated_at": "2026-12-15T06:55:05.445Z",
   "article_count": 50,
   "top_words": [
     [
@@ -13,14 +13,19 @@
       "anger"
     ],
     [
-      "deal",
-      8,
-      "surprise"
-    ],
-    [
       "blast",
       7,
       "anger"
+    ],
+    [
+      "deal",
+      7,
+      "surprise"
+    ],
+    [
+      "government",
+      6,
+      "fear"
     ],
     [
       "death",
@@ -28,9 +33,9 @@
       "sadness"
     ],
     [
-      "government",
-      5,
-      "fear"
+      "attack",
+      6,
+      "anger"
     ],
     [
       "war",
@@ -48,19 +53,9 @@
       "fear"
     ],
     [
-      "attack",
-      5,
-      "anger"
-    ],
-    [
       "explosives",
       5,
       "anger"
-    ],
-    [
-      "world",
-      4,
-      "trust"
     ],
     [
       "happened",
@@ -108,6 +103,11 @@
       "fear"
     ],
     [
+      "world",
+      3,
+      "trust"
+    ],
+    [
       "seek",
       3,
       "anticipation"
@@ -128,9 +128,14 @@
       "fear"
     ],
     [
-      "growing",
+      "escalating",
       2,
-      "joy"
+      "anger"
+    ],
+    [
+      "threat",
+      2,
+      "anger"
     ],
     [
       "criticism",
@@ -238,6 +243,16 @@
       "trust"
     ],
     [
+      "worried",
+      1,
+      "sadness"
+    ],
+    [
+      "defend",
+      1,
+      "fear"
+    ],
+    [
       "iran",
       1,
       "anger"
@@ -256,6 +271,11 @@
       "perceived",
       1,
       "trust"
+    ],
+    [
+      "growing",
+      1,
+      "joy"
     ],
     [
       "conflict",
@@ -356,36 +376,16 @@
       "elder",
       1,
       "trust"
-    ],
-    [
-      "age",
-      1,
-      "anticipation"
-    ],
-    [
-      "destruction",
-      1,
-      "anger"
-    ],
-    [
-      "devastated",
-      1,
-      "anger"
-    ],
-    [
-      "escort",
-      1,
-      "trust"
     ]
   ],
   "emotion_totals": {
-    "joy": 25,
-    "trust": 68,
-    "fear": 52,
-    "surprise": 22,
-    "sadness": 17,
+    "joy": 23,
+    "trust": 67,
+    "fear": 54,
+    "surprise": 21,
+    "sadness": 18,
     "disgust": 2,
-    "anger": 95,
-    "anticipation": 31
+    "anger": 98,
+    "anticipation": 29
   }
 }
