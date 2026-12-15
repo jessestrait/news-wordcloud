@@ -1,15 +1,20 @@
 {
-  "generated_at": "2026-12-15T01:07:11.077Z",
+  "generated_at": "2026-12-15T01:22:13.673Z",
   "article_count": 50,
   "top_words": [
     [
+      "trump",
+      11,
+      "anger"
+    ],
+    [
       "leader",
-      12,
+      11,
       "trust"
     ],
     [
-      "trump",
-      11,
+      "war",
+      9,
       "anger"
     ],
     [
@@ -18,29 +23,19 @@
       "surprise"
     ],
     [
-      "war",
-      8,
+      "blast",
+      7,
       "anger"
     ],
     [
       "president",
-      6,
+      5,
       "trust"
     ],
     [
       "killed",
-      6,
-      "fear"
-    ],
-    [
-      "blast",
-      6,
-      "anger"
-    ],
-    [
-      "attack",
       5,
-      "anger"
+      "fear"
     ],
     [
       "death",
@@ -53,11 +48,6 @@
       "anger"
     ],
     [
-      "kill",
-      5,
-      "fear"
-    ],
-    [
       "deadly",
       4,
       "anger"
@@ -68,9 +58,9 @@
       "trust"
     ],
     [
-      "happened",
+      "attack",
       4,
-      "anticipation"
+      "anger"
     ],
     [
       "gaza",
@@ -83,9 +73,24 @@
       "fear"
     ],
     [
+      "kill",
+      4,
+      "fear"
+    ],
+    [
+      "police",
+      3,
+      "fear"
+    ],
+    [
       "world",
       3,
       "trust"
+    ],
+    [
+      "happened",
+      3,
+      "anticipation"
     ],
     [
       "government",
@@ -118,19 +123,14 @@
       "surprise"
     ],
     [
-      "strikes",
-      3,
-      "anger"
-    ],
-    [
-      "seek",
-      3,
-      "anticipation"
-    ],
-    [
       "allies",
       2,
       "trust"
+    ],
+    [
+      "rescue",
+      2,
+      "surprise"
     ],
     [
       "dies",
@@ -148,11 +148,6 @@
       "joy"
     ],
     [
-      "police",
-      2,
-      "fear"
-    ],
-    [
       "continues",
       2,
       "trust"
@@ -161,11 +156,6 @@
       "inquiry",
       2,
       "anticipation"
-    ],
-    [
-      "general",
-      2,
-      "trust"
     ],
     [
       "gang",
@@ -198,6 +188,11 @@
       "sadness"
     ],
     [
+      "seeks",
+      2,
+      "anticipation"
+    ],
+    [
       "game",
       2,
       "anticipation"
@@ -213,6 +208,16 @@
       "joy"
     ],
     [
+      "strikes",
+      2,
+      "anger"
+    ],
+    [
+      "team",
+      2,
+      "trust"
+    ],
+    [
       "prisoner",
       2,
       "anger"
@@ -221,6 +226,46 @@
       "broke",
       1,
       "fear"
+    ],
+    [
+      "create",
+      1,
+      "joy"
+    ],
+    [
+      "network",
+      1,
+      "anticipation"
+    ],
+    [
+      "deep",
+      1,
+      "joy"
+    ],
+    [
+      "filled",
+      1,
+      "trust"
+    ],
+    [
+      "toxic",
+      1,
+      "disgust"
+    ],
+    [
+      "relatives",
+      1,
+      "trust"
+    ],
+    [
+      "missing",
+      1,
+      "fear"
+    ],
+    [
+      "clash",
+      1,
+      "anger"
     ],
     [
       "challenge",
@@ -331,61 +376,16 @@
       "dignity",
       1,
       "trust"
-    ],
-    [
-      "sentenced",
-      1,
-      "anger"
-    ],
-    [
-      "stolen",
-      1,
-      "anger"
-    ],
-    [
-      "sentences",
-      1,
-      "anger"
-    ],
-    [
-      "crime",
-      1,
-      "anger"
-    ],
-    [
-      "hired",
-      1,
-      "joy"
-    ],
-    [
-      "pawns",
-      1,
-      "trust"
-    ],
-    [
-      "media",
-      1,
-      "disgust"
-    ],
-    [
-      "robberies",
-      1,
-      "anger"
-    ],
-    [
-      "hire",
-      1,
-      "joy"
     ]
   ],
   "emotion_totals": {
-    "joy": 24,
+    "joy": 26,
     "trust": 66,
     "fear": 51,
-    "surprise": 22,
+    "surprise": 23,
     "sadness": 17,
-    "disgust": 1,
-    "anger": 98,
-    "anticipation": 31
+    "disgust": 2,
+    "anger": 95,
+    "anticipation": 30
   }
 }
