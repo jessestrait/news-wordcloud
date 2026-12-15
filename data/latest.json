@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T23:04:12.977Z",
+  "generated_at": "2026-12-15T23:19:15.391Z",
   "article_count": 50,
   "top_words": [
     [
@@ -24,8 +24,13 @@
     ],
     [
       "deal",
-      5,
+      6,
       "surprise"
+    ],
+    [
+      "war",
+      5,
+      "anger"
     ],
     [
       "blast",
@@ -41,11 +46,6 @@
       "death",
       5,
       "sadness"
-    ],
-    [
-      "war",
-      4,
-      "anger"
     ],
     [
       "hopes",
@@ -258,9 +258,9 @@
       "fear"
     ],
     [
-      "respected",
+      "thinks",
       1,
-      "joy"
+      "trust"
     ],
     [
       "white",
@@ -379,13 +379,13 @@
     ]
   ],
   "emotion_totals": {
-    "joy": 23,
-    "trust": 72,
+    "joy": 22,
+    "trust": 73,
     "fear": 44,
-    "surprise": 15,
+    "surprise": 16,
     "sadness": 11,
     "disgust": 2,
-    "anger": 88,
+    "anger": 89,
     "anticipation": 29
   }
 }
