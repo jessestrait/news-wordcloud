@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T02:22:38.621Z",
+  "generated_at": "2026-12-15T02:37:40.698Z",
   "article_count": 50,
   "top_words": [
     [
@@ -38,6 +38,11 @@
       "fear"
     ],
     [
+      "attack",
+      5,
+      "anger"
+    ],
+    [
       "death",
       5,
       "sadness"
@@ -61,11 +66,6 @@
       "people",
       4,
       "trust"
-    ],
-    [
-      "attack",
-      4,
-      "anger"
     ],
     [
       "gaza",
@@ -121,6 +121,11 @@
       "hope",
       3,
       "surprise"
+    ],
+    [
+      "poll",
+      2,
+      "trust"
     ],
     [
       "tensions",
@@ -221,6 +226,31 @@
       "prisoner",
       2,
       "anger"
+    ],
+    [
+      "tumult",
+      1,
+      "anger"
+    ],
+    [
+      "storm",
+      1,
+      "anger"
+    ],
+    [
+      "word",
+      1,
+      "trust"
+    ],
+    [
+      "rain",
+      1,
+      "joy"
+    ],
+    [
+      "inflation",
+      1,
+      "fear"
     ],
     [
       "dominate",
@@ -346,46 +376,16 @@
       "freedom",
       1,
       "joy"
-    ],
-    [
-      "letters",
-      1,
-      "anticipation"
-    ],
-    [
-      "measure",
-      1,
-      "trust"
-    ],
-    [
-      "professor",
-      1,
-      "trust"
-    ],
-    [
-      "threat",
-      1,
-      "anger"
-    ],
-    [
-      "approves",
-      1,
-      "joy"
-    ],
-    [
-      "intense",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
-    "joy": 26,
-    "trust": 67,
+    "joy": 27,
+    "trust": 69,
     "fear": 51,
-    "surprise": 23,
+    "surprise": 22,
     "sadness": 17,
     "disgust": 2,
-    "anger": 97,
+    "anger": 100,
     "anticipation": 30
   }
 }
