@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T17:01:01.953Z",
+  "generated_at": "2026-12-15T17:16:04.533Z",
   "article_count": 50,
   "top_words": [
     [
@@ -8,14 +8,19 @@
       "trust"
     ],
     [
-      "trump",
-      8,
-      "anger"
-    ],
-    [
       "government",
       7,
       "fear"
+    ],
+    [
+      "trump",
+      7,
+      "anger"
+    ],
+    [
+      "deal",
+      6,
+      "surprise"
     ],
     [
       "president",
@@ -38,19 +43,14 @@
       "trust"
     ],
     [
-      "war",
-      5,
-      "anger"
-    ],
-    [
-      "deal",
-      5,
-      "surprise"
-    ],
-    [
       "death",
       5,
       "sadness"
+    ],
+    [
+      "hope",
+      5,
+      "surprise"
     ],
     [
       "happened",
@@ -78,9 +78,9 @@
       "anger"
     ],
     [
-      "hope",
-      4,
-      "surprise"
+      "violence",
+      3,
+      "anger"
     ],
     [
       "row",
@@ -88,12 +88,12 @@
       "anger"
     ],
     [
-      "violence",
+      "threat",
       3,
       "anger"
     ],
     [
-      "threat",
+      "war",
       3,
       "anger"
     ],
@@ -111,6 +111,11 @@
       "explosives",
       3,
       "anger"
+    ],
+    [
+      "bank",
+      2,
+      "trust"
     ],
     [
       "asylum",
@@ -153,11 +158,6 @@
       "trust"
     ],
     [
-      "bank",
-      2,
-      "trust"
-    ],
-    [
       "home",
       2,
       "joy"
@@ -173,9 +173,9 @@
       "anticipation"
     ],
     [
-      "escalating",
+      "policy",
       2,
-      "anger"
+      "trust"
     ],
     [
       "criticism",
@@ -258,6 +258,21 @@
       "anticipation"
     ],
     [
+      "shame",
+      1,
+      "fear"
+    ],
+    [
+      "focused",
+      1,
+      "trust"
+    ],
+    [
+      "transaction",
+      1,
+      "trust"
+    ],
+    [
       "vows",
       1,
       "joy"
@@ -338,16 +353,6 @@
       "trust"
     ],
     [
-      "shame",
-      1,
-      "fear"
-    ],
-    [
-      "seeking",
-      1,
-      "anticipation"
-    ],
-    [
       "opposition",
       1,
       "anger"
@@ -371,21 +376,16 @@
       "rowing",
       1,
       "anger"
-    ],
-    [
-      "policy",
-      1,
-      "trust"
     ]
   ],
   "emotion_totals": {
     "joy": 18,
-    "trust": 72,
-    "fear": 48,
-    "surprise": 18,
+    "trust": 75,
+    "fear": 46,
+    "surprise": 20,
     "sadness": 12,
     "disgust": 2,
-    "anger": 98,
-    "anticipation": 33
+    "anger": 93,
+    "anticipation": 32
   }
 }
