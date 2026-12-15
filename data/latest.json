@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T20:32:43.827Z",
+  "generated_at": "2026-12-15T20:47:46.313Z",
   "article_count": 50,
   "top_words": [
     [
@@ -48,14 +48,14 @@
       "sadness"
     ],
     [
-      "hopes",
-      4,
-      "surprise"
-    ],
-    [
       "war",
       4,
       "anger"
+    ],
+    [
+      "hopes",
+      4,
+      "surprise"
     ],
     [
       "row",
@@ -88,11 +88,6 @@
       "anger"
     ],
     [
-      "continues",
-      3,
-      "trust"
-    ],
-    [
       "threat",
       3,
       "anger"
@@ -121,6 +116,11 @@
       "promises",
       2,
       "joy"
+    ],
+    [
+      "violence",
+      2,
+      "anger"
     ],
     [
       "policy",
@@ -211,6 +211,11 @@
       "dies",
       2,
       "fear"
+    ],
+    [
+      "continues",
+      2,
+      "trust"
     ],
     [
       "inquiry",
@@ -368,11 +373,6 @@
       "anger"
     ],
     [
-      "violence",
-      1,
-      "anger"
-    ],
-    [
       "result",
       1,
       "anticipation"
@@ -380,12 +380,12 @@
   ],
   "emotion_totals": {
     "joy": 20,
-    "trust": 79,
+    "trust": 78,
     "fear": 44,
     "surprise": 15,
     "sadness": 11,
     "disgust": 2,
-    "anger": 89,
+    "anger": 90,
     "anticipation": 30
   }
 }
