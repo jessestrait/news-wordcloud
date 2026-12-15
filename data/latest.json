@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T17:46:27.596Z",
+  "generated_at": "2026-12-15T18:01:30.228Z",
   "article_count": 50,
   "top_words": [
     [
@@ -48,12 +48,12 @@
       "sadness"
     ],
     [
-      "row",
+      "war",
       4,
       "anger"
     ],
     [
-      "war",
+      "row",
       4,
       "anger"
     ],
@@ -258,11 +258,6 @@
       "anticipation"
     ],
     [
-      "suggesting",
-      1,
-      "trust"
-    ],
-    [
       "rejects",
       1,
       "anger"
@@ -274,6 +269,11 @@
     ],
     [
       "focuses",
+      1,
+      "trust"
+    ],
+    [
+      "suggesting",
       1,
       "trust"
     ],
