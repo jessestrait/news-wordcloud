@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T12:58:38.471Z",
+  "generated_at": "2026-12-15T13:13:41.050Z",
   "article_count": 50,
   "top_words": [
     [
@@ -11,6 +11,11 @@
       "trump",
       9,
       "anger"
+    ],
+    [
+      "government",
+      7,
+      "fear"
     ],
     [
       "blast",
@@ -26,11 +31,6 @@
       "president",
       6,
       "trust"
-    ],
-    [
-      "government",
-      6,
-      "fear"
     ],
     [
       "attack",
@@ -78,11 +78,6 @@
       "anger"
     ],
     [
-      "killed",
-      4,
-      "fear"
-    ],
-    [
       "injured",
       4,
       "fear"
@@ -91,6 +86,11 @@
       "hope",
       4,
       "surprise"
+    ],
+    [
+      "violence",
+      3,
+      "anger"
     ],
     [
       "home",
@@ -108,12 +108,7 @@
       "anticipation"
     ],
     [
-      "gaza",
-      3,
-      "anger"
-    ],
-    [
-      "kills",
+      "killed",
       3,
       "fear"
     ],
@@ -128,12 +123,12 @@
       "fear"
     ],
     [
-      "conflict",
+      "bank",
       2,
-      "anger"
+      "trust"
     ],
     [
-      "violence",
+      "conflict",
       2,
       "anger"
     ],
@@ -213,9 +208,14 @@
       "fear"
     ],
     [
-      "father",
+      "gaza",
       2,
-      "trust"
+      "anger"
+    ],
+    [
+      "kills",
+      2,
+      "fear"
     ],
     [
       "invited",
@@ -233,14 +233,19 @@
       "anticipation"
     ],
     [
-      "baby",
-      2,
-      "joy"
-    ],
-    [
       "asylum",
       1,
       "fear"
+    ],
+    [
+      "shame",
+      1,
+      "fear"
+    ],
+    [
+      "seeking",
+      1,
+      "anticipation"
     ],
     [
       "opposition",
@@ -371,21 +376,16 @@
       "deep",
       1,
       "joy"
-    ],
-    [
-      "filled",
-      1,
-      "trust"
     ]
   ],
   "emotion_totals": {
-    "joy": 20,
-    "trust": 68,
-    "fear": 54,
+    "joy": 17,
+    "trust": 67,
+    "fear": 52,
     "surprise": 20,
-    "sadness": 15,
+    "sadness": 14,
     "disgust": 2,
     "anger": 99,
-    "anticipation": 31
+    "anticipation": 32
   }
 }
