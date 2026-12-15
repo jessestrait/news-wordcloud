@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-15T19:17:14.467Z",
+  "generated_at": "2026-12-15T19:32:17.013Z",
   "article_count": 50,
   "top_words": [
     [
       "leader",
-      18,
+      17,
       "trust"
     ],
     [
@@ -13,19 +13,19 @@
       "anger"
     ],
     [
-      "world",
+      "government",
       7,
+      "fear"
+    ],
+    [
+      "world",
+      6,
       "trust"
     ],
     [
       "president",
-      7,
+      6,
       "trust"
-    ],
-    [
-      "government",
-      7,
-      "fear"
     ],
     [
       "deal",
@@ -94,6 +94,11 @@
     ],
     [
       "threat",
+      3,
+      "anger"
+    ],
+    [
+      "criticism",
       3,
       "anger"
     ],
@@ -188,11 +193,6 @@
       "anticipation"
     ],
     [
-      "criticism",
-      2,
-      "anger"
-    ],
-    [
       "seek",
       2,
       "anticipation"
@@ -253,11 +253,6 @@
       "fear"
     ],
     [
-      "game",
-      2,
-      "anticipation"
-    ],
-    [
       "rejects",
       1,
       "anger"
@@ -271,6 +266,11 @@
       "focuses",
       1,
       "trust"
+    ],
+    [
+      "track",
+      1,
+      "anticipation"
     ],
     [
       "suggesting",
@@ -380,12 +380,12 @@
   ],
   "emotion_totals": {
     "joy": 20,
-    "trust": 82,
+    "trust": 79,
     "fear": 44,
-    "surprise": 16,
-    "sadness": 12,
+    "surprise": 15,
+    "sadness": 11,
     "disgust": 2,
     "anger": 89,
-    "anticipation": 31
+    "anticipation": 30
   }
 }
