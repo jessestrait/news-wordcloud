@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-15T13:44:01.132Z",
+  "generated_at": "2026-12-15T13:59:03.281Z",
   "article_count": 50,
   "top_words": [
     [
       "leader",
-      13,
+      14,
       "trust"
     ],
     [
@@ -28,11 +28,6 @@
       "anger"
     ],
     [
-      "deal",
-      6,
-      "surprise"
-    ],
-    [
       "attack",
       6,
       "anger"
@@ -46,6 +41,11 @@
       "war",
       5,
       "anger"
+    ],
+    [
+      "deal",
+      5,
+      "surprise"
     ],
     [
       "death",
@@ -76,6 +76,16 @@
       "hope",
       4,
       "surprise"
+    ],
+    [
+      "prisoners",
+      3,
+      "anger"
+    ],
+    [
+      "people",
+      3,
+      "trust"
     ],
     [
       "row",
@@ -128,14 +138,14 @@
       "trust"
     ],
     [
-      "prisoners",
+      "invasion",
       2,
       "anger"
     ],
     [
-      "invasion",
+      "interim",
       2,
-      "anger"
+      "anticipation"
     ],
     [
       "word",
@@ -203,11 +213,6 @@
       "trust"
     ],
     [
-      "people",
-      2,
-      "trust"
-    ],
-    [
       "inquiry",
       2,
       "anticipation"
@@ -253,14 +258,19 @@
       "anticipation"
     ],
     [
+      "expected",
+      1,
+      "anticipation"
+    ],
+    [
       "asylum",
       1,
       "fear"
     ],
     [
-      "expected",
+      "hails",
       1,
-      "anticipation"
+      "trust"
     ],
     [
       "chant",
@@ -366,26 +376,16 @@
       "tumult",
       1,
       "anger"
-    ],
-    [
-      "storm",
-      1,
-      "anger"
-    ],
-    [
-      "rain",
-      1,
-      "joy"
     ]
   ],
   "emotion_totals": {
     "joy": 17,
-    "trust": 70,
-    "fear": 51,
-    "surprise": 19,
-    "sadness": 13,
+    "trust": 72,
+    "fear": 50,
+    "surprise": 18,
+    "sadness": 12,
     "disgust": 2,
-    "anger": 99,
-    "anticipation": 30
+    "anger": 98,
+    "anticipation": 31
   }
 }
