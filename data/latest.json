@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T11:10:49.711Z",
+  "generated_at": "2026-12-16T11:25:52.213Z",
   "article_count": 50,
   "top_words": [
     [
@@ -33,6 +33,11 @@
       "anger"
     ],
     [
+      "police",
+      5,
+      "fear"
+    ],
+    [
       "deal",
       5,
       "surprise"
@@ -41,11 +46,6 @@
       "threat",
       4,
       "anger"
-    ],
-    [
-      "police",
-      4,
-      "fear"
     ],
     [
       "happened",
@@ -60,6 +60,11 @@
     [
       "world",
       4,
+      "trust"
+    ],
+    [
+      "people",
+      3,
       "trust"
     ],
     [
@@ -98,6 +103,11 @@
       "trust"
     ],
     [
+      "sentence",
+      2,
+      "anger"
+    ],
+    [
       "case",
       2,
       "fear"
@@ -106,11 +116,6 @@
       "law",
       2,
       "trust"
-    ],
-    [
-      "battle",
-      2,
-      "anger"
     ],
     [
       "vows",
@@ -183,11 +188,6 @@
       "anger"
     ],
     [
-      "people",
-      2,
-      "trust"
-    ],
-    [
       "word",
       2,
       "trust"
@@ -243,6 +243,36 @@
       "trust"
     ],
     [
+      "jailing",
+      1,
+      "fear"
+    ],
+    [
+      "illegal",
+      1,
+      "anger"
+    ],
+    [
+      "operation",
+      1,
+      "fear"
+    ],
+    [
+      "embarrass",
+      1,
+      "sadness"
+    ],
+    [
+      "accused",
+      1,
+      "anger"
+    ],
+    [
+      "corruption",
+      1,
+      "disgust"
+    ],
+    [
       "challenging",
       1,
       "anger"
@@ -286,6 +316,11 @@
       "life",
       1,
       "joy"
+    ],
+    [
+      "battle",
+      1,
+      "anger"
     ],
     [
       "prison",
@@ -341,51 +376,16 @@
       "coming",
       1,
       "anticipation"
-    ],
-    [
-      "manslaughter",
-      1,
-      "anger"
-    ],
-    [
-      "disaster",
-      1,
-      "anger"
-    ],
-    [
-      "defendant",
-      1,
-      "anger"
-    ],
-    [
-      "suppression",
-      1,
-      "anger"
-    ],
-    [
-      "thinks",
-      1,
-      "trust"
-    ],
-    [
-      "food",
-      1,
-      "joy"
-    ],
-    [
-      "toilet",
-      1,
-      "disgust"
     ]
   ],
   "emotion_totals": {
-    "joy": 24,
-    "trust": 71,
-    "fear": 41,
+    "joy": 23,
+    "trust": 72,
+    "fear": 44,
     "surprise": 14,
-    "sadness": 9,
-    "disgust": 4,
-    "anger": 91,
-    "anticipation": 30
+    "sadness": 10,
+    "disgust": 5,
+    "anger": 93,
+    "anticipation": 29
   }
 }
