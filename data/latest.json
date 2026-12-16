@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T01:50:31.644Z",
+  "generated_at": "2026-12-16T02:05:33.926Z",
   "article_count": 50,
   "top_words": [
     [
@@ -9,8 +9,13 @@
     ],
     [
       "government",
-      7,
+      8,
       "fear"
+    ],
+    [
+      "attack",
+      7,
+      "anger"
     ],
     [
       "trump",
@@ -34,11 +39,6 @@
     ],
     [
       "blast",
-      5,
-      "anger"
-    ],
-    [
-      "attack",
       5,
       "anger"
     ],
@@ -78,11 +78,6 @@
       "trust"
     ],
     [
-      "public",
-      4,
-      "anticipation"
-    ],
-    [
       "deadly",
       4,
       "anger"
@@ -93,14 +88,14 @@
       "anger"
     ],
     [
+      "public",
+      3,
+      "anticipation"
+    ],
+    [
       "criticism",
       3,
       "anger"
-    ],
-    [
-      "killed",
-      3,
-      "fear"
     ],
     [
       "system",
@@ -223,9 +218,9 @@
       "trust"
     ],
     [
-      "inquiry",
+      "killed",
       2,
-      "anticipation"
+      "fear"
     ],
     [
       "gang",
@@ -261,6 +256,31 @@
       "thinks",
       1,
       "trust"
+    ],
+    [
+      "food",
+      1,
+      "joy"
+    ],
+    [
+      "toilet",
+      1,
+      "disgust"
+    ],
+    [
+      "cash",
+      1,
+      "anger"
+    ],
+    [
+      "advised",
+      1,
+      "trust"
+    ],
+    [
+      "surge",
+      1,
+      "surprise"
     ],
     [
       "gifts",
@@ -356,36 +376,16 @@
       "exchange",
       1,
       "trust"
-    ],
-    [
-      "expected",
-      1,
-      "anticipation"
-    ],
-    [
-      "hails",
-      1,
-      "trust"
-    ],
-    [
-      "chant",
-      1,
-      "anger"
-    ],
-    [
-      "council",
-      1,
-      "trust"
     ]
   ],
   "emotion_totals": {
-    "joy": 22,
+    "joy": 23,
     "trust": 72,
-    "fear": 44,
-    "surprise": 17,
+    "fear": 42,
+    "surprise": 18,
     "sadness": 11,
-    "disgust": 2,
-    "anger": 90,
-    "anticipation": 28
+    "disgust": 3,
+    "anger": 91,
+    "anticipation": 26
   }
 }
