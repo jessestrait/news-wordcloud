@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:12:57.125Z",
+  "generated_at": "2026-12-16T15:27:59.403Z",
   "article_count": 50,
   "top_words": [
     [
@@ -18,14 +18,14 @@
       "anger"
     ],
     [
+      "government",
+      8,
+      "fear"
+    ],
+    [
       "president",
       7,
       "trust"
-    ],
-    [
-      "government",
-      7,
-      "fear"
     ],
     [
       "attack",
@@ -48,6 +48,11 @@
       "surprise"
     ],
     [
+      "people",
+      4,
+      "trust"
+    ],
+    [
       "threat",
       4,
       "anger"
@@ -58,19 +63,9 @@
       "anticipation"
     ],
     [
-      "row",
-      4,
-      "anger"
-    ],
-    [
       "killed",
       3,
       "fear"
-    ],
-    [
-      "people",
-      3,
-      "trust"
     ],
     [
       "policy",
@@ -86,6 +81,11 @@
       "hopes",
       3,
       "surprise"
+    ],
+    [
+      "row",
+      3,
+      "anger"
     ],
     [
       "prisoner",
@@ -178,11 +178,6 @@
       "sadness"
     ],
     [
-      "found",
-      2,
-      "joy"
-    ],
-    [
       "asylum",
       2,
       "fear"
@@ -220,6 +215,16 @@
     [
       "gang",
       2,
+      "anger"
+    ],
+    [
+      "fierce",
+      1,
+      "anger"
+    ],
+    [
+      "demanding",
+      1,
       "anger"
     ],
     [
@@ -371,18 +376,13 @@
       "violations",
       1,
       "anger"
-    ],
-    [
-      "don",
-      1,
-      "trust"
     ]
   ],
   "emotion_totals": {
-    "joy": 26,
+    "joy": 24,
     "trust": 77,
-    "fear": 39,
-    "surprise": 13,
+    "fear": 35,
+    "surprise": 12,
     "sadness": 10,
     "disgust": 6,
     "anger": 99,
