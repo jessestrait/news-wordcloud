@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T20:16:04.081Z",
+  "generated_at": "2026-12-16T20:31:06.770Z",
   "article_count": 50,
   "top_words": [
     [
@@ -108,6 +108,11 @@
       "joy"
     ],
     [
+      "investigation",
+      2,
+      "anticipation"
+    ],
+    [
       "approves",
       2,
       "joy"
@@ -116,11 +121,6 @@
       "council",
       2,
       "trust"
-    ],
-    [
-      "investigation",
-      2,
-      "anticipation"
     ],
     [
       "family",
@@ -223,6 +223,26 @@
       "anger"
     ],
     [
+      "kills",
+      1,
+      "fear"
+    ],
+    [
+      "strike",
+      1,
+      "anger"
+    ],
+    [
+      "condemns",
+      1,
+      "anger"
+    ],
+    [
+      "blatant",
+      1,
+      "anger"
+    ],
+    [
       "bank",
       1,
       "trust"
@@ -276,26 +296,6 @@
       "refugee",
       1,
       "sadness"
-    ],
-    [
-      "kills",
-      1,
-      "fear"
-    ],
-    [
-      "strike",
-      1,
-      "anger"
-    ],
-    [
-      "condemns",
-      1,
-      "anger"
-    ],
-    [
-      "blatant",
-      1,
-      "anger"
     ],
     [
       "delayed",
