@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T21:47:00.684Z",
+  "generated_at": "2026-12-16T22:02:03.051Z",
   "article_count": 50,
   "top_words": [
     [
@@ -63,9 +63,9 @@
       "surprise"
     ],
     [
-      "interim",
+      "council",
       3,
-      "anticipation"
+      "trust"
     ],
     [
       "plan",
@@ -113,9 +113,9 @@
       "joy"
     ],
     [
-      "deep",
+      "failure",
       2,
-      "joy"
+      "fear"
     ],
     [
       "iran",
@@ -126,11 +126,6 @@
       "investigation",
       2,
       "anticipation"
-    ],
-    [
-      "council",
-      2,
-      "trust"
     ],
     [
       "family",
@@ -176,6 +171,11 @@
       "wildfire",
       2,
       "fear"
+    ],
+    [
+      "interim",
+      2,
+      "anticipation"
     ],
     [
       "bear",
@@ -224,11 +224,6 @@
     ],
     [
       "exposes",
-      1,
-      "fear"
-    ],
-    [
-      "procedures",
       1,
       "fear"
     ],
@@ -303,11 +298,6 @@
       "trust"
     ],
     [
-      "failure",
-      1,
-      "fear"
-    ],
-    [
       "victory",
       1,
       "joy"
@@ -376,16 +366,26 @@
       "fierce",
       1,
       "anger"
+    ],
+    [
+      "demanding",
+      1,
+      "anger"
+    ],
+    [
+      "fight",
+      1,
+      "anger"
     ]
   ],
   "emotion_totals": {
-    "joy": 27,
-    "trust": 80,
+    "joy": 26,
+    "trust": 81,
     "fear": 38,
     "surprise": 12,
     "sadness": 7,
     "disgust": 5,
     "anger": 98,
-    "anticipation": 29
+    "anticipation": 28
   }
 }
