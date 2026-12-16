@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T00:19:39.590Z",
+  "generated_at": "2026-12-16T00:34:41.728Z",
   "article_count": 50,
   "top_words": [
     [
@@ -8,19 +8,14 @@
       "trust"
     ],
     [
-      "trump",
-      7,
-      "anger"
-    ],
-    [
-      "president",
-      7,
-      "trust"
-    ],
-    [
       "government",
       7,
       "fear"
+    ],
+    [
+      "trump",
+      6,
+      "anger"
     ],
     [
       "deal",
@@ -31,6 +26,11 @@
       "war",
       5,
       "anger"
+    ],
+    [
+      "president",
+      5,
+      "trust"
     ],
     [
       "blast",
@@ -110,6 +110,11 @@
     [
       "explosives",
       3,
+      "anger"
+    ],
+    [
+      "bear",
+      2,
       "anger"
     ],
     [
@@ -238,11 +243,6 @@
       "fear"
     ],
     [
-      "invited",
-      2,
-      "surprise"
-    ],
-    [
       "mourning",
       2,
       "sadness"
@@ -259,6 +259,21 @@
     ],
     [
       "thinks",
+      1,
+      "trust"
+    ],
+    [
+      "gifts",
+      1,
+      "surprise"
+    ],
+    [
+      "gods",
+      1,
+      "surprise"
+    ],
+    [
+      "serving",
       1,
       "trust"
     ],
@@ -361,31 +376,16 @@
       "council",
       1,
       "trust"
-    ],
-    [
-      "opposition",
-      1,
-      "anger"
-    ],
-    [
-      "result",
-      1,
-      "anticipation"
-    ],
-    [
-      "officer",
-      1,
-      "trust"
     ]
   ],
   "emotion_totals": {
     "joy": 22,
-    "trust": 73,
+    "trust": 72,
     "fear": 44,
-    "surprise": 16,
+    "surprise": 17,
     "sadness": 11,
     "disgust": 2,
-    "anger": 89,
-    "anticipation": 29
+    "anger": 90,
+    "anticipation": 28
   }
 }
