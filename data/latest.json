@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T13:42:02.741Z",
+  "generated_at": "2026-12-16T13:57:04.921Z",
   "article_count": 50,
   "top_words": [
     [
@@ -63,6 +63,11 @@
       "anger"
     ],
     [
+      "killed",
+      3,
+      "fear"
+    ],
+    [
       "people",
       3,
       "trust"
@@ -91,6 +96,16 @@
       "death",
       3,
       "sadness"
+    ],
+    [
+      "family",
+      2,
+      "joy"
+    ],
+    [
+      "court",
+      2,
+      "anger"
     ],
     [
       "sentence",
@@ -203,11 +218,6 @@
       "anger"
     ],
     [
-      "killed",
-      2,
-      "fear"
-    ],
-    [
       "gang",
       2,
       "anger"
@@ -233,6 +243,26 @@
       "trust"
     ],
     [
+      "fight",
+      1,
+      "anger"
+    ],
+    [
+      "murder",
+      1,
+      "anger"
+    ],
+    [
+      "director",
+      1,
+      "trust"
+    ],
+    [
+      "self",
+      1,
+      "trust"
+    ],
+    [
       "thought",
       1,
       "anticipation"
@@ -251,11 +281,6 @@
       "holocaust",
       1,
       "anger"
-    ],
-    [
-      "family",
-      1,
-      "joy"
     ],
     [
       "threaten",
@@ -308,11 +333,6 @@
       "fear"
     ],
     [
-      "court",
-      1,
-      "anger"
-    ],
-    [
       "reject",
       1,
       "anger"
@@ -356,36 +376,16 @@
       "detention",
       1,
       "sadness"
-    ],
-    [
-      "abuse",
-      1,
-      "anger"
-    ],
-    [
-      "happens",
-      1,
-      "anticipation"
-    ],
-    [
-      "depends",
-      1,
-      "trust"
-    ],
-    [
-      "global",
-      1,
-      "anticipation"
     ]
   ],
   "emotion_totals": {
-    "joy": 25,
-    "trust": 74,
-    "fear": 42,
+    "joy": 26,
+    "trust": 76,
+    "fear": 41,
     "surprise": 13,
     "sadness": 10,
     "disgust": 6,
-    "anger": 96,
+    "anger": 97,
     "anticipation": 24
   }
 }
