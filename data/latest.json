@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T21:31:42.775Z",
+  "generated_at": "2026-12-16T21:46:45.027Z",
   "article_count": 50,
   "top_words": [
     [
@@ -9,13 +9,8 @@
     ],
     [
       "government",
-      9,
-      "fear"
-    ],
-    [
-      "attack",
       8,
-      "anger"
+      "fear"
     ],
     [
       "war",
@@ -25,6 +20,11 @@
     [
       "trump",
       8,
+      "anger"
+    ],
+    [
+      "attack",
+      7,
       "anger"
     ],
     [
@@ -61,6 +61,11 @@
       "deal",
       4,
       "surprise"
+    ],
+    [
+      "interim",
+      3,
+      "anticipation"
     ],
     [
       "plan",
@@ -108,6 +113,11 @@
       "joy"
     ],
     [
+      "deep",
+      2,
+      "joy"
+    ],
+    [
       "iran",
       2,
       "anger"
@@ -116,11 +126,6 @@
       "investigation",
       2,
       "anticipation"
-    ],
-    [
-      "approves",
-      2,
-      "joy"
     ],
     [
       "council",
@@ -173,16 +178,6 @@
       "fear"
     ],
     [
-      "intense",
-      2,
-      "anger"
-    ],
-    [
-      "interim",
-      2,
-      "anticipation"
-    ],
-    [
       "bear",
       2,
       "anger"
@@ -228,6 +223,36 @@
       "anger"
     ],
     [
+      "exposes",
+      1,
+      "fear"
+    ],
+    [
+      "procedures",
+      1,
+      "fear"
+    ],
+    [
+      "general",
+      1,
+      "trust"
+    ],
+    [
+      "caretaker",
+      1,
+      "trust"
+    ],
+    [
+      "second",
+      1,
+      "trust"
+    ],
+    [
+      "history",
+      1,
+      "trust"
+    ],
+    [
       "kills",
       1,
       "fear"
@@ -246,6 +271,11 @@
       "blatant",
       1,
       "anger"
+    ],
+    [
+      "approves",
+      1,
+      "joy"
     ],
     [
       "bank",
@@ -346,46 +376,16 @@
       "fierce",
       1,
       "anger"
-    ],
-    [
-      "demanding",
-      1,
-      "anger"
-    ],
-    [
-      "fight",
-      1,
-      "anger"
-    ],
-    [
-      "murder",
-      1,
-      "anger"
-    ],
-    [
-      "director",
-      1,
-      "trust"
-    ],
-    [
-      "self",
-      1,
-      "trust"
-    ],
-    [
-      "thought",
-      1,
-      "anticipation"
     ]
   ],
   "emotion_totals": {
     "joy": 27,
-    "trust": 76,
-    "fear": 37,
+    "trust": 80,
+    "fear": 38,
     "surprise": 12,
     "sadness": 7,
     "disgust": 5,
-    "anger": 100,
+    "anger": 98,
     "anticipation": 29
   }
 }
