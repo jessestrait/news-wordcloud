@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T17:44:22.722Z",
+  "generated_at": "2026-12-16T17:59:25.342Z",
   "article_count": 50,
   "top_words": [
     [
@@ -63,9 +63,14 @@
       "anger"
     ],
     [
-      "killed",
+      "challenge",
       3,
-      "fear"
+      "anger"
+    ],
+    [
+      "letter",
+      3,
+      "anticipation"
     ],
     [
       "policy",
@@ -93,11 +98,6 @@
       "anger"
     ],
     [
-      "death",
-      3,
-      "sadness"
-    ],
-    [
       "investigation",
       2,
       "anticipation"
@@ -113,9 +113,9 @@
       "anger"
     ],
     [
-      "sentence",
+      "killed",
       2,
-      "anger"
+      "fear"
     ],
     [
       "case",
@@ -213,9 +213,44 @@
       "anticipation"
     ],
     [
-      "challenge",
+      "death",
       2,
+      "sadness"
+    ],
+    [
+      "enabled",
+      1,
+      "trust"
+    ],
+    [
+      "failure",
+      1,
+      "fear"
+    ],
+    [
+      "victory",
+      1,
+      "joy"
+    ],
+    [
+      "shocked",
+      1,
       "anger"
+    ],
+    [
+      "pledge",
+      1,
+      "joy"
+    ],
+    [
+      "teach",
+      1,
+      "surprise"
+    ],
+    [
+      "refugee",
+      1,
+      "sadness"
     ],
     [
       "kills",
@@ -341,51 +376,16 @@
       "jailing",
       1,
       "fear"
-    ],
-    [
-      "illegal",
-      1,
-      "anger"
-    ],
-    [
-      "operation",
-      1,
-      "fear"
-    ],
-    [
-      "embarrass",
-      1,
-      "sadness"
-    ],
-    [
-      "accused",
-      1,
-      "anger"
-    ],
-    [
-      "corruption",
-      1,
-      "disgust"
-    ],
-    [
-      "challenging",
-      1,
-      "anger"
-    ],
-    [
-      "military",
-      1,
-      "fear"
     ]
   ],
   "emotion_totals": {
-    "joy": 23,
-    "trust": 77,
+    "joy": 24,
+    "trust": 76,
     "fear": 36,
-    "surprise": 12,
+    "surprise": 13,
     "sadness": 10,
-    "disgust": 6,
-    "anger": 102,
-    "anticipation": 26
+    "disgust": 5,
+    "anger": 99,
+    "anticipation": 28
   }
 }
