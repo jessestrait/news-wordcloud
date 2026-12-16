@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T19:15:12.960Z",
+  "generated_at": "2026-12-16T19:30:15.602Z",
   "article_count": 50,
   "top_words": [
     [
@@ -63,6 +63,11 @@
       "anger"
     ],
     [
+      "plan",
+      3,
+      "anticipation"
+    ],
+    [
       "challenge",
       3,
       "anger"
@@ -96,6 +101,21 @@
       "prisoner",
       3,
       "anger"
+    ],
+    [
+      "home",
+      3,
+      "joy"
+    ],
+    [
+      "approves",
+      2,
+      "joy"
+    ],
+    [
+      "council",
+      2,
+      "trust"
     ],
     [
       "investigation",
@@ -198,24 +218,29 @@
       "trust"
     ],
     [
-      "home",
-      2,
-      "joy"
-    ],
-    [
       "conflict",
       2,
       "anger"
     ],
     [
-      "plan",
-      2,
-      "anticipation"
+      "bank",
+      1,
+      "trust"
     ],
     [
-      "death",
-      2,
-      "sadness"
+      "grants",
+      1,
+      "joy"
+    ],
+    [
+      "official",
+      1,
+      "trust"
+    ],
+    [
+      "outposts",
+      1,
+      "fear"
     ],
     [
       "enabled",
@@ -351,41 +376,16 @@
       "mockery",
       1,
       "disgust"
-    ],
-    [
-      "anger",
-      1,
-      "anger"
-    ],
-    [
-      "holocaust",
-      1,
-      "anger"
-    ],
-    [
-      "threaten",
-      1,
-      "anger"
-    ],
-    [
-      "marine",
-      1,
-      "trust"
-    ],
-    [
-      "jailing",
-      1,
-      "fear"
     ]
   ],
   "emotion_totals": {
-    "joy": 24,
-    "trust": 76,
-    "fear": 36,
+    "joy": 27,
+    "trust": 78,
+    "fear": 37,
     "surprise": 13,
-    "sadness": 10,
+    "sadness": 7,
     "disgust": 5,
-    "anger": 99,
-    "anticipation": 28
+    "anger": 97,
+    "anticipation": 29
   }
 }
