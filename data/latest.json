@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-16T06:53:18.161Z",
+  "generated_at": "2026-12-16T07:08:20.721Z",
   "article_count": 50,
   "top_words": [
     [
       "leader",
-      14,
+      13,
       "trust"
     ],
     [
@@ -53,11 +53,6 @@
       "anticipation"
     ],
     [
-      "hopes",
-      4,
-      "surprise"
-    ],
-    [
       "row",
       4,
       "anger"
@@ -73,9 +68,19 @@
       "trust"
     ],
     [
+      "policy",
+      3,
+      "trust"
+    ],
+    [
       "interim",
       3,
       "anticipation"
+    ],
+    [
+      "hopes",
+      3,
+      "surprise"
     ],
     [
       "criticism",
@@ -91,6 +96,16 @@
       "system",
       3,
       "trust"
+    ],
+    [
+      "vows",
+      2,
+      "joy"
+    ],
+    [
+      "abuse",
+      2,
+      "anger"
     ],
     [
       "public",
@@ -128,11 +143,6 @@
       "anger"
     ],
     [
-      "policy",
-      2,
-      "trust"
-    ],
-    [
       "invasion",
       2,
       "anger"
@@ -156,11 +166,6 @@
       "inaugural",
       2,
       "anticipation"
-    ],
-    [
-      "confront",
-      2,
-      "anger"
     ],
     [
       "blast",
@@ -221,6 +226,16 @@
       "change",
       2,
       "fear"
+    ],
+    [
+      "prison",
+      1,
+      "anger"
+    ],
+    [
+      "detention",
+      1,
+      "sadness"
     ],
     [
       "happens",
@@ -353,11 +368,6 @@
       "trust"
     ],
     [
-      "vows",
-      1,
-      "joy"
-    ],
-    [
       "deportations",
       1,
       "anger"
@@ -366,26 +376,16 @@
       "parliament",
       1,
       "trust"
-    ],
-    [
-      "teams",
-      1,
-      "trust"
-    ],
-    [
-      "rescue",
-      1,
-      "surprise"
     ]
   ],
   "emotion_totals": {
-    "joy": 22,
+    "joy": 23,
     "trust": 73,
     "fear": 42,
-    "surprise": 17,
-    "sadness": 7,
+    "surprise": 16,
+    "sadness": 8,
     "disgust": 4,
-    "anger": 85,
+    "anger": 86,
     "anticipation": 28
   }
 }
