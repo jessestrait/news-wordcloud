@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T11:25:52.213Z",
+  "generated_at": "2026-12-16T11:40:54.524Z",
   "article_count": 50,
   "top_words": [
     [
@@ -8,18 +8,18 @@
       "trust"
     ],
     [
+      "war",
+      8,
+      "anger"
+    ],
+    [
       "government",
       8,
       "fear"
     ],
     [
       "trump",
-      7,
-      "anger"
-    ],
-    [
-      "war",
-      7,
+      6,
       "anger"
     ],
     [
@@ -41,6 +41,11 @@
       "deal",
       5,
       "surprise"
+    ],
+    [
+      "prisoner",
+      4,
+      "anger"
     ],
     [
       "threat",
@@ -83,11 +88,6 @@
       "surprise"
     ],
     [
-      "prisoner",
-      3,
-      "anger"
-    ],
-    [
       "criticism",
       3,
       "anger"
@@ -96,11 +96,6 @@
       "death",
       3,
       "sadness"
-    ],
-    [
-      "series",
-      2,
-      "trust"
     ],
     [
       "sentence",
@@ -238,7 +233,7 @@
       "anticipation"
     ],
     [
-      "critical",
+      "hailed",
       1,
       "trust"
     ],
@@ -376,16 +371,21 @@
       "coming",
       1,
       "anticipation"
+    ],
+    [
+      "manslaughter",
+      1,
+      "anger"
     ]
   ],
   "emotion_totals": {
     "joy": 23,
-    "trust": 72,
+    "trust": 71,
     "fear": 44,
     "surprise": 14,
     "sadness": 10,
     "disgust": 5,
-    "anger": 93,
+    "anger": 94,
     "anticipation": 29
   }
 }
