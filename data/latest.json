@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:27:59.403Z",
+  "generated_at": "2026-12-16T15:43:01.585Z",
   "article_count": 50,
   "top_words": [
     [
@@ -218,16 +218,6 @@
       "anger"
     ],
     [
-      "fierce",
-      1,
-      "anger"
-    ],
-    [
-      "demanding",
-      1,
-      "anger"
-    ],
-    [
       "peace",
       1,
       "joy"
@@ -241,6 +231,16 @@
       "negotiate",
       1,
       "trust"
+    ],
+    [
+      "fierce",
+      1,
+      "anger"
+    ],
+    [
+      "demanding",
+      1,
+      "anger"
     ],
     [
       "delayed",
