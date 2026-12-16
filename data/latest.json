@@ -1,11 +1,16 @@
 {
-  "generated_at": "2026-12-16T16:58:59.260Z",
+  "generated_at": "2026-12-16T17:14:01.389Z",
   "article_count": 50,
   "top_words": [
     [
       "leader",
       12,
       "trust"
+    ],
+    [
+      "government",
+      9,
+      "fear"
     ],
     [
       "war",
@@ -18,19 +23,14 @@
       "anger"
     ],
     [
-      "government",
-      8,
-      "fear"
+      "attack",
+      7,
+      "anger"
     ],
     [
       "president",
       7,
       "trust"
-    ],
-    [
-      "attack",
-      6,
-      "anger"
     ],
     [
       "happened",
@@ -96,6 +96,11 @@
       "death",
       3,
       "sadness"
+    ],
+    [
+      "strike",
+      2,
+      "anger"
     ],
     [
       "family",
@@ -213,8 +218,18 @@
       "anger"
     ],
     [
-      "gang",
-      2,
+      "kills",
+      1,
+      "fear"
+    ],
+    [
+      "condemned",
+      1,
+      "anger"
+    ],
+    [
+      "blatant",
+      1,
       "anger"
     ],
     [
@@ -361,31 +376,16 @@
       "reject",
       1,
       "anger"
-    ],
-    [
-      "invokes",
-      1,
-      "anticipation"
-    ],
-    [
-      "forces",
-      1,
-      "anger"
-    ],
-    [
-      "violations",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
-    "joy": 24,
+    "joy": 23,
     "trust": 77,
-    "fear": 35,
+    "fear": 36,
     "surprise": 12,
     "sadness": 10,
     "disgust": 6,
-    "anger": 99,
+    "anger": 103,
     "anticipation": 25
   }
 }
