@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T14:42:31.230Z",
+  "generated_at": "2026-12-16T14:57:33.437Z",
   "article_count": 50,
   "top_words": [
     [
@@ -13,14 +13,14 @@
       "anger"
     ],
     [
+      "war",
+      8,
+      "anger"
+    ],
+    [
       "president",
       7,
       "trust"
-    ],
-    [
-      "war",
-      7,
-      "anger"
     ],
     [
       "government",
@@ -78,17 +78,17 @@
       "trust"
     ],
     [
+      "criticism",
+      3,
+      "anger"
+    ],
+    [
       "hopes",
       3,
       "surprise"
     ],
     [
       "prisoner",
-      3,
-      "anger"
-    ],
-    [
-      "criticism",
       3,
       "anger"
     ],
@@ -223,11 +223,6 @@
       "anger"
     ],
     [
-      "deserves",
-      1,
-      "anger"
-    ],
-    [
       "peace",
       1,
       "joy"
@@ -241,6 +236,31 @@
       "negotiate",
       1,
       "trust"
+    ],
+    [
+      "delayed",
+      1,
+      "anger"
+    ],
+    [
+      "united",
+      1,
+      "trust"
+    ],
+    [
+      "armed",
+      1,
+      "anger"
+    ],
+    [
+      "mercenaries",
+      1,
+      "fear"
+    ],
+    [
+      "defiance",
+      1,
+      "anger"
     ],
     [
       "fight",
@@ -356,36 +376,16 @@
       "don",
       1,
       "trust"
-    ],
-    [
-      "life",
-      1,
-      "joy"
-    ],
-    [
-      "battle",
-      1,
-      "anger"
-    ],
-    [
-      "prison",
-      1,
-      "anger"
-    ],
-    [
-      "detention",
-      1,
-      "sadness"
     ]
   ],
   "emotion_totals": {
     "joy": 26,
-    "trust": 76,
-    "fear": 41,
+    "trust": 77,
+    "fear": 39,
     "surprise": 13,
     "sadness": 10,
     "disgust": 6,
-    "anger": 97,
+    "anger": 99,
     "anticipation": 24
   }
 }
