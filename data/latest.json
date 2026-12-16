@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T17:14:17.205Z",
+  "generated_at": "2026-12-16T17:29:19.969Z",
   "article_count": 50,
   "top_words": [
     [
@@ -98,9 +98,9 @@
       "sadness"
     ],
     [
-      "strike",
+      "investigation",
       2,
-      "anger"
+      "anticipation"
     ],
     [
       "family",
@@ -223,7 +223,12 @@
       "fear"
     ],
     [
-      "condemned",
+      "strike",
+      1,
+      "anger"
+    ],
+    [
+      "condemns",
       1,
       "anger"
     ],
@@ -371,11 +376,6 @@
       "military",
       1,
       "fear"
-    ],
-    [
-      "reject",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
@@ -385,7 +385,7 @@
     "surprise": 12,
     "sadness": 10,
     "disgust": 6,
-    "anger": 103,
-    "anticipation": 25
+    "anger": 102,
+    "anticipation": 26
   }
 }
