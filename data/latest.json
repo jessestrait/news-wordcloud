@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T10:55:28.129Z",
+  "generated_at": "2026-12-16T11:10:30.569Z",
   "article_count": 50,
   "top_words": [
     [
@@ -58,11 +58,6 @@
       "anger"
     ],
     [
-      "prisoner",
-      4,
-      "anger"
-    ],
-    [
       "world",
       4,
       "trust"
@@ -83,6 +78,11 @@
       "surprise"
     ],
     [
+      "prisoner",
+      3,
+      "anger"
+    ],
+    [
       "criticism",
       3,
       "anger"
@@ -98,6 +98,16 @@
       "trust"
     ],
     [
+      "case",
+      2,
+      "fear"
+    ],
+    [
+      "law",
+      2,
+      "trust"
+    ],
+    [
       "battle",
       2,
       "anger"
@@ -106,11 +116,6 @@
       "vows",
       2,
       "joy"
-    ],
-    [
-      "abuse",
-      2,
-      "anger"
     ],
     [
       "public",
@@ -228,9 +233,49 @@
       "trust"
     ],
     [
+      "arrives",
+      1,
+      "anticipation"
+    ],
+    [
       "critical",
       1,
       "trust"
+    ],
+    [
+      "challenging",
+      1,
+      "anger"
+    ],
+    [
+      "military",
+      1,
+      "fear"
+    ],
+    [
+      "court",
+      1,
+      "anger"
+    ],
+    [
+      "reject",
+      1,
+      "anger"
+    ],
+    [
+      "invokes",
+      1,
+      "anticipation"
+    ],
+    [
+      "forces",
+      1,
+      "anger"
+    ],
+    [
+      "violations",
+      1,
+      "anger"
     ],
     [
       "don",
@@ -251,6 +296,11 @@
       "detention",
       1,
       "sadness"
+    ],
+    [
+      "abuse",
+      1,
+      "anger"
     ],
     [
       "happens",
@@ -326,66 +376,16 @@
       "toilet",
       1,
       "disgust"
-    ],
-    [
-      "cash",
-      1,
-      "anger"
-    ],
-    [
-      "advised",
-      1,
-      "trust"
-    ],
-    [
-      "surge",
-      1,
-      "surprise"
-    ],
-    [
-      "martial",
-      1,
-      "anger"
-    ],
-    [
-      "law",
-      1,
-      "trust"
-    ],
-    [
-      "forbids",
-      1,
-      "sadness"
-    ],
-    [
-      "gifts",
-      1,
-      "surprise"
-    ],
-    [
-      "gods",
-      1,
-      "surprise"
-    ],
-    [
-      "serving",
-      1,
-      "trust"
-    ],
-    [
-      "white",
-      1,
-      "joy"
     ]
   ],
   "emotion_totals": {
     "joy": 24,
     "trust": 71,
-    "fear": 40,
+    "fear": 41,
     "surprise": 14,
     "sadness": 9,
     "disgust": 4,
-    "anger": 88,
-    "anticipation": 28
+    "anger": 91,
+    "anticipation": 30
   }
 }
