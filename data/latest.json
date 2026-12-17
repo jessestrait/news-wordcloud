@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T17:27:51.065Z",
+  "generated_at": "2026-12-17T17:42:53.127Z",
   "article_count": 50,
   "top_words": [
     [
@@ -58,6 +58,11 @@
       "anticipation"
     ],
     [
+      "family",
+      3,
+      "joy"
+    ],
+    [
       "hope",
       3,
       "surprise"
@@ -88,14 +93,14 @@
       "anger"
     ],
     [
-      "holocaust",
-      2,
-      "anger"
-    ],
-    [
       "father",
       2,
       "trust"
+    ],
+    [
+      "holocaust",
+      2,
+      "anger"
     ],
     [
       "focused",
@@ -151,11 +156,6 @@
       "letter",
       2,
       "anticipation"
-    ],
-    [
-      "family",
-      2,
-      "joy"
     ],
     [
       "court",
@@ -236,11 +236,6 @@
       "ceremony",
       1,
       "surprise"
-    ],
-    [
-      "oblivion",
-      1,
-      "anger"
     ],
     [
       "music",
@@ -376,16 +371,21 @@
       "possession",
       1,
       "anger"
+    ],
+    [
+      "ashes",
+      1,
+      "sadness"
     ]
   ],
   "emotion_totals": {
-    "joy": 30,
+    "joy": 31,
     "trust": 68,
     "fear": 36,
     "surprise": 12,
     "sadness": 10,
     "disgust": 7,
-    "anger": 98,
+    "anger": 97,
     "anticipation": 26
   }
 }
