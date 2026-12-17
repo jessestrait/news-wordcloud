@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T14:56:23.122Z",
+  "generated_at": "2026-12-17T15:11:25.285Z",
   "article_count": 50,
   "top_words": [
     [
@@ -48,6 +48,11 @@
       "anticipation"
     ],
     [
+      "happened",
+      4,
+      "anticipation"
+    ],
+    [
       "hope",
       3,
       "surprise"
@@ -61,11 +66,6 @@
       "council",
       3,
       "trust"
-    ],
-    [
-      "happened",
-      3,
-      "anticipation"
     ],
     [
       "people",
@@ -233,6 +233,31 @@
       "trust"
     ],
     [
+      "senate",
+      1,
+      "trust"
+    ],
+    [
+      "convicts",
+      1,
+      "anger"
+    ],
+    [
+      "riot",
+      1,
+      "anger"
+    ],
+    [
+      "verdict",
+      1,
+      "fear"
+    ],
+    [
+      "daughter",
+      1,
+      "joy"
+    ],
+    [
       "soil",
       1,
       "disgust"
@@ -313,31 +338,6 @@
       "anger"
     ],
     [
-      "senate",
-      1,
-      "trust"
-    ],
-    [
-      "convicts",
-      1,
-      "anger"
-    ],
-    [
-      "riot",
-      1,
-      "anger"
-    ],
-    [
-      "verdict",
-      1,
-      "fear"
-    ],
-    [
-      "daughter",
-      1,
-      "joy"
-    ],
-    [
       "ashes",
       1,
       "sadness"
@@ -386,6 +386,6 @@
     "sadness": 10,
     "disgust": 7,
     "anger": 98,
-    "anticipation": 27
+    "anticipation": 28
   }
 }
