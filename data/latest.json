@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T23:00:36.176Z",
+  "generated_at": "2026-12-17T23:15:38.553Z",
   "article_count": 50,
   "top_words": [
     [
@@ -14,7 +14,7 @@
     ],
     [
       "leader",
-      8,
+      7,
       "trust"
     ],
     [
@@ -38,19 +38,24 @@
       "anger"
     ],
     [
-      "prisoner",
-      5,
-      "anger"
-    ],
-    [
       "happened",
       4,
       "anticipation"
     ],
     [
+      "prisoner",
+      4,
+      "anger"
+    ],
+    [
       "plan",
       4,
       "anticipation"
+    ],
+    [
+      "people",
+      3,
+      "trust"
     ],
     [
       "court",
@@ -78,14 +83,19 @@
       "surprise"
     ],
     [
-      "people",
+      "policy",
       3,
       "trust"
     ],
     [
-      "policy",
-      3,
-      "trust"
+      "happens",
+      2,
+      "anticipation"
+    ],
+    [
+      "growing",
+      2,
+      "joy"
     ],
     [
       "seeks",
@@ -203,11 +213,6 @@
       "anger"
     ],
     [
-      "interim",
-      2,
-      "anticipation"
-    ],
-    [
       "bear",
       2,
       "anger"
@@ -235,6 +240,21 @@
     [
       "asylum",
       2,
+      "fear"
+    ],
+    [
+      "fault",
+      1,
+      "sadness"
+    ],
+    [
+      "inequalities",
+      1,
+      "anger"
+    ],
+    [
+      "dangerous",
+      1,
       "fear"
     ],
     [
@@ -356,34 +376,14 @@
       "inquiry",
       1,
       "anticipation"
-    ],
-    [
-      "ruling",
-      1,
-      "fear"
-    ],
-    [
-      "successful",
-      1,
-      "joy"
-    ],
-    [
-      "demonic",
-      1,
-      "anger"
-    ],
-    [
-      "alive",
-      1,
-      "joy"
     ]
   ],
   "emotion_totals": {
-    "joy": 32,
-    "trust": 66,
-    "fear": 38,
+    "joy": 33,
+    "trust": 64,
+    "fear": 39,
     "surprise": 12,
-    "sadness": 10,
+    "sadness": 11,
     "disgust": 7,
     "anger": 98,
     "anticipation": 27
