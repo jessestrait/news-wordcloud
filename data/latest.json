@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T08:37:46.137Z",
+  "generated_at": "2026-12-17T08:52:48.328Z",
   "article_count": 50,
   "top_words": [
     [
@@ -13,14 +13,14 @@
       "trust"
     ],
     [
+      "president",
+      8,
+      "trust"
+    ],
+    [
       "government",
       8,
       "fear"
-    ],
-    [
-      "attack",
-      7,
-      "anger"
     ],
     [
       "trump",
@@ -28,9 +28,9 @@
       "anger"
     ],
     [
-      "president",
-      7,
-      "trust"
+      "attack",
+      6,
+      "anger"
     ],
     [
       "prisoner",
@@ -228,14 +228,24 @@
       "fear"
     ],
     [
-      "word",
-      2,
-      "trust"
-    ],
-    [
       "conflict",
       2,
       "anger"
+    ],
+    [
+      "continued",
+      1,
+      "trust"
+    ],
+    [
+      "partnership",
+      1,
+      "trust"
+    ],
+    [
+      "falters",
+      1,
+      "fear"
     ],
     [
       "ashes",
@@ -366,26 +376,16 @@
       "official",
       1,
       "trust"
-    ],
-    [
-      "outposts",
-      1,
-      "fear"
-    ],
-    [
-      "enabled",
-      1,
-      "trust"
     ]
   ],
   "emotion_totals": {
-    "joy": 25,
-    "trust": 74,
+    "joy": 24,
+    "trust": 75,
     "fear": 35,
     "surprise": 12,
     "sadness": 10,
     "disgust": 5,
-    "anger": 101,
+    "anger": 98,
     "anticipation": 27
   }
 }
