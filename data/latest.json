@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-16T23:47:49.926Z",
+  "generated_at": "2026-12-17T00:02:51.966Z",
   "article_count": 50,
   "top_words": [
     [
       "leader",
-      11,
+      12,
       "trust"
+    ],
+    [
+      "war",
+      9,
+      "anger"
     ],
     [
       "government",
       8,
       "fear"
-    ],
-    [
-      "war",
-      8,
-      "anger"
     ],
     [
       "trump",
@@ -33,11 +33,6 @@
       "trust"
     ],
     [
-      "happened",
-      5,
-      "anticipation"
-    ],
-    [
       "world",
       5,
       "trust"
@@ -51,6 +46,11 @@
       "threat",
       5,
       "anger"
+    ],
+    [
+      "happened",
+      4,
+      "anticipation"
     ],
     [
       "people",
@@ -110,6 +110,11 @@
     [
       "home",
       3,
+      "joy"
+    ],
+    [
+      "growing",
+      2,
       "joy"
     ],
     [
@@ -220,6 +225,16 @@
     [
       "conflict",
       2,
+      "anger"
+    ],
+    [
+      "casualties",
+      1,
+      "anger"
+    ],
+    [
+      "victims",
+      1,
       "anger"
     ],
     [
@@ -361,31 +376,16 @@
       "negotiate",
       1,
       "trust"
-    ],
-    [
-      "fierce",
-      1,
-      "anger"
-    ],
-    [
-      "demanding",
-      1,
-      "anger"
-    ],
-    [
-      "fight",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
-    "joy": 26,
-    "trust": 81,
+    "joy": 27,
+    "trust": 82,
     "fear": 38,
     "surprise": 12,
     "sadness": 7,
     "disgust": 5,
-    "anger": 98,
-    "anticipation": 28
+    "anger": 101,
+    "anticipation": 27
   }
 }
