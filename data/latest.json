@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T15:11:40.917Z",
+  "generated_at": "2026-12-17T15:26:43.436Z",
   "article_count": 50,
   "top_words": [
     [
@@ -14,7 +14,7 @@
     ],
     [
       "president",
-      8,
+      7,
       "trust"
     ],
     [
@@ -48,6 +48,11 @@
       "anticipation"
     ],
     [
+      "council",
+      4,
+      "trust"
+    ],
+    [
       "happened",
       4,
       "anticipation"
@@ -61,11 +66,6 @@
       "deal",
       3,
       "surprise"
-    ],
-    [
-      "council",
-      3,
-      "trust"
     ],
     [
       "people",
@@ -131,11 +131,6 @@
       "risk",
       2,
       "fear"
-    ],
-    [
-      "landmark",
-      2,
-      "trust"
     ],
     [
       "exchange",
@@ -231,6 +226,31 @@
       "officer",
       2,
       "trust"
+    ],
+    [
+      "music",
+      1,
+      "joy"
+    ],
+    [
+      "edict",
+      1,
+      "fear"
+    ],
+    [
+      "festive",
+      1,
+      "joy"
+    ],
+    [
+      "anti",
+      1,
+      "anger"
+    ],
+    [
+      "fear",
+      1,
+      "anger"
     ],
     [
       "senate",
@@ -356,36 +376,16 @@
       "death",
       1,
       "sadness"
-    ],
-    [
-      "fathers",
-      1,
-      "trust"
-    ],
-    [
-      "defending",
-      1,
-      "fear"
-    ],
-    [
-      "flood",
-      1,
-      "fear"
-    ],
-    [
-      "claimants",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
-    "joy": 28,
-    "trust": 71,
-    "fear": 35,
+    "joy": 30,
+    "trust": 69,
+    "fear": 36,
     "surprise": 11,
     "sadness": 10,
     "disgust": 7,
-    "anger": 98,
+    "anger": 99,
     "anticipation": 28
   }
 }
