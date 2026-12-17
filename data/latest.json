@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T16:27:07.862Z",
+  "generated_at": "2026-12-17T16:42:10.584Z",
   "article_count": 50,
   "top_words": [
     [
@@ -8,14 +8,19 @@
       "anger"
     ],
     [
-      "leader",
-      9,
-      "trust"
-    ],
-    [
       "president",
       8,
       "trust"
+    ],
+    [
+      "leader",
+      8,
+      "trust"
+    ],
+    [
+      "government",
+      6,
+      "fear"
     ],
     [
       "trump",
@@ -36,11 +41,6 @@
       "prisoner",
       5,
       "anger"
-    ],
-    [
-      "government",
-      5,
-      "fear"
     ],
     [
       "council",
@@ -81,11 +81,6 @@
       "row",
       3,
       "anger"
-    ],
-    [
-      "home",
-      3,
-      "joy"
     ],
     [
       "condemns",
@@ -136,6 +131,11 @@
       "risk",
       2,
       "fear"
+    ],
+    [
+      "homes",
+      2,
+      "joy"
     ],
     [
       "exchange",
@@ -216,6 +216,16 @@
       "asylum",
       2,
       "fear"
+    ],
+    [
+      "failing",
+      1,
+      "anger"
+    ],
+    [
+      "friendship",
+      1,
+      "joy"
     ],
     [
       "oblivion",
@@ -366,22 +376,12 @@
       "struggles",
       1,
       "anger"
-    ],
-    [
-      "weary",
-      1,
-      "sadness"
-    ],
-    [
-      "death",
-      1,
-      "sadness"
     ]
   ],
   "emotion_totals": {
     "joy": 30,
-    "trust": 68,
-    "fear": 35,
+    "trust": 67,
+    "fear": 36,
     "surprise": 11,
     "sadness": 10,
     "disgust": 7,
