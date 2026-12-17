@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T06:36:41.801Z",
+  "generated_at": "2026-12-17T06:51:44.375Z",
   "article_count": 50,
   "top_words": [
     [
@@ -38,9 +38,9 @@
       "anger"
     ],
     [
-      "deal",
+      "plan",
       5,
-      "surprise"
+      "anticipation"
     ],
     [
       "hope",
@@ -63,29 +63,19 @@
       "fear"
     ],
     [
-      "threat",
-      4,
-      "anger"
+      "public",
+      3,
+      "anticipation"
     ],
     [
-      "case",
+      "deal",
       3,
-      "fear"
+      "surprise"
     ],
     [
       "council",
       3,
       "trust"
-    ],
-    [
-      "plan",
-      3,
-      "anticipation"
-    ],
-    [
-      "challenge",
-      3,
-      "anger"
     ],
     [
       "people",
@@ -96,6 +86,11 @@
       "policy",
       3,
       "trust"
+    ],
+    [
+      "threat",
+      3,
+      "anger"
     ],
     [
       "row",
@@ -116,6 +111,11 @@
       "victory",
       2,
       "joy"
+    ],
+    [
+      "case",
+      2,
+      "fear"
     ],
     [
       "don",
@@ -148,6 +148,11 @@
       "anger"
     ],
     [
+      "challenge",
+      2,
+      "anger"
+    ],
+    [
       "letter",
       2,
       "anticipation"
@@ -171,11 +176,6 @@
       "vows",
       2,
       "joy"
-    ],
-    [
-      "public",
-      2,
-      "anticipation"
     ],
     [
       "protected",
@@ -236,6 +236,16 @@
       "conflict",
       2,
       "anger"
+    ],
+    [
+      "struggles",
+      1,
+      "anger"
+    ],
+    [
+      "weary",
+      1,
+      "sadness"
     ],
     [
       "death",
@@ -366,26 +376,16 @@
       "failure",
       1,
       "fear"
-    ],
-    [
-      "shocked",
-      1,
-      "anger"
-    ],
-    [
-      "pledge",
-      1,
-      "joy"
     ]
   ],
   "emotion_totals": {
     "joy": 26,
-    "trust": 75,
-    "fear": 37,
-    "surprise": 14,
-    "sadness": 8,
+    "trust": 74,
+    "fear": 35,
+    "surprise": 12,
+    "sadness": 9,
     "disgust": 5,
-    "anger": 101,
-    "anticipation": 25
+    "anger": 100,
+    "anticipation": 28
   }
 }
