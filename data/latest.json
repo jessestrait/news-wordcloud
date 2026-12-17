@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T10:23:53.226Z",
+  "generated_at": "2026-12-17T10:38:55.527Z",
   "article_count": 50,
   "top_words": [
     [
@@ -14,7 +14,7 @@
     ],
     [
       "president",
-      8,
+      9,
       "trust"
     ],
     [
@@ -223,16 +223,6 @@
       "anger"
     ],
     [
-      "partnership",
-      1,
-      "trust"
-    ],
-    [
-      "falters",
-      1,
-      "fear"
-    ],
-    [
       "senate",
       1,
       "trust"
@@ -256,6 +246,16 @@
       "daughter",
       1,
       "joy"
+    ],
+    [
+      "partnership",
+      1,
+      "trust"
+    ],
+    [
+      "falters",
+      1,
+      "fear"
     ],
     [
       "ashes",
@@ -380,7 +380,7 @@
   ],
   "emotion_totals": {
     "joy": 25,
-    "trust": 73,
+    "trust": 74,
     "fear": 36,
     "surprise": 12,
     "sadness": 10,
