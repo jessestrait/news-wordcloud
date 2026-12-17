@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T00:18:16.854Z",
+  "generated_at": "2026-12-17T00:33:19.366Z",
   "article_count": 50,
   "top_words": [
     [
@@ -118,11 +118,6 @@
       "joy"
     ],
     [
-      "failure",
-      2,
-      "fear"
-    ],
-    [
       "iran",
       2,
       "anger"
@@ -238,9 +233,9 @@
       "anger"
     ],
     [
-      "exposes",
+      "caretaker",
       1,
-      "fear"
+      "trust"
     ],
     [
       "general",
@@ -248,19 +243,14 @@
       "trust"
     ],
     [
-      "caretaker",
+      "remains",
       1,
-      "trust"
+      "fear"
     ],
     [
-      "second",
+      "vote",
       1,
-      "trust"
-    ],
-    [
-      "history",
-      1,
-      "trust"
+      "anger"
     ],
     [
       "kills",
@@ -311,6 +301,11 @@
       "enabled",
       1,
       "trust"
+    ],
+    [
+      "failure",
+      1,
+      "fear"
     ],
     [
       "victory",
@@ -376,16 +371,21 @@
       "negotiate",
       1,
       "trust"
+    ],
+    [
+      "fierce",
+      1,
+      "anger"
     ]
   ],
   "emotion_totals": {
     "joy": 27,
-    "trust": 82,
-    "fear": 38,
+    "trust": 80,
+    "fear": 37,
     "surprise": 12,
     "sadness": 7,
     "disgust": 5,
-    "anger": 101,
+    "anger": 102,
     "anticipation": 27
   }
 }
