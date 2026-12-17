@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T19:13:40.778Z",
+  "generated_at": "2026-12-17T19:28:43.056Z",
   "article_count": 50,
   "top_words": [
     [
@@ -43,11 +43,6 @@
       "anger"
     ],
     [
-      "council",
-      4,
-      "trust"
-    ],
-    [
       "happened",
       4,
       "anticipation"
@@ -58,9 +53,19 @@
       "anticipation"
     ],
     [
+      "court",
+      3,
+      "anger"
+    ],
+    [
       "family",
       3,
       "joy"
+    ],
+    [
+      "council",
+      3,
+      "trust"
     ],
     [
       "hope",
@@ -83,9 +88,14 @@
       "trust"
     ],
     [
-      "row",
-      3,
-      "anger"
+      "military",
+      2,
+      "fear"
+    ],
+    [
+      "operation",
+      2,
+      "fear"
     ],
     [
       "condemns",
@@ -153,19 +163,14 @@
       "trust"
     ],
     [
+      "official",
+      2,
+      "trust"
+    ],
+    [
       "letter",
       2,
       "anticipation"
-    ],
-    [
-      "court",
-      2,
-      "anger"
-    ],
-    [
-      "world",
-      2,
-      "trust"
     ],
     [
       "law",
@@ -208,6 +213,11 @@
       "joy"
     ],
     [
+      "row",
+      2,
+      "anger"
+    ],
+    [
       "invasion",
       2,
       "anger"
@@ -221,6 +231,21 @@
       "asylum",
       2,
       "fear"
+    ],
+    [
+      "crimes",
+      1,
+      "anger"
+    ],
+    [
+      "humanity",
+      1,
+      "joy"
+    ],
+    [
+      "criminal",
+      1,
+      "anger"
     ],
     [
       "failing",
@@ -351,41 +376,16 @@
       "alive",
       1,
       "joy"
-    ],
-    [
-      "faiths",
-      1,
-      "joy"
-    ],
-    [
-      "deliverance",
-      1,
-      "joy"
-    ],
-    [
-      "oppression",
-      1,
-      "anger"
-    ],
-    [
-      "possession",
-      1,
-      "anger"
-    ],
-    [
-      "ashes",
-      1,
-      "sadness"
     ]
   ],
   "emotion_totals": {
-    "joy": 31,
-    "trust": 68,
-    "fear": 36,
+    "joy": 32,
+    "trust": 66,
+    "fear": 38,
     "surprise": 12,
     "sadness": 10,
     "disgust": 7,
-    "anger": 97,
+    "anger": 98,
     "anticipation": 26
   }
 }
