@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T15:57:02.848Z",
+  "generated_at": "2026-12-17T16:12:05.170Z",
   "article_count": 50,
   "top_words": [
     [
@@ -14,18 +14,18 @@
     ],
     [
       "president",
-      7,
+      8,
       "trust"
-    ],
-    [
-      "police",
-      6,
-      "fear"
     ],
     [
       "trump",
       6,
       "anger"
+    ],
+    [
+      "police",
+      5,
+      "fear"
     ],
     [
       "attack",
@@ -43,17 +43,17 @@
       "fear"
     ],
     [
-      "plan",
-      5,
-      "anticipation"
-    ],
-    [
       "council",
       4,
       "trust"
     ],
     [
       "happened",
+      4,
+      "anticipation"
+    ],
+    [
+      "plan",
       4,
       "anticipation"
     ],
@@ -73,11 +73,6 @@
       "trust"
     ],
     [
-      "world",
-      3,
-      "trust"
-    ],
-    [
       "policy",
       3,
       "trust"
@@ -91,6 +86,16 @@
       "home",
       3,
       "joy"
+    ],
+    [
+      "condemns",
+      2,
+      "anger"
+    ],
+    [
+      "holocaust",
+      2,
+      "anger"
     ],
     [
       "focused",
@@ -138,11 +143,6 @@
       "trust"
     ],
     [
-      "challenge",
-      2,
-      "anger"
-    ],
-    [
       "letter",
       2,
       "anticipation"
@@ -156,6 +156,11 @@
       "court",
       2,
       "anger"
+    ],
+    [
+      "world",
+      2,
+      "trust"
     ],
     [
       "law",
@@ -198,11 +203,6 @@
       "joy"
     ],
     [
-      "violence",
-      2,
-      "anger"
-    ],
-    [
       "invasion",
       2,
       "anger"
@@ -218,14 +218,9 @@
       "fear"
     ],
     [
-      "conflict",
-      2,
+      "oblivion",
+      1,
       "anger"
-    ],
-    [
-      "officer",
-      2,
-      "trust"
     ],
     [
       "music",
@@ -296,6 +291,11 @@
       "cages",
       1,
       "sadness"
+    ],
+    [
+      "officers",
+      1,
+      "trust"
     ],
     [
       "raid",
@@ -380,12 +380,12 @@
   ],
   "emotion_totals": {
     "joy": 30,
-    "trust": 69,
-    "fear": 36,
+    "trust": 68,
+    "fear": 35,
     "surprise": 11,
     "sadness": 10,
     "disgust": 7,
-    "anger": 99,
-    "anticipation": 28
+    "anger": 98,
+    "anticipation": 26
   }
 }
