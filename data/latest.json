@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T12:40:07.562Z",
+  "generated_at": "2026-12-17T12:55:09.712Z",
   "article_count": 50,
   "top_words": [
     [
@@ -233,6 +233,11 @@
       "trust"
     ],
     [
+      "soil",
+      1,
+      "disgust"
+    ],
+    [
       "seize",
       1,
       "fear"
@@ -246,11 +251,6 @@
       "cages",
       1,
       "sadness"
-    ],
-    [
-      "soil",
-      1,
-      "disgust"
     ],
     [
       "raid",
