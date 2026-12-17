@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T16:42:25.879Z",
+  "generated_at": "2026-12-17T16:57:29.534Z",
   "article_count": 50,
   "top_words": [
     [
@@ -91,6 +91,11 @@
       "holocaust",
       2,
       "anger"
+    ],
+    [
+      "father",
+      2,
+      "trust"
     ],
     [
       "focused",
@@ -226,6 +231,11 @@
       "friendship",
       1,
       "joy"
+    ],
+    [
+      "ceremony",
+      1,
+      "surprise"
     ],
     [
       "oblivion",
@@ -366,23 +376,13 @@
       "possession",
       1,
       "anger"
-    ],
-    [
-      "ashes",
-      1,
-      "sadness"
-    ],
-    [
-      "struggles",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
     "joy": 30,
-    "trust": 67,
+    "trust": 68,
     "fear": 36,
-    "surprise": 11,
+    "surprise": 12,
     "sadness": 10,
     "disgust": 7,
     "anger": 98,
