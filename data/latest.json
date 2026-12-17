@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T09:23:14.467Z",
+  "generated_at": "2026-12-17T09:38:16.795Z",
   "article_count": 50,
   "top_words": [
     [
@@ -9,7 +9,7 @@
     ],
     [
       "leader",
-      12,
+      11,
       "trust"
     ],
     [
@@ -18,19 +18,24 @@
       "trust"
     ],
     [
-      "government",
-      8,
-      "fear"
-    ],
-    [
       "trump",
       7,
       "anger"
     ],
     [
+      "government",
+      7,
+      "fear"
+    ],
+    [
       "attack",
       6,
       "anger"
+    ],
+    [
+      "police",
+      5,
+      "fear"
     ],
     [
       "prisoner",
@@ -56,11 +61,6 @@
       "world",
       4,
       "trust"
-    ],
-    [
-      "police",
-      4,
-      "fear"
     ],
     [
       "public",
@@ -143,16 +143,6 @@
       "trust"
     ],
     [
-      "growing",
-      2,
-      "joy"
-    ],
-    [
-      "iran",
-      2,
-      "anger"
-    ],
-    [
       "challenge",
       2,
       "anger"
@@ -203,11 +193,6 @@
       "anger"
     ],
     [
-      "criticism",
-      2,
-      "anger"
-    ],
-    [
       "promises",
       2,
       "joy"
@@ -236,6 +221,31 @@
       "conflict",
       2,
       "anger"
+    ],
+    [
+      "senate",
+      1,
+      "trust"
+    ],
+    [
+      "convicts",
+      1,
+      "anger"
+    ],
+    [
+      "riot",
+      1,
+      "anger"
+    ],
+    [
+      "verdict",
+      1,
+      "fear"
+    ],
+    [
+      "daughter",
+      1,
+      "joy"
     ],
     [
       "partnership",
@@ -313,6 +323,11 @@
       "anger"
     ],
     [
+      "growing",
+      1,
+      "joy"
+    ],
+    [
       "caretaker",
       1,
       "trust"
@@ -329,6 +344,11 @@
     ],
     [
       "vote",
+      1,
+      "anger"
+    ],
+    [
+      "iran",
       1,
       "anger"
     ],
@@ -356,36 +376,16 @@
       "blatant",
       1,
       "anger"
-    ],
-    [
-      "approves",
-      1,
-      "joy"
-    ],
-    [
-      "bank",
-      1,
-      "trust"
-    ],
-    [
-      "grants",
-      1,
-      "joy"
-    ],
-    [
-      "official",
-      1,
-      "trust"
     ]
   ],
   "emotion_totals": {
     "joy": 25,
-    "trust": 75,
-    "fear": 35,
+    "trust": 73,
+    "fear": 36,
     "surprise": 12,
     "sadness": 10,
     "disgust": 5,
-    "anger": 98,
-    "anticipation": 27
+    "anger": 97,
+    "anticipation": 26
   }
 }
