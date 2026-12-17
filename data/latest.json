@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T12:10:02.773Z",
+  "generated_at": "2026-12-17T12:25:05.072Z",
   "article_count": 50,
   "top_words": [
     [
@@ -18,9 +18,9 @@
       "trust"
     ],
     [
-      "attack",
+      "police",
       6,
-      "anger"
+      "fear"
     ],
     [
       "trump",
@@ -28,19 +28,19 @@
       "anger"
     ],
     [
-      "government",
-      6,
-      "fear"
-    ],
-    [
-      "police",
+      "attack",
       5,
-      "fear"
+      "anger"
     ],
     [
       "prisoner",
       5,
       "anger"
+    ],
+    [
+      "government",
+      5,
+      "fear"
     ],
     [
       "plan",
@@ -81,11 +81,6 @@
       "policy",
       3,
       "trust"
-    ],
-    [
-      "threat",
-      3,
-      "anger"
     ],
     [
       "row",
@@ -188,6 +183,11 @@
       "fear"
     ],
     [
+      "threat",
+      2,
+      "anger"
+    ],
+    [
       "interim",
       2,
       "anticipation"
@@ -226,6 +226,26 @@
       "conflict",
       2,
       "anger"
+    ],
+    [
+      "officer",
+      2,
+      "trust"
+    ],
+    [
+      "seize",
+      1,
+      "fear"
+    ],
+    [
+      "launch",
+      1,
+      "anticipation"
+    ],
+    [
+      "cages",
+      1,
+      "sadness"
     ],
     [
       "soil",
@@ -356,36 +376,16 @@
       "claimants",
       1,
       "anger"
-    ],
-    [
-      "lose",
-      1,
-      "anger"
-    ],
-    [
-      "build",
-      1,
-      "anticipation"
-    ],
-    [
-      "witness",
-      1,
-      "trust"
-    ],
-    [
-      "casualties",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
     "joy": 28,
-    "trust": 70,
+    "trust": 71,
     "fear": 35,
     "surprise": 11,
     "sadness": 10,
     "disgust": 7,
-    "anger": 101,
-    "anticipation": 26
+    "anger": 98,
+    "anticipation": 27
   }
 }
