@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T09:08:12.024Z",
+  "generated_at": "2026-12-17T09:23:14.467Z",
   "article_count": 50,
   "top_words": [
     [
@@ -9,7 +9,7 @@
     ],
     [
       "leader",
-      11,
+      12,
       "trust"
     ],
     [
@@ -100,6 +100,11 @@
     [
       "home",
       3,
+      "joy"
+    ],
+    [
+      "peace",
+      2,
       "joy"
     ],
     [
@@ -231,11 +236,6 @@
       "conflict",
       2,
       "anger"
-    ],
-    [
-      "continued",
-      1,
-      "trust"
     ],
     [
       "partnership",
@@ -379,7 +379,7 @@
     ]
   ],
   "emotion_totals": {
-    "joy": 24,
+    "joy": 25,
     "trust": 75,
     "fear": 35,
     "surprise": 12,
