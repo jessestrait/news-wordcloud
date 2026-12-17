@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T10:54:19.553Z",
+  "generated_at": "2026-12-17T11:09:21.917Z",
   "article_count": 50,
   "top_words": [
     [
@@ -23,14 +23,14 @@
       "anger"
     ],
     [
-      "government",
-      7,
-      "fear"
-    ],
-    [
       "attack",
       6,
       "anger"
+    ],
+    [
+      "government",
+      6,
+      "fear"
     ],
     [
       "police",
@@ -48,11 +48,6 @@
       "anticipation"
     ],
     [
-      "hope",
-      4,
-      "surprise"
-    ],
-    [
       "happened",
       4,
       "anticipation"
@@ -63,9 +58,9 @@
       "trust"
     ],
     [
-      "public",
+      "hope",
       3,
-      "anticipation"
+      "surprise"
     ],
     [
       "deal",
@@ -106,6 +101,11 @@
       "peace",
       2,
       "joy"
+    ],
+    [
+      "public",
+      2,
+      "anticipation"
     ],
     [
       "life",
@@ -233,6 +233,36 @@
       "fear"
     ],
     [
+      "demonic",
+      1,
+      "anger"
+    ],
+    [
+      "alive",
+      1,
+      "joy"
+    ],
+    [
+      "faiths",
+      1,
+      "joy"
+    ],
+    [
+      "deliverance",
+      1,
+      "joy"
+    ],
+    [
+      "oppression",
+      1,
+      "anger"
+    ],
+    [
+      "possession",
+      1,
+      "anger"
+    ],
+    [
       "senate",
       1,
       "trust"
@@ -346,46 +376,16 @@
       "vote",
       1,
       "anger"
-    ],
-    [
-      "iran",
-      1,
-      "anger"
-    ],
-    [
-      "kills",
-      1,
-      "fear"
-    ],
-    [
-      "strike",
-      1,
-      "anger"
-    ],
-    [
-      "investigation",
-      1,
-      "anticipation"
-    ],
-    [
-      "condemns",
-      1,
-      "anger"
-    ],
-    [
-      "blatant",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
-    "joy": 25,
+    "joy": 28,
     "trust": 74,
-    "fear": 36,
-    "surprise": 12,
+    "fear": 35,
+    "surprise": 11,
     "sadness": 10,
     "disgust": 5,
-    "anger": 97,
-    "anticipation": 26
+    "anger": 100,
+    "anticipation": 25
   }
 }
