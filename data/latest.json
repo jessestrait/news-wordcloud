@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T10:06:51.180Z",
+  "generated_at": "2026-12-18T10:21:53.628Z",
   "article_count": 50,
   "top_words": [
     [
@@ -23,6 +23,11 @@
       "fear"
     ],
     [
+      "plan",
+      5,
+      "anticipation"
+    ],
+    [
       "leader",
       5,
       "trust"
@@ -31,11 +36,6 @@
       "attack",
       5,
       "anger"
-    ],
-    [
-      "plan",
-      4,
-      "anticipation"
     ],
     [
       "police",
@@ -81,6 +81,11 @@
       "hope",
       3,
       "surprise"
+    ],
+    [
+      "challenge",
+      2,
+      "anger"
     ],
     [
       "fear",
@@ -228,9 +233,29 @@
       "anger"
     ],
     [
-      "extinct",
-      2,
-      "sadness"
+      "prepare",
+      1,
+      "anticipation"
+    ],
+    [
+      "conflict",
+      1,
+      "anger"
+    ],
+    [
+      "rising",
+      1,
+      "joy"
+    ],
+    [
+      "tensions",
+      1,
+      "anger"
+    ],
+    [
+      "strait",
+      1,
+      "fear"
     ],
     [
       "good",
@@ -351,41 +376,16 @@
       "music",
       1,
       "joy"
-    ],
-    [
-      "edict",
-      1,
-      "fear"
-    ],
-    [
-      "festive",
-      1,
-      "joy"
-    ],
-    [
-      "anti",
-      1,
-      "anger"
-    ],
-    [
-      "senate",
-      1,
-      "trust"
-    ],
-    [
-      "convicts",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
     "joy": 33,
     "trust": 57,
-    "fear": 40,
+    "fear": 41,
     "surprise": 12,
-    "sadness": 11,
+    "sadness": 9,
     "disgust": 7,
-    "anger": 99,
-    "anticipation": 24
+    "anger": 102,
+    "anticipation": 26
   }
 }
