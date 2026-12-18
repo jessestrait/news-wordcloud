@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T17:41:38.672Z",
+  "generated_at": "2026-12-18T17:56:41.182Z",
   "article_count": 50,
   "top_words": [
     [
@@ -223,6 +223,31 @@
       "anger"
     ],
     [
+      "terminal",
+      1,
+      "fear"
+    ],
+    [
+      "cancer",
+      1,
+      "anger"
+    ],
+    [
+      "mother",
+      1,
+      "sadness"
+    ],
+    [
+      "crossing",
+      1,
+      "anger"
+    ],
+    [
+      "gaza",
+      1,
+      "anger"
+    ],
+    [
       "top",
       1,
       "trust"
@@ -284,31 +309,6 @@
     ],
     [
       "rail",
-      1,
-      "anger"
-    ],
-    [
-      "terminal",
-      1,
-      "fear"
-    ],
-    [
-      "cancer",
-      1,
-      "anger"
-    ],
-    [
-      "mother",
-      1,
-      "sadness"
-    ],
-    [
-      "crossing",
-      1,
-      "anger"
-    ],
-    [
-      "gaza",
       1,
       "anger"
     ],
