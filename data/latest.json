@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T06:34:40.245Z",
+  "generated_at": "2026-12-18T06:49:42.620Z",
   "article_count": 50,
   "top_words": [
     [
@@ -9,7 +9,7 @@
     ],
     [
       "trump",
-      9,
+      8,
       "anger"
     ],
     [
@@ -31,6 +31,11 @@
       "attack",
       5,
       "anger"
+    ],
+    [
+      "plan",
+      4,
+      "anticipation"
     ],
     [
       "police",
@@ -76,21 +81,6 @@
       "hope",
       3,
       "surprise"
-    ],
-    [
-      "deal",
-      3,
-      "surprise"
-    ],
-    [
-      "plan",
-      3,
-      "anticipation"
-    ],
-    [
-      "policy",
-      3,
-      "trust"
     ],
     [
       "fear",
@@ -143,11 +133,6 @@
       "anger"
     ],
     [
-      "focused",
-      2,
-      "trust"
-    ],
-    [
       "corruption",
       2,
       "disgust"
@@ -193,6 +178,11 @@
       "anger"
     ],
     [
+      "deal",
+      2,
+      "surprise"
+    ],
+    [
       "official",
       2,
       "trust"
@@ -206,6 +196,11 @@
       "letter",
       2,
       "anticipation"
+    ],
+    [
+      "policy",
+      2,
+      "trust"
     ],
     [
       "protected",
@@ -236,6 +231,16 @@
       "extinct",
       2,
       "sadness"
+    ],
+    [
+      "good",
+      1,
+      "surprise"
+    ],
+    [
+      "housing",
+      1,
+      "joy"
     ],
     [
       "shelters",
@@ -371,21 +376,16 @@
       "convicts",
       1,
       "anger"
-    ],
-    [
-      "riot",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
-    "joy": 32,
-    "trust": 60,
+    "joy": 33,
+    "trust": 57,
     "fear": 40,
     "surprise": 12,
     "sadness": 11,
     "disgust": 7,
-    "anger": 100,
-    "anticipation": 23
+    "anger": 99,
+    "anticipation": 24
   }
 }
