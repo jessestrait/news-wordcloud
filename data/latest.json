@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T11:37:45.517Z",
+  "generated_at": "2026-12-18T11:52:47.937Z",
   "article_count": 50,
   "top_words": [
     [
@@ -23,6 +23,11 @@
       "fear"
     ],
     [
+      "attack",
+      6,
+      "anger"
+    ],
+    [
       "plan",
       5,
       "anticipation"
@@ -31,11 +36,6 @@
       "leader",
       5,
       "trust"
-    ],
-    [
-      "attack",
-      5,
-      "anger"
     ],
     [
       "police",
@@ -203,11 +203,6 @@
       "anticipation"
     ],
     [
-      "policy",
-      2,
-      "trust"
-    ],
-    [
       "protected",
       2,
       "trust"
@@ -228,8 +223,8 @@
       "anger"
     ],
     [
-      "row",
-      2,
+      "rail",
+      1,
       "anger"
     ],
     [
@@ -376,16 +371,21 @@
       "music",
       1,
       "joy"
+    ],
+    [
+      "edict",
+      1,
+      "fear"
     ]
   ],
   "emotion_totals": {
     "joy": 33,
-    "trust": 57,
+    "trust": 55,
     "fear": 41,
     "surprise": 12,
     "sadness": 9,
     "disgust": 7,
-    "anger": 102,
+    "anger": 101,
     "anticipation": 26
   }
 }
