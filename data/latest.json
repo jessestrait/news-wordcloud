@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T19:12:31.239Z",
+  "generated_at": "2026-12-18T19:27:33.776Z",
   "article_count": 50,
   "top_words": [
     [
@@ -11,6 +11,11 @@
       "trump",
       7,
       "anger"
+    ],
+    [
+      "leader",
+      6,
+      "trust"
     ],
     [
       "court",
@@ -31,11 +36,6 @@
       "plan",
       5,
       "anticipation"
-    ],
-    [
-      "leader",
-      5,
-      "trust"
     ],
     [
       "attack",
@@ -178,11 +178,6 @@
       "trust"
     ],
     [
-      "risk",
-      2,
-      "fear"
-    ],
-    [
       "homes",
       2,
       "joy"
@@ -208,19 +203,14 @@
       "joy"
     ],
     [
-      "protected",
-      2,
-      "trust"
+      "worn",
+      1,
+      "sadness"
     ],
     [
-      "wildfire",
-      2,
-      "fear"
-    ],
-    [
-      "threat",
-      2,
-      "anger"
+      "inspired",
+      1,
+      "surprise"
     ],
     [
       "terminal",
@@ -376,16 +366,26 @@
       "fleeing",
       1,
       "fear"
+    ],
+    [
+      "assurance",
+      1,
+      "trust"
+    ],
+    [
+      "quoted",
+      1,
+      "surprise"
     ]
   ],
   "emotion_totals": {
     "joy": 33,
-    "trust": 52,
-    "fear": 44,
-    "surprise": 7,
-    "sadness": 11,
-    "disgust": 6,
-    "anger": 102,
+    "trust": 50,
+    "fear": 40,
+    "surprise": 8,
+    "sadness": 12,
+    "disgust": 5,
+    "anger": 100,
     "anticipation": 25
   }
 }
