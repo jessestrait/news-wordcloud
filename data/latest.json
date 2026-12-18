@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T01:31:56.239Z",
+  "generated_at": "2026-12-18T01:46:58.955Z",
   "article_count": 50,
   "top_words": [
     [
@@ -8,19 +8,19 @@
       "anger"
     ],
     [
-      "leader",
-      8,
-      "trust"
-    ],
-    [
-      "president",
-      8,
-      "trust"
-    ],
-    [
       "trump",
       7,
       "anger"
+    ],
+    [
+      "president",
+      7,
+      "trust"
+    ],
+    [
+      "leader",
+      6,
+      "trust"
     ],
     [
       "government",
@@ -243,6 +243,21 @@
       "fear"
     ],
     [
+      "jailed",
+      1,
+      "fear"
+    ],
+    [
+      "based",
+      1,
+      "trust"
+    ],
+    [
+      "sentenced",
+      1,
+      "anger"
+    ],
+    [
       "battlefield",
       1,
       "fear"
@@ -361,27 +376,12 @@
       "seize",
       1,
       "fear"
-    ],
-    [
-      "launch",
-      1,
-      "anticipation"
-    ],
-    [
-      "cages",
-      1,
-      "sadness"
-    ],
-    [
-      "officers",
-      1,
-      "trust"
     ]
   ],
   "emotion_totals": {
     "joy": 33,
-    "trust": 62,
-    "fear": 40,
+    "trust": 60,
+    "fear": 41,
     "surprise": 11,
     "sadness": 11,
     "disgust": 7,
