@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T13:08:21.260Z",
+  "generated_at": "2026-12-18T13:08:55.810Z",
   "article_count": 50,
   "top_words": [
     [
@@ -38,6 +38,11 @@
       "fear"
     ],
     [
+      "family",
+      4,
+      "joy"
+    ],
+    [
       "people",
       4,
       "trust"
@@ -71,11 +76,6 @@
       "court",
       3,
       "anger"
-    ],
-    [
-      "family",
-      3,
-      "joy"
     ],
     [
       "council",
@@ -213,8 +213,18 @@
       "anger"
     ],
     [
-      "bear",
-      2,
+      "terminal",
+      1,
+      "fear"
+    ],
+    [
+      "cancer",
+      1,
+      "anger"
+    ],
+    [
+      "gaza",
+      1,
       "anger"
     ],
     [
@@ -366,23 +376,13 @@
       "crimes",
       1,
       "anger"
-    ],
-    [
-      "humanity",
-      1,
-      "joy"
-    ],
-    [
-      "criminal",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
-    "joy": 30,
-    "trust": 56,
-    "fear": 41,
-    "surprise": 11,
+    "joy": 31,
+    "trust": 55,
+    "fear": 42,
+    "surprise": 9,
     "sadness": 10,
     "disgust": 7,
     "anger": 102,
