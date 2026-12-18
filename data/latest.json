@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T13:08:55.810Z",
+  "generated_at": "2026-12-18T13:23:57.718Z",
   "article_count": 50,
   "top_words": [
     [
@@ -213,6 +213,11 @@
       "anger"
     ],
     [
+      "rail",
+      1,
+      "anger"
+    ],
+    [
       "terminal",
       1,
       "fear"
@@ -231,11 +236,6 @@
       "poor",
       1,
       "sadness"
-    ],
-    [
-      "rail",
-      1,
-      "anger"
     ],
     [
       "earthquake",
