@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T17:26:16.162Z",
+  "generated_at": "2026-12-18T17:41:18.331Z",
   "article_count": 50,
   "top_words": [
     [
@@ -43,11 +43,6 @@
       "anger"
     ],
     [
-      "iran",
-      4,
-      "anger"
-    ],
-    [
       "family",
       4,
       "joy"
@@ -61,6 +56,11 @@
       "president",
       4,
       "trust"
+    ],
+    [
+      "iran",
+      3,
+      "anger"
     ],
     [
       "violence",
@@ -385,7 +385,7 @@
     "surprise": 7,
     "sadness": 11,
     "disgust": 6,
-    "anger": 103,
+    "anger": 102,
     "anticipation": 25
   }
 }
