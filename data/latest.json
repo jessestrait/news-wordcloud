@@ -1,11 +1,16 @@
 {
-  "generated_at": "2026-12-18T00:46:28.861Z",
+  "generated_at": "2026-12-18T01:01:31.167Z",
   "article_count": 50,
   "top_words": [
     [
       "war",
-      12,
+      13,
       "anger"
+    ],
+    [
+      "leader",
+      8,
+      "trust"
     ],
     [
       "president",
@@ -13,23 +18,13 @@
       "trust"
     ],
     [
-      "leader",
+      "trump",
       7,
-      "trust"
+      "anger"
     ],
     [
       "government",
       6,
-      "fear"
-    ],
-    [
-      "trump",
-      6,
-      "anger"
-    ],
-    [
-      "police",
-      5,
       "fear"
     ],
     [
@@ -38,19 +33,29 @@
       "anger"
     ],
     [
+      "police",
+      4,
+      "fear"
+    ],
+    [
       "happened",
       4,
       "anticipation"
     ],
     [
-      "prisoner",
-      4,
-      "anger"
-    ],
-    [
       "plan",
       4,
       "anticipation"
+    ],
+    [
+      "military",
+      3,
+      "fear"
+    ],
+    [
+      "law",
+      3,
+      "trust"
     ],
     [
       "people",
@@ -88,6 +93,11 @@
       "trust"
     ],
     [
+      "iran",
+      2,
+      "anger"
+    ],
+    [
       "happens",
       2,
       "anticipation"
@@ -101,11 +111,6 @@
       "seeks",
       2,
       "anticipation"
-    ],
-    [
-      "military",
-      2,
-      "fear"
     ],
     [
       "operation",
@@ -173,9 +178,9 @@
       "joy"
     ],
     [
-      "exchange",
+      "prisoner",
       2,
-      "trust"
+      "anger"
     ],
     [
       "official",
@@ -183,14 +188,14 @@
       "trust"
     ],
     [
+      "pledge",
+      2,
+      "joy"
+    ],
+    [
       "letter",
       2,
       "anticipation"
-    ],
-    [
-      "law",
-      2,
-      "trust"
     ],
     [
       "vows",
@@ -228,11 +233,6 @@
       "anger"
     ],
     [
-      "invasion",
-      2,
-      "anger"
-    ],
-    [
       "extinct",
       2,
       "sadness"
@@ -241,6 +241,21 @@
       "asylum",
       2,
       "fear"
+    ],
+    [
+      "battlefield",
+      1,
+      "fear"
+    ],
+    [
+      "bombers",
+      1,
+      "fear"
+    ],
+    [
+      "congress",
+      1,
+      "disgust"
     ],
     [
       "fault",
@@ -361,31 +376,16 @@
       "officers",
       1,
       "trust"
-    ],
-    [
-      "raid",
-      1,
-      "anger"
-    ],
-    [
-      "fraud",
-      1,
-      "anger"
-    ],
-    [
-      "inquiry",
-      1,
-      "anticipation"
     ]
   ],
   "emotion_totals": {
     "joy": 33,
-    "trust": 64,
-    "fear": 39,
-    "surprise": 12,
+    "trust": 62,
+    "fear": 40,
+    "surprise": 11,
     "sadness": 11,
     "disgust": 7,
-    "anger": 98,
-    "anticipation": 27
+    "anger": 96,
+    "anticipation": 26
   }
 }
