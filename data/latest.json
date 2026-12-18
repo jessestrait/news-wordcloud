@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T19:42:36.200Z",
+  "generated_at": "2026-12-18T19:58:32.815Z",
   "article_count": 50,
   "top_words": [
     [
@@ -213,6 +213,11 @@
       "surprise"
     ],
     [
+      "exiled",
+      1,
+      "anger"
+    ],
+    [
       "terminal",
       1,
       "fear"
@@ -371,11 +376,6 @@
       "assurance",
       1,
       "trust"
-    ],
-    [
-      "quoted",
-      1,
-      "surprise"
     ]
   ],
   "emotion_totals": {
@@ -385,7 +385,7 @@
     "surprise": 8,
     "sadness": 12,
     "disgust": 5,
-    "anger": 100,
+    "anger": 101,
     "anticipation": 25
   }
 }
