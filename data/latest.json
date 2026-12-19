@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T15:41:49.383Z",
+  "generated_at": "2026-12-19T15:56:51.345Z",
   "article_count": 50,
   "top_words": [
     [
@@ -233,11 +233,6 @@
       "trust"
     ],
     [
-      "leading",
-      1,
-      "trust"
-    ],
-    [
       "procedure",
       1,
       "fear"
@@ -376,11 +371,16 @@
       "berlin",
       1,
       "joy"
+    ],
+    [
+      "inciting",
+      1,
+      "anger"
     ]
   ],
   "emotion_totals": {
     "joy": 36,
-    "trust": 55,
+    "trust": 54,
     "fear": 39,
     "surprise": 10,
     "sadness": 14,
