@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T10:52:58.887Z",
+  "generated_at": "2026-12-19T11:08:01.366Z",
   "article_count": 50,
   "top_words": [
     [
@@ -28,9 +28,9 @@
       "trust"
     ],
     [
-      "court",
+      "people",
       5,
-      "anger"
+      "trust"
     ],
     [
       "police",
@@ -48,14 +48,19 @@
       "joy"
     ],
     [
+      "court",
+      4,
+      "anger"
+    ],
+    [
       "government",
       4,
       "fear"
     ],
     [
-      "people",
-      4,
-      "trust"
+      "operation",
+      3,
+      "fear"
     ],
     [
       "iran",
@@ -83,14 +88,24 @@
       "anger"
     ],
     [
-      "military",
-      3,
-      "fear"
-    ],
-    [
       "council",
       3,
       "trust"
+    ],
+    [
+      "black",
+      2,
+      "sadness"
+    ],
+    [
+      "poor",
+      2,
+      "sadness"
+    ],
+    [
+      "crime",
+      2,
+      "anger"
     ],
     [
       "happen",
@@ -118,9 +133,9 @@
       "anger"
     ],
     [
-      "law",
+      "military",
       2,
-      "trust"
+      "fear"
     ],
     [
       "growing",
@@ -131,11 +146,6 @@
       "seeks",
       2,
       "anticipation"
-    ],
-    [
-      "operation",
-      2,
-      "fear"
     ],
     [
       "condemns",
@@ -168,11 +178,6 @@
       "joy"
     ],
     [
-      "case",
-      2,
-      "fear"
-    ],
-    [
       "risk",
       2,
       "fear"
@@ -203,6 +208,21 @@
       "joy"
     ],
     [
+      "beaches",
+      1,
+      "joy"
+    ],
+    [
+      "denying",
+      1,
+      "anticipation"
+    ],
+    [
+      "freedom",
+      1,
+      "joy"
+    ],
+    [
       "sabotage",
       1,
       "anger"
@@ -216,11 +236,6 @@
       "chance",
       1,
       "surprise"
-    ],
-    [
-      "black",
-      1,
-      "sadness"
     ],
     [
       "trade",
@@ -353,11 +368,6 @@
       "anger"
     ],
     [
-      "poor",
-      1,
-      "sadness"
-    ],
-    [
       "earthquake",
       1,
       "anger"
@@ -366,26 +376,16 @@
       "chaos",
       1,
       "anger"
-    ],
-    [
-      "tornadoes",
-      1,
-      "fear"
-    ],
-    [
-      "displaced",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
-    "joy": 34,
+    "joy": 36,
     "trust": 51,
-    "fear": 41,
+    "fear": 40,
     "surprise": 10,
-    "sadness": 13,
+    "sadness": 15,
     "disgust": 5,
-    "anger": 102,
+    "anger": 98,
     "anticipation": 23
   }
 }
