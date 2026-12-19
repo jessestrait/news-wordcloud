@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T01:32:07.854Z",
+  "generated_at": "2026-12-19T01:47:10.289Z",
   "article_count": 50,
   "top_words": [
     [
@@ -8,14 +8,19 @@
       "anger"
     ],
     [
+      "trump",
+      7,
+      "anger"
+    ],
+    [
       "leader",
       6,
       "trust"
     ],
     [
-      "trump",
-      6,
-      "anger"
+      "president",
+      5,
+      "trust"
     ],
     [
       "court",
@@ -24,11 +29,6 @@
     ],
     [
       "police",
-      5,
-      "fear"
-    ],
-    [
-      "government",
       5,
       "fear"
     ],
@@ -46,6 +46,11 @@
       "family",
       4,
       "joy"
+    ],
+    [
+      "government",
+      4,
+      "fear"
     ],
     [
       "people",
@@ -78,11 +83,6 @@
       "fear"
     ],
     [
-      "president",
-      3,
-      "trust"
-    ],
-    [
       "council",
       3,
       "trust"
@@ -106,11 +106,6 @@
       "law",
       2,
       "trust"
-    ],
-    [
-      "happens",
-      2,
-      "anticipation"
     ],
     [
       "growing",
@@ -151,11 +146,6 @@
       "corruption",
       2,
       "disgust"
-    ],
-    [
-      "public",
-      2,
-      "anticipation"
     ],
     [
       "life",
@@ -206,6 +196,11 @@
       "pledge",
       2,
       "joy"
+    ],
+    [
+      "trade",
+      1,
+      "trust"
     ],
     [
       "alone",
@@ -376,16 +371,21 @@
       "strait",
       1,
       "fear"
+    ],
+    [
+      "good",
+      1,
+      "surprise"
     ]
   ],
   "emotion_totals": {
     "joy": 34,
-    "trust": 49,
-    "fear": 42,
+    "trust": 52,
+    "fear": 41,
     "surprise": 8,
     "sadness": 13,
     "disgust": 5,
-    "anger": 100,
-    "anticipation": 24
+    "anger": 101,
+    "anticipation": 22
   }
 }
