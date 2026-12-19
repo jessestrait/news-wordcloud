@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-19T02:02:34.519Z",
+  "generated_at": "2026-12-19T02:17:36.728Z",
   "article_count": 50,
   "top_words": [
     [
       "war",
-      9,
+      10,
       "anger"
     ],
     [
@@ -13,13 +13,13 @@
       "anger"
     ],
     [
-      "leader",
+      "president",
       6,
       "trust"
     ],
     [
-      "president",
-      5,
+      "leader",
+      6,
       "trust"
     ],
     [
@@ -86,6 +86,16 @@
       "council",
       3,
       "trust"
+    ],
+    [
+      "good",
+      2,
+      "surprise"
+    ],
+    [
+      "truce",
+      2,
+      "joy"
     ],
     [
       "conflict",
@@ -196,6 +206,16 @@
       "pledge",
       2,
       "joy"
+    ],
+    [
+      "chance",
+      1,
+      "surprise"
+    ],
+    [
+      "black",
+      1,
+      "sadness"
     ],
     [
       "trade",
@@ -356,36 +376,16 @@
       "prepare",
       1,
       "anticipation"
-    ],
-    [
-      "rising",
-      1,
-      "joy"
-    ],
-    [
-      "tensions",
-      1,
-      "anger"
-    ],
-    [
-      "strait",
-      1,
-      "fear"
-    ],
-    [
-      "good",
-      1,
-      "surprise"
     ]
   ],
   "emotion_totals": {
-    "joy": 34,
+    "joy": 35,
     "trust": 52,
     "fear": 41,
-    "surprise": 8,
+    "surprise": 10,
     "sadness": 13,
     "disgust": 5,
-    "anger": 101,
+    "anger": 100,
     "anticipation": 22
   }
 }
