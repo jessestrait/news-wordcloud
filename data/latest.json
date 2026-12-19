@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T00:01:13.255Z",
+  "generated_at": "2026-12-19T00:16:15.695Z",
   "article_count": 50,
   "top_words": [
     [
@@ -8,14 +8,14 @@
       "anger"
     ],
     [
-      "trump",
-      7,
-      "anger"
-    ],
-    [
       "leader",
       6,
       "trust"
+    ],
+    [
+      "trump",
+      6,
+      "anger"
     ],
     [
       "court",
@@ -53,11 +53,6 @@
       "trust"
     ],
     [
-      "president",
-      4,
-      "trust"
-    ],
-    [
       "iran",
       3,
       "anger"
@@ -81,6 +76,11 @@
       "military",
       3,
       "fear"
+    ],
+    [
+      "president",
+      3,
+      "trust"
     ],
     [
       "council",
@@ -178,6 +178,11 @@
       "trust"
     ],
     [
+      "risk",
+      2,
+      "fear"
+    ],
+    [
       "homes",
       2,
       "joy"
@@ -201,6 +206,26 @@
       "pledge",
       2,
       "joy"
+    ],
+    [
+      "alone",
+      1,
+      "sadness"
+    ],
+    [
+      "depths",
+      1,
+      "trust"
+    ],
+    [
+      "success",
+      1,
+      "joy"
+    ],
+    [
+      "worry",
+      1,
+      "fear"
     ],
     [
       "worn",
@@ -351,41 +376,16 @@
       "strait",
       1,
       "fear"
-    ],
-    [
-      "good",
-      1,
-      "surprise"
-    ],
-    [
-      "housing",
-      1,
-      "joy"
-    ],
-    [
-      "shelters",
-      1,
-      "trust"
-    ],
-    [
-      "fleeing",
-      1,
-      "fear"
-    ],
-    [
-      "assurance",
-      1,
-      "trust"
     ]
   ],
   "emotion_totals": {
-    "joy": 33,
-    "trust": 50,
-    "fear": 40,
+    "joy": 34,
+    "trust": 49,
+    "fear": 42,
     "surprise": 8,
-    "sadness": 12,
+    "sadness": 13,
     "disgust": 5,
-    "anger": 101,
-    "anticipation": 25
+    "anger": 100,
+    "anticipation": 24
   }
 }
