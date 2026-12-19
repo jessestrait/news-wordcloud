@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T14:10:39.222Z",
+  "generated_at": "2026-12-19T14:25:41.393Z",
   "article_count": 50,
   "top_words": [
     [
@@ -8,14 +8,14 @@
       "anger"
     ],
     [
+      "plan",
+      7,
+      "anticipation"
+    ],
+    [
       "trump",
       7,
       "anger"
-    ],
-    [
-      "plan",
-      6,
-      "anticipation"
     ],
     [
       "attack",
@@ -31,11 +31,6 @@
       "leader",
       6,
       "trust"
-    ],
-    [
-      "fear",
-      4,
-      "anger"
     ],
     [
       "people",
@@ -83,6 +78,11 @@
       "anger"
     ],
     [
+      "fear",
+      3,
+      "anger"
+    ],
+    [
       "council",
       3,
       "trust"
@@ -93,9 +93,9 @@
       "anger"
     ],
     [
-      "build",
+      "criminal",
       2,
-      "anticipation"
+      "anger"
     ],
     [
       "operation",
@@ -210,6 +210,16 @@
     [
       "pledge",
       2,
+      "joy"
+    ],
+    [
+      "procedure",
+      1,
+      "fear"
+    ],
+    [
+      "create",
+      1,
       "joy"
     ],
     [
@@ -366,22 +376,12 @@
       "grounds",
       1,
       "trust"
-    ],
-    [
-      "rail",
-      1,
-      "anger"
-    ],
-    [
-      "earthquake",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
-    "joy": 36,
+    "joy": 37,
     "trust": 50,
-    "fear": 37,
+    "fear": 38,
     "surprise": 10,
     "sadness": 14,
     "disgust": 4,
