@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T17:42:48.485Z",
+  "generated_at": "2026-12-19T17:57:50.556Z",
   "article_count": 50,
   "top_words": [
     [
@@ -8,14 +8,14 @@
       "anger"
     ],
     [
-      "president",
-      7,
-      "trust"
-    ],
-    [
       "plan",
       7,
       "anticipation"
+    ],
+    [
+      "president",
+      7,
+      "trust"
     ],
     [
       "trump",
@@ -93,11 +93,6 @@
       "trust"
     ],
     [
-      "general",
-      2,
-      "trust"
-    ],
-    [
       "outrage",
       2,
       "anger"
@@ -106,6 +101,11 @@
       "criminal",
       2,
       "anger"
+    ],
+    [
+      "general",
+      2,
+      "trust"
     ],
     [
       "operation",
@@ -213,6 +213,16 @@
       "joy"
     ],
     [
+      "procedure",
+      1,
+      "fear"
+    ],
+    [
+      "create",
+      1,
+      "joy"
+    ],
+    [
       "iron",
       1,
       "trust"
@@ -231,16 +241,6 @@
       "poll",
       1,
       "trust"
-    ],
-    [
-      "procedure",
-      1,
-      "fear"
-    ],
-    [
-      "create",
-      1,
-      "joy"
     ],
     [
       "beaches",
