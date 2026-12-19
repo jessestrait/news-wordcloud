@@ -1,16 +1,21 @@
 {
-  "generated_at": "2026-12-19T12:54:29.519Z",
+  "generated_at": "2026-12-19T13:09:31.318Z",
   "article_count": 50,
   "top_words": [
     [
       "war",
-      9,
+      10,
       "anger"
     ],
     [
       "trump",
       7,
       "anger"
+    ],
+    [
+      "plan",
+      6,
+      "anticipation"
     ],
     [
       "attack",
@@ -28,19 +33,14 @@
       "trust"
     ],
     [
+      "fear",
+      4,
+      "anger"
+    ],
+    [
       "people",
-      5,
+      4,
       "trust"
-    ],
-    [
-      "police",
-      5,
-      "fear"
-    ],
-    [
-      "plan",
-      5,
-      "anticipation"
     ],
     [
       "family",
@@ -53,13 +53,13 @@
       "anger"
     ],
     [
-      "government",
+      "police",
       4,
       "fear"
     ],
     [
-      "operation",
-      3,
+      "government",
+      4,
       "fear"
     ],
     [
@@ -83,14 +83,24 @@
       "anger"
     ],
     [
-      "fear",
-      3,
-      "anger"
-    ],
-    [
       "council",
       3,
       "trust"
+    ],
+    [
+      "outrage",
+      2,
+      "anger"
+    ],
+    [
+      "build",
+      2,
+      "anticipation"
+    ],
+    [
+      "operation",
+      2,
+      "fear"
     ],
     [
       "black",
@@ -166,11 +176,6 @@
       "happened",
       2,
       "anticipation"
-    ],
-    [
-      "corruption",
-      2,
-      "disgust"
     ],
     [
       "victory",
@@ -371,21 +376,16 @@
       "earthquake",
       1,
       "anger"
-    ],
-    [
-      "chaos",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
     "joy": 36,
-    "trust": 51,
-    "fear": 40,
+    "trust": 50,
+    "fear": 37,
     "surprise": 10,
-    "sadness": 15,
-    "disgust": 5,
+    "sadness": 14,
+    "disgust": 4,
     "anger": 98,
-    "anticipation": 23
+    "anticipation": 25
   }
 }
