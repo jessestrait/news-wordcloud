@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T08:52:56.552Z",
+  "generated_at": "2026-12-20T09:07:58.889Z",
   "article_count": 50,
   "top_words": [
     [
@@ -53,6 +53,11 @@
       "anger"
     ],
     [
+      "hope",
+      3,
+      "surprise"
+    ],
+    [
       "black",
       3,
       "sadness"
@@ -61,6 +66,11 @@
       "military",
       3,
       "fear"
+    ],
+    [
+      "family",
+      3,
+      "joy"
     ],
     [
       "court",
@@ -74,16 +84,6 @@
     ],
     [
       "violence",
-      3,
-      "anger"
-    ],
-    [
-      "letter",
-      3,
-      "anticipation"
-    ],
-    [
-      "challenge",
       3,
       "anger"
     ],
@@ -143,17 +143,17 @@
       "joy"
     ],
     [
-      "family",
-      2,
-      "joy"
-    ],
-    [
       "conflict",
       2,
       "anger"
     ],
     [
       "vote",
+      2,
+      "anger"
+    ],
+    [
+      "challenge",
       2,
       "anger"
     ],
@@ -178,11 +178,6 @@
       "trust"
     ],
     [
-      "victory",
-      2,
-      "joy"
-    ],
-    [
       "risk",
       2,
       "fear"
@@ -191,11 +186,6 @@
       "homes",
       2,
       "joy"
-    ],
-    [
-      "hope",
-      2,
-      "surprise"
     ],
     [
       "prisoner",
@@ -213,9 +203,19 @@
       "trust"
     ],
     [
-      "pledge",
-      2,
-      "joy"
+      "isolated",
+      1,
+      "fear"
+    ],
+    [
+      "abandoned",
+      1,
+      "anger"
+    ],
+    [
+      "attempting",
+      1,
+      "anticipation"
     ],
     [
       "charities",
@@ -379,13 +379,13 @@
     ]
   ],
   "emotion_totals": {
-    "joy": 40,
-    "trust": 53,
+    "joy": 39,
+    "trust": 52,
     "fear": 41,
     "surprise": 10,
-    "sadness": 15,
+    "sadness": 14,
     "disgust": 3,
-    "anger": 92,
-    "anticipation": 23
+    "anger": 91,
+    "anticipation": 22
   }
 }
