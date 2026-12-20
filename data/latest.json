@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T17:43:17.779Z",
+  "generated_at": "2026-12-20T17:58:19.855Z",
   "article_count": 50,
   "top_words": [
     [
@@ -133,11 +133,6 @@
       "anger"
     ],
     [
-      "general",
-      2,
-      "trust"
-    ],
-    [
       "operation",
       2,
       "fear"
@@ -178,9 +173,9 @@
       "anger"
     ],
     [
-      "vote",
+      "letter",
       2,
-      "anger"
+      "anticipation"
     ],
     [
       "challenge",
@@ -203,11 +198,6 @@
       "trust"
     ],
     [
-      "council",
-      2,
-      "trust"
-    ],
-    [
       "launch",
       2,
       "anticipation"
@@ -221,6 +211,11 @@
       "prisoner",
       2,
       "anger"
+    ],
+    [
+      "system",
+      1,
+      "trust"
     ],
     [
       "hatred",
@@ -358,6 +353,11 @@
       "trust"
     ],
     [
+      "general",
+      1,
+      "trust"
+    ],
+    [
       "resigns",
       1,
       "anger"
@@ -380,12 +380,12 @@
   ],
   "emotion_totals": {
     "joy": 36,
-    "trust": 52,
-    "fear": 44,
+    "trust": 50,
+    "fear": 43,
     "surprise": 11,
     "sadness": 14,
     "disgust": 3,
-    "anger": 94,
-    "anticipation": 22
+    "anger": 93,
+    "anticipation": 23
   }
 }
