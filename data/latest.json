@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T15:41:56.124Z",
+  "generated_at": "2026-12-20T15:56:58.223Z",
   "article_count": 50,
   "top_words": [
     [
@@ -91,6 +91,11 @@
       "anti",
       2,
       "anger"
+    ],
+    [
+      "happened",
+      2,
+      "anticipation"
     ],
     [
       "officers",
@@ -371,11 +376,6 @@
       "beaches",
       1,
       "joy"
-    ],
-    [
-      "denying",
-      1,
-      "anticipation"
     ]
   ],
   "emotion_totals": {
@@ -386,6 +386,6 @@
     "sadness": 14,
     "disgust": 3,
     "anger": 94,
-    "anticipation": 21
+    "anticipation": 22
   }
 }
