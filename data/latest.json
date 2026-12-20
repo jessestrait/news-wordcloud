@@ -1,16 +1,21 @@
 {
-  "generated_at": "2026-12-20T13:25:34.791Z",
+  "generated_at": "2026-12-20T13:40:37.213Z",
   "article_count": 50,
   "top_words": [
     [
       "war",
-      9,
+      10,
       "anger"
     ],
     [
       "leader",
       7,
       "trust"
+    ],
+    [
+      "attack",
+      6,
+      "anger"
     ],
     [
       "police",
@@ -36,11 +41,6 @@
       "president",
       6,
       "trust"
-    ],
-    [
-      "attack",
-      6,
-      "anger"
     ],
     [
       "violence",
@@ -83,8 +83,8 @@
       "anger"
     ],
     [
-      "iran",
-      3,
+      "tensions",
+      2,
       "anger"
     ],
     [
@@ -153,6 +153,11 @@
       "joy"
     ],
     [
+      "iran",
+      2,
+      "anger"
+    ],
+    [
       "conflict",
       2,
       "anger"
@@ -188,6 +193,11 @@
       "trust"
     ],
     [
+      "launch",
+      2,
+      "anticipation"
+    ],
+    [
       "risk",
       2,
       "fear"
@@ -196,6 +206,16 @@
       "prisoner",
       2,
       "anger"
+    ],
+    [
+      "series",
+      1,
+      "trust"
+    ],
+    [
+      "incidents",
+      1,
+      "surprise"
     ],
     [
       "protesters",
@@ -356,36 +376,16 @@
       "freedom",
       1,
       "joy"
-    ],
-    [
-      "sabotage",
-      1,
-      "anger"
-    ],
-    [
-      "brazen",
-      1,
-      "anger"
-    ],
-    [
-      "chance",
-      1,
-      "surprise"
-    ],
-    [
-      "trade",
-      1,
-      "trust"
     ]
   ],
   "emotion_totals": {
     "joy": 36,
-    "trust": 51,
+    "trust": 52,
     "fear": 43,
-    "surprise": 10,
+    "surprise": 11,
     "sadness": 14,
     "disgust": 3,
     "anger": 95,
-    "anticipation": 20
+    "anticipation": 21
   }
 }
