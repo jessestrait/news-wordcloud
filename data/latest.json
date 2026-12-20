@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-20T00:32:10.238Z",
+  "generated_at": "2026-12-20T00:47:12.575Z",
   "article_count": 50,
   "top_words": [
     [
       "war",
-      10,
+      9,
       "anger"
     ],
     [
@@ -91,6 +91,11 @@
       "council",
       3,
       "trust"
+    ],
+    [
+      "demanding",
+      2,
+      "anger"
     ],
     [
       "outrage",
@@ -211,6 +216,26 @@
       "pledge",
       2,
       "joy"
+    ],
+    [
+      "dance",
+      1,
+      "joy"
+    ],
+    [
+      "grow",
+      1,
+      "joy"
+    ],
+    [
+      "dancing",
+      1,
+      "joy"
+    ],
+    [
+      "restriction",
+      1,
+      "anger"
     ],
     [
       "procedure",
@@ -351,41 +376,16 @@
       "found",
       1,
       "joy"
-    ],
-    [
-      "warns",
-      1,
-      "fear"
-    ],
-    [
-      "hostilities",
-      1,
-      "anger"
-    ],
-    [
-      "middle",
-      1,
-      "sadness"
-    ],
-    [
-      "berlin",
-      1,
-      "joy"
-    ],
-    [
-      "inciting",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
-    "joy": 36,
-    "trust": 54,
+    "joy": 39,
+    "trust": 53,
     "fear": 39,
     "surprise": 10,
     "sadness": 14,
-    "disgust": 4,
-    "anger": 96,
-    "anticipation": 25
+    "disgust": 3,
+    "anger": 97,
+    "anticipation": 24
   }
 }
