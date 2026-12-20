@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T14:26:24.833Z",
+  "generated_at": "2026-12-20T14:41:27.020Z",
   "article_count": 50,
   "top_words": [
     [
@@ -103,12 +103,12 @@
       "fear"
     ],
     [
-      "tensions",
+      "condemns",
       2,
       "anger"
     ],
     [
-      "condemns",
+      "tensions",
       2,
       "anger"
     ],
@@ -223,6 +223,16 @@
       "anger"
     ],
     [
+      "opposition",
+      1,
+      "anger"
+    ],
+    [
+      "fight",
+      1,
+      "anger"
+    ],
+    [
       "series",
       1,
       "trust"
@@ -246,16 +256,6 @@
       "attempting",
       1,
       "anticipation"
-    ],
-    [
-      "opposition",
-      1,
-      "anger"
-    ],
-    [
-      "fight",
-      1,
-      "anger"
     ],
     [
       "charities",
