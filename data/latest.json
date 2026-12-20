@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T09:07:58.889Z",
+  "generated_at": "2026-12-20T09:08:18.558Z",
   "article_count": 50,
   "top_words": [
     [
@@ -8,9 +8,9 @@
       "anger"
     ],
     [
-      "plan",
+      "government",
       7,
-      "anticipation"
+      "fear"
     ],
     [
       "attack",
@@ -18,9 +18,9 @@
       "anger"
     ],
     [
-      "government",
+      "plan",
       6,
-      "fear"
+      "anticipation"
     ],
     [
       "president",
@@ -33,6 +33,11 @@
       "trust"
     ],
     [
+      "police",
+      5,
+      "fear"
+    ],
+    [
       "people",
       5,
       "trust"
@@ -43,9 +48,9 @@
       "anger"
     ],
     [
-      "police",
+      "violence",
       4,
-      "fear"
+      "anger"
     ],
     [
       "fear",
@@ -56,6 +61,11 @@
       "hope",
       3,
       "surprise"
+    ],
+    [
+      "condemns",
+      3,
+      "anger"
     ],
     [
       "black",
@@ -81,16 +91,6 @@
       "iran",
       3,
       "anger"
-    ],
-    [
-      "violence",
-      3,
-      "anger"
-    ],
-    [
-      "council",
-      3,
-      "trust"
     ],
     [
       "grow",
@@ -168,12 +168,12 @@
       "anticipation"
     ],
     [
-      "condemns",
+      "father",
       2,
-      "anger"
+      "trust"
     ],
     [
-      "father",
+      "council",
       2,
       "trust"
     ],
@@ -181,11 +181,6 @@
       "risk",
       2,
       "fear"
-    ],
-    [
-      "homes",
-      2,
-      "joy"
     ],
     [
       "prisoner",
@@ -196,11 +191,6 @@
       "strike",
       2,
       "anger"
-    ],
-    [
-      "official",
-      2,
-      "trust"
     ],
     [
       "isolated",
@@ -216,6 +206,21 @@
       "attempting",
       1,
       "anticipation"
+    ],
+    [
+      "injured",
+      1,
+      "fear"
+    ],
+    [
+      "opposition",
+      1,
+      "anger"
+    ],
+    [
+      "fight",
+      1,
+      "anger"
     ],
     [
       "charities",
@@ -371,21 +376,16 @@
       "success",
       1,
       "joy"
-    ],
-    [
-      "worry",
-      1,
-      "fear"
     ]
   ],
   "emotion_totals": {
-    "joy": 39,
-    "trust": 52,
-    "fear": 41,
+    "joy": 36,
+    "trust": 49,
+    "fear": 43,
     "surprise": 10,
     "sadness": 14,
     "disgust": 3,
-    "anger": 91,
-    "anticipation": 22
+    "anger": 95,
+    "anticipation": 21
   }
 }
