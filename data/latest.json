@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-20T02:33:40.047Z",
+  "generated_at": "2026-12-20T02:48:42.236Z",
   "article_count": 50,
   "top_words": [
     [
       "war",
-      9,
+      10,
       "anger"
     ],
     [
@@ -18,29 +18,24 @@
       "trust"
     ],
     [
+      "attack",
+      7,
+      "anger"
+    ],
+    [
       "trump",
       7,
       "anger"
     ],
     [
-      "attack",
-      6,
-      "anger"
-    ],
-    [
       "leader",
-      6,
+      7,
       "trust"
     ],
     [
       "people",
-      4,
+      5,
       "trust"
-    ],
-    [
-      "court",
-      4,
-      "anger"
     ],
     [
       "police",
@@ -53,14 +48,19 @@
       "fear"
     ],
     [
+      "black",
+      3,
+      "sadness"
+    ],
+    [
       "military",
       3,
       "fear"
     ],
     [
-      "family",
+      "court",
       3,
-      "joy"
+      "anger"
     ],
     [
       "iran",
@@ -118,11 +118,6 @@
       "fear"
     ],
     [
-      "black",
-      2,
-      "sadness"
-    ],
-    [
       "poor",
       2,
       "sadness"
@@ -144,6 +139,11 @@
     ],
     [
       "truce",
+      2,
+      "joy"
+    ],
+    [
+      "family",
       2,
       "joy"
     ],
@@ -216,6 +216,31 @@
       "pledge",
       2,
       "joy"
+    ],
+    [
+      "doubt",
+      1,
+      "fear"
+    ],
+    [
+      "responsible",
+      1,
+      "trust"
+    ],
+    [
+      "merchant",
+      1,
+      "trust"
+    ],
+    [
+      "hit",
+      1,
+      "anger"
+    ],
+    [
+      "killed",
+      1,
+      "fear"
     ],
     [
       "dance",
@@ -351,39 +376,14 @@
       "mother",
       1,
       "sadness"
-    ],
-    [
-      "crossing",
-      1,
-      "anger"
-    ],
-    [
-      "gaza",
-      1,
-      "anger"
-    ],
-    [
-      "top",
-      1,
-      "trust"
-    ],
-    [
-      "forbidding",
-      1,
-      "anger"
-    ],
-    [
-      "found",
-      1,
-      "joy"
     ]
   ],
   "emotion_totals": {
-    "joy": 39,
-    "trust": 53,
-    "fear": 39,
+    "joy": 38,
+    "trust": 55,
+    "fear": 40,
     "surprise": 10,
-    "sadness": 14,
+    "sadness": 15,
     "disgust": 3,
     "anger": 97,
     "anticipation": 24
