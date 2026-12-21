@@ -1,10 +1,15 @@
 {
-  "generated_at": "2026-12-21T09:53:27.251Z",
+  "generated_at": "2026-12-21T10:08:29.402Z",
   "article_count": 50,
   "top_words": [
     [
+      "attack",
+      7,
+      "anger"
+    ],
+    [
       "war",
-      8,
+      7,
       "anger"
     ],
     [
@@ -23,11 +28,6 @@
       "fear"
     ],
     [
-      "attack",
-      6,
-      "anger"
-    ],
-    [
       "plan",
       6,
       "anticipation"
@@ -36,6 +36,11 @@
       "president",
       6,
       "trust"
+    ],
+    [
+      "fear",
+      5,
+      "anger"
     ],
     [
       "violence",
@@ -56,11 +61,6 @@
       "family",
       4,
       "joy"
-    ],
-    [
-      "fear",
-      4,
-      "anger"
     ],
     [
       "hope",
@@ -85,6 +85,11 @@
     [
       "court",
       3,
+      "anger"
+    ],
+    [
+      "raid",
+      2,
       "anger"
     ],
     [
@@ -198,14 +203,24 @@
       "anticipation"
     ],
     [
-      "father",
-      2,
-      "trust"
-    ],
-    [
       "launch",
       2,
       "anticipation"
+    ],
+    [
+      "escalating",
+      1,
+      "anger"
+    ],
+    [
+      "threats",
+      1,
+      "anger"
+    ],
+    [
+      "surprise",
+      1,
+      "fear"
     ],
     [
       "accused",
@@ -361,31 +376,16 @@
       "contempt",
       1,
       "anger"
-    ],
-    [
-      "badge",
-      1,
-      "trust"
-    ],
-    [
-      "philosophers",
-      1,
-      "trust"
-    ],
-    [
-      "doubt",
-      1,
-      "fear"
     ]
   ],
   "emotion_totals": {
-    "joy": 36,
-    "trust": 52,
-    "fear": 46,
+    "joy": 34,
+    "trust": 50,
+    "fear": 45,
     "surprise": 11,
-    "sadness": 15,
+    "sadness": 14,
     "disgust": 4,
-    "anger": 90,
+    "anger": 94,
     "anticipation": 22
   }
 }
