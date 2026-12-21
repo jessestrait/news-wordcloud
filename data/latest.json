@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T20:30:35.475Z",
+  "generated_at": "2026-12-21T20:45:37.929Z",
   "article_count": 50,
   "top_words": [
     [
@@ -338,6 +338,11 @@
       "anticipation"
     ],
     [
+      "rocketing",
+      1,
+      "anger"
+    ],
+    [
       "inflation",
       1,
       "fear"
@@ -371,11 +376,6 @@
       "surprise",
       1,
       "fear"
-    ],
-    [
-      "raid",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
@@ -385,7 +385,7 @@
     "surprise": 11,
     "sadness": 11,
     "disgust": 2,
-    "anger": 99,
+    "anger": 100,
     "anticipation": 18
   }
 }
