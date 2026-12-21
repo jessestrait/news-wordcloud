@@ -1,16 +1,21 @@
 {
-  "generated_at": "2026-12-21T16:43:01.636Z",
+  "generated_at": "2026-12-21T16:58:03.641Z",
   "article_count": 50,
   "top_words": [
+    [
+      "government",
+      9,
+      "fear"
+    ],
     [
       "people",
       8,
       "trust"
     ],
     [
-      "government",
-      8,
-      "fear"
+      "attack",
+      7,
+      "anger"
     ],
     [
       "war",
@@ -18,24 +23,19 @@
       "anger"
     ],
     [
-      "attack",
-      6,
-      "anger"
-    ],
-    [
       "president",
-      6,
-      "trust"
-    ],
-    [
-      "police",
       5,
-      "fear"
+      "trust"
     ],
     [
       "fear",
       5,
       "anger"
+    ],
+    [
+      "police",
+      4,
+      "fear"
     ],
     [
       "violence",
@@ -63,6 +63,11 @@
       "joy"
     ],
     [
+      "officials",
+      3,
+      "trust"
+    ],
+    [
       "gaza",
       3,
       "anger"
@@ -86,6 +91,11 @@
       "court",
       3,
       "anger"
+    ],
+    [
+      "warns",
+      2,
+      "fear"
     ],
     [
       "crossing",
@@ -126,11 +136,6 @@
       "hope",
       2,
       "surprise"
-    ],
-    [
-      "officials",
-      2,
-      "trust"
     ],
     [
       "inciting",
@@ -216,6 +221,16 @@
       "challenge",
       2,
       "anger"
+    ],
+    [
+      "violent",
+      1,
+      "anger"
+    ],
+    [
+      "elected",
+      1,
+      "trust"
     ],
     [
       "dies",
@@ -361,25 +376,10 @@
       "believed",
       1,
       "trust"
-    ],
-    [
-      "allegations",
-      1,
-      "anger"
-    ],
-    [
-      "fully",
-      1,
-      "trust"
-    ],
-    [
-      "reality",
-      1,
-      "surprise"
     ]
   ],
   "emotion_totals": {
-    "joy": 34,
+    "joy": 33,
     "trust": 53,
     "fear": 50,
     "surprise": 11,
