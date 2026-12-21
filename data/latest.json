@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-21T19:15:05.264Z",
+  "generated_at": "2026-12-21T19:30:07.212Z",
   "article_count": 50,
   "top_words": [
-    [
-      "government",
-      9,
-      "fear"
-    ],
     [
       "people",
       8,
       "trust"
+    ],
+    [
+      "government",
+      8,
+      "fear"
     ],
     [
       "attack",
@@ -96,6 +96,11 @@
       "warns",
       2,
       "fear"
+    ],
+    [
+      "opposition",
+      2,
+      "anger"
     ],
     [
       "crossing",
@@ -223,7 +228,7 @@
       "anger"
     ],
     [
-      "violent",
+      "tightens",
       1,
       "anger"
     ],
@@ -231,6 +236,11 @@
       "elected",
       1,
       "trust"
+    ],
+    [
+      "violent",
+      1,
+      "anger"
     ],
     [
       "dies",
@@ -366,26 +376,16 @@
       "rape",
       1,
       "anger"
-    ],
-    [
-      "suspects",
-      1,
-      "fear"
-    ],
-    [
-      "believed",
-      1,
-      "trust"
     ]
   ],
   "emotion_totals": {
     "joy": 33,
     "trust": 53,
-    "fear": 50,
+    "fear": 49,
     "surprise": 11,
     "sadness": 11,
     "disgust": 2,
-    "anger": 97,
+    "anger": 99,
     "anticipation": 18
   }
 }
