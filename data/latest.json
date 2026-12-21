@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T08:07:30.470Z",
+  "generated_at": "2026-12-21T08:22:32.631Z",
   "article_count": 50,
   "top_words": [
     [
@@ -38,11 +38,6 @@
       "trust"
     ],
     [
-      "hope",
-      4,
-      "surprise"
-    ],
-    [
       "violence",
       4,
       "anger"
@@ -68,6 +63,11 @@
       "anger"
     ],
     [
+      "hope",
+      3,
+      "surprise"
+    ],
+    [
       "truce",
       3,
       "joy"
@@ -86,6 +86,11 @@
       "court",
       3,
       "anger"
+    ],
+    [
+      "flee",
+      2,
+      "fear"
     ],
     [
       "officials",
@@ -203,9 +208,34 @@
       "anticipation"
     ],
     [
-      "risk",
-      2,
+      "accused",
+      1,
+      "anger"
+    ],
+    [
+      "rape",
+      1,
+      "anger"
+    ],
+    [
+      "suspects",
+      1,
       "fear"
+    ],
+    [
+      "believed",
+      1,
+      "trust"
+    ],
+    [
+      "allegations",
+      1,
+      "anger"
+    ],
+    [
+      "fully",
+      1,
+      "trust"
     ],
     [
       "reality",
@@ -261,11 +291,6 @@
       "opera",
       1,
       "anger"
-    ],
-    [
-      "flee",
-      1,
-      "fear"
     ],
     [
       "system",
@@ -351,41 +376,16 @@
       "doubt",
       1,
       "fear"
-    ],
-    [
-      "responsible",
-      1,
-      "trust"
-    ],
-    [
-      "merchant",
-      1,
-      "trust"
-    ],
-    [
-      "hit",
-      1,
-      "anger"
-    ],
-    [
-      "killed",
-      1,
-      "fear"
-    ],
-    [
-      "dance",
-      1,
-      "joy"
     ]
   ],
   "emotion_totals": {
-    "joy": 37,
-    "trust": 51,
+    "joy": 36,
+    "trust": 52,
     "fear": 46,
-    "surprise": 12,
+    "surprise": 11,
     "sadness": 15,
     "disgust": 4,
-    "anger": 89,
-    "anticipation": 23
+    "anger": 90,
+    "anticipation": 22
   }
 }
