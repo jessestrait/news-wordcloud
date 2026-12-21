@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T13:56:39.659Z",
+  "generated_at": "2026-12-21T14:11:41.759Z",
   "article_count": 50,
   "top_words": [
     [
@@ -63,6 +63,11 @@
       "joy"
     ],
     [
+      "gaza",
+      3,
+      "anger"
+    ],
+    [
       "truce",
       3,
       "joy"
@@ -80,6 +85,11 @@
     [
       "court",
       3,
+      "anger"
+    ],
+    [
+      "crossing",
+      2,
       "anger"
     ],
     [
@@ -131,11 +141,6 @@
       "anti",
       2,
       "anger"
-    ],
-    [
-      "happened",
-      2,
-      "anticipation"
     ],
     [
       "injured",
@@ -211,6 +216,11 @@
       "challenge",
       2,
       "anger"
+    ],
+    [
+      "dies",
+      1,
+      "fear"
     ],
     [
       "hazardous",
@@ -366,26 +376,16 @@
       "reality",
       1,
       "surprise"
-    ],
-    [
-      "governing",
-      1,
-      "trust"
-    ],
-    [
-      "mired",
-      1,
-      "disgust"
     ]
   ],
   "emotion_totals": {
     "joy": 34,
     "trust": 53,
-    "fear": 49,
+    "fear": 50,
     "surprise": 11,
     "sadness": 11,
-    "disgust": 3,
-    "anger": 94,
-    "anticipation": 19
+    "disgust": 2,
+    "anger": 97,
+    "anticipation": 18
   }
 }
