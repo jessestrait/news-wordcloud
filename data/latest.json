@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T20:00:30.411Z",
+  "generated_at": "2026-12-21T20:15:33.027Z",
   "article_count": 50,
   "top_words": [
     [
@@ -26,11 +26,6 @@
       "president",
       5,
       "trust"
-    ],
-    [
-      "fear",
-      5,
-      "anger"
     ],
     [
       "police",
@@ -61,6 +56,11 @@
       "family",
       4,
       "joy"
+    ],
+    [
+      "fear",
+      4,
+      "anger"
     ],
     [
       "officials",
@@ -148,11 +148,6 @@
       "anger"
     ],
     [
-      "anti",
-      2,
-      "anger"
-    ],
-    [
       "injured",
       2,
       "fear"
@@ -226,6 +221,21 @@
       "challenge",
       2,
       "anger"
+    ],
+    [
+      "cannon",
+      1,
+      "anger"
+    ],
+    [
+      "delay",
+      1,
+      "anger"
+    ],
+    [
+      "collapse",
+      1,
+      "fear"
     ],
     [
       "tightens",
@@ -366,21 +376,11 @@
       "raid",
       1,
       "anger"
-    ],
-    [
-      "accused",
-      1,
-      "anger"
-    ],
-    [
-      "rape",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
-    "joy": 33,
-    "trust": 53,
+    "joy": 31,
+    "trust": 52,
     "fear": 49,
     "surprise": 11,
     "sadness": 11,
