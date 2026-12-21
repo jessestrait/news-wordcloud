@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T12:40:30.110Z",
+  "generated_at": "2026-12-21T12:55:32.502Z",
   "article_count": 50,
   "top_words": [
     [
@@ -83,17 +83,17 @@
       "anger"
     ],
     [
+      "killed",
+      2,
+      "fear"
+    ],
+    [
       "general",
       2,
       "trust"
     ],
     [
       "row",
-      2,
-      "anger"
-    ],
-    [
-      "raid",
       2,
       "anger"
     ],
@@ -208,14 +208,34 @@
       "anger"
     ],
     [
-      "seeks",
+      "launch",
       2,
       "anticipation"
     ],
     [
-      "launch",
-      2,
-      "anticipation"
+      "experts",
+      1,
+      "trust"
+    ],
+    [
+      "explosives",
+      1,
+      "anger"
+    ],
+    [
+      "blasts",
+      1,
+      "anger"
+    ],
+    [
+      "concerned",
+      1,
+      "fear"
+    ],
+    [
+      "explosions",
+      1,
+      "fear"
     ],
     [
       "approves",
@@ -298,6 +318,11 @@
       "fear"
     ],
     [
+      "raid",
+      1,
+      "anger"
+    ],
+    [
       "accused",
       1,
       "anger"
@@ -351,41 +376,16 @@
       "scandals",
       1,
       "fear"
-    ],
-    [
-      "inability",
-      1,
-      "sadness"
-    ],
-    [
-      "govern",
-      1,
-      "trust"
-    ],
-    [
-      "show",
-      1,
-      "trust"
-    ],
-    [
-      "damaging",
-      1,
-      "anger"
-    ],
-    [
-      "opera",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
-    "joy": 35,
+    "joy": 34,
     "trust": 54,
-    "fear": 47,
+    "fear": 49,
     "surprise": 11,
     "sadness": 12,
-    "disgust": 4,
+    "disgust": 3,
     "anger": 92,
-    "anticipation": 22
+    "anticipation": 20
   }
 }
