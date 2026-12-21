@@ -1,12 +1,7 @@
 {
-  "generated_at": "2026-12-21T10:24:04.056Z",
+  "generated_at": "2026-12-21T10:39:05.916Z",
   "article_count": 50,
   "top_words": [
-    [
-      "attack",
-      7,
-      "anger"
-    ],
     [
       "war",
       7,
@@ -23,14 +18,14 @@
       "fear"
     ],
     [
+      "attack",
+      6,
+      "anger"
+    ],
+    [
       "police",
       6,
       "fear"
-    ],
-    [
-      "plan",
-      6,
-      "anticipation"
     ],
     [
       "president",
@@ -48,6 +43,11 @@
       "anger"
     ],
     [
+      "plan",
+      4,
+      "anticipation"
+    ],
+    [
       "trump",
       4,
       "anger"
@@ -61,11 +61,6 @@
       "family",
       4,
       "joy"
-    ],
-    [
-      "hope",
-      3,
-      "surprise"
     ],
     [
       "truce",
@@ -88,6 +83,16 @@
       "anger"
     ],
     [
+      "general",
+      2,
+      "trust"
+    ],
+    [
+      "row",
+      2,
+      "anger"
+    ],
+    [
       "raid",
       2,
       "anger"
@@ -96,6 +101,11 @@
       "flee",
       2,
       "fear"
+    ],
+    [
+      "hope",
+      2,
+      "surprise"
     ],
     [
       "officials",
@@ -208,6 +218,46 @@
       "anticipation"
     ],
     [
+      "caretaker",
+      1,
+      "trust"
+    ],
+    [
+      "harming",
+      1,
+      "fear"
+    ],
+    [
+      "global",
+      1,
+      "anticipation"
+    ],
+    [
+      "power",
+      1,
+      "anticipation"
+    ],
+    [
+      "inflation",
+      1,
+      "fear"
+    ],
+    [
+      "food",
+      1,
+      "joy"
+    ],
+    [
+      "damage",
+      1,
+      "anger"
+    ],
+    [
+      "shortages",
+      1,
+      "anger"
+    ],
+    [
       "escalating",
       1,
       "anger"
@@ -268,11 +318,6 @@
       "disgust"
     ],
     [
-      "rows",
-      1,
-      "anger"
-    ],
-    [
       "defections",
       1,
       "fear"
@@ -331,61 +376,16 @@
       "opposition",
       1,
       "anger"
-    ],
-    [
-      "fight",
-      1,
-      "anger"
-    ],
-    [
-      "isolated",
-      1,
-      "fear"
-    ],
-    [
-      "abandoned",
-      1,
-      "anger"
-    ],
-    [
-      "attempting",
-      1,
-      "anticipation"
-    ],
-    [
-      "charities",
-      1,
-      "joy"
-    ],
-    [
-      "leading",
-      1,
-      "trust"
-    ],
-    [
-      "encouraging",
-      1,
-      "joy"
-    ],
-    [
-      "strikes",
-      1,
-      "anger"
-    ],
-    [
-      "contempt",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
-    "joy": 34,
-    "trust": 50,
-    "fear": 45,
-    "surprise": 11,
-    "sadness": 14,
+    "joy": 35,
+    "trust": 52,
+    "fear": 47,
+    "surprise": 10,
+    "sadness": 12,
     "disgust": 4,
-    "anger": 94,
-    "anticipation": 22
+    "anger": 95,
+    "anticipation": 21
   }
 }
