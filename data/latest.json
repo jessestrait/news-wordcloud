@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T21:46:41.849Z",
+  "generated_at": "2026-12-21T22:01:44.366Z",
   "article_count": 50,
   "top_words": [
     [
@@ -93,6 +93,16 @@
       "anger"
     ],
     [
+      "general",
+      2,
+      "trust"
+    ],
+    [
+      "row",
+      2,
+      "anger"
+    ],
+    [
       "warns",
       2,
       "fear"
@@ -121,16 +131,6 @@
       "killed",
       2,
       "fear"
-    ],
-    [
-      "general",
-      2,
-      "trust"
-    ],
-    [
-      "row",
-      2,
-      "anger"
     ],
     [
       "flee",
@@ -221,6 +221,21 @@
       "challenge",
       2,
       "anger"
+    ],
+    [
+      "forced",
+      1,
+      "fear"
+    ],
+    [
+      "caretaker",
+      1,
+      "trust"
+    ],
+    [
+      "supporters",
+      1,
+      "joy"
     ],
     [
       "cannon",
@@ -318,21 +333,6 @@
       "trust"
     ],
     [
-      "caretaker",
-      1,
-      "trust"
-    ],
-    [
-      "expected",
-      1,
-      "anticipation"
-    ],
-    [
-      "supporters",
-      1,
-      "joy"
-    ],
-    [
       "power",
       1,
       "anticipation"
@@ -381,11 +381,11 @@
   "emotion_totals": {
     "joy": 31,
     "trust": 52,
-    "fear": 49,
+    "fear": 50,
     "surprise": 11,
     "sadness": 11,
     "disgust": 2,
     "anger": 100,
-    "anticipation": 18
+    "anticipation": 17
   }
 }
