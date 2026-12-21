@@ -1,11 +1,16 @@
 {
-  "generated_at": "2026-12-21T01:03:08.607Z",
+  "generated_at": "2026-12-21T01:18:10.822Z",
   "article_count": 50,
   "top_words": [
     [
       "war",
       10,
       "anger"
+    ],
+    [
+      "people",
+      7,
+      "trust"
     ],
     [
       "government",
@@ -16,11 +21,6 @@
       "police",
       6,
       "fear"
-    ],
-    [
-      "people",
-      6,
-      "trust"
     ],
     [
       "attack",
@@ -38,14 +38,14 @@
       "trust"
     ],
     [
-      "leader",
-      6,
-      "trust"
-    ],
-    [
       "trump",
       5,
       "anger"
+    ],
+    [
+      "leader",
+      5,
+      "trust"
     ],
     [
       "violence",
@@ -53,9 +53,19 @@
       "anger"
     ],
     [
+      "family",
+      4,
+      "joy"
+    ],
+    [
       "fear",
       4,
       "anger"
+    ],
+    [
+      "truce",
+      3,
+      "joy"
     ],
     [
       "hope",
@@ -73,14 +83,14 @@
       "fear"
     ],
     [
-      "family",
-      3,
-      "joy"
-    ],
-    [
       "court",
       3,
       "anger"
+    ],
+    [
+      "officials",
+      2,
+      "trust"
     ],
     [
       "inciting",
@@ -158,11 +168,6 @@
       "surprise"
     ],
     [
-      "truce",
-      2,
-      "joy"
-    ],
-    [
       "iran",
       2,
       "anger"
@@ -181,11 +186,6 @@
       "challenge",
       2,
       "anger"
-    ],
-    [
-      "growing",
-      2,
-      "joy"
     ],
     [
       "seeks",
@@ -211,6 +211,11 @@
       "prisoner",
       2,
       "anger"
+    ],
+    [
+      "flee",
+      1,
+      "fear"
     ],
     [
       "system",
@@ -371,21 +376,16 @@
       "poll",
       1,
       "trust"
-    ],
-    [
-      "beaches",
-      1,
-      "joy"
     ]
   ],
   "emotion_totals": {
-    "joy": 36,
-    "trust": 50,
-    "fear": 43,
+    "joy": 37,
+    "trust": 51,
+    "fear": 44,
     "surprise": 11,
     "sadness": 14,
     "disgust": 3,
-    "anger": 93,
+    "anger": 91,
     "anticipation": 23
   }
 }
