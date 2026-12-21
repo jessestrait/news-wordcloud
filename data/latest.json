@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-21T05:51:06.263Z",
+  "generated_at": "2026-12-21T06:06:08.216Z",
   "article_count": 50,
   "top_words": [
     [
       "war",
-      10,
+      8,
       "anger"
     ],
     [
@@ -48,6 +48,11 @@
       "trust"
     ],
     [
+      "hope",
+      4,
+      "surprise"
+    ],
+    [
       "violence",
       4,
       "anger"
@@ -66,11 +71,6 @@
       "truce",
       3,
       "joy"
-    ],
-    [
-      "hope",
-      3,
-      "surprise"
     ],
     [
       "black",
@@ -208,8 +208,18 @@
       "fear"
     ],
     [
-      "prisoner",
-      2,
+      "show",
+      1,
+      "trust"
+    ],
+    [
+      "damaging",
+      1,
+      "anger"
+    ],
+    [
+      "opera",
+      1,
       "anger"
     ],
     [
@@ -366,26 +376,16 @@
       "resigns",
       1,
       "anger"
-    ],
-    [
-      "ambassador",
-      1,
-      "trust"
-    ],
-    [
-      "poll",
-      1,
-      "trust"
     ]
   ],
   "emotion_totals": {
     "joy": 37,
-    "trust": 51,
+    "trust": 50,
     "fear": 44,
     "surprise": 11,
     "sadness": 14,
     "disgust": 3,
-    "anger": 91,
+    "anger": 89,
     "anticipation": 23
   }
 }
