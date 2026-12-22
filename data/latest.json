@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T06:37:51.854Z",
+  "generated_at": "2026-12-22T06:52:54.066Z",
   "article_count": 50,
   "top_words": [
     [
@@ -48,11 +48,6 @@
       "trust"
     ],
     [
-      "trump",
-      4,
-      "anger"
-    ],
-    [
       "leader",
       4,
       "trust"
@@ -83,9 +78,19 @@
       "sadness"
     ],
     [
+      "trump",
+      3,
+      "anger"
+    ],
+    [
       "family",
       3,
       "joy"
+    ],
+    [
+      "ambassador",
+      2,
+      "trust"
     ],
     [
       "based",
@@ -218,11 +223,6 @@
       "anger"
     ],
     [
-      "iran",
-      2,
-      "anger"
-    ],
-    [
       "conflict",
       2,
       "anger"
@@ -236,6 +236,21 @@
       "challenge",
       2,
       "anger"
+    ],
+    [
+      "author",
+      1,
+      "trust"
+    ],
+    [
+      "closure",
+      1,
+      "sadness"
+    ],
+    [
+      "explains",
+      1,
+      "trust"
     ],
     [
       "poisoned",
@@ -361,31 +376,16 @@
       "explosives",
       1,
       "anger"
-    ],
-    [
-      "blasts",
-      1,
-      "anger"
-    ],
-    [
-      "concerned",
-      1,
-      "fear"
-    ],
-    [
-      "explosions",
-      1,
-      "fear"
     ]
   ],
   "emotion_totals": {
     "joy": 28,
-    "trust": 54,
+    "trust": 56,
     "fear": 53,
     "surprise": 10,
-    "sadness": 12,
-    "disgust": 2,
-    "anger": 102,
+    "sadness": 13,
+    "disgust": 1,
+    "anger": 100,
     "anticipation": 15
   }
 }
