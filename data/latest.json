@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T05:52:23.564Z",
+  "generated_at": "2026-12-22T06:07:25.853Z",
   "article_count": 50,
   "top_words": [
     [
@@ -8,14 +8,14 @@
       "anger"
     ],
     [
-      "people",
-      8,
-      "trust"
-    ],
-    [
       "attack",
       7,
       "anger"
+    ],
+    [
+      "people",
+      7,
+      "trust"
     ],
     [
       "government",
@@ -31,11 +31,6 @@
       "violence",
       5,
       "anger"
-    ],
-    [
-      "military",
-      4,
-      "fear"
     ],
     [
       "police",
@@ -63,14 +58,14 @@
       "trust"
     ],
     [
-      "operation",
+      "row",
       3,
-      "fear"
+      "anger"
     ],
     [
-      "officials",
+      "military",
       3,
-      "trust"
+      "fear"
     ],
     [
       "gaza",
@@ -93,9 +88,29 @@
       "joy"
     ],
     [
-      "court",
-      3,
+      "based",
+      2,
+      "trust"
+    ],
+    [
+      "accused",
+      2,
       "anger"
+    ],
+    [
+      "series",
+      2,
+      "trust"
+    ],
+    [
+      "experts",
+      2,
+      "trust"
+    ],
+    [
+      "risk",
+      2,
+      "fear"
     ],
     [
       "fleeing",
@@ -108,19 +123,24 @@
       "trust"
     ],
     [
+      "operation",
+      2,
+      "fear"
+    ],
+    [
       "general",
       2,
       "trust"
     ],
     [
-      "row",
-      2,
-      "anger"
-    ],
-    [
       "warns",
       2,
       "fear"
+    ],
+    [
+      "officials",
+      2,
+      "trust"
     ],
     [
       "opposition",
@@ -183,29 +203,19 @@
       "anger"
     ],
     [
-      "criminal",
-      2,
-      "anger"
-    ],
-    [
       "poor",
       2,
       "sadness"
     ],
     [
-      "crime",
-      2,
-      "anger"
-    ],
-    [
-      "happen",
-      2,
-      "anticipation"
-    ],
-    [
       "good",
       2,
       "surprise"
+    ],
+    [
+      "court",
+      2,
+      "anger"
     ],
     [
       "iran",
@@ -226,6 +236,36 @@
       "challenge",
       2,
       "anger"
+    ],
+    [
+      "poisoned",
+      1,
+      "anger"
+    ],
+    [
+      "bear",
+      1,
+      "anger"
+    ],
+    [
+      "authorities",
+      1,
+      "trust"
+    ],
+    [
+      "deportation",
+      1,
+      "anger"
+    ],
+    [
+      "dire",
+      1,
+      "fear"
+    ],
+    [
+      "grave",
+      1,
+      "fear"
     ],
     [
       "refugees",
@@ -318,11 +358,6 @@
       "fear"
     ],
     [
-      "experts",
-      1,
-      "trust"
-    ],
-    [
       "explosives",
       1,
       "anger"
@@ -341,51 +376,16 @@
       "explosions",
       1,
       "fear"
-    ],
-    [
-      "approves",
-      1,
-      "joy"
-    ],
-    [
-      "grants",
-      1,
-      "joy"
-    ],
-    [
-      "young",
-      1,
-      "surprise"
-    ],
-    [
-      "ongoing",
-      1,
-      "anticipation"
-    ],
-    [
-      "cover",
-      1,
-      "trust"
-    ],
-    [
-      "power",
-      1,
-      "anticipation"
-    ],
-    [
-      "rocketing",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
-    "joy": 30,
-    "trust": 52,
+    "joy": 28,
+    "trust": 54,
     "fear": 53,
     "surprise": 10,
-    "sadness": 13,
+    "sadness": 12,
     "disgust": 2,
-    "anger": 101,
-    "anticipation": 17
+    "anger": 102,
+    "anticipation": 15
   }
 }
