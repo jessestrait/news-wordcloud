@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T14:13:20.772Z",
+  "generated_at": "2026-12-22T14:28:22.670Z",
   "article_count": 50,
   "top_words": [
     [
@@ -13,24 +13,24 @@
       "anger"
     ],
     [
-      "people",
-      7,
-      "trust"
-    ],
-    [
       "government",
       7,
       "fear"
     ],
     [
-      "president",
-      5,
+      "people",
+      6,
       "trust"
     ],
     [
       "fear",
-      4,
+      5,
       "anger"
+    ],
+    [
+      "president",
+      5,
+      "trust"
     ],
     [
       "violence",
@@ -208,6 +208,36 @@
       "anticipation"
     ],
     [
+      "jailed",
+      1,
+      "fear"
+    ],
+    [
+      "media",
+      1,
+      "disgust"
+    ],
+    [
+      "hospital",
+      1,
+      "fear"
+    ],
+    [
+      "life",
+      1,
+      "joy"
+    ],
+    [
+      "serving",
+      1,
+      "trust"
+    ],
+    [
+      "sentence",
+      1,
+      "anger"
+    ],
+    [
       "vows",
       1,
       "joy"
@@ -346,46 +376,16 @@
       "based",
       1,
       "trust"
-    ],
-    [
-      "poisoned",
-      1,
-      "anger"
-    ],
-    [
-      "bear",
-      1,
-      "anger"
-    ],
-    [
-      "authorities",
-      1,
-      "trust"
-    ],
-    [
-      "deportation",
-      1,
-      "anger"
-    ],
-    [
-      "dire",
-      1,
-      "fear"
-    ],
-    [
-      "grave",
-      1,
-      "fear"
     ]
   ],
   "emotion_totals": {
-    "joy": 27,
+    "joy": 28,
     "trust": 60,
-    "fear": 51,
+    "fear": 52,
     "surprise": 9,
     "sadness": 14,
-    "disgust": 1,
-    "anger": 102,
+    "disgust": 2,
+    "anger": 100,
     "anticipation": 15
   }
 }
