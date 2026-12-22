@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T08:54:18.236Z",
+  "generated_at": "2026-12-22T09:09:20.716Z",
   "article_count": 50,
   "top_words": [
     [
@@ -48,6 +48,16 @@
       "anticipation"
     ],
     [
+      "trump",
+      3,
+      "anger"
+    ],
+    [
+      "leader",
+      3,
+      "trust"
+    ],
+    [
       "row",
       3,
       "anger"
@@ -66,16 +76,6 @@
       "black",
       3,
       "sadness"
-    ],
-    [
-      "trump",
-      3,
-      "anger"
-    ],
-    [
-      "leader",
-      3,
-      "trust"
     ],
     [
       "family",
@@ -203,11 +203,6 @@
       "joy"
     ],
     [
-      "outrage",
-      2,
-      "anger"
-    ],
-    [
       "poor",
       2,
       "sadness"
@@ -235,6 +230,26 @@
     [
       "challenge",
       2,
+      "anger"
+    ],
+    [
+      "attempt",
+      1,
+      "anticipation"
+    ],
+    [
+      "clean",
+      1,
+      "joy"
+    ],
+    [
+      "vented",
+      1,
+      "anger"
+    ],
+    [
+      "distrust",
+      1,
       "anger"
     ],
     [
@@ -361,31 +376,16 @@
       "supporters",
       1,
       "joy"
-    ],
-    [
-      "cannon",
-      1,
-      "anger"
-    ],
-    [
-      "delay",
-      1,
-      "anger"
-    ],
-    [
-      "collapse",
-      1,
-      "fear"
     ]
   ],
   "emotion_totals": {
     "joy": 27,
     "trust": 56,
     "fear": 51,
-    "surprise": 11,
+    "surprise": 10,
     "sadness": 14,
     "disgust": 1,
-    "anger": 100,
-    "anticipation": 15
+    "anger": 101,
+    "anticipation": 16
   }
 }
