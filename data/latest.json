@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T11:11:11.541Z",
+  "generated_at": "2026-12-22T11:26:13.813Z",
   "article_count": 50,
   "top_words": [
     [
@@ -43,9 +43,9 @@
       "fear"
     ],
     [
-      "plan",
-      4,
-      "anticipation"
+      "officials",
+      3,
+      "trust"
     ],
     [
       "trump",
@@ -78,8 +78,18 @@
       "sadness"
     ],
     [
+      "plan",
+      3,
+      "anticipation"
+    ],
+    [
       "family",
       3,
+      "joy"
+    ],
+    [
+      "found",
+      2,
       "joy"
     ],
     [
@@ -126,11 +136,6 @@
       "warns",
       2,
       "fear"
-    ],
-    [
-      "officials",
-      2,
-      "trust"
     ],
     [
       "opposition",
@@ -198,11 +203,6 @@
       "sadness"
     ],
     [
-      "good",
-      2,
-      "surprise"
-    ],
-    [
       "court",
       2,
       "anger"
@@ -221,6 +221,21 @@
       "challenge",
       2,
       "anger"
+    ],
+    [
+      "world",
+      1,
+      "trust"
+    ],
+    [
+      "university",
+      1,
+      "anticipation"
+    ],
+    [
+      "taught",
+      1,
+      "trust"
     ],
     [
       "bunker",
@@ -361,28 +376,13 @@
       "leave",
       1,
       "sadness"
-    ],
-    [
-      "school",
-      1,
-      "trust"
-    ],
-    [
-      "shelters",
-      1,
-      "trust"
-    ],
-    [
-      "fled",
-      1,
-      "fear"
     ]
   ],
   "emotion_totals": {
     "joy": 27,
-    "trust": 56,
+    "trust": 59,
     "fear": 51,
-    "surprise": 10,
+    "surprise": 9,
     "sadness": 14,
     "disgust": 1,
     "anger": 99,
