@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-22T06:52:54.066Z",
+  "generated_at": "2026-12-22T07:07:56.345Z",
   "article_count": 50,
   "top_words": [
     [
       "war",
-      8,
+      7,
       "anger"
     ],
     [
@@ -48,19 +48,9 @@
       "trust"
     ],
     [
-      "leader",
-      4,
-      "trust"
-    ],
-    [
       "row",
       3,
       "anger"
-    ],
-    [
-      "military",
-      3,
-      "fear"
     ],
     [
       "gaza",
@@ -81,6 +71,11 @@
       "trump",
       3,
       "anger"
+    ],
+    [
+      "leader",
+      3,
+      "trust"
     ],
     [
       "family",
@@ -126,6 +121,11 @@
       "shelters",
       2,
       "trust"
+    ],
+    [
+      "military",
+      2,
+      "fear"
     ],
     [
       "operation",
@@ -176,6 +176,11 @@
       "flee",
       2,
       "fear"
+    ],
+    [
+      "show",
+      2,
+      "trust"
     ],
     [
       "hope",
@@ -236,6 +241,21 @@
       "challenge",
       2,
       "anger"
+    ],
+    [
+      "highest",
+      1,
+      "fear"
+    ],
+    [
+      "rejections",
+      1,
+      "anger"
+    ],
+    [
+      "refused",
+      1,
+      "sadness"
     ],
     [
       "author",
@@ -356,34 +376,14 @@
       "violent",
       1,
       "anger"
-    ],
-    [
-      "dies",
-      1,
-      "fear"
-    ],
-    [
-      "hazardous",
-      1,
-      "fear"
-    ],
-    [
-      "journey",
-      1,
-      "fear"
-    ],
-    [
-      "explosives",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
-    "joy": 28,
+    "joy": 27,
     "trust": 56,
-    "fear": 53,
+    "fear": 51,
     "surprise": 10,
-    "sadness": 13,
+    "sadness": 14,
     "disgust": 1,
     "anger": 100,
     "anticipation": 15
