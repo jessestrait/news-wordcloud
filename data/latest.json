@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T21:32:46.666Z",
+  "generated_at": "2026-12-22T21:47:48.795Z",
   "article_count": 50,
   "top_words": [
     [
@@ -208,9 +208,9 @@
       "anger"
     ],
     [
-      "child",
+      "boy",
       1,
-      "joy"
+      "disgust"
     ],
     [
       "tragedy",
@@ -379,12 +379,12 @@
     ]
   ],
   "emotion_totals": {
-    "joy": 29,
+    "joy": 28,
     "trust": 60,
     "fear": 56,
     "surprise": 10,
     "sadness": 14,
-    "disgust": 2,
+    "disgust": 3,
     "anger": 101,
     "anticipation": 14
   }
