@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-22T13:27:38.605Z",
+  "generated_at": "2026-12-22T13:42:41.311Z",
   "article_count": 50,
   "top_words": [
     [
-      "war",
-      7,
+      "attack",
+      8,
       "anger"
     ],
     [
-      "attack",
+      "war",
       7,
       "anger"
     ],
@@ -41,6 +41,11 @@
       "police",
       4,
       "fear"
+    ],
+    [
+      "strike",
+      3,
+      "anger"
     ],
     [
       "officials",
@@ -76,11 +81,6 @@
       "black",
       3,
       "sadness"
-    ],
-    [
-      "plan",
-      3,
-      "anticipation"
     ],
     [
       "family",
@@ -153,11 +153,6 @@
       "anger"
     ],
     [
-      "strike",
-      2,
-      "anger"
-    ],
-    [
       "killed",
       2,
       "fear"
@@ -188,14 +183,14 @@
       "fear"
     ],
     [
-      "tensions",
-      2,
-      "anger"
-    ],
-    [
       "grow",
       2,
       "joy"
+    ],
+    [
+      "plan",
+      2,
+      "anticipation"
     ],
     [
       "poor",
@@ -208,19 +203,44 @@
       "anger"
     ],
     [
-      "conflict",
-      2,
-      "anger"
-    ],
-    [
       "letter",
       2,
       "anticipation"
     ],
     [
-      "challenge",
-      2,
+      "vows",
+      1,
+      "joy"
+    ],
+    [
+      "painful",
+      1,
       "anger"
+    ],
+    [
+      "revenge",
+      1,
+      "anger"
+    ],
+    [
+      "kills",
+      1,
+      "fear"
+    ],
+    [
+      "blatant",
+      1,
+      "anger"
+    ],
+    [
+      "violation",
+      1,
+      "anger"
+    ],
+    [
+      "law",
+      1,
+      "trust"
     ],
     [
       "world",
@@ -356,36 +376,16 @@
       "grave",
       1,
       "fear"
-    ],
-    [
-      "refugees",
-      1,
-      "sadness"
-    ],
-    [
-      "fleeing",
-      1,
-      "fear"
-    ],
-    [
-      "fighting",
-      1,
-      "anger"
-    ],
-    [
-      "leave",
-      1,
-      "sadness"
     ]
   ],
   "emotion_totals": {
     "joy": 27,
-    "trust": 59,
+    "trust": 60,
     "fear": 51,
     "surprise": 9,
     "sadness": 14,
     "disgust": 1,
-    "anger": 99,
-    "anticipation": 17
+    "anger": 102,
+    "anticipation": 15
   }
 }
