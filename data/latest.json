@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T10:55:47.236Z",
+  "generated_at": "2026-12-22T11:10:49.736Z",
   "article_count": 50,
   "top_words": [
     [
@@ -29,12 +29,12 @@
     ],
     [
       "fear",
-      5,
+      4,
       "anger"
     ],
     [
       "violence",
-      5,
+      4,
       "anger"
     ],
     [
@@ -106,16 +106,6 @@
       "risk",
       2,
       "fear"
-    ],
-    [
-      "fleeing",
-      2,
-      "fear"
-    ],
-    [
-      "shelters",
-      2,
-      "trust"
     ],
     [
       "military",
@@ -233,6 +223,26 @@
       "anger"
     ],
     [
+      "bunker",
+      1,
+      "fear"
+    ],
+    [
+      "comrades",
+      1,
+      "trust"
+    ],
+    [
+      "prepared",
+      1,
+      "trust"
+    ],
+    [
+      "arrive",
+      1,
+      "anticipation"
+    ],
+    [
       "attempt",
       1,
       "anticipation"
@@ -338,6 +348,11 @@
       "sadness"
     ],
     [
+      "fleeing",
+      1,
+      "fear"
+    ],
+    [
       "fighting",
       1,
       "anger"
@@ -353,29 +368,14 @@
       "trust"
     ],
     [
-      "fled",
-      1,
-      "fear"
-    ],
-    [
-      "home",
-      1,
-      "joy"
-    ],
-    [
-      "forced",
-      1,
-      "fear"
-    ],
-    [
-      "caretaker",
+      "shelters",
       1,
       "trust"
     ],
     [
-      "supporters",
+      "fled",
       1,
-      "joy"
+      "fear"
     ]
   ],
   "emotion_totals": {
@@ -385,7 +385,7 @@
     "surprise": 10,
     "sadness": 14,
     "disgust": 1,
-    "anger": 101,
-    "anticipation": 16
+    "anger": 99,
+    "anticipation": 17
   }
 }
