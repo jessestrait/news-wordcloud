@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T04:51:29.545Z",
+  "generated_at": "2026-12-22T05:06:31.787Z",
   "article_count": 50,
   "top_words": [
     [
@@ -13,13 +13,23 @@
       "trust"
     ],
     [
+      "attack",
+      7,
+      "anger"
+    ],
+    [
       "government",
-      8,
+      7,
       "fear"
     ],
     [
-      "attack",
-      7,
+      "fear",
+      5,
+      "anger"
+    ],
+    [
+      "violence",
+      5,
       "anger"
     ],
     [
@@ -31,11 +41,6 @@
       "police",
       4,
       "fear"
-    ],
-    [
-      "violence",
-      4,
-      "anger"
     ],
     [
       "plan",
@@ -56,11 +61,6 @@
       "leader",
       4,
       "trust"
-    ],
-    [
-      "fear",
-      4,
-      "anger"
     ],
     [
       "operation",
@@ -96,6 +96,16 @@
       "court",
       3,
       "anger"
+    ],
+    [
+      "fleeing",
+      2,
+      "fear"
+    ],
+    [
+      "shelters",
+      2,
+      "trust"
     ],
     [
       "general",
@@ -218,6 +228,36 @@
       "anger"
     ],
     [
+      "refugees",
+      1,
+      "sadness"
+    ],
+    [
+      "fighting",
+      1,
+      "anger"
+    ],
+    [
+      "leave",
+      1,
+      "sadness"
+    ],
+    [
+      "school",
+      1,
+      "trust"
+    ],
+    [
+      "fled",
+      1,
+      "fear"
+    ],
+    [
+      "home",
+      1,
+      "joy"
+    ],
+    [
       "forced",
       1,
       "fear"
@@ -336,56 +376,16 @@
       "rocketing",
       1,
       "anger"
-    ],
-    [
-      "inflation",
-      1,
-      "fear"
-    ],
-    [
-      "food",
-      1,
-      "joy"
-    ],
-    [
-      "damage",
-      1,
-      "anger"
-    ],
-    [
-      "shortages",
-      1,
-      "anger"
-    ],
-    [
-      "escalating",
-      1,
-      "anger"
-    ],
-    [
-      "threats",
-      1,
-      "anger"
-    ],
-    [
-      "surprise",
-      1,
-      "fear"
-    ],
-    [
-      "raid",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
     "joy": 30,
-    "trust": 50,
-    "fear": 52,
+    "trust": 52,
+    "fear": 53,
     "surprise": 10,
-    "sadness": 11,
+    "sadness": 13,
     "disgust": 2,
-    "anger": 99,
+    "anger": 101,
     "anticipation": 17
   }
 }
