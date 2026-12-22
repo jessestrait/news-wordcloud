@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T22:48:40.102Z",
+  "generated_at": "2026-12-22T23:03:42.315Z",
   "article_count": 50,
   "top_words": [
     [
@@ -9,13 +9,18 @@
     ],
     [
       "attack",
-      8,
+      7,
       "anger"
     ],
     [
       "war",
       7,
       "anger"
+    ],
+    [
+      "president",
+      6,
+      "trust"
     ],
     [
       "people",
@@ -28,8 +33,13 @@
       "anger"
     ],
     [
-      "president",
-      5,
+      "trump",
+      4,
+      "anger"
+    ],
+    [
+      "leader",
+      4,
       "trust"
     ],
     [
@@ -58,16 +68,6 @@
       "trust"
     ],
     [
-      "trump",
-      3,
-      "anger"
-    ],
-    [
-      "leader",
-      3,
-      "trust"
-    ],
-    [
       "row",
       3,
       "anger"
@@ -86,6 +86,11 @@
       "family",
       3,
       "joy"
+    ],
+    [
+      "iran",
+      2,
+      "anger"
     ],
     [
       "dies",
@@ -153,11 +158,6 @@
       "anger"
     ],
     [
-      "rail",
-      2,
-      "anger"
-    ],
-    [
       "killed",
       2,
       "fear"
@@ -205,6 +205,11 @@
     [
       "court",
       2,
+      "anger"
+    ],
+    [
+      "words",
+      1,
       "anger"
     ],
     [
@@ -371,21 +376,16 @@
       "refused",
       1,
       "sadness"
-    ],
-    [
-      "author",
-      1,
-      "trust"
     ]
   ],
   "emotion_totals": {
     "joy": 28,
-    "trust": 60,
+    "trust": 62,
     "fear": 56,
     "surprise": 10,
     "sadness": 14,
     "disgust": 3,
-    "anger": 101,
+    "anger": 102,
     "anticipation": 14
   }
 }
