@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T07:11:22.276Z",
+  "generated_at": "2026-12-23T07:26:24.869Z",
   "article_count": 50,
   "top_words": [
     [
@@ -38,11 +38,6 @@
       "anger"
     ],
     [
-      "gaza",
-      4,
-      "anger"
-    ],
-    [
       "trump",
       4,
       "anger"
@@ -56,6 +51,11 @@
       "plan",
       3,
       "anticipation"
+    ],
+    [
+      "gaza",
+      3,
+      "anger"
     ],
     [
       "officials",
@@ -223,6 +223,11 @@
       "surprise"
     ],
     [
+      "stares",
+      1,
+      "joy"
+    ],
+    [
       "struggle",
       1,
       "anger"
@@ -371,21 +376,16 @@
       "world",
       1,
       "trust"
-    ],
-    [
-      "university",
-      1,
-      "anticipation"
     ]
   ],
   "emotion_totals": {
-    "joy": 26,
+    "joy": 27,
     "trust": 64,
     "fear": 57,
     "surprise": 10,
     "sadness": 15,
     "disgust": 3,
-    "anger": 102,
+    "anger": 101,
     "anticipation": 15
   }
 }
