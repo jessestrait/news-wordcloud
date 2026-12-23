@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T11:44:04.298Z",
+  "generated_at": "2026-12-23T11:59:06.436Z",
   "article_count": 50,
   "top_words": [
     [
@@ -33,6 +33,11 @@
       "trust"
     ],
     [
+      "trump",
+      6,
+      "anger"
+    ],
+    [
       "fear",
       5,
       "anger"
@@ -41,11 +46,6 @@
       "truce",
       4,
       "joy"
-    ],
-    [
-      "trump",
-      4,
-      "anger"
     ],
     [
       "kill",
@@ -81,6 +81,11 @@
       "row",
       3,
       "anger"
+    ],
+    [
+      "show",
+      3,
+      "trust"
     ],
     [
       "black",
@@ -158,11 +163,6 @@
       "trust"
     ],
     [
-      "risk",
-      2,
-      "fear"
-    ],
-    [
       "violence",
       2,
       "anger"
@@ -193,11 +193,6 @@
       "fear"
     ],
     [
-      "show",
-      2,
-      "trust"
-    ],
-    [
       "hope",
       2,
       "surprise"
@@ -226,6 +221,11 @@
       "good",
       2,
       "surprise"
+    ],
+    [
+      "ready",
+      1,
+      "anticipation"
     ],
     [
       "launched",
@@ -379,13 +379,13 @@
     ]
   ],
   "emotion_totals": {
-    "joy": 29,
+    "joy": 28,
     "trust": 65,
-    "fear": 59,
+    "fear": 57,
     "surprise": 9,
-    "sadness": 14,
+    "sadness": 13,
     "disgust": 3,
-    "anger": 102,
-    "anticipation": 16
+    "anger": 104,
+    "anticipation": 17
   }
 }
