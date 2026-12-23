@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T16:17:10.886Z",
+  "generated_at": "2026-12-23T16:32:13.398Z",
   "article_count": 50,
   "top_words": [
     [
@@ -28,11 +28,6 @@
       "trust"
     ],
     [
-      "president",
-      5,
-      "trust"
-    ],
-    [
       "gaza",
       4,
       "anger"
@@ -48,6 +43,11 @@
       "fear"
     ],
     [
+      "president",
+      4,
+      "trust"
+    ],
+    [
       "fear",
       4,
       "anger"
@@ -59,11 +59,6 @@
     ],
     [
       "missile",
-      3,
-      "fear"
-    ],
-    [
-      "military",
       3,
       "fear"
     ],
@@ -90,6 +85,26 @@
     [
       "restriction",
       3,
+      "anger"
+    ],
+    [
+      "court",
+      2,
+      "anger"
+    ],
+    [
+      "raid",
+      2,
+      "anger"
+    ],
+    [
+      "home",
+      2,
+      "joy"
+    ],
+    [
+      "fighting",
+      2,
       "anger"
     ],
     [
@@ -153,6 +168,11 @@
       "anger"
     ],
     [
+      "military",
+      2,
+      "fear"
+    ],
+    [
       "iran",
       2,
       "anger"
@@ -178,11 +198,6 @@
       "trust"
     ],
     [
-      "ambassador",
-      2,
-      "trust"
-    ],
-    [
       "accused",
       2,
       "anger"
@@ -196,11 +211,6 @@
       "violence",
       2,
       "anger"
-    ],
-    [
-      "general",
-      2,
-      "trust"
     ],
     [
       "opposition",
@@ -246,6 +256,26 @@
       "grow",
       2,
       "joy"
+    ],
+    [
+      "lawyers",
+      1,
+      "anger"
+    ],
+    [
+      "wealthy",
+      1,
+      "anticipation"
+    ],
+    [
+      "rule",
+      1,
+      "fear"
+    ],
+    [
+      "illegal",
+      1,
+      "anger"
     ],
     [
       "american",
@@ -346,46 +376,16 @@
       "jailed",
       1,
       "fear"
-    ],
-    [
-      "media",
-      1,
-      "disgust"
-    ],
-    [
-      "hospital",
-      1,
-      "fear"
-    ],
-    [
-      "serving",
-      1,
-      "trust"
-    ],
-    [
-      "sentence",
-      1,
-      "anger"
-    ],
-    [
-      "stares",
-      1,
-      "joy"
-    ],
-    [
-      "struggle",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
-    "joy": 27,
-    "trust": 68,
+    "joy": 28,
+    "trust": 63,
     "fear": 59,
     "surprise": 8,
     "sadness": 11,
     "disgust": 6,
-    "anger": 110,
-    "anticipation": 14
+    "anger": 115,
+    "anticipation": 15
   }
 }
