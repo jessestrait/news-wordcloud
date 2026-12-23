@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-23T03:08:32.187Z",
+  "generated_at": "2026-12-23T03:08:52.211Z",
   "article_count": 50,
   "top_words": [
-    [
-      "government",
-      9,
-      "fear"
-    ],
     [
       "war",
       8,
       "anger"
+    ],
+    [
+      "government",
+      8,
+      "fear"
     ],
     [
       "president",
@@ -23,14 +23,14 @@
       "anger"
     ],
     [
+      "strike",
+      6,
+      "anger"
+    ],
+    [
       "people",
       6,
       "trust"
-    ],
-    [
-      "strike",
-      5,
-      "anger"
     ],
     [
       "fear",
@@ -48,14 +48,14 @@
       "anger"
     ],
     [
-      "violence",
-      4,
-      "anger"
-    ],
-    [
       "police",
       4,
       "fear"
+    ],
+    [
+      "iran",
+      3,
+      "anger"
     ],
     [
       "warns",
@@ -98,6 +98,11 @@
       "joy"
     ],
     [
+      "kills",
+      2,
+      "fear"
+    ],
+    [
       "missile",
       2,
       "fear"
@@ -106,11 +111,6 @@
       "debt",
       2,
       "sadness"
-    ],
-    [
-      "iran",
-      2,
-      "anger"
     ],
     [
       "dies",
@@ -146,6 +146,11 @@
       "risk",
       2,
       "fear"
+    ],
+    [
+      "violence",
+      2,
+      "anger"
     ],
     [
       "military",
@@ -193,11 +198,6 @@
       "surprise"
     ],
     [
-      "inciting",
-      2,
-      "anger"
-    ],
-    [
       "injured",
       2,
       "fear"
@@ -215,6 +215,16 @@
     [
       "court",
       2,
+      "anger"
+    ],
+    [
+      "jump",
+      1,
+      "joy"
+    ],
+    [
+      "retaliatory",
+      1,
       "anger"
     ],
     [
@@ -293,11 +303,6 @@
       "anger"
     ],
     [
-      "kills",
-      1,
-      "fear"
-    ],
-    [
       "blatant",
       1,
       "anger"
@@ -371,11 +376,6 @@
       "deal",
       1,
       "surprise"
-    ],
-    [
-      "falters",
-      1,
-      "fear"
     ]
   ],
   "emotion_totals": {
