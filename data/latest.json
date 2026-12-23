@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T05:55:19.442Z",
+  "generated_at": "2026-12-23T06:10:21.621Z",
   "article_count": 50,
   "top_words": [
     [
@@ -33,6 +33,11 @@
       "trust"
     ],
     [
+      "gaza",
+      5,
+      "anger"
+    ],
+    [
       "fear",
       5,
       "anger"
@@ -41,16 +46,6 @@
       "trump",
       4,
       "anger"
-    ],
-    [
-      "gaza",
-      4,
-      "anger"
-    ],
-    [
-      "police",
-      4,
-      "fear"
     ],
     [
       "military",
@@ -93,6 +88,16 @@
       "joy"
     ],
     [
+      "life",
+      2,
+      "joy"
+    ],
+    [
+      "threats",
+      2,
+      "anger"
+    ],
+    [
       "escalating",
       2,
       "anger"
@@ -131,11 +136,6 @@
       "dies",
       2,
       "fear"
-    ],
-    [
-      "found",
-      2,
-      "joy"
     ],
     [
       "ambassador",
@@ -208,6 +208,11 @@
       "surprise"
     ],
     [
+      "police",
+      2,
+      "fear"
+    ],
+    [
       "injured",
       2,
       "fear"
@@ -223,9 +228,34 @@
       "surprise"
     ],
     [
-      "court",
-      2,
+      "struggle",
+      1,
       "anger"
+    ],
+    [
+      "invasion",
+      1,
+      "anger"
+    ],
+    [
+      "loom",
+      1,
+      "fear"
+    ],
+    [
+      "misery",
+      1,
+      "anger"
+    ],
+    [
+      "wealth",
+      1,
+      "anticipation"
+    ],
+    [
+      "class",
+      1,
+      "sadness"
     ],
     [
       "reckless",
@@ -298,11 +328,6 @@
       "fear"
     ],
     [
-      "life",
-      1,
-      "joy"
-    ],
-    [
       "serving",
       1,
       "trust"
@@ -343,49 +368,24 @@
       "trust"
     ],
     [
+      "found",
+      1,
+      "joy"
+    ],
+    [
       "world",
       1,
       "trust"
-    ],
-    [
-      "university",
-      1,
-      "anticipation"
-    ],
-    [
-      "taught",
-      1,
-      "trust"
-    ],
-    [
-      "bunker",
-      1,
-      "fear"
-    ],
-    [
-      "comrades",
-      1,
-      "trust"
-    ],
-    [
-      "prepared",
-      1,
-      "trust"
-    ],
-    [
-      "arrive",
-      1,
-      "anticipation"
     ]
   ],
   "emotion_totals": {
     "joy": 27,
-    "trust": 65,
-    "fear": 59,
+    "trust": 64,
+    "fear": 58,
     "surprise": 10,
-    "sadness": 15,
+    "sadness": 16,
     "disgust": 3,
-    "anger": 103,
-    "anticipation": 14
+    "anger": 105,
+    "anticipation": 15
   }
 }
