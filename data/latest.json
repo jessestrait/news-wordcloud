@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T10:28:12.834Z",
+  "generated_at": "2026-12-23T10:43:14.954Z",
   "article_count": 50,
   "top_words": [
     [
@@ -223,6 +223,31 @@
       "surprise"
     ],
     [
+      "jailed",
+      1,
+      "fear"
+    ],
+    [
+      "media",
+      1,
+      "disgust"
+    ],
+    [
+      "hospital",
+      1,
+      "fear"
+    ],
+    [
+      "serving",
+      1,
+      "trust"
+    ],
+    [
+      "sentence",
+      1,
+      "anger"
+    ],
+    [
       "stares",
       1,
       "joy"
@@ -311,31 +336,6 @@
       "denied",
       1,
       "sadness"
-    ],
-    [
-      "jailed",
-      1,
-      "fear"
-    ],
-    [
-      "media",
-      1,
-      "disgust"
-    ],
-    [
-      "hospital",
-      1,
-      "fear"
-    ],
-    [
-      "serving",
-      1,
-      "trust"
-    ],
-    [
-      "sentence",
-      1,
-      "anger"
     ],
     [
       "vows",
