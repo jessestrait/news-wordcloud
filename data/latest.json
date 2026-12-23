@@ -1,7 +1,12 @@
 {
-  "generated_at": "2026-12-23T12:14:30.121Z",
+  "generated_at": "2026-12-23T12:29:32.615Z",
   "article_count": 50,
   "top_words": [
+    [
+      "president",
+      8,
+      "trust"
+    ],
     [
       "war",
       8,
@@ -28,19 +33,14 @@
       "anger"
     ],
     [
-      "president",
-      7,
-      "trust"
-    ],
-    [
-      "trump",
-      6,
-      "anger"
-    ],
-    [
       "fear",
       5,
       "anger"
+    ],
+    [
+      "kill",
+      4,
+      "fear"
     ],
     [
       "truce",
@@ -48,9 +48,14 @@
       "joy"
     ],
     [
-      "kill",
+      "trump",
+      4,
+      "anger"
+    ],
+    [
+      "life",
       3,
-      "fear"
+      "joy"
     ],
     [
       "missile",
@@ -83,19 +88,24 @@
       "anger"
     ],
     [
-      "show",
-      3,
-      "trust"
-    ],
-    [
       "black",
       3,
       "sadness"
     ],
     [
-      "life",
+      "author",
       2,
-      "joy"
+      "trust"
+    ],
+    [
+      "inciting",
+      2,
+      "anger"
+    ],
+    [
+      "allegations",
+      2,
+      "anger"
     ],
     [
       "law",
@@ -193,6 +203,11 @@
       "fear"
     ],
     [
+      "show",
+      2,
+      "trust"
+    ],
+    [
       "hope",
       2,
       "surprise"
@@ -223,9 +238,34 @@
       "surprise"
     ],
     [
-      "ready",
+      "outcry",
       1,
-      "anticipation"
+      "anger"
+    ],
+    [
+      "vampire",
+      1,
+      "anger"
+    ],
+    [
+      "real",
+      1,
+      "trust"
+    ],
+    [
+      "murder",
+      1,
+      "anger"
+    ],
+    [
+      "books",
+      1,
+      "trust"
+    ],
+    [
+      "inspired",
+      1,
+      "surprise"
     ],
     [
       "launched",
@@ -336,56 +376,16 @@
       "levels",
       1,
       "trust"
-    ],
-    [
-      "boy",
-      1,
-      "disgust"
-    ],
-    [
-      "tragedy",
-      1,
-      "fear"
-    ],
-    [
-      "denied",
-      1,
-      "sadness"
-    ],
-    [
-      "vows",
-      1,
-      "joy"
-    ],
-    [
-      "painful",
-      1,
-      "anger"
-    ],
-    [
-      "revenge",
-      1,
-      "anger"
-    ],
-    [
-      "blatant",
-      1,
-      "anger"
-    ],
-    [
-      "violation",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
-    "joy": 28,
-    "trust": 65,
-    "fear": 57,
-    "surprise": 9,
+    "joy": 29,
+    "trust": 68,
+    "fear": 58,
+    "surprise": 10,
     "sadness": 13,
     "disgust": 3,
-    "anger": 104,
-    "anticipation": 17
+    "anger": 107,
+    "anticipation": 16
   }
 }
