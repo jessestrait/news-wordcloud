@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T14:00:34.078Z",
+  "generated_at": "2026-12-23T14:15:36.251Z",
   "article_count": 50,
   "top_words": [
     [
@@ -43,14 +43,14 @@
       "fear"
     ],
     [
-      "life",
-      3,
-      "joy"
-    ],
-    [
       "missile",
       3,
       "fear"
+    ],
+    [
+      "life",
+      3,
+      "joy"
     ],
     [
       "military",
@@ -83,6 +83,11 @@
       "anger"
     ],
     [
+      "truce",
+      2,
+      "joy"
+    ],
+    [
       "blast",
       2,
       "anger"
@@ -106,11 +111,6 @@
       "flood",
       2,
       "fear"
-    ],
-    [
-      "truce",
-      2,
-      "joy"
     ],
     [
       "law",
@@ -243,6 +243,16 @@
       "sadness"
     ],
     [
+      "launched",
+      1,
+      "anticipation"
+    ],
+    [
+      "holiday",
+      1,
+      "joy"
+    ],
+    [
       "aftermath",
       1,
       "anger"
@@ -301,16 +311,6 @@
       "escape",
       1,
       "fear"
-    ],
-    [
-      "launched",
-      1,
-      "anticipation"
-    ],
-    [
-      "holiday",
-      1,
-      "joy"
     ],
     [
       "jailed",
