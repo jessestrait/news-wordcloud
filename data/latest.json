@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T18:03:11.578Z",
+  "generated_at": "2026-12-23T18:18:14.093Z",
   "article_count": 50,
   "top_words": [
     [
@@ -53,14 +53,14 @@
       "anger"
     ],
     [
-      "restriction",
-      4,
-      "anger"
-    ],
-    [
       "missile",
       3,
       "fear"
+    ],
+    [
+      "restrictions",
+      3,
+      "anger"
     ],
     [
       "series",
@@ -81,6 +81,16 @@
       "row",
       3,
       "anger"
+    ],
+    [
+      "letters",
+      2,
+      "anticipation"
+    ],
+    [
+      "attempt",
+      2,
+      "anticipation"
     ],
     [
       "truce",
@@ -243,11 +253,6 @@
       "fear"
     ],
     [
-      "grow",
-      2,
-      "joy"
-    ],
-    [
       "launched",
       1,
       "anticipation"
@@ -371,21 +376,16 @@
       "books",
       1,
       "trust"
-    ],
-    [
-      "inspired",
-      1,
-      "surprise"
     ]
   ],
   "emotion_totals": {
-    "joy": 27,
+    "joy": 24,
     "trust": 64,
     "fear": 58,
     "surprise": 9,
     "sadness": 11,
     "disgust": 6,
-    "anger": 113,
-    "anticipation": 13
+    "anger": 111,
+    "anticipation": 15
   }
 }
