@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T06:40:52.976Z",
+  "generated_at": "2026-12-23T06:55:55.353Z",
   "article_count": 50,
   "top_words": [
     [
@@ -33,13 +33,13 @@
       "trust"
     ],
     [
-      "gaza",
+      "fear",
       5,
       "anger"
     ],
     [
-      "fear",
-      5,
+      "gaza",
+      4,
       "anger"
     ],
     [
@@ -81,11 +81,6 @@
       "black",
       3,
       "sadness"
-    ],
-    [
-      "family",
-      3,
-      "joy"
     ],
     [
       "life",
@@ -183,11 +178,6 @@
       "anger"
     ],
     [
-      "crossing",
-      2,
-      "anger"
-    ],
-    [
       "killed",
       2,
       "fear"
@@ -206,6 +196,11 @@
       "hope",
       2,
       "surprise"
+    ],
+    [
+      "families",
+      2,
+      "joy"
     ],
     [
       "police",
@@ -376,16 +371,21 @@
       "world",
       1,
       "trust"
+    ],
+    [
+      "university",
+      1,
+      "anticipation"
     ]
   ],
   "emotion_totals": {
-    "joy": 27,
+    "joy": 26,
     "trust": 64,
-    "fear": 58,
+    "fear": 57,
     "surprise": 10,
-    "sadness": 16,
+    "sadness": 15,
     "disgust": 3,
-    "anger": 105,
+    "anger": 102,
     "anticipation": 15
   }
 }
