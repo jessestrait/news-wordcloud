@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T10:58:37.149Z",
+  "generated_at": "2026-12-23T11:13:39.218Z",
   "article_count": 50,
   "top_words": [
     [
@@ -13,23 +13,23 @@
       "fear"
     ],
     [
-      "president",
-      7,
-      "trust"
-    ],
-    [
       "attack",
-      7,
-      "anger"
-    ],
-    [
-      "strike",
-      6,
+      8,
       "anger"
     ],
     [
       "people",
-      6,
+      7,
+      "trust"
+    ],
+    [
+      "strike",
+      7,
+      "anger"
+    ],
+    [
+      "president",
+      7,
       "trust"
     ],
     [
@@ -38,9 +38,24 @@
       "anger"
     ],
     [
+      "truce",
+      4,
+      "joy"
+    ],
+    [
       "trump",
       4,
       "anger"
+    ],
+    [
+      "kill",
+      3,
+      "fear"
+    ],
+    [
+      "missile",
+      3,
+      "fear"
     ],
     [
       "military",
@@ -63,19 +78,9 @@
       "trust"
     ],
     [
-      "leader",
-      3,
-      "trust"
-    ],
-    [
       "row",
       3,
       "anger"
-    ],
-    [
-      "truce",
-      3,
-      "joy"
     ],
     [
       "black",
@@ -86,6 +91,11 @@
       "life",
       2,
       "joy"
+    ],
+    [
+      "law",
+      2,
+      "trust"
     ],
     [
       "threats",
@@ -103,19 +113,9 @@
       "anger"
     ],
     [
-      "kills",
-      2,
-      "fear"
-    ],
-    [
       "iran",
       2,
       "anger"
-    ],
-    [
-      "missile",
-      2,
-      "fear"
     ],
     [
       "warns",
@@ -131,6 +131,11 @@
       "dies",
       2,
       "fear"
+    ],
+    [
+      "leader",
+      2,
+      "trust"
     ],
     [
       "ambassador",
@@ -221,6 +226,16 @@
       "good",
       2,
       "surprise"
+    ],
+    [
+      "launched",
+      1,
+      "anticipation"
+    ],
+    [
+      "holiday",
+      1,
+      "joy"
     ],
     [
       "jailed",
@@ -361,31 +376,16 @@
       "violation",
       1,
       "anger"
-    ],
-    [
-      "law",
-      1,
-      "trust"
-    ],
-    [
-      "found",
-      1,
-      "joy"
-    ],
-    [
-      "world",
-      1,
-      "trust"
     ]
   ],
   "emotion_totals": {
-    "joy": 27,
-    "trust": 64,
-    "fear": 57,
-    "surprise": 10,
-    "sadness": 15,
+    "joy": 29,
+    "trust": 65,
+    "fear": 59,
+    "surprise": 9,
+    "sadness": 14,
     "disgust": 3,
-    "anger": 101,
-    "anticipation": 15
+    "anger": 102,
+    "anticipation": 16
   }
 }
