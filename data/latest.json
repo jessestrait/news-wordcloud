@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T17:02:38.722Z",
+  "generated_at": "2026-12-23T17:17:41.361Z",
   "article_count": 50,
   "top_words": [
     [
@@ -9,11 +9,6 @@
     ],
     [
       "strike",
-      7,
-      "anger"
-    ],
-    [
-      "war",
       7,
       "anger"
     ],
@@ -28,6 +23,16 @@
       "trust"
     ],
     [
+      "war",
+      6,
+      "anger"
+    ],
+    [
+      "kill",
+      4,
+      "fear"
+    ],
+    [
       "gaza",
       4,
       "anger"
@@ -36,11 +41,6 @@
       "life",
       4,
       "joy"
-    ],
-    [
-      "kill",
-      4,
-      "fear"
     ],
     [
       "president",
@@ -53,9 +53,9 @@
       "anger"
     ],
     [
-      "series",
-      3,
-      "trust"
+      "restriction",
+      4,
+      "anger"
     ],
     [
       "missile",
@@ -63,14 +63,14 @@
       "fear"
     ],
     [
+      "series",
+      3,
+      "trust"
+    ],
+    [
       "trump",
       3,
       "anger"
-    ],
-    [
-      "plan",
-      3,
-      "anticipation"
     ],
     [
       "officials",
@@ -83,9 +83,9 @@
       "anger"
     ],
     [
-      "restriction",
-      3,
-      "anger"
+      "truce",
+      2,
+      "joy"
     ],
     [
       "court",
@@ -116,16 +116,6 @@
       "governor",
       2,
       "trust"
-    ],
-    [
-      "criminal",
-      2,
-      "anger"
-    ],
-    [
-      "truce",
-      2,
-      "joy"
     ],
     [
       "blast",
@@ -258,6 +248,26 @@
       "joy"
     ],
     [
+      "earth",
+      1,
+      "surprise"
+    ],
+    [
+      "critical",
+      1,
+      "trust"
+    ],
+    [
+      "launched",
+      1,
+      "anticipation"
+    ],
+    [
+      "holiday",
+      1,
+      "joy"
+    ],
+    [
       "lawyers",
       1,
       "anger"
@@ -308,22 +318,17 @@
       "anger"
     ],
     [
+      "criminal",
+      1,
+      "anger"
+    ],
+    [
       "controversial",
       1,
       "anger"
     ],
     [
       "hires",
-      1,
-      "joy"
-    ],
-    [
-      "launched",
-      1,
-      "anticipation"
-    ],
-    [
-      "holiday",
       1,
       "joy"
     ],
@@ -371,21 +376,16 @@
       "inspired",
       1,
       "surprise"
-    ],
-    [
-      "jailed",
-      1,
-      "fear"
     ]
   ],
   "emotion_totals": {
-    "joy": 28,
-    "trust": 63,
-    "fear": 59,
-    "surprise": 8,
+    "joy": 27,
+    "trust": 64,
+    "fear": 58,
+    "surprise": 9,
     "sadness": 11,
     "disgust": 6,
-    "anger": 115,
-    "anticipation": 15
+    "anger": 113,
+    "anticipation": 13
   }
 }
