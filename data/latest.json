@@ -1,11 +1,16 @@
 {
-  "generated_at": "2026-12-23T14:46:11.459Z",
+  "generated_at": "2026-12-23T15:01:14.074Z",
   "article_count": 50,
   "top_words": [
     [
       "government",
       9,
       "fear"
+    ],
+    [
+      "attack",
+      8,
+      "anger"
     ],
     [
       "people",
@@ -23,24 +28,19 @@
       "anger"
     ],
     [
-      "attack",
-      7,
-      "anger"
-    ],
-    [
       "president",
       5,
       "trust"
     ],
     [
+      "fear",
+      5,
+      "anger"
+    ],
+    [
       "kill",
       4,
       "fear"
-    ],
-    [
-      "fear",
-      4,
-      "anger"
     ],
     [
       "series",
@@ -116,11 +116,6 @@
       "allegations",
       2,
       "anger"
-    ],
-    [
-      "flood",
-      2,
-      "fear"
     ],
     [
       "law",
@@ -323,16 +318,6 @@
       "surprise"
     ],
     [
-      "debris",
-      1,
-      "disgust"
-    ],
-    [
-      "escape",
-      1,
-      "fear"
-    ],
-    [
       "jailed",
       1,
       "fear"
@@ -376,16 +361,31 @@
       "loom",
       1,
       "fear"
+    ],
+    [
+      "misery",
+      1,
+      "anger"
+    ],
+    [
+      "wealth",
+      1,
+      "anticipation"
+    ],
+    [
+      "class",
+      1,
+      "sadness"
     ]
   ],
   "emotion_totals": {
     "joy": 28,
     "trust": 67,
-    "fear": 62,
+    "fear": 59,
     "surprise": 8,
     "sadness": 12,
-    "disgust": 4,
-    "anger": 107,
-    "anticipation": 15
+    "disgust": 3,
+    "anger": 111,
+    "anticipation": 16
   }
 }
