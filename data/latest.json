@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T00:52:28.869Z",
+  "generated_at": "2026-12-23T01:07:31.108Z",
   "article_count": 50,
   "top_words": [
     [
@@ -38,11 +38,6 @@
       "anger"
     ],
     [
-      "leader",
-      4,
-      "trust"
-    ],
-    [
       "gaza",
       4,
       "anger"
@@ -58,12 +53,22 @@
       "fear"
     ],
     [
+      "plan",
+      3,
+      "anticipation"
+    ],
+    [
       "strike",
       3,
       "anger"
     ],
     [
       "officials",
+      3,
+      "trust"
+    ],
+    [
+      "leader",
       3,
       "trust"
     ],
@@ -193,11 +198,6 @@
       "joy"
     ],
     [
-      "plan",
-      2,
-      "anticipation"
-    ],
-    [
       "good",
       2,
       "surprise"
@@ -205,11 +205,6 @@
     [
       "court",
       2,
-      "anger"
-    ],
-    [
-      "words",
-      1,
       "anger"
     ],
     [
@@ -376,16 +371,21 @@
       "refused",
       1,
       "sadness"
+    ],
+    [
+      "author",
+      1,
+      "trust"
     ]
   ],
   "emotion_totals": {
     "joy": 28,
-    "trust": 62,
+    "trust": 61,
     "fear": 56,
     "surprise": 10,
     "sadness": 14,
     "disgust": 3,
-    "anger": 102,
-    "anticipation": 14
+    "anger": 101,
+    "anticipation": 15
   }
 }
