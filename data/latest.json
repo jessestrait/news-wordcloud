@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T19:49:46.422Z",
+  "generated_at": "2026-12-23T20:04:48.664Z",
   "article_count": 50,
   "top_words": [
     [
@@ -14,17 +14,27 @@
     ],
     [
       "attack",
-      7,
+      6,
       "anger"
     ],
     [
       "people",
-      6,
+      5,
       "trust"
     ],
     [
       "war",
-      6,
+      5,
+      "anger"
+    ],
+    [
+      "official",
+      4,
+      "trust"
+    ],
+    [
+      "trump",
+      4,
       "anger"
     ],
     [
@@ -53,6 +63,16 @@
       "anger"
     ],
     [
+      "family",
+      3,
+      "joy"
+    ],
+    [
+      "world",
+      3,
+      "trust"
+    ],
+    [
       "missile",
       3,
       "fear"
@@ -64,16 +84,6 @@
     ],
     [
       "series",
-      3,
-      "trust"
-    ],
-    [
-      "trump",
-      3,
-      "anger"
-    ],
-    [
-      "officials",
       3,
       "trust"
     ],
@@ -116,11 +126,6 @@
       "fighting",
       2,
       "anger"
-    ],
-    [
-      "world",
-      2,
-      "trust"
     ],
     [
       "governor",
@@ -193,11 +198,6 @@
       "fear"
     ],
     [
-      "leader",
-      2,
-      "trust"
-    ],
-    [
       "accused",
       2,
       "anger"
@@ -218,11 +218,6 @@
       "anger"
     ],
     [
-      "killed",
-      2,
-      "fear"
-    ],
-    [
       "flee",
       2,
       "fear"
@@ -238,11 +233,6 @@
       "surprise"
     ],
     [
-      "families",
-      2,
-      "joy"
-    ],
-    [
       "police",
       2,
       "fear"
@@ -251,6 +241,41 @@
       "injured",
       2,
       "fear"
+    ],
+    [
+      "top",
+      1,
+      "trust"
+    ],
+    [
+      "liberty",
+      1,
+      "surprise"
+    ],
+    [
+      "congress",
+      1,
+      "disgust"
+    ],
+    [
+      "adviser",
+      1,
+      "trust"
+    ],
+    [
+      "gifts",
+      1,
+      "surprise"
+    ],
+    [
+      "charitable",
+      1,
+      "joy"
+    ],
+    [
+      "trust",
+      1,
+      "trust"
     ],
     [
       "launched",
@@ -351,41 +376,16 @@
       "bank",
       1,
       "trust"
-    ],
-    [
-      "outcry",
-      1,
-      "anger"
-    ],
-    [
-      "vampire",
-      1,
-      "anger"
-    ],
-    [
-      "real",
-      1,
-      "trust"
-    ],
-    [
-      "murder",
-      1,
-      "anger"
-    ],
-    [
-      "books",
-      1,
-      "trust"
     ]
   ],
   "emotion_totals": {
-    "joy": 24,
-    "trust": 64,
-    "fear": 58,
-    "surprise": 9,
-    "sadness": 11,
-    "disgust": 6,
-    "anger": 111,
+    "joy": 26,
+    "trust": 65,
+    "fear": 56,
+    "surprise": 11,
+    "sadness": 10,
+    "disgust": 7,
+    "anger": 109,
     "anticipation": 15
   }
 }
