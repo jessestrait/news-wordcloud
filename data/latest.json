@@ -1,12 +1,7 @@
 {
-  "generated_at": "2026-12-23T12:29:32.615Z",
+  "generated_at": "2026-12-23T12:44:35.095Z",
   "article_count": 50,
   "top_words": [
-    [
-      "president",
-      8,
-      "trust"
-    ],
     [
       "war",
       8,
@@ -33,6 +28,11 @@
       "anger"
     ],
     [
+      "president",
+      6,
+      "trust"
+    ],
+    [
       "fear",
       5,
       "anger"
@@ -48,11 +48,6 @@
       "joy"
     ],
     [
-      "trump",
-      4,
-      "anger"
-    ],
-    [
       "life",
       3,
       "joy"
@@ -66,6 +61,11 @@
       "military",
       3,
       "fear"
+    ],
+    [
+      "trump",
+      3,
+      "anger"
     ],
     [
       "plan",
@@ -106,6 +106,11 @@
       "allegations",
       2,
       "anger"
+    ],
+    [
+      "flood",
+      2,
+      "fear"
     ],
     [
       "law",
@@ -268,6 +273,16 @@
       "surprise"
     ],
     [
+      "debris",
+      1,
+      "disgust"
+    ],
+    [
+      "escape",
+      1,
+      "fear"
+    ],
+    [
       "launched",
       1,
       "anticipation"
@@ -361,31 +376,16 @@
       "retaliatory",
       1,
       "anger"
-    ],
-    [
-      "hails",
-      1,
-      "trust"
-    ],
-    [
-      "effective",
-      1,
-      "trust"
-    ],
-    [
-      "levels",
-      1,
-      "trust"
     ]
   ],
   "emotion_totals": {
     "joy": 29,
-    "trust": 68,
-    "fear": 58,
+    "trust": 65,
+    "fear": 61,
     "surprise": 10,
     "sadness": 13,
-    "disgust": 3,
-    "anger": 107,
+    "disgust": 4,
+    "anger": 106,
     "anticipation": 16
   }
 }
