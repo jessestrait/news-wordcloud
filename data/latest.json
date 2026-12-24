@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T11:44:30.371Z",
+  "generated_at": "2026-12-24T11:59:33.119Z",
   "article_count": 50,
   "top_words": [
     [
@@ -11,11 +11,6 @@
       "war",
       6,
       "anger"
-    ],
-    [
-      "government",
-      6,
-      "fear"
     ],
     [
       "attack",
@@ -43,6 +38,11 @@
       "trust"
     ],
     [
+      "government",
+      5,
+      "fear"
+    ],
+    [
       "official",
       4,
       "trust"
@@ -51,11 +51,6 @@
       "kill",
       4,
       "fear"
-    ],
-    [
-      "people",
-      4,
-      "trust"
     ],
     [
       "life",
@@ -83,6 +78,11 @@
       "trust"
     ],
     [
+      "people",
+      3,
+      "trust"
+    ],
+    [
       "missile",
       3,
       "fear"
@@ -101,6 +101,16 @@
       "show",
       3,
       "trust"
+    ],
+    [
+      "jump",
+      2,
+      "joy"
+    ],
+    [
+      "toxic",
+      2,
+      "disgust"
     ],
     [
       "plan",
@@ -173,11 +183,6 @@
       "trust"
     ],
     [
-      "inciting",
-      2,
-      "anger"
-    ],
-    [
       "allegations",
       2,
       "anger"
@@ -225,6 +230,26 @@
     [
       "flee",
       2,
+      "fear"
+    ],
+    [
+      "don",
+      1,
+      "trust"
+    ],
+    [
+      "cliffs",
+      1,
+      "fear"
+    ],
+    [
+      "scientists",
+      1,
+      "trust"
+    ],
+    [
+      "abandon",
+      1,
       "fear"
     ],
     [
@@ -351,41 +376,16 @@
       "trust",
       1,
       "trust"
-    ],
-    [
-      "launched",
-      1,
-      "anticipation"
-    ],
-    [
-      "earth",
-      1,
-      "surprise"
-    ],
-    [
-      "critical",
-      1,
-      "trust"
-    ],
-    [
-      "lawyers",
-      1,
-      "anger"
-    ],
-    [
-      "wealthy",
-      1,
-      "anticipation"
     ]
   ],
   "emotion_totals": {
-    "joy": 27,
+    "joy": 28,
     "trust": 68,
-    "fear": 52,
+    "fear": 51,
     "surprise": 11,
     "sadness": 11,
-    "disgust": 7,
-    "anger": 112,
-    "anticipation": 15
+    "disgust": 8,
+    "anger": 109,
+    "anticipation": 14
   }
 }
