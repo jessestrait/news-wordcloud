@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T17:48:30.169Z",
+  "generated_at": "2026-12-24T18:03:32.100Z",
   "article_count": 50,
   "top_words": [
     [
@@ -98,8 +98,8 @@
       "anger"
     ],
     [
-      "show",
-      3,
+      "explain",
+      2,
       "trust"
     ],
     [
@@ -116,6 +116,11 @@
       "toxic",
       2,
       "disgust"
+    ],
+    [
+      "shows",
+      2,
+      "trust"
     ],
     [
       "plan",
@@ -226,6 +231,21 @@
       "experts",
       2,
       "trust"
+    ],
+    [
+      "tyrant",
+      1,
+      "anger"
+    ],
+    [
+      "youth",
+      1,
+      "anger"
+    ],
+    [
+      "unprecedented",
+      1,
+      "surprise"
     ],
     [
       "floods",
@@ -356,26 +376,6 @@
       "strife",
       1,
       "anger"
-    ],
-    [
-      "aggressive",
-      1,
-      "anger"
-    ],
-    [
-      "green",
-      1,
-      "joy"
-    ],
-    [
-      "economy",
-      1,
-      "trust"
-    ],
-    [
-      "proven",
-      1,
-      "trust"
     ]
   ],
   "emotion_totals": {
