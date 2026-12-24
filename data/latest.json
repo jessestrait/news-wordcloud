@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T02:23:52.802Z",
+  "generated_at": "2026-12-24T02:38:55.161Z",
   "article_count": 50,
   "top_words": [
     [
@@ -13,6 +13,11 @@
       "anger"
     ],
     [
+      "war",
+      6,
+      "anger"
+    ],
+    [
       "attack",
       6,
       "anger"
@@ -21,11 +26,6 @@
       "people",
       5,
       "trust"
-    ],
-    [
-      "war",
-      5,
-      "anger"
     ],
     [
       "official",
@@ -63,6 +63,11 @@
       "anger"
     ],
     [
+      "truce",
+      3,
+      "joy"
+    ],
+    [
       "family",
       3,
       "joy"
@@ -93,6 +98,11 @@
       "anger"
     ],
     [
+      "holiday",
+      2,
+      "joy"
+    ],
+    [
       "letters",
       2,
       "anticipation"
@@ -101,11 +111,6 @@
       "attempt",
       2,
       "anticipation"
-    ],
-    [
-      "truce",
-      2,
-      "joy"
     ],
     [
       "court",
@@ -243,6 +248,16 @@
       "fear"
     ],
     [
+      "condemned",
+      1,
+      "anger"
+    ],
+    [
+      "denounce",
+      1,
+      "anger"
+    ],
+    [
       "top",
       1,
       "trust"
@@ -281,11 +296,6 @@
       "launched",
       1,
       "anticipation"
-    ],
-    [
-      "holiday",
-      1,
-      "joy"
     ],
     [
       "earth",
@@ -366,26 +376,16 @@
       "aftermath",
       1,
       "anger"
-    ],
-    [
-      "deadly",
-      1,
-      "anger"
-    ],
-    [
-      "bank",
-      1,
-      "trust"
     ]
   ],
   "emotion_totals": {
-    "joy": 26,
-    "trust": 65,
+    "joy": 28,
+    "trust": 63,
     "fear": 56,
     "surprise": 11,
     "sadness": 10,
     "disgust": 7,
-    "anger": 109,
+    "anger": 111,
     "anticipation": 15
   }
 }
