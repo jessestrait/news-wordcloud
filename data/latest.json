@@ -1,20 +1,15 @@
 {
-  "generated_at": "2026-12-24T10:28:39.469Z",
+  "generated_at": "2026-12-24T10:43:41.825Z",
   "article_count": 50,
   "top_words": [
-    [
-      "war",
-      7,
-      "anger"
-    ],
     [
       "strike",
       7,
       "anger"
     ],
     [
-      "attack",
-      7,
+      "war",
+      6,
       "anger"
     ],
     [
@@ -23,9 +18,24 @@
       "fear"
     ],
     [
+      "attack",
+      6,
+      "anger"
+    ],
+    [
       "truce",
       5,
       "joy"
+    ],
+    [
+      "gaza",
+      5,
+      "anger"
+    ],
+    [
+      "trump",
+      5,
+      "anger"
     ],
     [
       "president",
@@ -38,11 +48,6 @@
       "trust"
     ],
     [
-      "trump",
-      4,
-      "anger"
-    ],
-    [
       "kill",
       4,
       "fear"
@@ -53,11 +58,6 @@
       "trust"
     ],
     [
-      "gaza",
-      4,
-      "anger"
-    ],
-    [
       "life",
       4,
       "joy"
@@ -66,6 +66,11 @@
       "fear",
       4,
       "anger"
+    ],
+    [
+      "military",
+      3,
+      "fear"
     ],
     [
       "debt",
@@ -88,14 +93,19 @@
       "anger"
     ],
     [
-      "series",
+      "row",
+      3,
+      "anger"
+    ],
+    [
+      "show",
       3,
       "trust"
     ],
     [
-      "row",
-      3,
-      "anger"
+      "plan",
+      2,
+      "anticipation"
     ],
     [
       "general",
@@ -148,6 +158,11 @@
       "trust"
     ],
     [
+      "series",
+      2,
+      "trust"
+    ],
+    [
       "blast",
       2,
       "anger"
@@ -183,16 +198,6 @@
       "anger"
     ],
     [
-      "tensions",
-      2,
-      "anger"
-    ],
-    [
-      "military",
-      2,
-      "fear"
-    ],
-    [
       "iran",
       2,
       "anger"
@@ -223,8 +228,18 @@
       "fear"
     ],
     [
-      "show",
-      2,
+      "humanitarian",
+      1,
+      "surprise"
+    ],
+    [
+      "supplies",
+      1,
+      "fear"
+    ],
+    [
+      "agreed",
+      1,
       "trust"
     ],
     [
@@ -361,31 +376,16 @@
       "wealthy",
       1,
       "anticipation"
-    ],
-    [
-      "rule",
-      1,
-      "fear"
-    ],
-    [
-      "illegal",
-      1,
-      "anger"
-    ],
-    [
-      "american",
-      1,
-      "sadness"
     ]
   ],
   "emotion_totals": {
     "joy": 27,
-    "trust": 67,
-    "fear": 50,
+    "trust": 68,
+    "fear": 52,
     "surprise": 11,
     "sadness": 11,
     "disgust": 7,
-    "anger": 113,
+    "anger": 112,
     "anticipation": 15
   }
 }
