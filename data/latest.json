@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T13:30:40.245Z",
+  "generated_at": "2026-12-24T13:45:42.668Z",
   "article_count": 50,
   "top_words": [
     [
@@ -13,6 +13,11 @@
       "anger"
     ],
     [
+      "president",
+      5,
+      "trust"
+    ],
+    [
       "gaza",
       5,
       "anger"
@@ -21,11 +26,6 @@
       "trump",
       5,
       "anger"
-    ],
-    [
-      "president",
-      5,
-      "trust"
     ],
     [
       "war",
@@ -103,14 +103,14 @@
       "trust"
     ],
     [
-      "leader",
-      2,
-      "trust"
-    ],
-    [
       "artillery",
       2,
       "fear"
+    ],
+    [
+      "leader",
+      2,
+      "trust"
     ],
     [
       "jump",
@@ -238,6 +238,11 @@
       "fear"
     ],
     [
+      "breaking",
+      1,
+      "surprise"
+    ],
+    [
       "shelling",
       1,
       "anger"
@@ -291,11 +296,6 @@
       "agreed",
       1,
       "trust"
-    ],
-    [
-      "broken",
-      1,
-      "anger"
     ],
     [
       "second",
@@ -382,10 +382,10 @@
     "joy": 27,
     "trust": 68,
     "fear": 56,
-    "surprise": 12,
+    "surprise": 13,
     "sadness": 11,
     "disgust": 8,
-    "anger": 110,
+    "anger": 109,
     "anticipation": 13
   }
 }
