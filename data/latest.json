@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T12:14:35.391Z",
+  "generated_at": "2026-12-24T12:29:38.018Z",
   "article_count": 50,
   "top_words": [
     [
@@ -43,6 +43,11 @@
       "fear"
     ],
     [
+      "military",
+      4,
+      "fear"
+    ],
+    [
       "official",
       4,
       "trust"
@@ -61,11 +66,6 @@
       "fear",
       4,
       "anger"
-    ],
-    [
-      "military",
-      3,
-      "fear"
     ],
     [
       "debt",
@@ -131,11 +131,6 @@
       "family",
       2,
       "joy"
-    ],
-    [
-      "letters",
-      2,
-      "anticipation"
     ],
     [
       "attempt",
@@ -230,6 +225,21 @@
     [
       "flee",
       2,
+      "fear"
+    ],
+    [
+      "floods",
+      1,
+      "fear"
+    ],
+    [
+      "rescued",
+      1,
+      "surprise"
+    ],
+    [
+      "flooded",
+      1,
       "fear"
     ],
     [
@@ -366,26 +376,16 @@
       "gifts",
       1,
       "surprise"
-    ],
-    [
-      "charitable",
-      1,
-      "joy"
-    ],
-    [
-      "trust",
-      1,
-      "trust"
     ]
   ],
   "emotion_totals": {
     "joy": 28,
-    "trust": 68,
-    "fear": 51,
-    "surprise": 11,
+    "trust": 67,
+    "fear": 54,
+    "surprise": 12,
     "sadness": 11,
     "disgust": 8,
     "anger": 109,
-    "anticipation": 14
+    "anticipation": 13
   }
 }
