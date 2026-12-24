@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T17:03:05.495Z",
+  "generated_at": "2026-12-24T17:18:07.590Z",
   "article_count": 50,
   "top_words": [
     [
@@ -9,13 +9,8 @@
     ],
     [
       "attack",
-      7,
+      6,
       "anger"
-    ],
-    [
-      "military",
-      5,
-      "fear"
     ],
     [
       "gaza",
@@ -30,6 +25,11 @@
     [
       "government",
       5,
+      "fear"
+    ],
+    [
+      "military",
+      4,
       "fear"
     ],
     [
@@ -68,14 +68,14 @@
       "trust"
     ],
     [
-      "debt",
-      3,
-      "sadness"
-    ],
-    [
       "truce",
       3,
       "joy"
+    ],
+    [
+      "debt",
+      3,
+      "sadness"
     ],
     [
       "official",
@@ -216,11 +216,6 @@
       "dies",
       2,
       "fear"
-    ],
-    [
-      "violation",
-      2,
-      "anger"
     ],
     [
       "accused",
@@ -376,16 +371,21 @@
       "economy",
       1,
       "trust"
+    ],
+    [
+      "proven",
+      1,
+      "trust"
     ]
   ],
   "emotion_totals": {
     "joy": 27,
     "trust": 68,
-    "fear": 56,
+    "fear": 55,
     "surprise": 12,
     "sadness": 11,
     "disgust": 8,
-    "anger": 109,
+    "anger": 107,
     "anticipation": 17
   }
 }
