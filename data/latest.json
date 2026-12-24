@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T15:01:44.717Z",
+  "generated_at": "2026-12-24T15:16:46.978Z",
   "article_count": 50,
   "top_words": [
     [
@@ -28,11 +28,6 @@
       "anger"
     ],
     [
-      "war",
-      5,
-      "anger"
-    ],
-    [
       "government",
       5,
       "fear"
@@ -48,14 +43,9 @@
       "fear"
     ],
     [
-      "truce",
+      "war",
       4,
-      "joy"
-    ],
-    [
-      "official",
-      4,
-      "trust"
+      "anger"
     ],
     [
       "kill",
@@ -78,12 +68,17 @@
       "sadness"
     ],
     [
-      "world",
+      "truce",
+      3,
+      "joy"
+    ],
+    [
+      "official",
       3,
       "trust"
     ],
     [
-      "people",
+      "world",
       3,
       "trust"
     ],
@@ -101,6 +96,11 @@
       "show",
       3,
       "trust"
+    ],
+    [
+      "power",
+      2,
+      "anticipation"
     ],
     [
       "leader",
@@ -138,14 +138,14 @@
       "joy"
     ],
     [
-      "family",
-      2,
-      "joy"
-    ],
-    [
       "attempt",
       2,
       "anticipation"
+    ],
+    [
+      "people",
+      2,
+      "trust"
     ],
     [
       "court",
@@ -238,9 +238,39 @@
       "trust"
     ],
     [
-      "flee",
-      2,
+      "commonwealth",
+      1,
+      "trust"
+    ],
+    [
+      "change",
+      1,
       "fear"
+    ],
+    [
+      "visions",
+      1,
+      "anticipation"
+    ],
+    [
+      "shining",
+      1,
+      "joy"
+    ],
+    [
+      "justice",
+      1,
+      "trust"
+    ],
+    [
+      "opportunity",
+      1,
+      "anticipation"
+    ],
+    [
+      "shared",
+      1,
+      "joy"
     ],
     [
       "happened",
@@ -346,36 +376,6 @@
       "economy",
       1,
       "trust"
-    ],
-    [
-      "proven",
-      1,
-      "trust"
-    ],
-    [
-      "public",
-      1,
-      "anticipation"
-    ],
-    [
-      "condemned",
-      1,
-      "anger"
-    ],
-    [
-      "denounce",
-      1,
-      "anger"
-    ],
-    [
-      "top",
-      1,
-      "trust"
-    ],
-    [
-      "liberty",
-      1,
-      "surprise"
     ]
   ],
   "emotion_totals": {
@@ -385,7 +385,7 @@
     "surprise": 12,
     "sadness": 11,
     "disgust": 8,
-    "anger": 110,
-    "anticipation": 14
+    "anger": 109,
+    "anticipation": 17
   }
 }
