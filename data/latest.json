@@ -1,16 +1,11 @@
 {
-  "generated_at": "2026-12-24T09:43:08.110Z",
+  "generated_at": "2026-12-24T09:58:10.552Z",
   "article_count": 50,
   "top_words": [
     [
       "war",
-      7,
+      8,
       "anger"
-    ],
-    [
-      "government",
-      7,
-      "fear"
     ],
     [
       "strike",
@@ -18,19 +13,24 @@
       "anger"
     ],
     [
+      "government",
+      6,
+      "fear"
+    ],
+    [
       "attack",
       6,
       "anger"
     ],
     [
+      "truce",
+      5,
+      "joy"
+    ],
+    [
       "president",
       5,
       "trust"
-    ],
-    [
-      "truce",
-      4,
-      "joy"
     ],
     [
       "official",
@@ -218,16 +218,6 @@
       "trust"
     ],
     [
-      "violence",
-      2,
-      "anger"
-    ],
-    [
-      "opposition",
-      2,
-      "anger"
-    ],
-    [
       "flee",
       2,
       "fear"
@@ -236,16 +226,6 @@
       "show",
       2,
       "trust"
-    ],
-    [
-      "police",
-      2,
-      "fear"
-    ],
-    [
-      "injured",
-      2,
-      "fear"
     ],
     [
       "second",
@@ -376,16 +356,36 @@
       "rule",
       1,
       "fear"
+    ],
+    [
+      "illegal",
+      1,
+      "anger"
+    ],
+    [
+      "american",
+      1,
+      "sadness"
+    ],
+    [
+      "lose",
+      1,
+      "anger"
+    ],
+    [
+      "toxic",
+      1,
+      "disgust"
     ]
   ],
   "emotion_totals": {
-    "joy": 26,
+    "joy": 27,
     "trust": 67,
-    "fear": 52,
+    "fear": 49,
     "surprise": 11,
     "sadness": 11,
     "disgust": 7,
-    "anger": 115,
+    "anger": 112,
     "anticipation": 15
   }
 }
