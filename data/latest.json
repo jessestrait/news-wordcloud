@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T13:45:42.668Z",
+  "generated_at": "2026-12-24T14:00:45.114Z",
   "article_count": 50,
   "top_words": [
     [
@@ -223,6 +223,11 @@
       "fear"
     ],
     [
+      "violation",
+      2,
+      "anger"
+    ],
+    [
       "accused",
       2,
       "anger"
@@ -236,11 +241,6 @@
       "flee",
       2,
       "fear"
-    ],
-    [
-      "breaking",
-      1,
-      "surprise"
     ],
     [
       "shelling",
@@ -382,10 +382,10 @@
     "joy": 27,
     "trust": 68,
     "fear": 56,
-    "surprise": 13,
+    "surprise": 12,
     "sadness": 11,
     "disgust": 8,
-    "anger": 109,
+    "anger": 110,
     "anticipation": 13
   }
 }
