@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-24T05:55:57.905Z",
+  "generated_at": "2026-12-24T06:10:59.878Z",
   "article_count": 50,
   "top_words": [
     [
       "government",
-      10,
+      9,
       "fear"
     ],
     [
@@ -26,6 +26,11 @@
       "people",
       5,
       "trust"
+    ],
+    [
+      "fear",
+      5,
+      "anger"
     ],
     [
       "official",
@@ -58,9 +63,9 @@
       "trust"
     ],
     [
-      "fear",
-      4,
-      "anger"
+      "debt",
+      3,
+      "sadness"
     ],
     [
       "truce",
@@ -193,11 +198,6 @@
       "fear"
     ],
     [
-      "debt",
-      2,
-      "sadness"
-    ],
-    [
       "dies",
       2,
       "fear"
@@ -246,6 +246,31 @@
       "injured",
       2,
       "fear"
+    ],
+    [
+      "aggressive",
+      1,
+      "anger"
+    ],
+    [
+      "green",
+      1,
+      "joy"
+    ],
+    [
+      "economy",
+      1,
+      "trust"
+    ],
+    [
+      "proven",
+      1,
+      "trust"
+    ],
+    [
+      "public",
+      1,
+      "anticipation"
     ],
     [
       "condemned",
@@ -351,41 +376,16 @@
       "contaminating",
       1,
       "disgust"
-    ],
-    [
-      "convicted",
-      1,
-      "anger"
-    ],
-    [
-      "criminal",
-      1,
-      "anger"
-    ],
-    [
-      "controversial",
-      1,
-      "anger"
-    ],
-    [
-      "hires",
-      1,
-      "joy"
-    ],
-    [
-      "aftermath",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
-    "joy": 28,
-    "trust": 63,
-    "fear": 56,
+    "joy": 27,
+    "trust": 64,
+    "fear": 55,
     "surprise": 11,
-    "sadness": 10,
+    "sadness": 11,
     "disgust": 7,
-    "anger": 111,
-    "anticipation": 15
+    "anger": 113,
+    "anticipation": 16
   }
 }
