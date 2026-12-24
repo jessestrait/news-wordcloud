@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T12:45:11.531Z",
+  "generated_at": "2026-12-24T13:00:13.769Z",
   "article_count": 50,
   "top_words": [
     [
@@ -8,19 +8,9 @@
       "anger"
     ],
     [
-      "war",
-      6,
-      "anger"
-    ],
-    [
       "attack",
-      6,
+      7,
       "anger"
-    ],
-    [
-      "truce",
-      5,
-      "joy"
     ],
     [
       "gaza",
@@ -38,14 +28,29 @@
       "trust"
     ],
     [
+      "war",
+      5,
+      "anger"
+    ],
+    [
       "government",
       5,
+      "fear"
+    ],
+    [
+      "missile",
+      4,
       "fear"
     ],
     [
       "military",
       4,
       "fear"
+    ],
+    [
+      "truce",
+      4,
+      "joy"
     ],
     [
       "official",
@@ -83,11 +88,6 @@
       "trust"
     ],
     [
-      "missile",
-      3,
-      "fear"
-    ],
-    [
       "restrictions",
       3,
       "anger"
@@ -101,6 +101,16 @@
       "show",
       3,
       "trust"
+    ],
+    [
+      "leader",
+      2,
+      "trust"
+    ],
+    [
+      "artillery",
+      2,
+      "fear"
     ],
     [
       "jump",
@@ -228,6 +238,11 @@
       "fear"
     ],
     [
+      "shelling",
+      1,
+      "anger"
+    ],
+    [
       "floods",
       1,
       "fear"
@@ -281,11 +296,6 @@
       "broken",
       1,
       "anger"
-    ],
-    [
-      "artillery",
-      1,
-      "fear"
     ],
     [
       "second",
@@ -366,26 +376,16 @@
       "congress",
       1,
       "disgust"
-    ],
-    [
-      "adviser",
-      1,
-      "trust"
-    ],
-    [
-      "gifts",
-      1,
-      "surprise"
     ]
   ],
   "emotion_totals": {
-    "joy": 28,
-    "trust": 67,
-    "fear": 54,
+    "joy": 27,
+    "trust": 68,
+    "fear": 56,
     "surprise": 12,
     "sadness": 11,
     "disgust": 8,
-    "anger": 109,
+    "anger": 110,
     "anticipation": 13
   }
 }
