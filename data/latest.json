@@ -1,7 +1,12 @@
 {
-  "generated_at": "2026-12-24T09:12:43.328Z",
+  "generated_at": "2026-12-24T09:27:45.316Z",
   "article_count": 50,
   "top_words": [
+    [
+      "war",
+      7,
+      "anger"
+    ],
     [
       "government",
       7,
@@ -13,14 +18,19 @@
       "anger"
     ],
     [
-      "war",
+      "attack",
       6,
       "anger"
     ],
     [
-      "attack",
-      6,
-      "anger"
+      "president",
+      5,
+      "trust"
+    ],
+    [
+      "truce",
+      4,
+      "joy"
     ],
     [
       "official",
@@ -53,11 +63,6 @@
       "joy"
     ],
     [
-      "president",
-      4,
-      "trust"
-    ],
-    [
       "fear",
       4,
       "anger"
@@ -66,16 +71,6 @@
       "debt",
       3,
       "sadness"
-    ],
-    [
-      "truce",
-      3,
-      "joy"
-    ],
-    [
-      "family",
-      3,
-      "joy"
     ],
     [
       "world",
@@ -109,6 +104,11 @@
     ],
     [
       "holiday",
+      2,
+      "joy"
+    ],
+    [
+      "family",
       2,
       "joy"
     ],
@@ -236,11 +236,6 @@
       "show",
       2,
       "trust"
-    ],
-    [
-      "hope",
-      2,
-      "surprise"
     ],
     [
       "police",
@@ -376,16 +371,21 @@
       "wealthy",
       1,
       "anticipation"
+    ],
+    [
+      "rule",
+      1,
+      "fear"
     ]
   ],
   "emotion_totals": {
     "joy": 26,
-    "trust": 66,
-    "fear": 53,
-    "surprise": 12,
+    "trust": 67,
+    "fear": 52,
+    "surprise": 11,
     "sadness": 11,
     "disgust": 7,
     "anger": 115,
-    "anticipation": 16
+    "anticipation": 15
   }
 }
