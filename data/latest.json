@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T14:16:07.689Z",
+  "generated_at": "2026-12-24T14:31:10.327Z",
   "article_count": 50,
   "top_words": [
     [
@@ -243,6 +243,11 @@
       "fear"
     ],
     [
+      "happened",
+      1,
+      "anticipation"
+    ],
+    [
       "shelling",
       1,
       "anger"
@@ -371,11 +376,6 @@
       "liberty",
       1,
       "surprise"
-    ],
-    [
-      "congress",
-      1,
-      "disgust"
     ]
   ],
   "emotion_totals": {
@@ -386,6 +386,6 @@
     "sadness": 11,
     "disgust": 8,
     "anger": 110,
-    "anticipation": 13
+    "anticipation": 14
   }
 }
