@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T11:59:57.663Z",
+  "generated_at": "2026-12-25T12:14:59.672Z",
   "article_count": 50,
   "top_words": [
     [
@@ -13,14 +13,19 @@
       "anger"
     ],
     [
-      "trump",
+      "kill",
       5,
-      "anger"
+      "fear"
     ],
     [
       "truce",
-      4,
+      5,
       "joy"
+    ],
+    [
+      "trump",
+      5,
+      "anger"
     ],
     [
       "war",
@@ -34,11 +39,6 @@
     ],
     [
       "missile",
-      4,
-      "fear"
-    ],
-    [
-      "kill",
       4,
       "fear"
     ],
@@ -61,6 +61,11 @@
       "president",
       4,
       "trust"
+    ],
+    [
+      "holiday",
+      3,
+      "joy"
     ],
     [
       "bear",
@@ -86,11 +91,6 @@
       "debt",
       3,
       "sadness"
-    ],
-    [
-      "official",
-      3,
-      "trust"
     ],
     [
       "world",
@@ -198,9 +198,9 @@
       "trust"
     ],
     [
-      "holiday",
+      "official",
       2,
-      "joy"
+      "trust"
     ],
     [
       "family",
@@ -248,9 +248,9 @@
       "anger"
     ],
     [
-      "warns",
+      "violation",
       2,
-      "fear"
+      "anger"
     ],
     [
       "row",
@@ -379,13 +379,13 @@
     ]
   ],
   "emotion_totals": {
-    "joy": 37,
-    "trust": 69,
+    "joy": 39,
+    "trust": 67,
     "fear": 47,
     "surprise": 16,
     "sadness": 12,
     "disgust": 7,
-    "anger": 101,
+    "anger": 99,
     "anticipation": 19
   }
 }
