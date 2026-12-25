@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T01:38:36.632Z",
+  "generated_at": "2026-12-25T01:53:38.953Z",
   "article_count": 50,
   "top_words": [
     [
@@ -10,6 +10,11 @@
     [
       "attack",
       6,
+      "anger"
+    ],
+    [
+      "war",
+      5,
       "anger"
     ],
     [
@@ -28,6 +33,11 @@
       "fear"
     ],
     [
+      "truce",
+      4,
+      "joy"
+    ],
+    [
       "military",
       4,
       "fear"
@@ -36,11 +46,6 @@
       "missile",
       4,
       "fear"
-    ],
-    [
-      "war",
-      4,
-      "anger"
     ],
     [
       "kill",
@@ -63,14 +68,14 @@
       "anger"
     ],
     [
+      "holiday",
+      3,
+      "joy"
+    ],
+    [
       "leader",
       3,
       "trust"
-    ],
-    [
-      "truce",
-      3,
-      "joy"
     ],
     [
       "debt",
@@ -89,11 +94,6 @@
     ],
     [
       "restrictions",
-      3,
-      "anger"
-    ],
-    [
-      "row",
       3,
       "anger"
     ],
@@ -131,11 +131,6 @@
       "general",
       2,
       "trust"
-    ],
-    [
-      "holiday",
-      2,
-      "joy"
     ],
     [
       "attempt",
@@ -223,6 +218,11 @@
       "fear"
     ],
     [
+      "row",
+      2,
+      "anger"
+    ],
+    [
       "accused",
       2,
       "anger"
@@ -231,6 +231,11 @@
       "experts",
       2,
       "trust"
+    ],
+    [
+      "merging",
+      1,
+      "anticipation"
     ],
     [
       "tyrant",
@@ -371,21 +376,16 @@
       "turmoil",
       1,
       "anger"
-    ],
-    [
-      "strife",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
-    "joy": 27,
-    "trust": 68,
-    "fear": 55,
-    "surprise": 12,
-    "sadness": 11,
-    "disgust": 8,
+    "joy": 29,
+    "trust": 66,
+    "fear": 53,
+    "surprise": 11,
+    "sadness": 10,
+    "disgust": 7,
     "anger": 107,
-    "anticipation": 17
+    "anticipation": 18
   }
 }
