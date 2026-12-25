@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T22:52:15.938Z",
+  "generated_at": "2026-12-25T23:07:18.288Z",
   "article_count": 50,
   "top_words": [
     [
@@ -8,14 +8,14 @@
       "anger"
     ],
     [
+      "missile",
+      5,
+      "fear"
+    ],
+    [
       "truce",
       5,
       "joy"
-    ],
-    [
-      "war",
-      5,
-      "anger"
     ],
     [
       "trump",
@@ -33,14 +33,9 @@
       "anger"
     ],
     [
-      "military",
+      "war",
       4,
-      "fear"
-    ],
-    [
-      "missile",
-      4,
-      "fear"
+      "anger"
     ],
     [
       "kill",
@@ -88,6 +83,11 @@
       "trust"
     ],
     [
+      "military",
+      3,
+      "fear"
+    ],
+    [
       "leader",
       3,
       "trust"
@@ -111,6 +111,11 @@
       "fear",
       3,
       "anger"
+    ],
+    [
+      "general",
+      2,
+      "trust"
     ],
     [
       "feelings",
@@ -278,6 +283,31 @@
       "fear"
     ],
     [
+      "suspected",
+      1,
+      "fear"
+    ],
+    [
+      "shot",
+      1,
+      "anger"
+    ],
+    [
+      "alliance",
+      1,
+      "trust"
+    ],
+    [
+      "continue",
+      1,
+      "trust"
+    ],
+    [
+      "incursion",
+      1,
+      "fear"
+    ],
+    [
       "accusations",
       1,
       "anger"
@@ -346,42 +376,12 @@
       "tax",
       1,
       "sadness"
-    ],
-    [
-      "haven",
-      1,
-      "trust"
-    ],
-    [
-      "preparing",
-      1,
-      "anticipation"
-    ],
-    [
-      "hunters",
-      1,
-      "fear"
-    ],
-    [
-      "encroachment",
-      1,
-      "fear"
-    ],
-    [
-      "thought",
-      1,
-      "anticipation"
-    ],
-    [
-      "food",
-      1,
-      "joy"
     ]
   ],
   "emotion_totals": {
     "joy": 39,
-    "trust": 68,
-    "fear": 49,
+    "trust": 71,
+    "fear": 50,
     "surprise": 17,
     "sadness": 13,
     "disgust": 7,
