@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T14:46:43.092Z",
+  "generated_at": "2026-12-25T15:01:45.506Z",
   "article_count": 50,
   "top_words": [
     [
@@ -23,12 +23,17 @@
       "joy"
     ],
     [
+      "war",
+      5,
+      "anger"
+    ],
+    [
       "trump",
       5,
       "anger"
     ],
     [
-      "war",
+      "gaza",
       4,
       "anger"
     ],
@@ -63,6 +68,11 @@
       "trust"
     ],
     [
+      "law",
+      3,
+      "trust"
+    ],
+    [
       "holiday",
       3,
       "joy"
@@ -83,11 +93,6 @@
       "trust"
     ],
     [
-      "gaza",
-      3,
-      "anger"
-    ],
-    [
       "debt",
       3,
       "sadness"
@@ -106,6 +111,26 @@
       "fear",
       3,
       "anger"
+    ],
+    [
+      "violation",
+      3,
+      "anger"
+    ],
+    [
+      "warns",
+      2,
+      "fear"
+    ],
+    [
+      "grave",
+      2,
+      "fear"
+    ],
+    [
+      "humanitarian",
+      2,
+      "surprise"
     ],
     [
       "invasion",
@@ -238,17 +263,7 @@
       "trust"
     ],
     [
-      "law",
-      2,
-      "trust"
-    ],
-    [
       "iran",
-      2,
-      "anger"
-    ],
-    [
-      "violation",
       2,
       "anger"
     ],
@@ -256,6 +271,36 @@
       "row",
       2,
       "anger"
+    ],
+    [
+      "risk",
+      2,
+      "fear"
+    ],
+    [
+      "laments",
+      1,
+      "fear"
+    ],
+    [
+      "darkness",
+      1,
+      "anger"
+    ],
+    [
+      "pontiff",
+      1,
+      "trust"
+    ],
+    [
+      "decries",
+      1,
+      "anger"
+    ],
+    [
+      "suffering",
+      1,
+      "fear"
     ],
     [
       "music",
@@ -331,61 +376,16 @@
       "enabled",
       1,
       "trust"
-    ],
-    [
-      "amazing",
-      1,
-      "surprise"
-    ],
-    [
-      "giant",
-      1,
-      "fear"
-    ],
-    [
-      "usual",
-      1,
-      "trust"
-    ],
-    [
-      "black",
-      1,
-      "sadness"
-    ],
-    [
-      "camouflage",
-      1,
-      "surprise"
-    ],
-    [
-      "money",
-      1,
-      "anger"
-    ],
-    [
-      "hope",
-      1,
-      "surprise"
-    ],
-    [
-      "despair",
-      1,
-      "anger"
-    ],
-    [
-      "progress",
-      1,
-      "joy"
     ]
   ],
   "emotion_totals": {
     "joy": 39,
-    "trust": 67,
-    "fear": 47,
-    "surprise": 16,
+    "trust": 69,
+    "fear": 51,
+    "surprise": 17,
     "sadness": 12,
     "disgust": 7,
-    "anger": 99,
+    "anger": 102,
     "anticipation": 19
   }
 }
