@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T06:41:59.087Z",
+  "generated_at": "2026-12-25T06:57:01.314Z",
   "article_count": 50,
   "top_words": [
     [
@@ -16,11 +16,6 @@
       "trump",
       5,
       "anger"
-    ],
-    [
-      "government",
-      5,
-      "fear"
     ],
     [
       "attack",
@@ -56,6 +51,11 @@
       "home",
       4,
       "joy"
+    ],
+    [
+      "government",
+      4,
+      "fear"
     ],
     [
       "life",
@@ -103,6 +103,26 @@
       "anger"
     ],
     [
+      "happened",
+      2,
+      "anticipation"
+    ],
+    [
+      "bank",
+      2,
+      "trust"
+    ],
+    [
+      "break",
+      2,
+      "surprise"
+    ],
+    [
+      "shared",
+      2,
+      "joy"
+    ],
+    [
       "white",
       2,
       "joy"
@@ -111,11 +131,6 @@
       "flood",
       2,
       "fear"
-    ],
-    [
-      "cover",
-      2,
-      "trust"
     ],
     [
       "clean",
@@ -233,6 +248,16 @@
       "trust"
     ],
     [
+      "festive",
+      1,
+      "joy"
+    ],
+    [
+      "catch",
+      1,
+      "surprise"
+    ],
+    [
       "poll",
       1,
       "trust"
@@ -293,6 +318,11 @@
       "anger"
     ],
     [
+      "cover",
+      1,
+      "trust"
+    ],
+    [
       "doubts",
       1,
       "fear"
@@ -346,43 +376,13 @@
       "justice",
       1,
       "trust"
-    ],
-    [
-      "opportunity",
-      1,
-      "anticipation"
-    ],
-    [
-      "shared",
-      1,
-      "joy"
-    ],
-    [
-      "power",
-      1,
-      "anticipation"
-    ],
-    [
-      "happened",
-      1,
-      "anticipation"
-    ],
-    [
-      "artillery",
-      1,
-      "fear"
-    ],
-    [
-      "shelling",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
     "joy": 34,
     "trust": 69,
-    "fear": 52,
-    "surprise": 14,
+    "fear": 51,
+    "surprise": 15,
     "sadness": 11,
     "disgust": 7,
     "anger": 100,
