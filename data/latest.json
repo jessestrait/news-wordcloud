@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T02:54:31.937Z",
+  "generated_at": "2026-12-25T03:09:34.322Z",
   "article_count": 50,
   "top_words": [
     [
@@ -68,11 +68,6 @@
       "anger"
     ],
     [
-      "holiday",
-      3,
-      "joy"
-    ],
-    [
       "leader",
       3,
       "trust"
@@ -95,6 +90,11 @@
     [
       "restrictions",
       3,
+      "anger"
+    ],
+    [
+      "soldiers",
+      2,
       "anger"
     ],
     [
@@ -131,6 +131,11 @@
       "general",
       2,
       "trust"
+    ],
+    [
+      "holiday",
+      2,
+      "joy"
     ],
     [
       "attempt",
@@ -233,9 +238,9 @@
       "trust"
     ],
     [
-      "merging",
+      "doubts",
       1,
-      "anticipation"
+      "fear"
     ],
     [
       "tyrant",
@@ -371,21 +376,16 @@
       "politics",
       1,
       "anger"
-    ],
-    [
-      "turmoil",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
-    "joy": 29,
+    "joy": 28,
     "trust": 66,
-    "fear": 53,
+    "fear": 54,
     "surprise": 11,
     "sadness": 10,
     "disgust": 7,
-    "anger": 107,
-    "anticipation": 18
+    "anger": 109,
+    "anticipation": 17
   }
 }
