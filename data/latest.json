@@ -1,15 +1,10 @@
 {
-  "generated_at": "2026-12-25T04:55:33.545Z",
+  "generated_at": "2026-12-25T05:10:36.096Z",
   "article_count": 50,
   "top_words": [
     [
       "strike",
       7,
-      "anger"
-    ],
-    [
-      "attack",
-      6,
       "anger"
     ],
     [
@@ -33,6 +28,11 @@
       "fear"
     ],
     [
+      "attack",
+      5,
+      "anger"
+    ],
+    [
       "truce",
       4,
       "joy"
@@ -53,6 +53,11 @@
       "fear"
     ],
     [
+      "home",
+      4,
+      "joy"
+    ],
+    [
       "life",
       4,
       "joy"
@@ -61,11 +66,6 @@
       "president",
       4,
       "trust"
-    ],
-    [
-      "fear",
-      4,
-      "anger"
     ],
     [
       "leader",
@@ -91,6 +91,31 @@
       "restrictions",
       3,
       "anger"
+    ],
+    [
+      "fear",
+      3,
+      "anger"
+    ],
+    [
+      "white",
+      2,
+      "joy"
+    ],
+    [
+      "flood",
+      2,
+      "fear"
+    ],
+    [
+      "cover",
+      2,
+      "trust"
+    ],
+    [
+      "clean",
+      2,
+      "joy"
     ],
     [
       "soldiers",
@@ -138,6 +163,11 @@
       "joy"
     ],
     [
+      "family",
+      2,
+      "joy"
+    ],
+    [
       "attempt",
       2,
       "anticipation"
@@ -151,16 +181,6 @@
       "court",
       2,
       "anger"
-    ],
-    [
-      "raid",
-      2,
-      "anger"
-    ],
-    [
-      "home",
-      2,
-      "joy"
     ],
     [
       "fighting",
@@ -188,24 +208,9 @@
       "trust"
     ],
     [
-      "allegations",
-      2,
-      "anger"
-    ],
-    [
       "law",
       2,
       "trust"
-    ],
-    [
-      "threats",
-      2,
-      "anger"
-    ],
-    [
-      "escalating",
-      2,
-      "anger"
     ],
     [
       "iran",
@@ -228,14 +233,59 @@
       "anger"
     ],
     [
-      "accused",
-      2,
-      "anger"
-    ],
-    [
       "experts",
       2,
       "trust"
+    ],
+    [
+      "amazing",
+      1,
+      "surprise"
+    ],
+    [
+      "giant",
+      1,
+      "fear"
+    ],
+    [
+      "usual",
+      1,
+      "trust"
+    ],
+    [
+      "black",
+      1,
+      "sadness"
+    ],
+    [
+      "camouflage",
+      1,
+      "surprise"
+    ],
+    [
+      "money",
+      1,
+      "anger"
+    ],
+    [
+      "hope",
+      1,
+      "surprise"
+    ],
+    [
+      "despair",
+      1,
+      "anger"
+    ],
+    [
+      "progress",
+      1,
+      "joy"
+    ],
+    [
+      "anger",
+      1,
+      "anger"
     ],
     [
       "doubts",
@@ -256,11 +306,6 @@
       "unprecedented",
       1,
       "surprise"
-    ],
-    [
-      "floods",
-      1,
-      "fear"
     ],
     [
       "rescued",
@@ -331,61 +376,16 @@
       "cliffs",
       1,
       "fear"
-    ],
-    [
-      "scientists",
-      1,
-      "trust"
-    ],
-    [
-      "abandon",
-      1,
-      "fear"
-    ],
-    [
-      "humanitarian",
-      1,
-      "surprise"
-    ],
-    [
-      "supplies",
-      1,
-      "fear"
-    ],
-    [
-      "agreed",
-      1,
-      "trust"
-    ],
-    [
-      "second",
-      1,
-      "trust"
-    ],
-    [
-      "break",
-      1,
-      "surprise"
-    ],
-    [
-      "yourself",
-      1,
-      "trust"
-    ],
-    [
-      "politics",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
-    "joy": 28,
+    "joy": 35,
     "trust": 66,
-    "fear": 54,
-    "surprise": 11,
-    "sadness": 10,
+    "fear": 53,
+    "surprise": 14,
+    "sadness": 11,
     "disgust": 7,
-    "anger": 109,
+    "anger": 104,
     "anticipation": 17
   }
 }
