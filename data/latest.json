@@ -1,21 +1,11 @@
 {
-  "generated_at": "2026-12-25T21:51:31.581Z",
+  "generated_at": "2026-12-25T22:06:33.874Z",
   "article_count": 50,
   "top_words": [
     [
       "strike",
-      6,
+      7,
       "anger"
-    ],
-    [
-      "attack",
-      6,
-      "anger"
-    ],
-    [
-      "kill",
-      5,
-      "fear"
     ],
     [
       "truce",
@@ -33,6 +23,11 @@
       "anger"
     ],
     [
+      "attack",
+      5,
+      "anger"
+    ],
+    [
       "gaza",
       4,
       "anger"
@@ -44,6 +39,11 @@
     ],
     [
       "missile",
+      4,
+      "fear"
+    ],
+    [
+      "kill",
       4,
       "fear"
     ],
@@ -68,14 +68,14 @@
       "trust"
     ],
     [
-      "law",
-      3,
-      "trust"
-    ],
-    [
       "holiday",
       3,
       "joy"
+    ],
+    [
+      "law",
+      3,
+      "trust"
     ],
     [
       "bear",
@@ -109,11 +109,6 @@
     ],
     [
       "fear",
-      3,
-      "anger"
-    ],
-    [
-      "violation",
       3,
       "anger"
     ],
@@ -273,9 +268,24 @@
       "anger"
     ],
     [
+      "violation",
+      2,
+      "anger"
+    ],
+    [
       "risk",
       2,
       "fear"
+    ],
+    [
+      "accusations",
+      1,
+      "anger"
+    ],
+    [
+      "rejects",
+      1,
+      "anger"
     ],
     [
       "rational",
@@ -366,26 +376,16 @@
       "food",
       1,
       "joy"
-    ],
-    [
-      "scarcity",
-      1,
-      "anger"
-    ],
-    [
-      "hunting",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
     "joy": 39,
     "trust": 68,
-    "fear": 50,
+    "fear": 49,
     "surprise": 17,
     "sadness": 13,
     "disgust": 7,
-    "anger": 104,
+    "anger": 105,
     "anticipation": 20
   }
 }
