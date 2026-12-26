@@ -1,16 +1,26 @@
 {
-  "generated_at": "2026-12-26T08:28:20.738Z",
+  "generated_at": "2026-12-26T08:43:22.774Z",
   "article_count": 50,
   "top_words": [
+    [
+      "missile",
+      7,
+      "fear"
+    ],
     [
       "strike",
       7,
       "anger"
     ],
     [
-      "missile",
+      "truce",
       6,
-      "fear"
+      "joy"
+    ],
+    [
+      "attack",
+      6,
+      "anger"
     ],
     [
       "war",
@@ -18,19 +28,19 @@
       "anger"
     ],
     [
-      "truce",
-      5,
-      "joy"
-    ],
-    [
       "trump",
       5,
       "anger"
     ],
     [
-      "attack",
-      5,
-      "anger"
+      "people",
+      4,
+      "trust"
+    ],
+    [
+      "holiday",
+      4,
+      "joy"
     ],
     [
       "military",
@@ -73,17 +83,7 @@
       "anger"
     ],
     [
-      "holiday",
-      3,
-      "joy"
-    ],
-    [
       "law",
-      3,
-      "trust"
-    ],
-    [
-      "people",
       3,
       "trust"
     ],
@@ -213,11 +213,6 @@
       "anger"
     ],
     [
-      "explain",
-      2,
-      "trust"
-    ],
-    [
       "jump",
       2,
       "joy"
@@ -268,11 +263,6 @@
       "anger"
     ],
     [
-      "author",
-      2,
-      "trust"
-    ],
-    [
       "fear",
       2,
       "anger"
@@ -306,6 +296,21 @@
       "inferno",
       1,
       "anger"
+    ],
+    [
+      "hit",
+      1,
+      "anger"
+    ],
+    [
+      "shortly",
+      1,
+      "anticipation"
+    ],
+    [
+      "injured",
+      1,
+      "fear"
     ],
     [
       "shot",
@@ -371,21 +376,16 @@
       "risks",
       1,
       "fear"
-    ],
-    [
-      "pontiff",
-      1,
-      "trust"
     ]
   ],
   "emotion_totals": {
-    "joy": 38,
-    "trust": 66,
-    "fear": 50,
+    "joy": 40,
+    "trust": 64,
+    "fear": 52,
     "surprise": 17,
-    "sadness": 12,
+    "sadness": 11,
     "disgust": 7,
-    "anger": 104,
-    "anticipation": 21
+    "anger": 106,
+    "anticipation": 22
   }
 }
