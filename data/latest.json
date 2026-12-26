@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T05:56:37.342Z",
+  "generated_at": "2026-12-26T06:11:39.950Z",
   "article_count": 50,
   "top_words": [
     [
@@ -113,6 +113,11 @@
       "joy"
     ],
     [
+      "wildfire",
+      2,
+      "fear"
+    ],
+    [
       "suspected",
       2,
       "fear"
@@ -134,11 +139,6 @@
     ],
     [
       "warns",
-      2,
-      "fear"
-    ],
-    [
-      "grave",
       2,
       "fear"
     ],
@@ -278,9 +278,14 @@
       "anger"
     ],
     [
-      "risk",
-      2,
-      "fear"
+      "raged",
+      1,
+      "anger"
+    ],
+    [
+      "inferno",
+      1,
+      "anger"
     ],
     [
       "shot",
@@ -343,6 +348,11 @@
       "anger"
     ],
     [
+      "risks",
+      1,
+      "fear"
+    ],
+    [
       "pontiff",
       1,
       "trust"
@@ -358,34 +368,24 @@
       "fear"
     ],
     [
+      "grave",
+      1,
+      "fear"
+    ],
+    [
       "music",
       1,
       "joy"
-    ],
-    [
-      "stars",
-      1,
-      "joy"
-    ],
-    [
-      "tax",
-      1,
-      "sadness"
-    ],
-    [
-      "haven",
-      1,
-      "trust"
     ]
   ],
   "emotion_totals": {
     "joy": 38,
-    "trust": 69,
-    "fear": 51,
+    "trust": 68,
+    "fear": 50,
     "surprise": 17,
     "sadness": 11,
     "disgust": 7,
-    "anger": 104,
+    "anger": 105,
     "anticipation": 20
   }
 }
