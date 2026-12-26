@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T09:59:13.715Z",
+  "generated_at": "2026-12-26T10:14:15.682Z",
   "article_count": 50,
   "top_words": [
     [
@@ -73,11 +73,6 @@
       "trust"
     ],
     [
-      "show",
-      3,
-      "trust"
-    ],
-    [
       "violation",
       3,
       "anger"
@@ -111,6 +106,16 @@
       "home",
       3,
       "joy"
+    ],
+    [
+      "risk",
+      2,
+      "fear"
+    ],
+    [
+      "show",
+      2,
+      "trust"
     ],
     [
       "wildfire",
@@ -198,6 +203,11 @@
       "joy"
     ],
     [
+      "hope",
+      2,
+      "surprise"
+    ],
+    [
       "flood",
       2,
       "fear"
@@ -271,6 +281,16 @@
       "iran",
       2,
       "anger"
+    ],
+    [
+      "looming",
+      1,
+      "fear"
+    ],
+    [
+      "ambitions",
+      1,
+      "joy"
     ],
     [
       "theft",
@@ -356,36 +376,16 @@
       "combat",
       1,
       "anger"
-    ],
-    [
-      "lamb",
-      1,
-      "joy"
-    ],
-    [
-      "laments",
-      1,
-      "fear"
-    ],
-    [
-      "darkness",
-      1,
-      "anger"
-    ],
-    [
-      "risks",
-      1,
-      "fear"
     ]
   ],
   "emotion_totals": {
-    "joy": 40,
-    "trust": 64,
-    "fear": 52,
-    "surprise": 17,
-    "sadness": 11,
+    "joy": 41,
+    "trust": 63,
+    "fear": 53,
+    "surprise": 18,
+    "sadness": 10,
     "disgust": 7,
-    "anger": 106,
+    "anger": 105,
     "anticipation": 22
   }
 }
