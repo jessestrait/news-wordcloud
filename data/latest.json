@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T07:57:56.839Z",
+  "generated_at": "2026-12-26T08:12:59.368Z",
   "article_count": 50,
   "top_words": [
     [
@@ -63,6 +63,11 @@
       "trust"
     ],
     [
+      "show",
+      3,
+      "trust"
+    ],
+    [
       "violation",
       3,
       "anger"
@@ -76,11 +81,6 @@
       "law",
       3,
       "trust"
-    ],
-    [
-      "bear",
-      3,
-      "anger"
     ],
     [
       "people",
@@ -163,6 +163,11 @@
       "anticipation"
     ],
     [
+      "bear",
+      2,
+      "anger"
+    ],
+    [
       "fight",
       2,
       "anger"
@@ -223,11 +228,6 @@
       "disgust"
     ],
     [
-      "shows",
-      2,
-      "trust"
-    ],
-    [
       "plan",
       2,
       "anticipation"
@@ -253,14 +253,19 @@
       "anger"
     ],
     [
+      "raid",
+      2,
+      "anger"
+    ],
+    [
       "governor",
       2,
       "trust"
     ],
     [
-      "series",
+      "criminal",
       2,
-      "trust"
+      "anger"
     ],
     [
       "author",
@@ -276,6 +281,21 @@
       "iran",
       2,
       "anger"
+    ],
+    [
+      "theft",
+      1,
+      "anger"
+    ],
+    [
+      "appealing",
+      1,
+      "anticipation"
+    ],
+    [
+      "art",
+      1,
+      "sadness"
     ],
     [
       "raged",
@@ -356,36 +376,16 @@
       "pontiff",
       1,
       "trust"
-    ],
-    [
-      "decries",
-      1,
-      "anger"
-    ],
-    [
-      "suffering",
-      1,
-      "fear"
-    ],
-    [
-      "grave",
-      1,
-      "fear"
-    ],
-    [
-      "music",
-      1,
-      "joy"
     ]
   ],
   "emotion_totals": {
     "joy": 38,
-    "trust": 68,
+    "trust": 66,
     "fear": 50,
     "surprise": 17,
-    "sadness": 11,
+    "sadness": 12,
     "disgust": 7,
-    "anger": 105,
-    "anticipation": 20
+    "anger": 104,
+    "anticipation": 21
   }
 }
