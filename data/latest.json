@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T11:30:10.445Z",
+  "generated_at": "2026-12-26T11:45:12.948Z",
   "article_count": 50,
   "top_words": [
     [
@@ -18,17 +18,17 @@
       "joy"
     ],
     [
-      "attack",
-      6,
-      "anger"
-    ],
-    [
       "war",
       5,
       "anger"
     ],
     [
       "trump",
+      5,
+      "anger"
+    ],
+    [
+      "attack",
       5,
       "anger"
     ],
@@ -283,6 +283,26 @@
       "anger"
     ],
     [
+      "hit",
+      1,
+      "anger"
+    ],
+    [
+      "shortly",
+      1,
+      "anticipation"
+    ],
+    [
+      "killed",
+      1,
+      "fear"
+    ],
+    [
+      "injured",
+      1,
+      "fear"
+    ],
+    [
       "looming",
       1,
       "fear"
@@ -316,21 +336,6 @@
       "inferno",
       1,
       "anger"
-    ],
-    [
-      "hit",
-      1,
-      "anger"
-    ],
-    [
-      "shortly",
-      1,
-      "anticipation"
-    ],
-    [
-      "injured",
-      1,
-      "fear"
     ],
     [
       "shot",
@@ -371,21 +376,16 @@
       "alone",
       1,
       "sadness"
-    ],
-    [
-      "combat",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
     "joy": 41,
     "trust": 63,
-    "fear": 53,
+    "fear": 54,
     "surprise": 18,
     "sadness": 10,
     "disgust": 7,
-    "anger": 105,
+    "anger": 104,
     "anticipation": 22
   }
 }
