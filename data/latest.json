@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T21:51:35.270Z",
+  "generated_at": "2026-12-26T22:06:37.866Z",
   "article_count": 50,
   "top_words": [
     [
@@ -10,6 +10,11 @@
     [
       "missile",
       7,
+      "fear"
+    ],
+    [
+      "military",
+      6,
       "fear"
     ],
     [
@@ -53,11 +58,6 @@
       "trust"
     ],
     [
-      "military",
-      4,
-      "fear"
-    ],
-    [
       "gaza",
       4,
       "anger"
@@ -93,11 +93,6 @@
       "sadness"
     ],
     [
-      "world",
-      3,
-      "trust"
-    ],
-    [
       "restrictions",
       3,
       "anger"
@@ -106,6 +101,11 @@
       "home",
       3,
       "joy"
+    ],
+    [
+      "hit",
+      2,
+      "anger"
     ],
     [
       "killed",
@@ -253,14 +253,14 @@
       "anticipation"
     ],
     [
-      "official",
-      2,
-      "trust"
-    ],
-    [
       "family",
       2,
       "joy"
+    ],
+    [
+      "world",
+      2,
+      "trust"
     ],
     [
       "court",
@@ -288,6 +288,16 @@
       "anger"
     ],
     [
+      "armed",
+      1,
+      "anger"
+    ],
+    [
+      "supporters",
+      1,
+      "joy"
+    ],
+    [
       "school",
       1,
       "trust"
@@ -296,11 +306,6 @@
       "flee",
       1,
       "fear"
-    ],
-    [
-      "hit",
-      1,
-      "anger"
     ],
     [
       "shortly",
@@ -371,21 +376,16 @@
       "theft",
       1,
       "anger"
-    ],
-    [
-      "appealing",
-      1,
-      "anticipation"
     ]
   ],
   "emotion_totals": {
     "joy": 41,
-    "trust": 61,
-    "fear": 58,
+    "trust": 58,
+    "fear": 60,
     "surprise": 17,
     "sadness": 12,
     "disgust": 7,
-    "anger": 106,
-    "anticipation": 22
+    "anger": 108,
+    "anticipation": 21
   }
 }
