@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T03:10:06.696Z",
+  "generated_at": "2026-12-26T03:25:08.853Z",
   "article_count": 50,
   "top_words": [
     [
@@ -9,8 +9,13 @@
     ],
     [
       "missile",
-      5,
+      6,
       "fear"
+    ],
+    [
+      "war",
+      5,
+      "anger"
     ],
     [
       "truce",
@@ -28,12 +33,12 @@
       "anger"
     ],
     [
-      "gaza",
+      "military",
       4,
-      "anger"
+      "fear"
     ],
     [
-      "war",
+      "gaza",
       4,
       "anger"
     ],
@@ -41,11 +46,6 @@
       "kill",
       4,
       "fear"
-    ],
-    [
-      "home",
-      4,
-      "joy"
     ],
     [
       "government",
@@ -61,6 +61,11 @@
       "president",
       4,
       "trust"
+    ],
+    [
+      "violation",
+      3,
+      "anger"
     ],
     [
       "holiday",
@@ -83,11 +88,6 @@
       "trust"
     ],
     [
-      "military",
-      3,
-      "fear"
-    ],
-    [
       "leader",
       3,
       "trust"
@@ -108,9 +108,14 @@
       "anger"
     ],
     [
-      "fear",
+      "home",
       3,
-      "anger"
+      "joy"
+    ],
+    [
+      "suspected",
+      2,
+      "fear"
     ],
     [
       "general",
@@ -248,11 +253,6 @@
       "anger"
     ],
     [
-      "fighting",
-      2,
-      "anger"
-    ],
-    [
       "governor",
       2,
       "trust"
@@ -268,23 +268,18 @@
       "trust"
     ],
     [
-      "iran",
+      "fear",
       2,
       "anger"
     ],
     [
-      "violation",
+      "iran",
       2,
       "anger"
     ],
     [
       "risk",
       2,
-      "fear"
-    ],
-    [
-      "suspected",
-      1,
       "fear"
     ],
     [
@@ -376,16 +371,21 @@
       "tax",
       1,
       "sadness"
+    ],
+    [
+      "haven",
+      1,
+      "trust"
     ]
   ],
   "emotion_totals": {
-    "joy": 39,
-    "trust": 71,
-    "fear": 50,
+    "joy": 38,
+    "trust": 69,
+    "fear": 51,
     "surprise": 17,
-    "sadness": 13,
+    "sadness": 11,
     "disgust": 7,
-    "anger": 105,
+    "anger": 104,
     "anticipation": 20
   }
 }
