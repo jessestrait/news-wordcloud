@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-26T16:18:09.595Z",
+  "generated_at": "2026-12-26T16:33:12.039Z",
   "article_count": 50,
   "top_words": [
+    [
+      "strike",
+      8,
+      "anger"
+    ],
     [
       "missile",
       7,
       "fear"
-    ],
-    [
-      "strike",
-      7,
-      "anger"
     ],
     [
       "attack",
@@ -33,6 +33,16 @@
       "anger"
     ],
     [
+      "kill",
+      5,
+      "fear"
+    ],
+    [
+      "people",
+      4,
+      "trust"
+    ],
+    [
       "holiday",
       4,
       "joy"
@@ -53,14 +63,14 @@
       "anger"
     ],
     [
-      "kill",
-      4,
-      "fear"
-    ],
-    [
       "life",
       4,
       "joy"
+    ],
+    [
+      "iran",
+      3,
+      "anger"
     ],
     [
       "violation",
@@ -69,11 +79,6 @@
     ],
     [
       "law",
-      3,
-      "trust"
-    ],
-    [
-      "people",
       3,
       "trust"
     ],
@@ -283,9 +288,14 @@
       "anger"
     ],
     [
-      "iran",
-      2,
-      "anger"
+      "school",
+      1,
+      "trust"
+    ],
+    [
+      "flee",
+      1,
+      "fear"
     ],
     [
       "hit",
@@ -366,26 +376,16 @@
       "appealing",
       1,
       "anticipation"
-    ],
-    [
-      "art",
-      1,
-      "sadness"
-    ],
-    [
-      "raged",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
     "joy": 41,
     "trust": 61,
-    "fear": 57,
+    "fear": 58,
     "surprise": 17,
     "sadness": 12,
     "disgust": 7,
-    "anger": 104,
-    "anticipation": 23
+    "anger": 106,
+    "anticipation": 22
   }
 }
