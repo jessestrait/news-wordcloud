@@ -1,10 +1,15 @@
 {
-  "generated_at": "2026-12-27T12:46:01.644Z",
+  "generated_at": "2026-12-27T13:01:03.597Z",
   "article_count": 50,
   "top_words": [
     [
       "strike",
       7,
+      "anger"
+    ],
+    [
+      "war",
+      6,
       "anger"
     ],
     [
@@ -16,11 +21,6 @@
       "truce",
       6,
       "joy"
-    ],
-    [
-      "war",
-      5,
-      "anger"
     ],
     [
       "attack",
@@ -99,11 +99,6 @@
     ],
     [
       "home",
-      3,
-      "joy"
-    ],
-    [
-      "life",
       3,
       "joy"
     ],
@@ -203,11 +198,6 @@
       "surprise"
     ],
     [
-      "law",
-      2,
-      "trust"
-    ],
-    [
       "inspired",
       2,
       "surprise"
@@ -288,6 +278,11 @@
       "anger"
     ],
     [
+      "life",
+      2,
+      "joy"
+    ],
+    [
       "governor",
       2,
       "trust"
@@ -298,9 +293,14 @@
       "anger"
     ],
     [
-      "fear",
-      2,
-      "anger"
+      "vows",
+      1,
+      "joy"
+    ],
+    [
+      "sovereign",
+      1,
+      "trust"
     ],
     [
       "hardship",
@@ -380,12 +380,12 @@
   ],
   "emotion_totals": {
     "joy": 38,
-    "trust": 60,
-    "fear": 62,
+    "trust": 59,
+    "fear": 60,
     "surprise": 17,
     "sadness": 11,
-    "disgust": 7,
-    "anger": 103,
+    "disgust": 6,
+    "anger": 102,
     "anticipation": 24
   }
 }
