@@ -1,26 +1,16 @@
 {
-  "generated_at": "2026-12-27T06:57:25.655Z",
+  "generated_at": "2026-12-27T07:12:27.730Z",
   "article_count": 50,
   "top_words": [
     [
       "strike",
-      10,
+      7,
       "anger"
     ],
     [
       "missile",
-      8,
+      6,
       "fear"
-    ],
-    [
-      "war",
-      6,
-      "anger"
-    ],
-    [
-      "attack",
-      6,
-      "anger"
     ],
     [
       "truce",
@@ -28,14 +18,19 @@
       "joy"
     ],
     [
+      "war",
+      5,
+      "anger"
+    ],
+    [
+      "attack",
+      5,
+      "anger"
+    ],
+    [
       "killed",
       4,
       "fear"
-    ],
-    [
-      "president",
-      4,
-      "trust"
     ],
     [
       "people",
@@ -49,11 +44,6 @@
     ],
     [
       "military",
-      4,
-      "fear"
-    ],
-    [
-      "kill",
       4,
       "fear"
     ],
@@ -73,9 +63,9 @@
       "anger"
     ],
     [
-      "warns",
+      "president",
       3,
-      "fear"
+      "trust"
     ],
     [
       "government",
@@ -88,9 +78,9 @@
       "anger"
     ],
     [
-      "debt",
+      "kill",
       3,
-      "sadness"
+      "fear"
     ],
     [
       "restrictions",
@@ -101,6 +91,16 @@
       "home",
       3,
       "joy"
+    ],
+    [
+      "outcry",
+      2,
+      "anger"
+    ],
+    [
+      "cages",
+      2,
+      "sadness"
     ],
     [
       "top",
@@ -118,9 +118,9 @@
       "trust"
     ],
     [
-      "iran",
+      "warns",
       2,
-      "anger"
+      "fear"
     ],
     [
       "anger",
@@ -243,11 +243,6 @@
       "trust"
     ],
     [
-      "jump",
-      2,
-      "joy"
-    ],
-    [
       "toxic",
       2,
       "disgust"
@@ -273,6 +268,11 @@
       "anger"
     ],
     [
+      "rule",
+      2,
+      "fear"
+    ],
+    [
       "raid",
       2,
       "anger"
@@ -290,6 +290,31 @@
     [
       "fear",
       2,
+      "anger"
+    ],
+    [
+      "pig",
+      1,
+      "disgust"
+    ],
+    [
+      "draft",
+      1,
+      "anticipation"
+    ],
+    [
+      "systems",
+      1,
+      "trust"
+    ],
+    [
+      "killing",
+      1,
+      "anger"
+    ],
+    [
+      "chaos",
+      1,
       "anger"
     ],
     [
@@ -351,41 +376,16 @@
       "planning",
       1,
       "trust"
-    ],
-    [
-      "massive",
-      1,
-      "anger"
-    ],
-    [
-      "vigilant",
-      1,
-      "fear"
-    ],
-    [
-      "school",
-      1,
-      "trust"
-    ],
-    [
-      "flee",
-      1,
-      "fear"
-    ],
-    [
-      "hit",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
-    "joy": 40,
-    "trust": 63,
-    "fear": 61,
+    "joy": 39,
+    "trust": 60,
+    "fear": 58,
     "surprise": 16,
     "sadness": 12,
-    "disgust": 6,
-    "anger": 108,
-    "anticipation": 22
+    "disgust": 7,
+    "anger": 104,
+    "anticipation": 23
   }
 }
