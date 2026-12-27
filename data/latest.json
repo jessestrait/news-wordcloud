@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T16:03:03.555Z",
+  "generated_at": "2026-12-27T16:18:05.960Z",
   "article_count": 50,
   "top_words": [
     [
@@ -43,9 +43,9 @@
       "joy"
     ],
     [
-      "president",
+      "letter",
       3,
-      "trust"
+      "anticipation"
     ],
     [
       "leader",
@@ -83,11 +83,6 @@
       "anger"
     ],
     [
-      "kill",
-      3,
-      "fear"
-    ],
-    [
       "restrictions",
       3,
       "anger"
@@ -101,6 +96,11 @@
       "home",
       3,
       "joy"
+    ],
+    [
+      "president",
+      2,
+      "trust"
     ],
     [
       "power",
@@ -121,11 +121,6 @@
       "attempt",
       2,
       "anticipation"
-    ],
-    [
-      "outcry",
-      2,
-      "anger"
     ],
     [
       "cages",
@@ -188,17 +183,7 @@
       "anger"
     ],
     [
-      "letters",
-      2,
-      "anticipation"
-    ],
-    [
       "humanitarian",
-      2,
-      "surprise"
-    ],
-    [
-      "inspired",
       2,
       "surprise"
     ],
@@ -268,6 +253,11 @@
       "trust"
     ],
     [
+      "kill",
+      2,
+      "fear"
+    ],
+    [
       "court",
       2,
       "anger"
@@ -278,11 +268,6 @@
       "anger"
     ],
     [
-      "life",
-      2,
-      "joy"
-    ],
-    [
       "governor",
       2,
       "trust"
@@ -291,6 +276,26 @@
       "criminal",
       2,
       "anger"
+    ],
+    [
+      "crime",
+      1,
+      "anger"
+    ],
+    [
+      "nation",
+      1,
+      "trust"
+    ],
+    [
+      "fact",
+      1,
+      "trust"
+    ],
+    [
+      "ambassador",
+      1,
+      "trust"
     ],
     [
       "vows",
@@ -371,21 +376,16 @@
       "exile",
       1,
       "anger"
-    ],
-    [
-      "fleeing",
-      1,
-      "fear"
     ]
   ],
   "emotion_totals": {
-    "joy": 38,
-    "trust": 59,
-    "fear": 60,
-    "surprise": 17,
+    "joy": 37,
+    "trust": 58,
+    "fear": 59,
+    "surprise": 16,
     "sadness": 11,
     "disgust": 6,
-    "anger": 102,
-    "anticipation": 24
+    "anger": 98,
+    "anticipation": 25
   }
 }
