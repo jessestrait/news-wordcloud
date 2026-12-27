@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T16:48:31.698Z",
+  "generated_at": "2026-12-27T17:03:34.031Z",
   "article_count": 50,
   "top_words": [
     [
@@ -23,14 +23,14 @@
       "joy"
     ],
     [
+      "killed",
+      5,
+      "fear"
+    ],
+    [
       "attack",
       5,
       "anger"
-    ],
-    [
-      "killed",
-      4,
-      "fear"
     ],
     [
       "people",
@@ -41,6 +41,11 @@
       "holiday",
       4,
       "joy"
+    ],
+    [
+      "show",
+      3,
+      "trust"
     ],
     [
       "letter",
@@ -153,11 +158,6 @@
       "fear"
     ],
     [
-      "show",
-      2,
-      "trust"
-    ],
-    [
       "wildfire",
       2,
       "fear"
@@ -201,11 +201,6 @@
       "happened",
       2,
       "anticipation"
-    ],
-    [
-      "bank",
-      2,
-      "trust"
     ],
     [
       "break",
@@ -266,11 +261,6 @@
       "raid",
       2,
       "anger"
-    ],
-    [
-      "governor",
-      2,
-      "trust"
     ],
     [
       "criminal",
@@ -376,16 +366,26 @@
       "exile",
       1,
       "anger"
+    ],
+    [
+      "fleeing",
+      1,
+      "fear"
+    ],
+    [
+      "uprising",
+      1,
+      "anger"
     ]
   ],
   "emotion_totals": {
     "joy": 37,
-    "trust": 58,
-    "fear": 59,
+    "trust": 57,
+    "fear": 60,
     "surprise": 16,
     "sadness": 11,
     "disgust": 6,
-    "anger": 98,
+    "anger": 95,
     "anticipation": 25
   }
 }
