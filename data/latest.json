@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T07:58:16.440Z",
+  "generated_at": "2026-12-27T08:13:18.775Z",
   "article_count": 50,
   "top_words": [
     [
@@ -39,11 +39,6 @@
     ],
     [
       "holiday",
-      4,
-      "joy"
-    ],
-    [
-      "life",
       4,
       "joy"
     ],
@@ -93,9 +88,29 @@
       "anger"
     ],
     [
+      "rule",
+      3,
+      "fear"
+    ],
+    [
       "home",
       3,
       "joy"
+    ],
+    [
+      "life",
+      3,
+      "joy"
+    ],
+    [
+      "hot",
+      2,
+      "anger"
+    ],
+    [
+      "public",
+      2,
+      "anticipation"
     ],
     [
       "attempt",
@@ -188,11 +203,6 @@
       "trust"
     ],
     [
-      "invasion",
-      2,
-      "anger"
-    ],
-    [
       "inspired",
       2,
       "surprise"
@@ -273,11 +283,6 @@
       "anger"
     ],
     [
-      "rule",
-      2,
-      "fear"
-    ],
-    [
       "raid",
       2,
       "anger"
@@ -296,6 +301,21 @@
       "fear",
       2,
       "anger"
+    ],
+    [
+      "bathing",
+      1,
+      "joy"
+    ],
+    [
+      "heritage",
+      1,
+      "trust"
+    ],
+    [
+      "reality",
+      1,
+      "surprise"
     ],
     [
       "ousted",
@@ -356,36 +376,16 @@
       "evade",
       1,
       "anger"
-    ],
-    [
-      "church",
-      1,
-      "joy"
-    ],
-    [
-      "abandoned",
-      1,
-      "anger"
-    ],
-    [
-      "alleged",
-      1,
-      "fear"
-    ],
-    [
-      "rape",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
-    "joy": 39,
-    "trust": 58,
+    "joy": 38,
+    "trust": 59,
     "fear": 59,
-    "surprise": 16,
-    "sadness": 12,
+    "surprise": 17,
+    "sadness": 11,
     "disgust": 7,
-    "anger": 104,
+    "anger": 102,
     "anticipation": 24
   }
 }
