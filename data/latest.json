@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T17:18:55.245Z",
+  "generated_at": "2026-12-27T17:33:57.292Z",
   "article_count": 50,
   "top_words": [
     [
@@ -23,17 +23,17 @@
       "joy"
     ],
     [
-      "killed",
-      5,
-      "fear"
-    ],
-    [
       "attack",
       5,
       "anger"
     ],
     [
       "government",
+      4,
+      "fear"
+    ],
+    [
+      "killed",
       4,
       "fear"
     ],
@@ -298,6 +298,11 @@
       "sadness"
     ],
     [
+      "die",
+      1,
+      "fear"
+    ],
+    [
       "crime",
       1,
       "anger"
@@ -369,11 +374,6 @@
     ],
     [
       "ousted",
-      1,
-      "anger"
-    ],
-    [
-      "exile",
       1,
       "anger"
     ]
