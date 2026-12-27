@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T03:55:33.128Z",
+  "generated_at": "2026-12-27T04:10:35.205Z",
   "article_count": 50,
   "top_words": [
     [
@@ -38,11 +38,6 @@
       "trust"
     ],
     [
-      "government",
-      5,
-      "fear"
-    ],
-    [
       "people",
       4,
       "trust"
@@ -51,11 +46,6 @@
       "holiday",
       4,
       "joy"
-    ],
-    [
-      "gaza",
-      4,
-      "anger"
     ],
     [
       "kill",
@@ -68,12 +58,27 @@
       "joy"
     ],
     [
+      "fight",
+      3,
+      "anger"
+    ],
+    [
       "warns",
       3,
       "fear"
     ],
     [
       "iran",
+      3,
+      "anger"
+    ],
+    [
+      "government",
+      3,
+      "fear"
+    ],
+    [
+      "gaza",
       3,
       "anger"
     ],
@@ -96,6 +101,16 @@
       "home",
       3,
       "joy"
+    ],
+    [
+      "nun",
+      2,
+      "trust"
+    ],
+    [
+      "justice",
+      2,
+      "trust"
     ],
     [
       "hit",
@@ -184,11 +199,6 @@
     ],
     [
       "bear",
-      2,
-      "anger"
-    ],
-    [
-      "fight",
       2,
       "anger"
     ],
@@ -288,6 +298,46 @@
       "anger"
     ],
     [
+      "church",
+      1,
+      "joy"
+    ],
+    [
+      "abandoned",
+      1,
+      "anger"
+    ],
+    [
+      "alleged",
+      1,
+      "fear"
+    ],
+    [
+      "rape",
+      1,
+      "anger"
+    ],
+    [
+      "forced",
+      1,
+      "fear"
+    ],
+    [
+      "fellow",
+      1,
+      "trust"
+    ],
+    [
+      "awaiting",
+      1,
+      "anticipation"
+    ],
+    [
+      "appeal",
+      1,
+      "anticipation"
+    ],
+    [
       "planning",
       1,
       "trust"
@@ -326,66 +376,16 @@
       "shortly",
       1,
       "anticipation"
-    ],
-    [
-      "injured",
-      1,
-      "fear"
-    ],
-    [
-      "hostilities",
-      1,
-      "anger"
-    ],
-    [
-      "freedom",
-      1,
-      "joy"
-    ],
-    [
-      "closure",
-      1,
-      "sadness"
-    ],
-    [
-      "separatist",
-      1,
-      "anger"
-    ],
-    [
-      "hardship",
-      1,
-      "sadness"
-    ],
-    [
-      "pain",
-      1,
-      "fear"
-    ],
-    [
-      "seeks",
-      1,
-      "anticipation"
-    ],
-    [
-      "deteriorating",
-      1,
-      "fear"
-    ],
-    [
-      "frustrations",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
-    "joy": 40,
-    "trust": 59,
-    "fear": 62,
-    "surprise": 17,
-    "sadness": 12,
-    "disgust": 7,
-    "anger": 106,
-    "anticipation": 21
+    "joy": 41,
+    "trust": 63,
+    "fear": 60,
+    "surprise": 16,
+    "sadness": 11,
+    "disgust": 6,
+    "anger": 108,
+    "anticipation": 23
   }
 }
