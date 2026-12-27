@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T21:36:42.077Z",
+  "generated_at": "2026-12-27T21:51:44.919Z",
   "article_count": 50,
   "top_words": [
     [
@@ -33,11 +33,6 @@
       "anger"
     ],
     [
-      "government",
-      4,
-      "fear"
-    ],
-    [
       "killed",
       4,
       "fear"
@@ -56,6 +51,11 @@
       "leader",
       3,
       "trust"
+    ],
+    [
+      "government",
+      3,
+      "fear"
     ],
     [
       "show",
@@ -233,6 +233,11 @@
       "fear"
     ],
     [
+      "toxic",
+      2,
+      "disgust"
+    ],
+    [
       "trump",
       2,
       "anger"
@@ -265,21 +270,6 @@
     [
       "raid",
       2,
-      "anger"
-    ],
-    [
-      "mediate",
-      1,
-      "trust"
-    ],
-    [
-      "ready",
-      1,
-      "anticipation"
-    ],
-    [
-      "tensions",
-      1,
       "anger"
     ],
     [
@@ -376,16 +366,26 @@
       "deteriorating",
       1,
       "fear"
+    ],
+    [
+      "frustrations",
+      1,
+      "anger"
+    ],
+    [
+      "bathing",
+      1,
+      "joy"
     ]
   ],
   "emotion_totals": {
     "joy": 38,
     "trust": 57,
-    "fear": 61,
+    "fear": 60,
     "surprise": 16,
-    "sadness": 11,
-    "disgust": 3,
+    "sadness": 12,
+    "disgust": 6,
     "anger": 95,
-    "anticipation": 27
+    "anticipation": 26
   }
 }
