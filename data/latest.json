@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T07:12:48.968Z",
+  "generated_at": "2026-12-27T07:27:51.398Z",
   "article_count": 50,
   "top_words": [
     [
@@ -43,14 +43,14 @@
       "joy"
     ],
     [
-      "military",
-      4,
-      "fear"
-    ],
-    [
       "life",
       4,
       "joy"
+    ],
+    [
+      "warns",
+      3,
+      "fear"
     ],
     [
       "soldiers",
@@ -73,6 +73,11 @@
       "fear"
     ],
     [
+      "military",
+      3,
+      "fear"
+    ],
+    [
       "gaza",
       3,
       "anger"
@@ -91,6 +96,11 @@
       "home",
       3,
       "joy"
+    ],
+    [
+      "attempt",
+      2,
+      "anticipation"
     ],
     [
       "outcry",
@@ -116,11 +126,6 @@
       "justice",
       2,
       "trust"
-    ],
-    [
-      "warns",
-      2,
-      "fear"
     ],
     [
       "anger",
@@ -293,6 +298,26 @@
       "anger"
     ],
     [
+      "ousted",
+      1,
+      "anger"
+    ],
+    [
+      "exile",
+      1,
+      "anger"
+    ],
+    [
+      "fleeing",
+      1,
+      "fear"
+    ],
+    [
+      "uprising",
+      1,
+      "anger"
+    ],
+    [
       "pig",
       1,
       "disgust"
@@ -351,41 +376,16 @@
       "rape",
       1,
       "anger"
-    ],
-    [
-      "forced",
-      1,
-      "fear"
-    ],
-    [
-      "fellow",
-      1,
-      "trust"
-    ],
-    [
-      "awaiting",
-      1,
-      "anticipation"
-    ],
-    [
-      "appeal",
-      1,
-      "anticipation"
-    ],
-    [
-      "planning",
-      1,
-      "trust"
     ]
   ],
   "emotion_totals": {
     "joy": 39,
-    "trust": 60,
-    "fear": 58,
+    "trust": 58,
+    "fear": 59,
     "surprise": 16,
     "sadness": 12,
     "disgust": 7,
     "anger": 104,
-    "anticipation": 23
+    "anticipation": 24
   }
 }
