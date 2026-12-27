@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T09:59:18.771Z",
+  "generated_at": "2026-12-27T10:14:21.507Z",
   "article_count": 50,
   "top_words": [
     [
@@ -41,6 +41,11 @@
       "holiday",
       4,
       "joy"
+    ],
+    [
+      "leader",
+      3,
+      "trust"
     ],
     [
       "warns",
@@ -253,11 +258,6 @@
       "fear"
     ],
     [
-      "leader",
-      2,
-      "trust"
-    ],
-    [
       "toxic",
       2,
       "disgust"
@@ -301,6 +301,26 @@
       "fear",
       2,
       "anger"
+    ],
+    [
+      "emergency",
+      1,
+      "fear"
+    ],
+    [
+      "violent",
+      1,
+      "anger"
+    ],
+    [
+      "barricades",
+      1,
+      "fear"
+    ],
+    [
+      "police",
+      1,
+      "fear"
     ],
     [
       "bathing",
@@ -356,36 +376,16 @@
       "killing",
       1,
       "anger"
-    ],
-    [
-      "chaos",
-      1,
-      "anger"
-    ],
-    [
-      "nothing",
-      1,
-      "sadness"
-    ],
-    [
-      "escape",
-      1,
-      "fear"
-    ],
-    [
-      "evade",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
     "joy": 38,
-    "trust": 59,
-    "fear": 59,
+    "trust": 60,
+    "fear": 62,
     "surprise": 17,
     "sadness": 11,
     "disgust": 7,
-    "anger": 102,
+    "anger": 103,
     "anticipation": 24
   }
 }
