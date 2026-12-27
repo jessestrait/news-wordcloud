@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T23:37:51.728Z",
+  "generated_at": "2026-12-27T23:52:53.912Z",
   "article_count": 50,
   "top_words": [
     [
@@ -233,11 +233,6 @@
       "fear"
     ],
     [
-      "toxic",
-      2,
-      "disgust"
-    ],
-    [
       "trump",
       2,
       "anger"
@@ -270,6 +265,36 @@
     [
       "raid",
       2,
+      "anger"
+    ],
+    [
+      "newcomer",
+      1,
+      "fear"
+    ],
+    [
+      "victory",
+      1,
+      "joy"
+    ],
+    [
+      "results",
+      1,
+      "anticipation"
+    ],
+    [
+      "professor",
+      1,
+      "trust"
+    ],
+    [
+      "vote",
+      1,
+      "anger"
+    ],
+    [
+      "opposition",
+      1,
       "anger"
     ],
     [
@@ -351,41 +376,16 @@
       "hardship",
       1,
       "sadness"
-    ],
-    [
-      "pain",
-      1,
-      "fear"
-    ],
-    [
-      "seeks",
-      1,
-      "anticipation"
-    ],
-    [
-      "deteriorating",
-      1,
-      "fear"
-    ],
-    [
-      "frustrations",
-      1,
-      "anger"
-    ],
-    [
-      "bathing",
-      1,
-      "joy"
     ]
   ],
   "emotion_totals": {
-    "joy": 38,
+    "joy": 39,
     "trust": 57,
-    "fear": 60,
+    "fear": 61,
     "surprise": 16,
-    "sadness": 12,
-    "disgust": 6,
-    "anger": 95,
-    "anticipation": 26
+    "sadness": 11,
+    "disgust": 3,
+    "anger": 96,
+    "anticipation": 27
   }
 }
