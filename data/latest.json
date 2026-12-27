@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T05:56:55.530Z",
+  "generated_at": "2026-12-27T06:11:57.776Z",
   "article_count": 50,
   "top_words": [
     [
@@ -28,14 +28,14 @@
       "joy"
     ],
     [
-      "president",
-      5,
-      "trust"
-    ],
-    [
       "killed",
       4,
       "fear"
+    ],
+    [
+      "president",
+      4,
+      "trust"
     ],
     [
       "people",
@@ -63,6 +63,11 @@
       "joy"
     ],
     [
+      "soldiers",
+      3,
+      "anger"
+    ],
+    [
       "fight",
       3,
       "anger"
@@ -73,22 +78,12 @@
       "fear"
     ],
     [
-      "iran",
-      3,
-      "anger"
-    ],
-    [
       "government",
       3,
       "fear"
     ],
     [
       "gaza",
-      3,
-      "anger"
-    ],
-    [
-      "trump",
       3,
       "anger"
     ],
@@ -121,6 +116,11 @@
       "justice",
       2,
       "trust"
+    ],
+    [
+      "iran",
+      2,
+      "anger"
     ],
     [
       "anger",
@@ -238,11 +238,6 @@
       "fear"
     ],
     [
-      "soldiers",
-      2,
-      "anger"
-    ],
-    [
       "leader",
       2,
       "trust"
@@ -258,9 +253,9 @@
       "disgust"
     ],
     [
-      "plan",
+      "trump",
       2,
-      "anticipation"
+      "anger"
     ],
     [
       "family",
@@ -295,6 +290,21 @@
     [
       "fear",
       2,
+      "anger"
+    ],
+    [
+      "nothing",
+      1,
+      "sadness"
+    ],
+    [
+      "escape",
+      1,
+      "fear"
+    ],
+    [
+      "evade",
+      1,
       "anger"
     ],
     [
@@ -366,26 +376,16 @@
       "hit",
       1,
       "anger"
-    ],
-    [
-      "shortly",
-      1,
-      "anticipation"
-    ],
-    [
-      "injured",
-      1,
-      "fear"
     ]
   ],
   "emotion_totals": {
     "joy": 40,
-    "trust": 64,
-    "fear": 60,
+    "trust": 63,
+    "fear": 61,
     "surprise": 16,
-    "sadness": 11,
+    "sadness": 12,
     "disgust": 6,
     "anger": 108,
-    "anticipation": 23
+    "anticipation": 22
   }
 }
