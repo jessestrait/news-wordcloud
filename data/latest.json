@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-27T18:19:33.842Z",
+  "generated_at": "2026-12-27T18:34:35.568Z",
   "article_count": 50,
   "top_words": [
     [
       "strike",
-      7,
+      8,
       "anger"
     ],
     [
@@ -28,7 +28,7 @@
       "anger"
     ],
     [
-      "government",
+      "military",
       4,
       "fear"
     ],
@@ -51,6 +51,11 @@
       "leader",
       3,
       "trust"
+    ],
+    [
+      "government",
+      3,
+      "fear"
     ],
     [
       "show",
@@ -76,11 +81,6 @@
       "fight",
       3,
       "anger"
-    ],
-    [
-      "military",
-      3,
-      "fear"
     ],
     [
       "gaza",
@@ -238,6 +238,11 @@
       "anger"
     ],
     [
+      "official",
+      2,
+      "trust"
+    ],
+    [
       "family",
       2,
       "joy"
@@ -263,9 +268,14 @@
       "anger"
     ],
     [
-      "criminal",
-      2,
+      "escalates",
+      1,
       "anger"
+    ],
+    [
+      "store",
+      1,
+      "anticipation"
     ],
     [
       "promises",
@@ -366,26 +376,16 @@
       "heritage",
       1,
       "trust"
-    ],
-    [
-      "reality",
-      1,
-      "surprise"
-    ],
-    [
-      "ousted",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
-    "joy": 39,
+    "joy": 38,
     "trust": 57,
     "fear": 59,
     "surprise": 16,
     "sadness": 12,
     "disgust": 6,
-    "anger": 96,
-    "anticipation": 25
+    "anger": 95,
+    "anticipation": 26
   }
 }
