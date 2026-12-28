@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T12:15:54.023Z",
+  "generated_at": "2026-12-28T12:30:56.377Z",
   "article_count": 50,
   "top_words": [
     [
@@ -13,13 +13,13 @@
       "anger"
     ],
     [
-      "military",
+      "missile",
       7,
       "fear"
     ],
     [
-      "missile",
-      7,
+      "military",
+      6,
       "fear"
     ],
     [
@@ -258,6 +258,16 @@
       "surprise"
     ],
     [
+      "attacked",
+      1,
+      "anger"
+    ],
+    [
+      "happen",
+      1,
+      "anticipation"
+    ],
+    [
       "propaganda",
       1,
       "disgust"
@@ -276,16 +286,6 @@
       "force",
       1,
       "anger"
-    ],
-    [
-      "attacked",
-      1,
-      "anger"
-    ],
-    [
-      "happen",
-      1,
-      "anticipation"
     ],
     [
       "aggressive",
@@ -381,7 +381,7 @@
   "emotion_totals": {
     "joy": 33,
     "trust": 58,
-    "fear": 64,
+    "fear": 63,
     "surprise": 13,
     "sadness": 13,
     "disgust": 3,
