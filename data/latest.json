@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-28T11:00:02.121Z",
+  "generated_at": "2026-12-28T11:15:04.289Z",
   "article_count": 50,
   "top_words": [
     [
       "strike",
-      7,
+      8,
       "anger"
     ],
     [
@@ -36,6 +36,11 @@
       "killed",
       5,
       "fear"
+    ],
+    [
+      "trump",
+      4,
+      "anger"
     ],
     [
       "president",
@@ -88,11 +93,6 @@
       "fear"
     ],
     [
-      "trump",
-      2,
-      "anger"
-    ],
-    [
       "devastating",
       2,
       "anger"
@@ -111,11 +111,6 @@
       "unprecedented",
       2,
       "surprise"
-    ],
-    [
-      "kills",
-      2,
-      "fear"
     ],
     [
       "ousted",
@@ -268,6 +263,31 @@
       "surprise"
     ],
     [
+      "aggressive",
+      1,
+      "anger"
+    ],
+    [
+      "policy",
+      1,
+      "trust"
+    ],
+    [
+      "dare",
+      1,
+      "trust"
+    ],
+    [
+      "defy",
+      1,
+      "anger"
+    ],
+    [
+      "intervention",
+      1,
+      "sadness"
+    ],
+    [
       "launches",
       1,
       "anticipation"
@@ -309,16 +329,6 @@
     ],
     [
       "catastrophe",
-      1,
-      "anger"
-    ],
-    [
-      "avalanches",
-      1,
-      "fear"
-    ],
-    [
-      "disruption",
       1,
       "anger"
     ],
@@ -366,26 +376,16 @@
       "friendly",
       1,
       "joy"
-    ],
-    [
-      "hails",
-      1,
-      "trust"
-    ],
-    [
-      "newcomer",
-      1,
-      "fear"
     ]
   ],
   "emotion_totals": {
     "joy": 33,
-    "trust": 59,
-    "fear": 66,
+    "trust": 61,
+    "fear": 64,
     "surprise": 15,
-    "sadness": 12,
+    "sadness": 13,
     "disgust": 2,
-    "anger": 97,
+    "anger": 101,
     "anticipation": 25
   }
 }
