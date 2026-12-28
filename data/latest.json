@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T17:03:52.691Z",
+  "generated_at": "2026-12-28T17:18:55.471Z",
   "article_count": 50,
   "top_words": [
     [
@@ -13,14 +13,14 @@
       "anger"
     ],
     [
-      "military",
-      6,
-      "fear"
-    ],
-    [
       "trump",
       6,
       "anger"
+    ],
+    [
+      "military",
+      6,
+      "fear"
     ],
     [
       "people",
@@ -38,11 +38,6 @@
       "trust"
     ],
     [
-      "leader",
-      5,
-      "trust"
-    ],
-    [
       "war",
       5,
       "anger"
@@ -51,6 +46,11 @@
       "killed",
       5,
       "fear"
+    ],
+    [
+      "leader",
+      4,
+      "trust"
     ],
     [
       "white",
@@ -78,9 +78,19 @@
       "anger"
     ],
     [
-      "truce",
-      3,
-      "joy"
+      "iran",
+      2,
+      "anger"
+    ],
+    [
+      "law",
+      2,
+      "trust"
+    ],
+    [
+      "obituary",
+      2,
+      "sadness"
     ],
     [
       "world",
@@ -101,16 +111,6 @@
       "ousted",
       2,
       "anger"
-    ],
-    [
-      "iran",
-      2,
-      "anger"
-    ],
-    [
-      "law",
-      2,
-      "trust"
     ],
     [
       "devastating",
@@ -198,6 +198,11 @@
       "joy"
     ],
     [
+      "truces",
+      2,
+      "joy"
+    ],
+    [
       "risk",
       2,
       "fear"
@@ -241,6 +246,36 @@
       "flood",
       2,
       "fear"
+    ],
+    [
+      "propaganda",
+      1,
+      "disgust"
+    ],
+    [
+      "prepare",
+      1,
+      "anticipation"
+    ],
+    [
+      "ground",
+      1,
+      "trust"
+    ],
+    [
+      "force",
+      1,
+      "anger"
+    ],
+    [
+      "holocaust",
+      1,
+      "anger"
+    ],
+    [
+      "child",
+      1,
+      "joy"
     ],
     [
       "attacked",
@@ -333,11 +368,6 @@
       "anger"
     ],
     [
-      "obituary",
-      1,
-      "sadness"
-    ],
-    [
       "dynamic",
       1,
       "surprise"
@@ -346,46 +376,16 @@
       "condemn",
       1,
       "anger"
-    ],
-    [
-      "prevent",
-      1,
-      "fear"
-    ],
-    [
-      "tensions",
-      1,
-      "anger"
-    ],
-    [
-      "denied",
-      1,
-      "sadness"
-    ],
-    [
-      "death",
-      1,
-      "sadness"
-    ],
-    [
-      "sentence",
-      1,
-      "anger"
-    ],
-    [
-      "violence",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
     "joy": 32,
-    "trust": 62,
+    "trust": 61,
     "fear": 59,
     "surprise": 12,
-    "sadness": 16,
+    "sadness": 17,
     "disgust": 4,
-    "anger": 112,
+    "anger": 113,
     "anticipation": 24
   }
 }
