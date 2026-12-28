@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-28T11:45:29.408Z",
+  "generated_at": "2026-12-28T12:00:31.691Z",
   "article_count": 50,
   "top_words": [
+    [
+      "strike",
+      9,
+      "anger"
+    ],
     [
       "military",
       8,
       "fear"
-    ],
-    [
-      "strike",
-      8,
-      "anger"
     ],
     [
       "missile",
@@ -385,7 +385,7 @@
     "surprise": 14,
     "sadness": 13,
     "disgust": 2,
-    "anger": 100,
+    "anger": 101,
     "anticipation": 26
   }
 }
