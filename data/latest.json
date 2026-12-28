@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T09:28:56.262Z",
+  "generated_at": "2026-12-28T09:43:58.750Z",
   "article_count": 50,
   "top_words": [
     [
@@ -48,11 +48,6 @@
       "trust"
     ],
     [
-      "trump",
-      3,
-      "anger"
-    ],
-    [
       "public",
       3,
       "anticipation"
@@ -61,16 +56,6 @@
       "gaza",
       3,
       "anger"
-    ],
-    [
-      "family",
-      3,
-      "joy"
-    ],
-    [
-      "official",
-      3,
-      "trust"
     ],
     [
       "president",
@@ -103,6 +88,16 @@
       "joy"
     ],
     [
+      "kills",
+      2,
+      "fear"
+    ],
+    [
+      "trump",
+      2,
+      "anger"
+    ],
+    [
       "systems",
       2,
       "trust"
@@ -121,6 +116,16 @@
       "chaos",
       2,
       "anger"
+    ],
+    [
+      "family",
+      2,
+      "joy"
+    ],
+    [
+      "official",
+      2,
+      "trust"
     ],
     [
       "killing",
@@ -161,11 +166,6 @@
       "cages",
       2,
       "sadness"
-    ],
-    [
-      "top",
-      2,
-      "trust"
     ],
     [
       "nun",
@@ -256,6 +256,16 @@
       "flood",
       2,
       "fear"
+    ],
+    [
+      "avalanches",
+      1,
+      "fear"
+    ],
+    [
+      "disruption",
+      1,
+      "anger"
     ],
     [
       "launches",
@@ -366,25 +376,15 @@
       "store",
       1,
       "anticipation"
-    ],
-    [
-      "promises",
-      1,
-      "joy"
-    ],
-    [
-      "violent",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
-    "joy": 38,
-    "trust": 62,
-    "fear": 61,
-    "surprise": 16,
+    "joy": 36,
+    "trust": 57,
+    "fear": 63,
+    "surprise": 14,
     "sadness": 13,
-    "disgust": 3,
+    "disgust": 2,
     "anger": 98,
     "anticipation": 26
   }
