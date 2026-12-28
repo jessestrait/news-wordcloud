@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T10:29:57.775Z",
+  "generated_at": "2026-12-28T10:44:59.968Z",
   "article_count": 50,
   "top_words": [
     [
@@ -38,6 +38,11 @@
       "fear"
     ],
     [
+      "president",
+      4,
+      "trust"
+    ],
+    [
       "leader",
       4,
       "trust"
@@ -48,19 +53,14 @@
       "joy"
     ],
     [
-      "public",
+      "rule",
       3,
-      "anticipation"
+      "fear"
     ],
     [
       "gaza",
       3,
       "anger"
-    ],
-    [
-      "president",
-      3,
-      "trust"
     ],
     [
       "show",
@@ -113,6 +113,11 @@
       "trust"
     ],
     [
+      "public",
+      2,
+      "anticipation"
+    ],
+    [
       "ousted",
       2,
       "anger"
@@ -161,11 +166,6 @@
       "hot",
       2,
       "anger"
-    ],
-    [
-      "rules",
-      2,
-      "fear"
     ],
     [
       "attempt",
@@ -266,6 +266,11 @@
       "hope",
       2,
       "surprise"
+    ],
+    [
+      "elect",
+      1,
+      "trust"
     ],
     [
       "choking",
@@ -371,21 +376,16 @@
       "newcomer",
       1,
       "fear"
-    ],
-    [
-      "victory",
-      1,
-      "joy"
     ]
   ],
   "emotion_totals": {
-    "joy": 34,
+    "joy": 33,
     "trust": 59,
-    "fear": 65,
+    "fear": 66,
     "surprise": 15,
-    "sadness": 13,
+    "sadness": 12,
     "disgust": 2,
-    "anger": 99,
-    "anticipation": 26
+    "anger": 97,
+    "anticipation": 25
   }
 }
