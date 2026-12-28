@@ -1,7 +1,12 @@
 {
-  "generated_at": "2026-12-28T11:30:26.641Z",
+  "generated_at": "2026-12-28T11:45:29.408Z",
   "article_count": 50,
   "top_words": [
+    [
+      "military",
+      8,
+      "fear"
+    ],
     [
       "strike",
       8,
@@ -13,13 +18,13 @@
       "fear"
     ],
     [
-      "military",
-      6,
-      "fear"
-    ],
-    [
       "war",
       6,
+      "anger"
+    ],
+    [
+      "trump",
+      5,
       "anger"
     ],
     [
@@ -36,11 +41,6 @@
       "killed",
       5,
       "fear"
-    ],
-    [
-      "trump",
-      4,
-      "anger"
     ],
     [
       "president",
@@ -213,11 +213,6 @@
       "anger"
     ],
     [
-      "general",
-      2,
-      "trust"
-    ],
-    [
       "feelings",
       2,
       "anger"
@@ -238,11 +233,6 @@
       "anticipation"
     ],
     [
-      "break",
-      2,
-      "surprise"
-    ],
-    [
       "shared",
       2,
       "joy"
@@ -261,6 +251,16 @@
       "hope",
       2,
       "surprise"
+    ],
+    [
+      "attacked",
+      1,
+      "anger"
+    ],
+    [
+      "happen",
+      1,
+      "anticipation"
     ],
     [
       "aggressive",
@@ -380,12 +380,12 @@
   ],
   "emotion_totals": {
     "joy": 33,
-    "trust": 61,
-    "fear": 64,
-    "surprise": 15,
+    "trust": 58,
+    "fear": 66,
+    "surprise": 14,
     "sadness": 13,
     "disgust": 2,
-    "anger": 101,
-    "anticipation": 25
+    "anger": 100,
+    "anticipation": 26
   }
 }
