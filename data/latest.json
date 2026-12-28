@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T14:17:09.983Z",
+  "generated_at": "2026-12-28T14:32:12.005Z",
   "article_count": 50,
   "top_words": [
     [
@@ -14,7 +14,7 @@
     ],
     [
       "military",
-      7,
+      6,
       "fear"
     ],
     [
@@ -94,6 +94,11 @@
     ],
     [
       "power",
+      2,
+      "anticipation"
+    ],
+    [
+      "seeks",
       2,
       "anticipation"
     ],
@@ -371,21 +376,16 @@
       "defy",
       1,
       "anger"
-    ],
-    [
-      "intervention",
-      1,
-      "sadness"
     ]
   ],
   "emotion_totals": {
     "joy": 31,
     "trust": 57,
-    "fear": 61,
+    "fear": 60,
     "surprise": 13,
     "sadness": 14,
     "disgust": 2,
     "anger": 110,
-    "anticipation": 24
+    "anticipation": 25
   }
 }
