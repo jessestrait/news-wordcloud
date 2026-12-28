@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T08:58:50.892Z",
+  "generated_at": "2026-12-28T09:13:53.366Z",
   "article_count": 50,
   "top_words": [
     [
@@ -103,14 +103,14 @@
       "joy"
     ],
     [
-      "ousted",
-      2,
-      "anger"
-    ],
-    [
       "systems",
       2,
       "trust"
+    ],
+    [
+      "ousted",
+      2,
+      "anger"
     ],
     [
       "reality",
@@ -258,6 +258,21 @@
       "fear"
     ],
     [
+      "launches",
+      1,
+      "anticipation"
+    ],
+    [
+      "blockade",
+      1,
+      "anger"
+    ],
+    [
+      "devastating",
+      1,
+      "anger"
+    ],
+    [
       "denied",
       1,
       "sadness"
@@ -279,21 +294,6 @@
     ],
     [
       "erupts",
-      1,
-      "anger"
-    ],
-    [
-      "launches",
-      1,
-      "anticipation"
-    ],
-    [
-      "blockade",
-      1,
-      "anger"
-    ],
-    [
-      "devastating",
       1,
       "anger"
     ],
