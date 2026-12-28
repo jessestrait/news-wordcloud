@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T20:36:08.932Z",
+  "generated_at": "2026-12-28T20:51:11.918Z",
   "article_count": 50,
   "top_words": [
     [
@@ -58,6 +58,21 @@
       "trust"
     ],
     [
+      "raid",
+      3,
+      "anger"
+    ],
+    [
+      "show",
+      3,
+      "trust"
+    ],
+    [
+      "world",
+      3,
+      "trust"
+    ],
+    [
       "government",
       3,
       "fear"
@@ -83,27 +98,12 @@
       "anger"
     ],
     [
-      "combat",
-      2,
-      "anger"
-    ],
-    [
-      "raid",
-      2,
-      "anger"
-    ],
-    [
       "force",
       2,
       "anger"
     ],
     [
       "general",
-      2,
-      "trust"
-    ],
-    [
-      "world",
       2,
       "trust"
     ],
@@ -166,11 +166,6 @@
       "killing",
       2,
       "anger"
-    ],
-    [
-      "show",
-      2,
-      "trust"
     ],
     [
       "letter",
@@ -238,9 +233,29 @@
       "anger"
     ],
     [
-      "bombing",
+      "bombs",
       1,
       "anger"
+    ],
+    [
+      "tensions",
+      1,
+      "anger"
+    ],
+    [
+      "conflict",
+      1,
+      "anger"
+    ],
+    [
+      "leaving",
+      1,
+      "sadness"
+    ],
+    [
+      "guess",
+      1,
+      "surprise"
     ],
     [
       "intended",
@@ -361,31 +376,16 @@
       "house",
       1,
       "joy"
-    ],
-    [
-      "finally",
-      1,
-      "disgust"
-    ],
-    [
-      "americans",
-      1,
-      "sadness"
-    ],
-    [
-      "limited",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
     "joy": 25,
-    "trust": 59,
+    "trust": 61,
     "fear": 58,
-    "surprise": 10,
-    "sadness": 17,
+    "surprise": 11,
+    "sadness": 18,
     "disgust": 3,
-    "anger": 122,
+    "anger": 124,
     "anticipation": 22
   }
 }
