@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-28T17:49:21.953Z",
+  "generated_at": "2026-12-28T18:04:24.323Z",
   "article_count": 50,
   "top_words": [
     [
       "strike",
-      11,
+      12,
       "anger"
     ],
     [
       "attack",
-      8,
+      9,
       "anger"
     ],
     [
       "trump",
-      7,
+      8,
       "anger"
     ],
     [
@@ -78,9 +78,9 @@
       "anger"
     ],
     [
-      "anger",
-      3,
-      "anger"
+      "general",
+      2,
+      "trust"
     ],
     [
       "world",
@@ -138,11 +138,6 @@
       "anger"
     ],
     [
-      "family",
-      2,
-      "joy"
-    ],
-    [
       "official",
       2,
       "trust"
@@ -193,6 +188,11 @@
       "joy"
     ],
     [
+      "anger",
+      2,
+      "anger"
+    ],
+    [
       "risk",
       2,
       "fear"
@@ -223,19 +223,19 @@
       "anger"
     ],
     [
-      "homes",
-      2,
-      "joy"
+      "america",
+      1,
+      "sadness"
     ],
     [
-      "hope",
-      2,
-      "surprise"
+      "denouncing",
+      1,
+      "anger"
     ],
     [
-      "flood",
-      2,
-      "fear"
+      "aggression",
+      1,
+      "anger"
     ],
     [
       "condemn",
@@ -379,13 +379,13 @@
     ]
   ],
   "emotion_totals": {
-    "joy": 32,
+    "joy": 27,
     "trust": 60,
-    "fear": 60,
-    "surprise": 13,
-    "sadness": 17,
+    "fear": 59,
+    "surprise": 12,
+    "sadness": 18,
     "disgust": 3,
-    "anger": 112,
+    "anger": 114,
     "anticipation": 21
   }
 }
