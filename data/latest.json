@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-28T18:50:10.374Z",
+  "generated_at": "2026-12-28T19:05:12.803Z",
   "article_count": 50,
   "top_words": [
     [
       "strike",
-      12,
+      11,
       "anger"
     ],
     [
       "attack",
-      9,
+      10,
       "anger"
     ],
     [
@@ -61,6 +61,11 @@
       "government",
       3,
       "fear"
+    ],
+    [
+      "anger",
+      3,
+      "anger"
     ],
     [
       "white",
@@ -186,11 +191,6 @@
       "truces",
       2,
       "joy"
-    ],
-    [
-      "anger",
-      2,
-      "anger"
     ],
     [
       "risk",
@@ -385,7 +385,7 @@
     "surprise": 12,
     "sadness": 18,
     "disgust": 3,
-    "anger": 114,
+    "anger": 115,
     "anticipation": 21
   }
 }
