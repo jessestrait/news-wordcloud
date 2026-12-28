@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-28T13:46:45.920Z",
+  "generated_at": "2026-12-28T14:01:48.128Z",
   "article_count": 50,
   "top_words": [
     [
       "strike",
-      9,
+      10,
       "anger"
     ],
     [
@@ -13,19 +13,24 @@
       "anger"
     ],
     [
-      "missile",
-      7,
-      "fear"
-    ],
-    [
       "military",
-      6,
+      7,
       "fear"
     ],
     [
       "war",
       6,
       "anger"
+    ],
+    [
+      "missile",
+      6,
+      "fear"
+    ],
+    [
+      "president",
+      5,
+      "trust"
     ],
     [
       "trump",
@@ -48,14 +53,14 @@
       "trust"
     ],
     [
-      "president",
-      4,
-      "trust"
-    ],
-    [
       "truce",
       4,
       "joy"
+    ],
+    [
+      "power",
+      3,
+      "anticipation"
     ],
     [
       "rule",
@@ -81,6 +86,11 @@
       "flood",
       3,
       "fear"
+    ],
+    [
+      "world",
+      2,
+      "trust"
     ],
     [
       "ousted",
@@ -163,11 +173,6 @@
       "anticipation"
     ],
     [
-      "power",
-      2,
-      "anticipation"
-    ],
-    [
       "hot",
       2,
       "anger"
@@ -233,11 +238,6 @@
       "anger"
     ],
     [
-      "happened",
-      2,
-      "anticipation"
-    ],
-    [
       "shared",
       2,
       "joy"
@@ -256,6 +256,21 @@
       "hope",
       2,
       "surprise"
+    ],
+    [
+      "condemn",
+      1,
+      "anger"
+    ],
+    [
+      "prevent",
+      1,
+      "fear"
+    ],
+    [
+      "tensions",
+      1,
+      "anger"
     ],
     [
       "denied",
@@ -361,31 +376,16 @@
       "launches",
       1,
       "anticipation"
-    ],
-    [
-      "blockade",
-      1,
-      "anger"
-    ],
-    [
-      "elect",
-      1,
-      "trust"
-    ],
-    [
-      "choking",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
     "joy": 33,
-    "trust": 56,
+    "trust": 58,
     "fear": 62,
     "surprise": 13,
     "sadness": 14,
     "disgust": 2,
-    "anger": 105,
+    "anger": 107,
     "anticipation": 26
   }
 }
