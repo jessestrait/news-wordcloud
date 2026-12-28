@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T19:20:15.348Z",
+  "generated_at": "2026-12-28T19:35:17.738Z",
   "article_count": 50,
   "top_words": [
     [
@@ -223,6 +223,41 @@
       "anger"
     ],
     [
+      "threat",
+      1,
+      "anger"
+    ],
+    [
+      "everyone",
+      1,
+      "trust"
+    ],
+    [
+      "convinced",
+      1,
+      "trust"
+    ],
+    [
+      "suggest",
+      1,
+      "trust"
+    ],
+    [
+      "imminent",
+      1,
+      "fear"
+    ],
+    [
+      "danger",
+      1,
+      "fear"
+    ],
+    [
+      "argument",
+      1,
+      "anger"
+    ],
+    [
       "america",
       1,
       "sadness"
@@ -314,41 +349,6 @@
     ],
     [
       "bombed",
-      1,
-      "anger"
-    ],
-    [
-      "threat",
-      1,
-      "anger"
-    ],
-    [
-      "everyone",
-      1,
-      "trust"
-    ],
-    [
-      "convinced",
-      1,
-      "trust"
-    ],
-    [
-      "suggest",
-      1,
-      "trust"
-    ],
-    [
-      "imminent",
-      1,
-      "fear"
-    ],
-    [
-      "danger",
-      1,
-      "fear"
-    ],
-    [
-      "argument",
       1,
       "anger"
     ],
