@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T17:34:19.391Z",
+  "generated_at": "2026-12-28T17:49:21.953Z",
   "article_count": 50,
   "top_words": [
     [
@@ -9,12 +9,12 @@
     ],
     [
       "attack",
-      9,
+      8,
       "anger"
     ],
     [
       "trump",
-      6,
+      7,
       "anger"
     ],
     [
@@ -48,19 +48,24 @@
       "fear"
     ],
     [
+      "rule",
+      4,
+      "fear"
+    ],
+    [
       "leader",
       4,
       "trust"
     ],
     [
+      "government",
+      3,
+      "fear"
+    ],
+    [
       "white",
       3,
       "joy"
-    ],
-    [
-      "rule",
-      3,
-      "fear"
     ],
     [
       "warns",
@@ -78,6 +83,11 @@
       "anger"
     ],
     [
+      "world",
+      2,
+      "trust"
+    ],
+    [
       "iran",
       2,
       "anger"
@@ -91,21 +101,6 @@
       "obituary",
       2,
       "sadness"
-    ],
-    [
-      "world",
-      2,
-      "trust"
-    ],
-    [
-      "power",
-      2,
-      "anticipation"
-    ],
-    [
-      "seeks",
-      2,
-      "anticipation"
     ],
     [
       "ousted",
@@ -156,11 +151,6 @@
       "killing",
       2,
       "anger"
-    ],
-    [
-      "government",
-      2,
-      "fear"
     ],
     [
       "show",
@@ -246,6 +236,16 @@
       "flood",
       2,
       "fear"
+    ],
+    [
+      "condemn",
+      1,
+      "anger"
+    ],
+    [
+      "topple",
+      1,
+      "surprise"
     ],
     [
       "force",
@@ -358,34 +358,34 @@
       "surprise"
     ],
     [
-      "condemn",
-      1,
-      "anger"
-    ],
-    [
-      "prevent",
-      1,
-      "fear"
-    ],
-    [
-      "tensions",
-      1,
-      "anger"
-    ],
-    [
       "denied",
       1,
       "sadness"
+    ],
+    [
+      "death",
+      1,
+      "sadness"
+    ],
+    [
+      "sentence",
+      1,
+      "anger"
+    ],
+    [
+      "violence",
+      1,
+      "anger"
     ]
   ],
   "emotion_totals": {
     "joy": 32,
     "trust": 60,
-    "fear": 59,
-    "surprise": 12,
+    "fear": 60,
+    "surprise": 13,
     "sadness": 17,
     "disgust": 3,
-    "anger": 113,
-    "anticipation": 23
+    "anger": 112,
+    "anticipation": 21
   }
 }
