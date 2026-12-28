@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T16:48:50.063Z",
+  "generated_at": "2026-12-28T17:03:52.691Z",
   "article_count": 50,
   "top_words": [
     [
@@ -13,11 +13,6 @@
       "anger"
     ],
     [
-      "people",
-      6,
-      "trust"
-    ],
-    [
       "military",
       6,
       "fear"
@@ -26,6 +21,11 @@
       "trump",
       6,
       "anger"
+    ],
+    [
+      "people",
+      6,
+      "trust"
     ],
     [
       "missile",
@@ -243,6 +243,16 @@
       "fear"
     ],
     [
+      "attacked",
+      1,
+      "anger"
+    ],
+    [
+      "happen",
+      1,
+      "anticipation"
+    ],
+    [
       "gang",
       1,
       "anger"
@@ -364,16 +374,6 @@
     ],
     [
       "violence",
-      1,
-      "anger"
-    ],
-    [
-      "erupts",
-      1,
-      "anger"
-    ],
-    [
-      "court",
       1,
       "anger"
     ]
