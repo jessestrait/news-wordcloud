@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T22:07:09.827Z",
+  "generated_at": "2026-12-28T22:22:12.476Z",
   "article_count": 50,
   "top_words": [
     [
@@ -14,8 +14,13 @@
     ],
     [
       "trump",
-      9,
+      8,
       "anger"
+    ],
+    [
+      "missile",
+      7,
+      "fear"
     ],
     [
       "military",
@@ -26,11 +31,6 @@
       "people",
       6,
       "trust"
-    ],
-    [
-      "missile",
-      6,
-      "fear"
     ],
     [
       "president",
@@ -90,11 +90,6 @@
     [
       "fight",
       3,
-      "anger"
-    ],
-    [
-      "blockade",
-      2,
       "anger"
     ],
     [
@@ -243,21 +238,6 @@
       "surprise"
     ],
     [
-      "bombs",
-      1,
-      "anger"
-    ],
-    [
-      "tensions",
-      1,
-      "anger"
-    ],
-    [
-      "conflict",
-      1,
-      "anger"
-    ],
-    [
       "leaving",
       1,
       "sadness"
@@ -376,16 +356,36 @@
       "house",
       1,
       "joy"
+    ],
+    [
+      "finally",
+      1,
+      "disgust"
+    ],
+    [
+      "americans",
+      1,
+      "sadness"
+    ],
+    [
+      "limited",
+      1,
+      "anger"
+    ],
+    [
+      "bombed",
+      1,
+      "anger"
     ]
   ],
   "emotion_totals": {
     "joy": 25,
     "trust": 61,
-    "fear": 58,
+    "fear": 59,
     "surprise": 11,
     "sadness": 18,
     "disgust": 3,
-    "anger": 124,
+    "anger": 119,
     "anticipation": 22
   }
 }
