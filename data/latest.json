@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T07:42:57.604Z",
+  "generated_at": "2026-12-28T07:57:59.512Z",
   "article_count": 50,
   "top_words": [
     [
@@ -8,14 +8,14 @@
       "anger"
     ],
     [
-      "missile",
-      8,
-      "fear"
-    ],
-    [
       "war",
       7,
       "anger"
+    ],
+    [
+      "missile",
+      7,
+      "fear"
     ],
     [
       "military",
@@ -24,18 +24,8 @@
     ],
     [
       "attack",
-      6,
-      "anger"
-    ],
-    [
-      "truce",
-      6,
-      "joy"
-    ],
-    [
-      "people",
       5,
-      "trust"
+      "anger"
     ],
     [
       "killed",
@@ -43,9 +33,24 @@
       "fear"
     ],
     [
-      "holiday",
-      4,
+      "truce",
+      5,
       "joy"
+    ],
+    [
+      "people",
+      4,
+      "trust"
+    ],
+    [
+      "trump",
+      3,
+      "anger"
+    ],
+    [
+      "public",
+      3,
+      "anticipation"
     ],
     [
       "gaza",
@@ -98,6 +103,16 @@
       "anger"
     ],
     [
+      "holiday",
+      3,
+      "joy"
+    ],
+    [
+      "systems",
+      2,
+      "trust"
+    ],
+    [
       "reality",
       2,
       "surprise"
@@ -131,11 +146,6 @@
       "rules",
       2,
       "fear"
-    ],
-    [
-      "public",
-      2,
-      "anticipation"
     ],
     [
       "attempt",
@@ -243,14 +253,19 @@
       "fear"
     ],
     [
-      "trump",
-      2,
+      "launches",
+      1,
+      "anticipation"
+    ],
+    [
+      "blockade",
+      1,
       "anger"
     ],
     [
-      "kill",
-      2,
-      "fear"
+      "devastating",
+      1,
+      "anger"
     ],
     [
       "daily",
@@ -361,31 +376,16 @@
       "crime",
       1,
       "anger"
-    ],
-    [
-      "nation",
-      1,
-      "trust"
-    ],
-    [
-      "fact",
-      1,
-      "trust"
-    ],
-    [
-      "ambassador",
-      1,
-      "trust"
     ]
   ],
   "emotion_totals": {
-    "joy": 40,
+    "joy": 38,
     "trust": 61,
-    "fear": 63,
+    "fear": 61,
     "surprise": 16,
     "sadness": 11,
     "disgust": 3,
-    "anger": 92,
-    "anticipation": 26
+    "anger": 94,
+    "anticipation": 27
   }
 }
