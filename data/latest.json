@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T21:06:37.904Z",
+  "generated_at": "2026-12-28T21:21:40.251Z",
   "article_count": 50,
   "top_words": [
     [
@@ -58,16 +58,6 @@
       "trust"
     ],
     [
-      "raid",
-      3,
-      "anger"
-    ],
-    [
-      "show",
-      3,
-      "trust"
-    ],
-    [
       "world",
       3,
       "trust"
@@ -76,6 +66,16 @@
       "government",
       3,
       "fear"
+    ],
+    [
+      "raid",
+      3,
+      "anger"
+    ],
+    [
+      "show",
+      3,
+      "trust"
     ],
     [
       "anger",
@@ -233,6 +233,16 @@
       "anger"
     ],
     [
+      "condemn",
+      1,
+      "anger"
+    ],
+    [
+      "topple",
+      1,
+      "surprise"
+    ],
+    [
       "bombs",
       1,
       "anger"
@@ -316,16 +326,6 @@
       "aggression",
       1,
       "anger"
-    ],
-    [
-      "condemn",
-      1,
-      "anger"
-    ],
-    [
-      "topple",
-      1,
-      "surprise"
     ],
     [
       "holocaust",
