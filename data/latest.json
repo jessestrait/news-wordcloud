@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T04:56:14.855Z",
+  "generated_at": "2026-12-28T05:11:17.072Z",
   "article_count": 50,
   "top_words": [
     [
@@ -48,6 +48,16 @@
       "joy"
     ],
     [
+      "family",
+      3,
+      "joy"
+    ],
+    [
+      "official",
+      3,
+      "trust"
+    ],
+    [
       "president",
       3,
       "trust"
@@ -83,14 +93,9 @@
       "anger"
     ],
     [
-      "rule",
-      3,
-      "fear"
-    ],
-    [
-      "home",
-      3,
-      "joy"
+      "chaos",
+      2,
+      "anger"
     ],
     [
       "killing",
@@ -111,6 +116,11 @@
       "hot",
       2,
       "anger"
+    ],
+    [
+      "rules",
+      2,
+      "fear"
     ],
     [
       "public",
@@ -188,11 +198,6 @@
       "surprise"
     ],
     [
-      "wealthy",
-      2,
-      "anticipation"
-    ],
-    [
       "bear",
       2,
       "anger"
@@ -218,6 +223,11 @@
       "joy"
     ],
     [
+      "homes",
+      2,
+      "joy"
+    ],
+    [
       "hope",
       2,
       "surprise"
@@ -233,29 +243,14 @@
       "anger"
     ],
     [
-      "official",
-      2,
-      "trust"
-    ],
-    [
-      "family",
-      2,
-      "joy"
-    ],
-    [
       "kill",
       2,
       "fear"
     ],
     [
-      "court",
-      2,
-      "anger"
-    ],
-    [
-      "raid",
-      2,
-      "anger"
+      "friendly",
+      1,
+      "joy"
     ],
     [
       "hails",
@@ -376,16 +371,21 @@
       "hardship",
       1,
       "sadness"
+    ],
+    [
+      "pain",
+      1,
+      "fear"
     ]
   ],
   "emotion_totals": {
-    "joy": 38,
-    "trust": 60,
-    "fear": 63,
+    "joy": 39,
+    "trust": 61,
+    "fear": 62,
     "surprise": 16,
     "sadness": 11,
     "disgust": 3,
-    "anger": 96,
-    "anticipation": 26
+    "anger": 91,
+    "anticipation": 25
   }
 }
