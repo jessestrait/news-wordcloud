@@ -1,14 +1,9 @@
 {
-  "generated_at": "2026-12-28T09:44:30.454Z",
+  "generated_at": "2026-12-28T09:59:32.958Z",
   "article_count": 50,
   "top_words": [
     [
       "strike",
-      8,
-      "anger"
-    ],
-    [
-      "war",
       7,
       "anger"
     ],
@@ -23,6 +18,16 @@
       "fear"
     ],
     [
+      "war",
+      6,
+      "anger"
+    ],
+    [
+      "people",
+      5,
+      "trust"
+    ],
+    [
       "attack",
       5,
       "anger"
@@ -33,19 +38,14 @@
       "fear"
     ],
     [
-      "truce",
-      5,
-      "joy"
-    ],
-    [
       "leader",
       4,
       "trust"
     ],
     [
-      "people",
+      "truce",
       4,
-      "trust"
+      "joy"
     ],
     [
       "public",
@@ -83,9 +83,19 @@
       "anger"
     ],
     [
-      "holiday",
+      "flood",
       3,
-      "joy"
+      "fear"
+    ],
+    [
+      "devastating",
+      2,
+      "anger"
+    ],
+    [
+      "unprecedented",
+      2,
+      "surprise"
     ],
     [
       "kills",
@@ -178,6 +188,11 @@
       "trust"
     ],
     [
+      "holiday",
+      2,
+      "joy"
+    ],
+    [
       "anger",
       2,
       "anger"
@@ -253,9 +268,34 @@
       "surprise"
     ],
     [
-      "flood",
-      2,
+      "choking",
+      1,
+      "anger"
+    ],
+    [
+      "fires",
+      1,
       "fear"
+    ],
+    [
+      "deadly",
+      1,
+      "anger"
+    ],
+    [
+      "world",
+      1,
+      "trust"
+    ],
+    [
+      "fatal",
+      1,
+      "anger"
+    ],
+    [
+      "catastrophe",
+      1,
+      "anger"
     ],
     [
       "avalanches",
@@ -274,11 +314,6 @@
     ],
     [
       "blockade",
-      1,
-      "anger"
-    ],
-    [
-      "devastating",
       1,
       "anger"
     ],
@@ -341,51 +376,16 @@
       "victory",
       1,
       "joy"
-    ],
-    [
-      "professor",
-      1,
-      "trust"
-    ],
-    [
-      "vote",
-      1,
-      "anger"
-    ],
-    [
-      "polling",
-      1,
-      "trust"
-    ],
-    [
-      "counted",
-      1,
-      "trust"
-    ],
-    [
-      "opposition",
-      1,
-      "anger"
-    ],
-    [
-      "escalates",
-      1,
-      "anger"
-    ],
-    [
-      "store",
-      1,
-      "anticipation"
     ]
   ],
   "emotion_totals": {
-    "joy": 36,
-    "trust": 57,
-    "fear": 63,
-    "surprise": 14,
+    "joy": 34,
+    "trust": 59,
+    "fear": 65,
+    "surprise": 15,
     "sadness": 13,
     "disgust": 2,
-    "anger": 98,
+    "anger": 99,
     "anticipation": 26
   }
 }
