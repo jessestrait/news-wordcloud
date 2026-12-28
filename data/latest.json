@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-28T15:32:41.076Z",
+  "generated_at": "2026-12-28T15:47:43.518Z",
   "article_count": 50,
   "top_words": [
+    [
+      "attack",
+      10,
+      "anger"
+    ],
     [
       "strike",
       10,
       "anger"
     ],
     [
-      "attack",
-      9,
-      "anger"
+      "military",
+      6,
+      "fear"
     ],
     [
       "trump",
-      6,
-      "anger"
-    ],
-    [
-      "war",
       6,
       "anger"
     ],
@@ -33,14 +33,14 @@
       "trust"
     ],
     [
-      "military",
-      5,
-      "fear"
-    ],
-    [
       "people",
       5,
       "trust"
+    ],
+    [
+      "war",
+      5,
+      "anger"
     ],
     [
       "killed",
@@ -53,11 +53,6 @@
       "trust"
     ],
     [
-      "truce",
-      4,
-      "joy"
-    ],
-    [
       "rule",
       3,
       "fear"
@@ -68,14 +63,19 @@
       "fear"
     ],
     [
-      "soldiers",
+      "fight",
       3,
       "anger"
     ],
     [
-      "fight",
+      "anger",
       3,
       "anger"
+    ],
+    [
+      "truce",
+      3,
+      "joy"
     ],
     [
       "condemn",
@@ -198,11 +198,6 @@
       "joy"
     ],
     [
-      "anger",
-      2,
-      "anger"
-    ],
-    [
       "risk",
       2,
       "fear"
@@ -251,6 +246,31 @@
       "flood",
       2,
       "fear"
+    ],
+    [
+      "finally",
+      1,
+      "disgust"
+    ],
+    [
+      "americans",
+      1,
+      "sadness"
+    ],
+    [
+      "limited",
+      1,
+      "anger"
+    ],
+    [
+      "build",
+      1,
+      "anticipation"
+    ],
+    [
+      "bombed",
+      1,
+      "anger"
     ],
     [
       "threat",
@@ -356,36 +376,16 @@
       "detention",
       1,
       "sadness"
-    ],
-    [
-      "peace",
-      1,
-      "joy"
-    ],
-    [
-      "jail",
-      1,
-      "fear"
-    ],
-    [
-      "attacked",
-      1,
-      "anger"
-    ],
-    [
-      "happen",
-      1,
-      "anticipation"
     ]
   ],
   "emotion_totals": {
-    "joy": 31,
+    "joy": 30,
     "trust": 59,
     "fear": 59,
     "surprise": 12,
-    "sadness": 15,
-    "disgust": 2,
-    "anger": 112,
-    "anticipation": 25
+    "sadness": 16,
+    "disgust": 3,
+    "anger": 113,
+    "anticipation": 26
   }
 }
