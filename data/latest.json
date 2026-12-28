@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T04:10:39.049Z",
+  "generated_at": "2026-12-28T04:25:41.700Z",
   "article_count": 50,
   "top_words": [
     [
@@ -273,11 +273,6 @@
       "joy"
     ],
     [
-      "results",
-      1,
-      "anticipation"
-    ],
-    [
       "professor",
       1,
       "trust"
@@ -286,6 +281,16 @@
       "vote",
       1,
       "anger"
+    ],
+    [
+      "polling",
+      1,
+      "trust"
+    ],
+    [
+      "counted",
+      1,
+      "trust"
     ],
     [
       "opposition",
@@ -371,21 +376,16 @@
       "hardship",
       1,
       "sadness"
-    ],
-    [
-      "pain",
-      1,
-      "fear"
     ]
   ],
   "emotion_totals": {
     "joy": 38,
-    "trust": 58,
+    "trust": 60,
     "fear": 63,
     "surprise": 16,
     "sadness": 11,
     "disgust": 3,
     "anger": 96,
-    "anticipation": 27
+    "anticipation": 26
   }
 }
