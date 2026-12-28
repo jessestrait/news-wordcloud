@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T14:01:48.128Z",
+  "generated_at": "2026-12-28T14:16:50.426Z",
   "article_count": 50,
   "top_words": [
     [
@@ -9,7 +9,7 @@
     ],
     [
       "attack",
-      7,
+      8,
       "anger"
     ],
     [
@@ -58,11 +58,6 @@
       "joy"
     ],
     [
-      "power",
-      3,
-      "anticipation"
-    ],
-    [
       "rule",
       3,
       "fear"
@@ -88,9 +83,19 @@
       "fear"
     ],
     [
+      "condemn",
+      2,
+      "anger"
+    ],
+    [
       "world",
       2,
       "trust"
+    ],
+    [
+      "power",
+      2,
+      "anticipation"
     ],
     [
       "ousted",
@@ -193,11 +198,6 @@
       "trust"
     ],
     [
-      "justice",
-      2,
-      "trust"
-    ],
-    [
       "holiday",
       2,
       "joy"
@@ -238,11 +238,6 @@
       "anger"
     ],
     [
-      "shared",
-      2,
-      "joy"
-    ],
-    [
       "white",
       2,
       "joy"
@@ -258,9 +253,19 @@
       "surprise"
     ],
     [
-      "condemn",
+      "dismay",
       1,
       "anger"
+    ],
+    [
+      "launched",
+      1,
+      "anticipation"
+    ],
+    [
+      "authorization",
+      1,
+      "trust"
     ],
     [
       "prevent",
@@ -371,21 +376,16 @@
       "intervention",
       1,
       "sadness"
-    ],
-    [
-      "launches",
-      1,
-      "anticipation"
     ]
   ],
   "emotion_totals": {
-    "joy": 33,
-    "trust": 58,
-    "fear": 62,
+    "joy": 31,
+    "trust": 57,
+    "fear": 61,
     "surprise": 13,
     "sadness": 14,
     "disgust": 2,
-    "anger": 107,
-    "anticipation": 26
+    "anger": 110,
+    "anticipation": 24
   }
 }
