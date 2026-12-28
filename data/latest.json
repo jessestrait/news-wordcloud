@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T15:02:36.409Z",
+  "generated_at": "2026-12-28T15:17:38.702Z",
   "article_count": 50,
   "top_words": [
     [
@@ -9,13 +9,13 @@
     ],
     [
       "attack",
-      8,
+      9,
       "anger"
     ],
     [
-      "military",
+      "trump",
       6,
-      "fear"
+      "anger"
     ],
     [
       "war",
@@ -33,9 +33,9 @@
       "trust"
     ],
     [
-      "trump",
+      "military",
       5,
-      "anger"
+      "fear"
     ],
     [
       "people",
@@ -76,11 +76,6 @@
       "fight",
       3,
       "anger"
-    ],
-    [
-      "flood",
-      3,
-      "fear"
     ],
     [
       "condemn",
@@ -131,11 +126,6 @@
       "public",
       2,
       "anticipation"
-    ],
-    [
-      "unprecedented",
-      2,
-      "surprise"
     ],
     [
       "reality",
@@ -258,6 +248,56 @@
       "surprise"
     ],
     [
+      "flood",
+      2,
+      "fear"
+    ],
+    [
+      "threat",
+      1,
+      "anger"
+    ],
+    [
+      "everyone",
+      1,
+      "trust"
+    ],
+    [
+      "convinced",
+      1,
+      "trust"
+    ],
+    [
+      "suggest",
+      1,
+      "trust"
+    ],
+    [
+      "imminent",
+      1,
+      "fear"
+    ],
+    [
+      "danger",
+      1,
+      "fear"
+    ],
+    [
+      "argument",
+      1,
+      "anger"
+    ],
+    [
+      "obituary",
+      1,
+      "sadness"
+    ],
+    [
+      "dynamic",
+      1,
+      "surprise"
+    ],
+    [
       "dismay",
       1,
       "anger"
@@ -336,56 +376,16 @@
       "happen",
       1,
       "anticipation"
-    ],
-    [
-      "propaganda",
-      1,
-      "disgust"
-    ],
-    [
-      "prepare",
-      1,
-      "anticipation"
-    ],
-    [
-      "ground",
-      1,
-      "trust"
-    ],
-    [
-      "force",
-      1,
-      "anger"
-    ],
-    [
-      "aggressive",
-      1,
-      "anger"
-    ],
-    [
-      "policy",
-      1,
-      "trust"
-    ],
-    [
-      "dare",
-      1,
-      "trust"
-    ],
-    [
-      "defy",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
     "joy": 31,
-    "trust": 57,
-    "fear": 60,
-    "surprise": 13,
-    "sadness": 14,
+    "trust": 59,
+    "fear": 59,
+    "surprise": 12,
+    "sadness": 15,
     "disgust": 2,
-    "anger": 110,
+    "anger": 112,
     "anticipation": 25
   }
 }
