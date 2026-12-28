@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T08:13:23.214Z",
+  "generated_at": "2026-12-28T08:28:25.203Z",
   "article_count": 50,
   "top_words": [
     [
@@ -38,6 +38,11 @@
       "joy"
     ],
     [
+      "leader",
+      4,
+      "trust"
+    ],
+    [
       "people",
       4,
       "trust"
@@ -73,19 +78,9 @@
       "trust"
     ],
     [
-      "leader",
-      3,
-      "trust"
-    ],
-    [
       "show",
       3,
       "trust"
-    ],
-    [
-      "letter",
-      3,
-      "anticipation"
     ],
     [
       "warns",
@@ -106,6 +101,11 @@
       "holiday",
       3,
       "joy"
+    ],
+    [
+      "ousted",
+      2,
+      "anger"
     ],
     [
       "systems",
@@ -131,6 +131,11 @@
       "government",
       2,
       "fear"
+    ],
+    [
+      "letter",
+      2,
+      "anticipation"
     ],
     [
       "power",
@@ -253,6 +258,31 @@
       "fear"
     ],
     [
+      "denied",
+      1,
+      "sadness"
+    ],
+    [
+      "death",
+      1,
+      "sadness"
+    ],
+    [
+      "sentence",
+      1,
+      "anger"
+    ],
+    [
+      "violence",
+      1,
+      "anger"
+    ],
+    [
+      "erupts",
+      1,
+      "anger"
+    ],
+    [
       "launches",
       1,
       "anticipation"
@@ -346,46 +376,16 @@
       "violent",
       1,
       "anger"
-    ],
-    [
-      "supporters",
-      1,
-      "joy"
-    ],
-    [
-      "clashed",
-      1,
-      "anger"
-    ],
-    [
-      "police",
-      1,
-      "fear"
-    ],
-    [
-      "falls",
-      1,
-      "sadness"
-    ],
-    [
-      "die",
-      1,
-      "fear"
-    ],
-    [
-      "crime",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
     "joy": 38,
-    "trust": 61,
+    "trust": 62,
     "fear": 61,
     "surprise": 16,
-    "sadness": 11,
+    "sadness": 13,
     "disgust": 3,
-    "anger": 94,
-    "anticipation": 27
+    "anger": 98,
+    "anticipation": 26
   }
 }
