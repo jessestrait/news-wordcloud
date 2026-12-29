@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-29T00:53:56.034Z",
+  "generated_at": "2026-12-29T01:08:58.335Z",
   "article_count": 50,
   "top_words": [
     [
       "strike",
-      11,
+      12,
       "anger"
     ],
     [
@@ -13,14 +13,24 @@
       "anger"
     ],
     [
+      "missile",
+      9,
+      "fear"
+    ],
+    [
       "trump",
       8,
       "anger"
     ],
     [
-      "missile",
-      7,
-      "fear"
+      "war",
+      6,
+      "anger"
+    ],
+    [
+      "president",
+      6,
+      "trust"
     ],
     [
       "military",
@@ -29,18 +39,8 @@
     ],
     [
       "people",
-      6,
-      "trust"
-    ],
-    [
-      "president",
       5,
       "trust"
-    ],
-    [
-      "war",
-      5,
-      "anger"
     ],
     [
       "killed",
@@ -228,6 +228,26 @@
       "anger"
     ],
     [
+      "unintentional",
+      1,
+      "surprise"
+    ],
+    [
+      "incident",
+      1,
+      "surprise"
+    ],
+    [
+      "crossed",
+      1,
+      "anger"
+    ],
+    [
+      "anti",
+      1,
+      "anger"
+    ],
+    [
       "condemn",
       1,
       "anger"
@@ -356,36 +376,16 @@
       "house",
       1,
       "joy"
-    ],
-    [
-      "finally",
-      1,
-      "disgust"
-    ],
-    [
-      "americans",
-      1,
-      "sadness"
-    ],
-    [
-      "limited",
-      1,
-      "anger"
-    ],
-    [
-      "bombed",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
     "joy": 25,
-    "trust": 61,
-    "fear": 59,
-    "surprise": 11,
+    "trust": 59,
+    "fear": 61,
+    "surprise": 13,
     "sadness": 18,
     "disgust": 3,
-    "anger": 119,
+    "anger": 123,
     "anticipation": 22
   }
 }
