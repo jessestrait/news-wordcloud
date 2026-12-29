@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T21:21:51.277Z",
+  "generated_at": "2026-12-29T21:36:53.492Z",
   "article_count": 50,
   "top_words": [
     [
@@ -38,14 +38,14 @@
       "trust"
     ],
     [
-      "killed",
-      5,
-      "fear"
-    ],
-    [
       "law",
       5,
       "trust"
+    ],
+    [
+      "killed",
+      5,
+      "fear"
     ],
     [
       "world",
@@ -68,14 +68,14 @@
       "fear"
     ],
     [
-      "power",
-      3,
-      "anticipation"
-    ],
-    [
       "force",
       3,
       "anger"
+    ],
+    [
+      "power",
+      3,
+      "anticipation"
     ],
     [
       "threat",
@@ -93,21 +93,6 @@
       "fear"
     ],
     [
-      "gaza",
-      2,
-      "anger"
-    ],
-    [
-      "victim",
-      2,
-      "anger"
-    ],
-    [
-      "death",
-      2,
-      "sadness"
-    ],
-    [
       "council",
       2,
       "trust"
@@ -121,6 +106,21 @@
       "violation",
       2,
       "anger"
+    ],
+    [
+      "gaza",
+      2,
+      "anger"
+    ],
+    [
+      "victim",
+      2,
+      "anger"
+    ],
+    [
+      "death",
+      2,
+      "sadness"
     ],
     [
       "condemn",
@@ -253,16 +253,6 @@
       "trust"
     ],
     [
-      "rising",
-      1,
-      "joy"
-    ],
-    [
-      "shootings",
-      1,
-      "anger"
-    ],
-    [
       "trade",
       1,
       "trust"
@@ -279,6 +269,16 @@
     ],
     [
       "condemned",
+      1,
+      "anger"
+    ],
+    [
+      "rising",
+      1,
+      "joy"
+    ],
+    [
+      "shootings",
       1,
       "anger"
     ],
