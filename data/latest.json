@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T08:58:40.403Z",
+  "generated_at": "2026-12-29T09:13:42.653Z",
   "article_count": 50,
   "top_words": [
     [
@@ -24,7 +24,7 @@
     ],
     [
       "military",
-      7,
+      8,
       "fear"
     ],
     [
@@ -35,6 +35,11 @@
     [
       "leader",
       6,
+      "trust"
+    ],
+    [
+      "people",
+      5,
       "trust"
     ],
     [
@@ -56,11 +61,6 @@
       "rule",
       4,
       "fear"
-    ],
-    [
-      "people",
-      4,
-      "trust"
     ],
     [
       "law",
@@ -86,6 +86,11 @@
       "anger",
       3,
       "anger"
+    ],
+    [
+      "family",
+      2,
+      "joy"
     ],
     [
       "violence",
@@ -168,11 +173,6 @@
       "anger"
     ],
     [
-      "letter",
-      2,
-      "anticipation"
-    ],
-    [
       "hot",
       2,
       "anger"
@@ -218,9 +218,9 @@
       "fear"
     ],
     [
-      "feelings",
-      2,
-      "anger"
+      "friends",
+      1,
+      "joy"
     ],
     [
       "threatens",
@@ -379,13 +379,13 @@
     ]
   ],
   "emotion_totals": {
-    "joy": 21,
+    "joy": 22,
     "trust": 63,
-    "fear": 60,
+    "fear": 61,
     "surprise": 9,
-    "sadness": 18,
+    "sadness": 17,
     "disgust": 3,
-    "anger": 130,
-    "anticipation": 19
+    "anger": 127,
+    "anticipation": 18
   }
 }
