@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-29T19:05:07.923Z",
+  "generated_at": "2026-12-29T19:20:09.965Z",
   "article_count": 50,
   "top_words": [
     [
       "strike",
-      17,
+      18,
       "anger"
     ],
     [
@@ -14,7 +14,7 @@
     ],
     [
       "trump",
-      13,
+      14,
       "anger"
     ],
     [
@@ -23,19 +23,14 @@
       "fear"
     ],
     [
-      "missile",
-      8,
-      "fear"
-    ],
-    [
-      "killed",
-      7,
-      "fear"
-    ],
-    [
       "leader",
       7,
       "trust"
+    ],
+    [
+      "missile",
+      7,
+      "fear"
     ],
     [
       "president",
@@ -43,24 +38,24 @@
       "trust"
     ],
     [
-      "people",
+      "world",
       5,
       "trust"
     ],
     [
-      "world",
-      4,
-      "trust"
-    ],
-    [
       "law",
-      4,
+      5,
       "trust"
     ],
     [
-      "government",
-      4,
+      "killed",
+      5,
       "fear"
+    ],
+    [
+      "people",
+      5,
+      "trust"
     ],
     [
       "war",
@@ -73,6 +68,11 @@
       "fear"
     ],
     [
+      "force",
+      3,
+      "anger"
+    ],
+    [
       "experts",
       3,
       "trust"
@@ -83,9 +83,9 @@
       "anger"
     ],
     [
-      "force",
+      "power",
       3,
-      "anger"
+      "anticipation"
     ],
     [
       "family",
@@ -93,9 +93,39 @@
       "joy"
     ],
     [
-      "anger",
+      "government",
       3,
+      "fear"
+    ],
+    [
+      "council",
+      2,
+      "trust"
+    ],
+    [
+      "condemn",
+      2,
       "anger"
+    ],
+    [
+      "allies",
+      2,
+      "trust"
+    ],
+    [
+      "emergency",
+      2,
+      "fear"
+    ],
+    [
+      "violation",
+      2,
+      "anger"
+    ],
+    [
+      "americans",
+      2,
+      "sadness"
     ],
     [
       "alleged",
@@ -106,11 +136,6 @@
       "leave",
       2,
       "sadness"
-    ],
-    [
-      "violation",
-      2,
-      "anger"
     ],
     [
       "gaza",
@@ -126,11 +151,6 @@
       "death",
       2,
       "sadness"
-    ],
-    [
-      "power",
-      2,
-      "anticipation"
     ],
     [
       "white",
@@ -166,6 +186,11 @@
       "obituary",
       2,
       "sadness"
+    ],
+    [
+      "anger",
+      2,
+      "anger"
     ],
     [
       "ousted",
@@ -233,6 +258,56 @@
       "trust"
     ],
     [
+      "isolated",
+      1,
+      "fear"
+    ],
+    [
+      "denounce",
+      1,
+      "anger"
+    ],
+    [
+      "trade",
+      1,
+      "trust"
+    ],
+    [
+      "condemnation",
+      1,
+      "anger"
+    ],
+    [
+      "furiously",
+      1,
+      "anger"
+    ],
+    [
+      "condemned",
+      1,
+      "anger"
+    ],
+    [
+      "attacking",
+      1,
+      "anger"
+    ],
+    [
+      "fear",
+      1,
+      "anger"
+    ],
+    [
+      "bombs",
+      1,
+      "anger"
+    ],
+    [
+      "wary",
+      1,
+      "fear"
+    ],
+    [
       "pretty",
       1,
       "joy"
@@ -258,36 +333,6 @@
       "anger"
     ],
     [
-      "trade",
-      1,
-      "trust"
-    ],
-    [
-      "council",
-      1,
-      "trust"
-    ],
-    [
-      "condemnation",
-      1,
-      "anger"
-    ],
-    [
-      "furiously",
-      1,
-      "anger"
-    ],
-    [
-      "emergency",
-      1,
-      "fear"
-    ],
-    [
-      "condemned",
-      1,
-      "anger"
-    ],
-    [
       "rising",
       1,
       "joy"
@@ -299,11 +344,6 @@
     ],
     [
       "puppy",
-      1,
-      "trust"
-    ],
-    [
-      "allies",
       1,
       "trust"
     ],
@@ -336,56 +376,16 @@
       "accident",
       1,
       "fear"
-    ],
-    [
-      "blamed",
-      1,
-      "anger"
-    ],
-    [
-      "friends",
-      1,
-      "joy"
-    ],
-    [
-      "happened",
-      1,
-      "anticipation"
-    ],
-    [
-      "volunteers",
-      1,
-      "trust"
-    ],
-    [
-      "trust",
-      1,
-      "trust"
-    ],
-    [
-      "abuse",
-      1,
-      "anger"
-    ],
-    [
-      "surrender",
-      1,
-      "fear"
-    ],
-    [
-      "condemning",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
-    "joy": 24,
-    "trust": 72,
-    "fear": 58,
+    "joy": 21,
+    "trust": 76,
+    "fear": 56,
     "surprise": 8,
     "sadness": 18,
     "disgust": 5,
-    "anger": 133,
+    "anger": 136,
     "anticipation": 18
   }
 }
