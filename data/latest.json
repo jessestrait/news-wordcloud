@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T20:05:53.585Z",
+  "generated_at": "2026-12-29T20:20:56.000Z",
   "article_count": 50,
   "top_words": [
     [
@@ -131,11 +131,6 @@
       "allies",
       2,
       "trust"
-    ],
-    [
-      "americans",
-      2,
-      "sadness"
     ],
     [
       "gaza",
@@ -376,6 +371,11 @@
       "accident",
       1,
       "fear"
+    ],
+    [
+      "blamed",
+      1,
+      "anger"
     ]
   ],
   "emotion_totals": {
@@ -383,7 +383,7 @@
     "trust": 75,
     "fear": 56,
     "surprise": 8,
-    "sadness": 18,
+    "sadness": 17,
     "disgust": 5,
     "anger": 136,
     "anticipation": 18
