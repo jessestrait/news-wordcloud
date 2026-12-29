@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T17:49:16.156Z",
+  "generated_at": "2026-12-29T18:04:18.275Z",
   "article_count": 50,
   "top_words": [
     [
@@ -28,6 +28,11 @@
       "fear"
     ],
     [
+      "killed",
+      7,
+      "fear"
+    ],
+    [
       "leader",
       7,
       "trust"
@@ -39,13 +44,8 @@
     ],
     [
       "people",
-      6,
+      5,
       "trust"
-    ],
-    [
-      "killed",
-      6,
-      "fear"
     ],
     [
       "law",
@@ -108,19 +108,19 @@
       "anger"
     ],
     [
-      "death",
-      2,
-      "sadness"
-    ],
-    [
       "gaza",
       2,
       "anger"
     ],
     [
-      "change",
+      "victim",
       2,
-      "fear"
+      "anger"
+    ],
+    [
+      "death",
+      2,
+      "sadness"
     ],
     [
       "power",
@@ -318,11 +318,6 @@
       "trust"
     ],
     [
-      "victims",
-      1,
-      "anger"
-    ],
-    [
       "abuse",
       1,
       "anger"
@@ -353,6 +348,11 @@
       "trust"
     ],
     [
+      "change",
+      1,
+      "fear"
+    ],
+    [
       "difficult",
       1,
       "fear"
@@ -380,12 +380,12 @@
   ],
   "emotion_totals": {
     "joy": 25,
-    "trust": 66,
+    "trust": 65,
     "fear": 58,
     "surprise": 10,
     "sadness": 18,
     "disgust": 5,
-    "anger": 130,
+    "anger": 131,
     "anticipation": 18
   }
 }
