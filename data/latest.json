@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T14:17:03.147Z",
+  "generated_at": "2026-12-29T14:32:05.564Z",
   "article_count": 50,
   "top_words": [
     [
@@ -91,16 +91,6 @@
       "anger",
       3,
       "anger"
-    ],
-    [
-      "condemn",
-      2,
-      "anger"
-    ],
-    [
-      "general",
-      2,
-      "trust"
     ],
     [
       "family",
@@ -223,19 +213,14 @@
       "trust"
     ],
     [
-      "wary",
-      1,
-      "fear"
-    ],
-    [
-      "diplomatic",
+      "credibility",
       1,
       "trust"
     ],
     [
-      "statements",
+      "illegal",
       1,
-      "trust"
+      "anger"
     ],
     [
       "experts",
@@ -368,6 +353,11 @@
       "anger"
     ],
     [
+      "condemn",
+      1,
+      "anger"
+    ],
+    [
       "topple",
       1,
       "surprise"
@@ -376,12 +366,22 @@
       "leaving",
       1,
       "sadness"
+    ],
+    [
+      "guess",
+      1,
+      "surprise"
+    ],
+    [
+      "intended",
+      1,
+      "anticipation"
     ]
   ],
   "emotion_totals": {
     "joy": 21,
-    "trust": 67,
-    "fear": 58,
+    "trust": 65,
+    "fear": 57,
     "surprise": 9,
     "sadness": 17,
     "disgust": 4,
