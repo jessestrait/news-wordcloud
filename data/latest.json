@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T12:46:07.599Z",
+  "generated_at": "2026-12-29T13:01:10.058Z",
   "article_count": 50,
   "top_words": [
     [
@@ -63,9 +63,9 @@
       "fear"
     ],
     [
-      "law",
+      "force",
       3,
-      "trust"
+      "anger"
     ],
     [
       "world",
@@ -108,9 +108,9 @@
       "anger"
     ],
     [
-      "force",
+      "law",
       2,
-      "anger"
+      "trust"
     ],
     [
       "threat",
@@ -173,6 +173,11 @@
       "anger"
     ],
     [
+      "nation",
+      2,
+      "trust"
+    ],
+    [
       "hot",
       2,
       "anger"
@@ -206,6 +211,16 @@
       "suspected",
       2,
       "fear"
+    ],
+    [
+      "global",
+      1,
+      "anticipation"
+    ],
+    [
+      "condemnation",
+      1,
+      "anger"
     ],
     [
       "threatens",
@@ -361,21 +376,6 @@
       "imminent",
       1,
       "fear"
-    ],
-    [
-      "danger",
-      1,
-      "fear"
-    ],
-    [
-      "argument",
-      1,
-      "anger"
-    ],
-    [
-      "america",
-      1,
-      "sadness"
     ]
   ],
   "emotion_totals": {
@@ -385,7 +385,7 @@
     "surprise": 9,
     "sadness": 17,
     "disgust": 3,
-    "anger": 126,
-    "anticipation": 18
+    "anger": 128,
+    "anticipation": 19
   }
 }
