@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-29T23:38:16.364Z",
+  "generated_at": "2026-12-29T23:53:18.832Z",
   "article_count": 50,
   "top_words": [
     [
       "strike",
-      18,
+      17,
       "anger"
     ],
     [
@@ -38,6 +38,11 @@
       "trust"
     ],
     [
+      "killed",
+      6,
+      "fear"
+    ],
+    [
       "law",
       5,
       "trust"
@@ -48,13 +53,8 @@
       "trust"
     ],
     [
-      "killed",
-      5,
-      "fear"
-    ],
-    [
       "people",
-      5,
+      4,
       "trust"
     ],
     [
@@ -71,6 +71,11 @@
       "force",
       3,
       "anger"
+    ],
+    [
+      "death",
+      3,
+      "sadness"
     ],
     [
       "power",
@@ -108,6 +113,21 @@
       "anger"
     ],
     [
+      "powerful",
+      2,
+      "anger"
+    ],
+    [
+      "storm",
+      2,
+      "anger"
+    ],
+    [
+      "hit",
+      2,
+      "anger"
+    ],
+    [
       "condemn",
       2,
       "anger"
@@ -126,11 +146,6 @@
       "victim",
       2,
       "anger"
-    ],
-    [
-      "death",
-      2,
-      "sadness"
     ],
     [
       "alleged",
@@ -171,11 +186,6 @@
       "show",
       2,
       "trust"
-    ],
-    [
-      "iran",
-      2,
-      "anger"
     ],
     [
       "obituary",
@@ -273,6 +283,21 @@
       "anger"
     ],
     [
+      "threaten",
+      1,
+      "anger"
+    ],
+    [
+      "trees",
+      1,
+      "anger"
+    ],
+    [
+      "flooding",
+      1,
+      "fear"
+    ],
+    [
       "isolated",
       1,
       "fear"
@@ -313,11 +338,6 @@
       "trust"
     ],
     [
-      "powerful",
-      1,
-      "anger"
-    ],
-    [
       "attacking",
       1,
       "anger"
@@ -356,36 +376,16 @@
       "celebrating",
       1,
       "joy"
-    ],
-    [
-      "exaggerate",
-      1,
-      "anger"
-    ],
-    [
-      "incursion",
-      1,
-      "fear"
-    ],
-    [
-      "accident",
-      1,
-      "fear"
-    ],
-    [
-      "blamed",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
     "joy": 21,
-    "trust": 75,
+    "trust": 73,
     "fear": 56,
     "surprise": 8,
-    "sadness": 17,
+    "sadness": 18,
     "disgust": 5,
-    "anger": 136,
+    "anger": 141,
     "anticipation": 18
   }
 }
