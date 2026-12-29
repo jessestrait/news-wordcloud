@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T04:56:17.834Z",
+  "generated_at": "2026-12-29T05:11:20.010Z",
   "article_count": 50,
   "top_words": [
     [
@@ -8,13 +8,13 @@
       "anger"
     ],
     [
-      "attack",
-      11,
+      "trump",
+      10,
       "anger"
     ],
     [
-      "trump",
-      9,
+      "attack",
+      10,
       "anger"
     ],
     [
@@ -53,6 +53,11 @@
       "trust"
     ],
     [
+      "government",
+      4,
+      "fear"
+    ],
+    [
       "rule",
       4,
       "fear"
@@ -73,11 +78,6 @@
       "trust"
     ],
     [
-      "government",
-      3,
-      "fear"
-    ],
-    [
       "raid",
       3,
       "anger"
@@ -96,11 +96,6 @@
       "warns",
       3,
       "fear"
-    ],
-    [
-      "fight",
-      3,
-      "anger"
     ],
     [
       "force",
@@ -193,6 +188,11 @@
       "trust"
     ],
     [
+      "fight",
+      2,
+      "anger"
+    ],
+    [
       "holiday",
       2,
       "joy"
@@ -223,11 +223,6 @@
       "anger"
     ],
     [
-      "bear",
-      2,
-      "anger"
-    ],
-    [
       "council",
       1,
       "trust"
@@ -241,6 +236,31 @@
       "celebrations",
       1,
       "surprise"
+    ],
+    [
+      "secret",
+      1,
+      "trust"
+    ],
+    [
+      "change",
+      1,
+      "fear"
+    ],
+    [
+      "difficult",
+      1,
+      "fear"
+    ],
+    [
+      "achieve",
+      1,
+      "joy"
+    ],
+    [
+      "thinks",
+      1,
+      "trust"
     ],
     [
       "unintentional",
@@ -356,36 +376,16 @@
       "attacked",
       1,
       "anger"
-    ],
-    [
-      "happen",
-      1,
-      "anticipation"
-    ],
-    [
-      "gang",
-      1,
-      "anger"
-    ],
-    [
-      "familiar",
-      1,
-      "trust"
-    ],
-    [
-      "guardian",
-      1,
-      "trust"
     ]
   ],
   "emotion_totals": {
     "joy": 23,
-    "trust": 61,
-    "fear": 62,
+    "trust": 63,
+    "fear": 63,
     "surprise": 12,
     "sadness": 18,
     "disgust": 3,
-    "anger": 128,
-    "anticipation": 21
+    "anger": 123,
+    "anticipation": 20
   }
 }
