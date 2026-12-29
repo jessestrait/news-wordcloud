@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T21:06:29.551Z",
+  "generated_at": "2026-12-29T21:21:31.887Z",
   "article_count": 50,
   "top_words": [
     [
@@ -38,9 +38,9 @@
       "trust"
     ],
     [
-      "world",
+      "killed",
       5,
-      "trust"
+      "fear"
     ],
     [
       "law",
@@ -48,9 +48,9 @@
       "trust"
     ],
     [
-      "killed",
+      "world",
       5,
-      "fear"
+      "trust"
     ],
     [
       "people",
@@ -68,6 +68,11 @@
       "fear"
     ],
     [
+      "power",
+      3,
+      "anticipation"
+    ],
+    [
       "force",
       3,
       "anger"
@@ -78,11 +83,6 @@
       "anger"
     ],
     [
-      "power",
-      3,
-      "anticipation"
-    ],
-    [
       "family",
       3,
       "joy"
@@ -91,46 +91,6 @@
       "government",
       3,
       "fear"
-    ],
-    [
-      "council",
-      2,
-      "trust"
-    ],
-    [
-      "condemn",
-      2,
-      "anger"
-    ],
-    [
-      "allies",
-      2,
-      "trust"
-    ],
-    [
-      "emergency",
-      2,
-      "fear"
-    ],
-    [
-      "violation",
-      2,
-      "anger"
-    ],
-    [
-      "alleged",
-      2,
-      "fear"
-    ],
-    [
-      "leave",
-      2,
-      "sadness"
-    ],
-    [
-      "experts",
-      2,
-      "trust"
     ],
     [
       "gaza",
@@ -146,6 +106,46 @@
       "death",
       2,
       "sadness"
+    ],
+    [
+      "council",
+      2,
+      "trust"
+    ],
+    [
+      "emergency",
+      2,
+      "fear"
+    ],
+    [
+      "violation",
+      2,
+      "anger"
+    ],
+    [
+      "condemn",
+      2,
+      "anger"
+    ],
+    [
+      "allies",
+      2,
+      "trust"
+    ],
+    [
+      "alleged",
+      2,
+      "fear"
+    ],
+    [
+      "leave",
+      2,
+      "sadness"
+    ],
+    [
+      "experts",
+      2,
+      "trust"
     ],
     [
       "white",
@@ -253,12 +253,12 @@
       "trust"
     ],
     [
-      "isolated",
+      "rising",
       1,
-      "fear"
+      "joy"
     ],
     [
-      "denounce",
+      "shootings",
       1,
       "anger"
     ],
@@ -279,6 +279,16 @@
     ],
     [
       "condemned",
+      1,
+      "anger"
+    ],
+    [
+      "isolated",
+      1,
+      "fear"
+    ],
+    [
+      "denounce",
       1,
       "anger"
     ],
@@ -326,16 +336,6 @@
       "wary",
       1,
       "fear"
-    ],
-    [
-      "rising",
-      1,
-      "joy"
-    ],
-    [
-      "shootings",
-      1,
-      "anger"
     ],
     [
       "puppy",
