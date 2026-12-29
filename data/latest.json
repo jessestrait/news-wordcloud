@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T15:32:55.819Z",
+  "generated_at": "2026-12-29T15:47:58.230Z",
   "article_count": 50,
   "top_words": [
     [
@@ -78,6 +78,11 @@
       "anger"
     ],
     [
+      "family",
+      3,
+      "joy"
+    ],
+    [
       "world",
       3,
       "trust"
@@ -113,9 +118,14 @@
       "anger"
     ],
     [
-      "family",
+      "white",
       2,
       "joy"
+    ],
+    [
+      "media",
+      2,
+      "disgust"
     ],
     [
       "violence",
@@ -203,12 +213,12 @@
       "trust"
     ],
     [
-      "wildfire",
-      2,
-      "fear"
+      "real",
+      1,
+      "trust"
     ],
     [
-      "real",
+      "puppy",
       1,
       "trust"
     ],
@@ -231,11 +241,6 @@
       "experts",
       1,
       "trust"
-    ],
-    [
-      "media",
-      1,
-      "disgust"
     ],
     [
       "celebrating",
@@ -371,21 +376,16 @@
       "intended",
       1,
       "anticipation"
-    ],
-    [
-      "assault",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
-    "joy": 21,
-    "trust": 67,
-    "fear": 59,
+    "joy": 23,
+    "trust": 68,
+    "fear": 57,
     "surprise": 9,
     "sadness": 17,
-    "disgust": 4,
-    "anger": 131,
+    "disgust": 5,
+    "anger": 129,
     "anticipation": 18
   }
 }
