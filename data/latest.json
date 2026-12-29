@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T07:58:10.341Z",
+  "generated_at": "2026-12-29T08:13:12.779Z",
   "article_count": 50,
   "top_words": [
     [
@@ -9,12 +9,12 @@
     ],
     [
       "trump",
-      13,
+      14,
       "anger"
     ],
     [
       "attack",
-      12,
+      13,
       "anger"
     ],
     [
@@ -385,7 +385,7 @@
     "surprise": 10,
     "sadness": 18,
     "disgust": 3,
-    "anger": 130,
+    "anger": 132,
     "anticipation": 19
   }
 }
