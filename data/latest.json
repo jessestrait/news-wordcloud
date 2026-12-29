@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T19:20:09.965Z",
+  "generated_at": "2026-12-29T19:35:12.147Z",
   "article_count": 50,
   "top_words": [
     [
@@ -38,12 +38,12 @@
       "trust"
     ],
     [
-      "world",
+      "law",
       5,
       "trust"
     ],
     [
-      "law",
+      "world",
       5,
       "trust"
     ],
@@ -73,11 +73,6 @@
       "anger"
     ],
     [
-      "experts",
-      3,
-      "trust"
-    ],
-    [
       "threat",
       3,
       "anger"
@@ -103,16 +98,6 @@
       "trust"
     ],
     [
-      "condemn",
-      2,
-      "anger"
-    ],
-    [
-      "allies",
-      2,
-      "trust"
-    ],
-    [
       "emergency",
       2,
       "fear"
@@ -123,17 +108,32 @@
       "anger"
     ],
     [
-      "americans",
-      2,
-      "sadness"
-    ],
-    [
       "alleged",
       2,
       "fear"
     ],
     [
       "leave",
+      2,
+      "sadness"
+    ],
+    [
+      "experts",
+      2,
+      "trust"
+    ],
+    [
+      "condemn",
+      2,
+      "anger"
+    ],
+    [
+      "allies",
+      2,
+      "trust"
+    ],
+    [
+      "americans",
       2,
       "sadness"
     ],
@@ -258,16 +258,6 @@
       "trust"
     ],
     [
-      "isolated",
-      1,
-      "fear"
-    ],
-    [
-      "denounce",
-      1,
-      "anger"
-    ],
-    [
       "trade",
       1,
       "trust"
@@ -286,26 +276,6 @@
       "condemned",
       1,
       "anger"
-    ],
-    [
-      "attacking",
-      1,
-      "anger"
-    ],
-    [
-      "fear",
-      1,
-      "anger"
-    ],
-    [
-      "bombs",
-      1,
-      "anger"
-    ],
-    [
-      "wary",
-      1,
-      "fear"
     ],
     [
       "pretty",
@@ -331,6 +301,36 @@
       "powerful",
       1,
       "anger"
+    ],
+    [
+      "isolated",
+      1,
+      "fear"
+    ],
+    [
+      "denounce",
+      1,
+      "anger"
+    ],
+    [
+      "attacking",
+      1,
+      "anger"
+    ],
+    [
+      "fear",
+      1,
+      "anger"
+    ],
+    [
+      "bombs",
+      1,
+      "anger"
+    ],
+    [
+      "wary",
+      1,
+      "fear"
     ],
     [
       "rising",
@@ -380,7 +380,7 @@
   ],
   "emotion_totals": {
     "joy": 21,
-    "trust": 76,
+    "trust": 75,
     "fear": 56,
     "surprise": 8,
     "sadness": 18,
