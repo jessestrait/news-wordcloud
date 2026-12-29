@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T21:36:53.492Z",
+  "generated_at": "2026-12-29T21:51:55.649Z",
   "article_count": 50,
   "top_words": [
     [
@@ -38,6 +38,11 @@
       "trust"
     ],
     [
+      "world",
+      5,
+      "trust"
+    ],
+    [
       "law",
       5,
       "trust"
@@ -46,11 +51,6 @@
       "killed",
       5,
       "fear"
-    ],
-    [
-      "world",
-      5,
-      "trust"
     ],
     [
       "people",
@@ -98,6 +98,16 @@
       "trust"
     ],
     [
+      "condemn",
+      2,
+      "anger"
+    ],
+    [
+      "allies",
+      2,
+      "trust"
+    ],
+    [
       "emergency",
       2,
       "fear"
@@ -121,16 +131,6 @@
       "death",
       2,
       "sadness"
-    ],
-    [
-      "condemn",
-      2,
-      "anger"
-    ],
-    [
-      "allies",
-      2,
-      "trust"
     ],
     [
       "alleged",
@@ -253,6 +253,16 @@
       "trust"
     ],
     [
+      "isolated",
+      1,
+      "fear"
+    ],
+    [
+      "denounce",
+      1,
+      "anger"
+    ],
+    [
       "trade",
       1,
       "trust"
@@ -279,16 +289,6 @@
     ],
     [
       "shootings",
-      1,
-      "anger"
-    ],
-    [
-      "isolated",
-      1,
-      "fear"
-    ],
-    [
-      "denounce",
       1,
       "anger"
     ],
