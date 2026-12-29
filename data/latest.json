@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T06:12:13.057Z",
+  "generated_at": "2026-12-29T06:27:15.442Z",
   "article_count": 50,
   "top_words": [
     [
@@ -228,6 +228,21 @@
       "anger"
     ],
     [
+      "council",
+      1,
+      "trust"
+    ],
+    [
+      "emergency",
+      1,
+      "fear"
+    ],
+    [
+      "celebrations",
+      1,
+      "surprise"
+    ],
+    [
       "volunteers",
       1,
       "trust"
@@ -246,21 +261,6 @@
       "abuse",
       1,
       "anger"
-    ],
-    [
-      "council",
-      1,
-      "trust"
-    ],
-    [
-      "emergency",
-      1,
-      "fear"
-    ],
-    [
-      "celebrations",
-      1,
-      "surprise"
     ],
     [
       "surrender",
