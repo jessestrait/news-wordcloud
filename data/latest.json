@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T05:56:48.945Z",
+  "generated_at": "2026-12-29T06:11:51.519Z",
   "article_count": 50,
   "top_words": [
     [
@@ -96,6 +96,11 @@
       "warns",
       3,
       "fear"
+    ],
+    [
+      "violence",
+      2,
+      "anger"
     ],
     [
       "force",
@@ -220,6 +225,26 @@
     [
       "feelings",
       2,
+      "anger"
+    ],
+    [
+      "volunteers",
+      1,
+      "trust"
+    ],
+    [
+      "trust",
+      1,
+      "trust"
+    ],
+    [
+      "victims",
+      1,
+      "anger"
+    ],
+    [
+      "abuse",
+      1,
       "anger"
     ],
     [
@@ -351,41 +376,16 @@
       "danger",
       1,
       "fear"
-    ],
-    [
-      "argument",
-      1,
-      "anger"
-    ],
-    [
-      "america",
-      1,
-      "sadness"
-    ],
-    [
-      "denouncing",
-      1,
-      "anger"
-    ],
-    [
-      "aggression",
-      1,
-      "anger"
-    ],
-    [
-      "holocaust",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
-    "joy": 23,
-    "trust": 64,
+    "joy": 21,
+    "trust": 66,
     "fear": 64,
-    "surprise": 12,
+    "surprise": 11,
     "sadness": 18,
     "disgust": 3,
-    "anger": 130,
+    "anger": 132,
     "anticipation": 18
   }
 }
