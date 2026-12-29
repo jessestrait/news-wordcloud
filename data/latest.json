@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-29T13:16:36.341Z",
+  "generated_at": "2026-12-29T13:31:38.658Z",
   "article_count": 50,
   "top_words": [
     [
       "strike",
-      16,
+      17,
       "anger"
     ],
     [
       "attack",
-      15,
+      16,
       "anger"
     ],
     [
@@ -19,12 +19,12 @@
     ],
     [
       "missile",
-      9,
+      8,
       "fear"
     ],
     [
       "military",
-      8,
+      7,
       "fear"
     ],
     [
@@ -43,11 +43,6 @@
       "trust"
     ],
     [
-      "war",
-      5,
-      "anger"
-    ],
-    [
       "killed",
       5,
       "fear"
@@ -58,6 +53,11 @@
       "fear"
     ],
     [
+      "war",
+      4,
+      "anger"
+    ],
+    [
       "rule",
       4,
       "fear"
@@ -66,6 +66,11 @@
       "force",
       3,
       "anger"
+    ],
+    [
+      "law",
+      3,
+      "trust"
     ],
     [
       "world",
@@ -88,6 +93,16 @@
       "anger"
     ],
     [
+      "condemn",
+      2,
+      "anger"
+    ],
+    [
+      "general",
+      2,
+      "trust"
+    ],
+    [
       "family",
       2,
       "joy"
@@ -96,16 +111,6 @@
       "violence",
       2,
       "anger"
-    ],
-    [
-      "violation",
-      2,
-      "anger"
-    ],
-    [
-      "law",
-      2,
-      "trust"
     ],
     [
       "threat",
@@ -198,6 +203,41 @@
       "fear"
     ],
     [
+      "global",
+      1,
+      "anticipation"
+    ],
+    [
+      "condemnation",
+      1,
+      "anger"
+    ],
+    [
+      "threatens",
+      1,
+      "anger"
+    ],
+    [
+      "allies",
+      1,
+      "trust"
+    ],
+    [
+      "wary",
+      1,
+      "fear"
+    ],
+    [
+      "diplomatic",
+      1,
+      "trust"
+    ],
+    [
+      "statements",
+      1,
+      "trust"
+    ],
+    [
       "experts",
       1,
       "trust"
@@ -214,21 +254,6 @@
     ],
     [
       "exaggerate",
-      1,
-      "anger"
-    ],
-    [
-      "global",
-      1,
-      "anticipation"
-    ],
-    [
-      "condemnation",
-      1,
-      "anger"
-    ],
-    [
-      "threatens",
       1,
       "anger"
     ],
@@ -288,6 +313,11 @@
       "anger"
     ],
     [
+      "violation",
+      1,
+      "anger"
+    ],
+    [
       "leaves",
       1,
       "sadness"
@@ -338,11 +368,6 @@
       "anger"
     ],
     [
-      "condemn",
-      1,
-      "anger"
-    ],
-    [
       "topple",
       1,
       "surprise"
@@ -351,41 +376,16 @@
       "leaving",
       1,
       "sadness"
-    ],
-    [
-      "guess",
-      1,
-      "surprise"
-    ],
-    [
-      "intended",
-      1,
-      "anticipation"
-    ],
-    [
-      "assault",
-      1,
-      "anger"
-    ],
-    [
-      "everyone",
-      1,
-      "trust"
-    ],
-    [
-      "convinced",
-      1,
-      "trust"
     ]
   ],
   "emotion_totals": {
     "joy": 21,
-    "trust": 62,
-    "fear": 60,
+    "trust": 67,
+    "fear": 58,
     "surprise": 9,
     "sadness": 17,
     "disgust": 4,
-    "anger": 131,
+    "anger": 132,
     "anticipation": 19
   }
 }
