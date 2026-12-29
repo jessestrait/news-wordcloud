@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T17:18:51.061Z",
+  "generated_at": "2026-12-29T17:33:53.186Z",
   "article_count": 50,
   "top_words": [
     [
@@ -93,6 +93,21 @@
       "anger"
     ],
     [
+      "american",
+      2,
+      "sadness"
+    ],
+    [
+      "condemn",
+      2,
+      "anger"
+    ],
+    [
+      "offensive",
+      2,
+      "anger"
+    ],
+    [
       "death",
       2,
       "sadness"
@@ -111,21 +126,6 @@
       "power",
       2,
       "anticipation"
-    ],
-    [
-      "american",
-      2,
-      "sadness"
-    ],
-    [
-      "condemn",
-      2,
-      "anger"
-    ],
-    [
-      "offensive",
-      2,
-      "anger"
     ],
     [
       "white",
@@ -228,21 +228,6 @@
       "trust"
     ],
     [
-      "rising",
-      1,
-      "joy"
-    ],
-    [
-      "bombardments",
-      1,
-      "anger"
-    ],
-    [
-      "shootings",
-      1,
-      "anger"
-    ],
-    [
       "presented",
       1,
       "surprise"
@@ -251,6 +236,16 @@
       "growing",
       1,
       "joy"
+    ],
+    [
+      "rising",
+      1,
+      "joy"
+    ],
+    [
+      "shootings",
+      1,
+      "anger"
     ],
     [
       "puppy",
@@ -376,6 +371,11 @@
       "unintentional",
       1,
       "surprise"
+    ],
+    [
+      "incident",
+      1,
+      "surprise"
     ]
   ],
   "emotion_totals": {
@@ -385,7 +385,7 @@
     "surprise": 10,
     "sadness": 18,
     "disgust": 5,
-    "anger": 131,
+    "anger": 130,
     "anticipation": 18
   }
 }
