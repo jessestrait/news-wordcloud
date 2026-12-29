@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T15:02:29.967Z",
+  "generated_at": "2026-12-29T15:17:32.363Z",
   "article_count": 50,
   "top_words": [
     [
@@ -193,14 +193,14 @@
       "fear"
     ],
     [
-      "global",
+      "council",
       1,
-      "anticipation"
+      "trust"
     ],
     [
-      "condemnation",
+      "emergency",
       1,
-      "anger"
+      "fear"
     ],
     [
       "threatens",
@@ -380,12 +380,12 @@
   ],
   "emotion_totals": {
     "joy": 21,
-    "trust": 65,
-    "fear": 57,
+    "trust": 66,
+    "fear": 58,
     "surprise": 9,
     "sadness": 17,
     "disgust": 4,
-    "anger": 132,
-    "anticipation": 19
+    "anger": 131,
+    "anticipation": 18
   }
 }
