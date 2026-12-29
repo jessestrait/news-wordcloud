@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T15:17:53.270Z",
+  "generated_at": "2026-12-29T15:32:55.819Z",
   "article_count": 50,
   "top_words": [
     [
@@ -9,7 +9,7 @@
     ],
     [
       "attack",
-      16,
+      15,
       "anger"
     ],
     [
@@ -48,6 +48,11 @@
       "fear"
     ],
     [
+      "law",
+      4,
+      "trust"
+    ],
+    [
       "government",
       4,
       "fear"
@@ -63,14 +68,14 @@
       "fear"
     ],
     [
+      "warns",
+      3,
+      "fear"
+    ],
+    [
       "force",
       3,
       "anger"
-    ],
-    [
-      "law",
-      3,
-      "trust"
     ],
     [
       "world",
@@ -93,12 +98,32 @@
       "anger"
     ],
     [
+      "risk",
+      2,
+      "fear"
+    ],
+    [
+      "general",
+      2,
+      "trust"
+    ],
+    [
+      "violation",
+      2,
+      "anger"
+    ],
+    [
       "family",
       2,
       "joy"
     ],
     [
       "violence",
+      2,
+      "anger"
+    ],
+    [
+      "condemn",
       2,
       "anger"
     ],
@@ -158,19 +183,9 @@
       "anger"
     ],
     [
-      "nation",
-      2,
-      "trust"
-    ],
-    [
       "hot",
       2,
       "anger"
-    ],
-    [
-      "warns",
-      2,
-      "fear"
     ],
     [
       "attempt",
@@ -193,19 +208,9 @@
       "fear"
     ],
     [
-      "council",
+      "real",
       1,
       "trust"
-    ],
-    [
-      "emergency",
-      1,
-      "fear"
-    ],
-    [
-      "threatens",
-      1,
-      "anger"
     ],
     [
       "allies",
@@ -298,11 +303,6 @@
       "anger"
     ],
     [
-      "violation",
-      1,
-      "anger"
-    ],
-    [
       "leaves",
       1,
       "sadness"
@@ -353,11 +353,6 @@
       "anger"
     ],
     [
-      "condemn",
-      1,
-      "anger"
-    ],
-    [
       "topple",
       1,
       "surprise"
@@ -376,12 +371,17 @@
       "intended",
       1,
       "anticipation"
+    ],
+    [
+      "assault",
+      1,
+      "anger"
     ]
   ],
   "emotion_totals": {
     "joy": 21,
-    "trust": 66,
-    "fear": 58,
+    "trust": 67,
+    "fear": 59,
     "surprise": 9,
     "sadness": 17,
     "disgust": 4,
