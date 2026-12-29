@@ -1,9 +1,14 @@
 {
-  "generated_at": "2026-12-29T13:01:33.878Z",
+  "generated_at": "2026-12-29T13:16:36.341Z",
   "article_count": 50,
   "top_words": [
     [
       "strike",
+      16,
+      "anger"
+    ],
+    [
+      "attack",
       15,
       "anger"
     ],
@@ -13,13 +18,8 @@
       "anger"
     ],
     [
-      "attack",
-      13,
-      "anger"
-    ],
-    [
       "missile",
-      10,
+      9,
       "fear"
     ],
     [
@@ -88,11 +88,6 @@
       "anger"
     ],
     [
-      "incursion",
-      2,
-      "fear"
-    ],
-    [
       "family",
       2,
       "joy"
@@ -116,11 +111,6 @@
       "threat",
       2,
       "anger"
-    ],
-    [
-      "general",
-      2,
-      "trust"
     ],
     [
       "iran",
@@ -208,9 +198,24 @@
       "fear"
     ],
     [
-      "suspected",
-      2,
-      "fear"
+      "experts",
+      1,
+      "trust"
+    ],
+    [
+      "media",
+      1,
+      "disgust"
+    ],
+    [
+      "celebrating",
+      1,
+      "joy"
+    ],
+    [
+      "exaggerate",
+      1,
+      "anger"
     ],
     [
       "global",
@@ -226,6 +231,11 @@
       "threatens",
       1,
       "anger"
+    ],
+    [
+      "incursion",
+      1,
+      "fear"
     ],
     [
       "accident",
@@ -366,26 +376,16 @@
       "convinced",
       1,
       "trust"
-    ],
-    [
-      "suggest",
-      1,
-      "trust"
-    ],
-    [
-      "imminent",
-      1,
-      "fear"
     ]
   ],
   "emotion_totals": {
-    "joy": 20,
-    "trust": 64,
-    "fear": 63,
+    "joy": 21,
+    "trust": 62,
+    "fear": 60,
     "surprise": 9,
     "sadness": 17,
-    "disgust": 3,
-    "anger": 128,
+    "disgust": 4,
+    "anger": 131,
     "anticipation": 19
   }
 }
