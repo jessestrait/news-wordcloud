@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-29T04:41:15.695Z",
+  "generated_at": "2026-12-29T04:56:17.834Z",
   "article_count": 50,
   "top_words": [
     [
       "strike",
-      12,
+      14,
       "anger"
     ],
     [
       "attack",
-      10,
+      11,
+      "anger"
+    ],
+    [
+      "trump",
+      9,
       "anger"
     ],
     [
       "missile",
       9,
       "fear"
-    ],
-    [
-      "trump",
-      8,
-      "anger"
     ],
     [
       "war",
@@ -38,7 +38,7 @@
       "fear"
     ],
     [
-      "people",
+      "leader",
       5,
       "trust"
     ],
@@ -48,17 +48,27 @@
       "fear"
     ],
     [
+      "world",
+      4,
+      "trust"
+    ],
+    [
       "rule",
       4,
       "fear"
     ],
     [
-      "leader",
+      "people",
       4,
       "trust"
     ],
     [
-      "world",
+      "violation",
+      3,
+      "anger"
+    ],
+    [
+      "law",
       3,
       "trust"
     ],
@@ -106,11 +116,6 @@
       "iran",
       2,
       "anger"
-    ],
-    [
-      "law",
-      2,
-      "trust"
     ],
     [
       "obituary",
@@ -213,11 +218,6 @@
       "fear"
     ],
     [
-      "violation",
-      2,
-      "anger"
-    ],
-    [
       "feelings",
       2,
       "anger"
@@ -226,6 +226,21 @@
       "bear",
       2,
       "anger"
+    ],
+    [
+      "council",
+      1,
+      "trust"
+    ],
+    [
+      "emergency",
+      1,
+      "fear"
+    ],
+    [
+      "celebrations",
+      1,
+      "surprise"
     ],
     [
       "unintentional",
@@ -361,31 +376,16 @@
       "guardian",
       1,
       "trust"
-    ],
-    [
-      "congress",
-      1,
-      "disgust"
-    ],
-    [
-      "white",
-      1,
-      "joy"
-    ],
-    [
-      "house",
-      1,
-      "joy"
     ]
   ],
   "emotion_totals": {
-    "joy": 25,
-    "trust": 59,
-    "fear": 61,
-    "surprise": 13,
+    "joy": 23,
+    "trust": 61,
+    "fear": 62,
+    "surprise": 12,
     "sadness": 18,
     "disgust": 3,
-    "anger": 123,
-    "anticipation": 22
+    "anger": 128,
+    "anticipation": 21
   }
 }
