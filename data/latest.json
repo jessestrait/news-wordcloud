@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T21:51:55.649Z",
+  "generated_at": "2026-12-29T22:06:58.977Z",
   "article_count": 50,
   "top_words": [
     [
@@ -38,12 +38,12 @@
       "trust"
     ],
     [
-      "world",
+      "law",
       5,
       "trust"
     ],
     [
-      "law",
+      "world",
       5,
       "trust"
     ],
@@ -98,16 +98,6 @@
       "trust"
     ],
     [
-      "condemn",
-      2,
-      "anger"
-    ],
-    [
-      "allies",
-      2,
-      "trust"
-    ],
-    [
       "emergency",
       2,
       "fear"
@@ -116,6 +106,16 @@
       "violation",
       2,
       "anger"
+    ],
+    [
+      "condemn",
+      2,
+      "anger"
+    ],
+    [
+      "allies",
+      2,
+      "trust"
     ],
     [
       "gaza",
@@ -253,16 +253,6 @@
       "trust"
     ],
     [
-      "isolated",
-      1,
-      "fear"
-    ],
-    [
-      "denounce",
-      1,
-      "anger"
-    ],
-    [
       "trade",
       1,
       "trust"
@@ -279,6 +269,16 @@
     ],
     [
       "condemned",
+      1,
+      "anger"
+    ],
+    [
+      "isolated",
+      1,
+      "fear"
+    ],
+    [
+      "denounce",
       1,
       "anger"
     ],
