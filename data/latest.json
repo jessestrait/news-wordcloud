@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T18:49:45.801Z",
+  "generated_at": "2026-12-29T19:04:47.999Z",
   "article_count": 50,
   "top_words": [
     [
@@ -18,13 +18,13 @@
       "anger"
     ],
     [
-      "missile",
+      "military",
       8,
       "fear"
     ],
     [
-      "military",
-      7,
+      "missile",
+      8,
       "fear"
     ],
     [
@@ -48,6 +48,11 @@
       "trust"
     ],
     [
+      "world",
+      4,
+      "trust"
+    ],
+    [
       "law",
       4,
       "trust"
@@ -68,6 +73,16 @@
       "fear"
     ],
     [
+      "experts",
+      3,
+      "trust"
+    ],
+    [
+      "threat",
+      3,
+      "anger"
+    ],
+    [
       "force",
       3,
       "anger"
@@ -78,14 +93,19 @@
       "joy"
     ],
     [
-      "world",
-      3,
-      "trust"
-    ],
-    [
       "anger",
       3,
       "anger"
+    ],
+    [
+      "alleged",
+      2,
+      "fear"
+    ],
+    [
+      "leave",
+      2,
+      "sadness"
     ],
     [
       "violation",
@@ -136,11 +156,6 @@
       "show",
       2,
       "trust"
-    ],
-    [
-      "threat",
-      2,
-      "anger"
     ],
     [
       "iran",
@@ -218,6 +233,31 @@
       "trust"
     ],
     [
+      "pretty",
+      1,
+      "joy"
+    ],
+    [
+      "sceptical",
+      1,
+      "trust"
+    ],
+    [
+      "struggle",
+      1,
+      "anger"
+    ],
+    [
+      "defended",
+      1,
+      "trust"
+    ],
+    [
+      "powerful",
+      1,
+      "anger"
+    ],
+    [
       "trade",
       1,
       "trust"
@@ -278,11 +318,6 @@
       "anger"
     ],
     [
-      "experts",
-      1,
-      "trust"
-    ],
-    [
       "celebrating",
       1,
       "joy"
@@ -341,51 +376,16 @@
       "condemning",
       1,
       "anger"
-    ],
-    [
-      "leaves",
-      1,
-      "sadness"
-    ],
-    [
-      "secret",
-      1,
-      "trust"
-    ],
-    [
-      "change",
-      1,
-      "fear"
-    ],
-    [
-      "difficult",
-      1,
-      "fear"
-    ],
-    [
-      "achieve",
-      1,
-      "joy"
-    ],
-    [
-      "thinks",
-      1,
-      "trust"
-    ],
-    [
-      "unintentional",
-      1,
-      "surprise"
     ]
   ],
   "emotion_totals": {
     "joy": 24,
-    "trust": 67,
+    "trust": 72,
     "fear": 58,
-    "surprise": 9,
-    "sadness": 17,
+    "surprise": 8,
+    "sadness": 18,
     "disgust": 5,
-    "anger": 130,
+    "anger": 133,
     "anticipation": 18
   }
 }
