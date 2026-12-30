@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T17:04:55.536Z",
+  "generated_at": "2026-12-30T17:19:57.918Z",
   "article_count": 50,
   "top_words": [
     [
@@ -233,6 +233,31 @@
       "anger"
     ],
     [
+      "vows",
+      1,
+      "joy"
+    ],
+    [
+      "defiance",
+      1,
+      "anger"
+    ],
+    [
+      "doubt",
+      1,
+      "fear"
+    ],
+    [
+      "presented",
+      1,
+      "surprise"
+    ],
+    [
+      "showed",
+      1,
+      "trust"
+    ],
+    [
       "hardships",
       1,
       "sadness"
@@ -276,31 +301,6 @@
       "bad",
       1,
       "anger"
-    ],
-    [
-      "vows",
-      1,
-      "joy"
-    ],
-    [
-      "defiance",
-      1,
-      "anger"
-    ],
-    [
-      "doubt",
-      1,
-      "fear"
-    ],
-    [
-      "presented",
-      1,
-      "surprise"
-    ],
-    [
-      "showed",
-      1,
-      "trust"
     ],
     [
       "feeling",
