@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-30T12:01:40.592Z",
+  "generated_at": "2026-12-30T12:16:43.009Z",
   "article_count": 50,
   "top_words": [
     [
-      "trump",
-      16,
+      "attack",
+      17,
       "anger"
     ],
     [
-      "attack",
-      15,
+      "trump",
+      16,
       "anger"
     ],
     [
@@ -20,6 +20,11 @@
     [
       "military",
       9,
+      "fear"
+    ],
+    [
+      "missile",
+      8,
       "fear"
     ],
     [
@@ -34,13 +39,8 @@
     ],
     [
       "president",
-      7,
-      "trust"
-    ],
-    [
-      "missile",
       6,
-      "fear"
+      "trust"
     ],
     [
       "people",
@@ -53,14 +53,14 @@
       "anger"
     ],
     [
+      "hit",
+      4,
+      "anger"
+    ],
+    [
       "experts",
       4,
       "trust"
-    ],
-    [
-      "power",
-      4,
-      "anticipation"
     ],
     [
       "law",
@@ -73,9 +73,9 @@
       "fear"
     ],
     [
-      "hit",
+      "power",
       3,
-      "anger"
+      "anticipation"
     ],
     [
       "death",
@@ -98,9 +98,9 @@
       "fear"
     ],
     [
-      "rule",
-      3,
-      "fear"
+      "anti",
+      2,
+      "anger"
     ],
     [
       "american",
@@ -188,6 +188,11 @@
       "anger"
     ],
     [
+      "rule",
+      2,
+      "fear"
+    ],
+    [
       "raid",
       2,
       "anger"
@@ -218,24 +223,29 @@
       "anger"
     ],
     [
-      "public",
-      2,
-      "anticipation"
-    ],
-    [
-      "reality",
-      2,
-      "surprise"
-    ],
-    [
       "official",
       2,
       "trust"
     ],
     [
-      "hot",
-      2,
+      "complain",
+      1,
       "anger"
+    ],
+    [
+      "chants",
+      1,
+      "anger"
+    ],
+    [
+      "investigation",
+      1,
+      "anticipation"
+    ],
+    [
+      "failure",
+      1,
+      "fear"
     ],
     [
       "good",
@@ -366,26 +376,16 @@
       "trade",
       1,
       "trust"
-    ],
-    [
-      "threaten",
-      1,
-      "anger"
-    ],
-    [
-      "trees",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
-    "joy": 24,
-    "trust": 77,
+    "joy": 23,
+    "trust": 75,
     "fear": 48,
-    "surprise": 12,
-    "sadness": 17,
+    "surprise": 11,
+    "sadness": 16,
     "disgust": 5,
-    "anger": 132,
-    "anticipation": 19
+    "anger": 135,
+    "anticipation": 17
   }
 }
