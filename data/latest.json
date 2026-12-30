@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T12:32:05.780Z",
+  "generated_at": "2026-12-30T12:47:08.165Z",
   "article_count": 50,
   "top_words": [
     [
@@ -23,14 +23,14 @@
       "fear"
     ],
     [
-      "missile",
-      8,
-      "fear"
-    ],
-    [
       "world",
       8,
       "trust"
+    ],
+    [
+      "missile",
+      8,
+      "fear"
     ],
     [
       "leader",
@@ -98,17 +98,17 @@
       "fear"
     ],
     [
-      "anti",
-      2,
-      "anger"
-    ],
-    [
       "american",
       2,
       "sadness"
     ],
     [
       "iran",
+      2,
+      "anger"
+    ],
+    [
+      "anti",
       2,
       "anger"
     ],
@@ -228,6 +228,21 @@
       "trust"
     ],
     [
+      "good",
+      1,
+      "surprise"
+    ],
+    [
+      "warns",
+      1,
+      "fear"
+    ],
+    [
+      "suggested",
+      1,
+      "trust"
+    ],
+    [
       "complain",
       1,
       "anger"
@@ -246,21 +261,6 @@
       "failure",
       1,
       "fear"
-    ],
-    [
-      "good",
-      1,
-      "surprise"
-    ],
-    [
-      "warns",
-      1,
-      "fear"
-    ],
-    [
-      "suggested",
-      1,
-      "trust"
     ],
     [
       "fever",
