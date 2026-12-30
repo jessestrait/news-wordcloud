@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T15:33:59.974Z",
+  "generated_at": "2026-12-30T15:49:02.383Z",
   "article_count": 50,
   "top_words": [
     [
@@ -9,7 +9,7 @@
     ],
     [
       "trump",
-      16,
+      17,
       "anger"
     ],
     [
@@ -24,8 +24,13 @@
     ],
     [
       "missile",
-      8,
+      7,
       "fear"
+    ],
+    [
+      "president",
+      7,
+      "trust"
     ],
     [
       "people",
@@ -43,19 +48,19 @@
       "trust"
     ],
     [
-      "president",
-      6,
-      "trust"
-    ],
-    [
-      "family",
-      4,
-      "joy"
+      "war",
+      5,
+      "anger"
     ],
     [
       "hit",
       4,
       "anger"
+    ],
+    [
+      "family",
+      4,
+      "joy"
     ],
     [
       "experts",
@@ -66,11 +71,6 @@
       "law",
       4,
       "trust"
-    ],
-    [
-      "war",
-      4,
-      "anger"
     ],
     [
       "killed",
@@ -96,6 +96,11 @@
       "government",
       3,
       "fear"
+    ],
+    [
+      "peace",
+      2,
+      "joy"
     ],
     [
       "house",
@@ -216,6 +221,11 @@
       "official",
       2,
       "trust"
+    ],
+    [
+      "feeling",
+      1,
+      "anger"
     ],
     [
       "vows",
@@ -366,26 +376,16 @@
       "fight",
       1,
       "anger"
-    ],
-    [
-      "recruits",
-      1,
-      "trust"
-    ],
-    [
-      "tricked",
-      1,
-      "surprise"
     ]
   ],
   "emotion_totals": {
-    "joy": 25,
-    "trust": 73,
-    "fear": 48,
+    "joy": 26,
+    "trust": 74,
+    "fear": 47,
     "surprise": 11,
     "sadness": 15,
     "disgust": 7,
-    "anger": 137,
+    "anger": 140,
     "anticipation": 17
   }
 }
