@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T03:55:37.430Z",
+  "generated_at": "2026-12-30T04:10:40.051Z",
   "article_count": 50,
   "top_words": [
     [
@@ -19,7 +19,7 @@
     ],
     [
       "military",
-      7,
+      8,
       "fear"
     ],
     [
@@ -66,6 +66,11 @@
       "rule",
       4,
       "fear"
+    ],
+    [
+      "experts",
+      3,
+      "trust"
     ],
     [
       "hit",
@@ -138,19 +143,9 @@
       "anger"
     ],
     [
-      "alleged",
-      2,
-      "fear"
-    ],
-    [
       "leave",
       2,
       "sadness"
-    ],
-    [
-      "experts",
-      2,
-      "trust"
     ],
     [
       "white",
@@ -248,9 +243,19 @@
       "sadness"
     ],
     [
-      "nun",
-      2,
-      "trust"
+      "completion",
+      1,
+      "joy"
+    ],
+    [
+      "disputed",
+      1,
+      "anger"
+    ],
+    [
+      "coerce",
+      1,
+      "anger"
     ],
     [
       "holiday",
@@ -318,6 +323,11 @@
       "joy"
     ],
     [
+      "alleged",
+      1,
+      "fear"
+    ],
+    [
       "sceptical",
       1,
       "trust"
@@ -366,26 +376,16 @@
       "illegal",
       1,
       "anger"
-    ],
-    [
-      "celebrating",
-      1,
-      "joy"
-    ],
-    [
-      "exaggerate",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
     "joy": 23,
-    "trust": 70,
-    "fear": 51,
+    "trust": 67,
+    "fear": 50,
     "surprise": 8,
     "sadness": 18,
     "disgust": 5,
-    "anger": 136,
-    "anticipation": 19
+    "anger": 135,
+    "anticipation": 17
   }
 }
