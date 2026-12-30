@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-30T07:59:05.089Z",
+  "generated_at": "2026-12-30T08:14:06.916Z",
   "article_count": 50,
   "top_words": [
     [
-      "attack",
+      "trump",
       15,
       "anger"
     ],
     [
-      "trump",
-      14,
+      "attack",
+      15,
       "anger"
     ],
     [
@@ -21,6 +21,11 @@
       "military",
       9,
       "fear"
+    ],
+    [
+      "president",
+      7,
+      "trust"
     ],
     [
       "world",
@@ -38,11 +43,6 @@
       "fear"
     ],
     [
-      "president",
-      6,
-      "trust"
-    ],
-    [
       "people",
       5,
       "trust"
@@ -51,6 +51,11 @@
       "war",
       5,
       "anger"
+    ],
+    [
+      "expert",
+      4,
+      "trust"
     ],
     [
       "power",
@@ -68,9 +73,9 @@
       "fear"
     ],
     [
-      "experts",
+      "america",
       3,
-      "trust"
+      "sadness"
     ],
     [
       "hit",
@@ -116,11 +121,6 @@
       "allies",
       2,
       "trust"
-    ],
-    [
-      "america",
-      2,
-      "sadness"
     ],
     [
       "game",
@@ -213,11 +213,6 @@
       "anger"
     ],
     [
-      "systems",
-      2,
-      "trust"
-    ],
-    [
       "public",
       2,
       "anticipation"
@@ -233,11 +228,6 @@
       "trust"
     ],
     [
-      "killing",
-      2,
-      "anger"
-    ],
-    [
       "hot",
       2,
       "anger"
@@ -248,9 +238,24 @@
       "anticipation"
     ],
     [
-      "cages",
-      2,
-      "sadness"
+      "fever",
+      1,
+      "fear"
+    ],
+    [
+      "plans",
+      1,
+      "anticipation"
+    ],
+    [
+      "john",
+      1,
+      "disgust"
+    ],
+    [
+      "second",
+      1,
+      "trust"
     ],
     [
       "young",
@@ -371,21 +376,16 @@
       "pretty",
       1,
       "joy"
-    ],
-    [
-      "alleged",
-      1,
-      "fear"
     ]
   ],
   "emotion_totals": {
     "joy": 24,
-    "trust": 71,
-    "fear": 48,
+    "trust": 73,
+    "fear": 49,
     "surprise": 11,
-    "sadness": 18,
+    "sadness": 17,
     "disgust": 5,
-    "anger": 132,
+    "anger": 131,
     "anticipation": 21
   }
 }
