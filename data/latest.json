@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-30T12:47:08.165Z",
+  "generated_at": "2026-12-30T13:02:10.756Z",
   "article_count": 50,
   "top_words": [
     [
       "attack",
-      17,
+      18,
       "anger"
     ],
     [
@@ -14,7 +14,7 @@
     ],
     [
       "strike",
-      14,
+      13,
       "anger"
     ],
     [
@@ -34,12 +34,7 @@
     ],
     [
       "leader",
-      8,
-      "trust"
-    ],
-    [
-      "president",
-      6,
+      7,
       "trust"
     ],
     [
@@ -51,6 +46,11 @@
       "war",
       5,
       "anger"
+    ],
+    [
+      "president",
+      5,
+      "trust"
     ],
     [
       "hit",
@@ -96,16 +96,6 @@
       "government",
       3,
       "fear"
-    ],
-    [
-      "american",
-      2,
-      "sadness"
-    ],
-    [
-      "iran",
-      2,
-      "anger"
     ],
     [
       "anti",
@@ -228,9 +218,14 @@
       "trust"
     ],
     [
-      "good",
+      "growing",
       1,
-      "surprise"
+      "joy"
+    ],
+    [
+      "criticism",
+      1,
+      "anger"
     ],
     [
       "warns",
@@ -238,9 +233,9 @@
       "fear"
     ],
     [
-      "suggested",
+      "good",
       1,
-      "trust"
+      "surprise"
     ],
     [
       "complain",
@@ -376,14 +371,19 @@
       "trade",
       1,
       "trust"
+    ],
+    [
+      "threaten",
+      1,
+      "anger"
     ]
   ],
   "emotion_totals": {
-    "joy": 23,
-    "trust": 75,
+    "joy": 24,
+    "trust": 72,
     "fear": 48,
     "surprise": 11,
-    "sadness": 16,
+    "sadness": 15,
     "disgust": 5,
     "anger": 134,
     "anticipation": 17
