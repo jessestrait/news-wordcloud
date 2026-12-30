@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T14:03:02.858Z",
+  "generated_at": "2026-12-30T14:18:05.114Z",
   "article_count": 50,
   "top_words": [
     [
@@ -8,12 +8,12 @@
       "anger"
     ],
     [
-      "trump",
-      16,
+      "strike",
+      15,
       "anger"
     ],
     [
-      "strike",
+      "trump",
       15,
       "anger"
     ],
@@ -28,12 +28,12 @@
       "fear"
     ],
     [
-      "leader",
-      8,
+      "world",
+      7,
       "trust"
     ],
     [
-      "world",
+      "leader",
       7,
       "trust"
     ],
@@ -96,11 +96,6 @@
       "government",
       3,
       "fear"
-    ],
-    [
-      "american",
-      2,
-      "sadness"
     ],
     [
       "public",
@@ -233,9 +228,14 @@
       "fear"
     ],
     [
-      "good",
+      "presented",
       1,
       "surprise"
+    ],
+    [
+      "showed",
+      1,
+      "trust"
     ],
     [
       "sincere",
@@ -383,9 +383,9 @@
     "trust": 74,
     "fear": 48,
     "surprise": 11,
-    "sadness": 16,
+    "sadness": 15,
     "disgust": 5,
-    "anger": 134,
+    "anger": 133,
     "anticipation": 18
   }
 }
