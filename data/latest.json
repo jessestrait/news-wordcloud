@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T15:03:34.031Z",
+  "generated_at": "2026-12-30T15:18:36.775Z",
   "article_count": 50,
   "top_words": [
     [
@@ -218,11 +218,6 @@
       "trust"
     ],
     [
-      "tactics",
-      1,
-      "fear"
-    ],
-    [
       "vows",
       1,
       "joy"
@@ -281,6 +276,11 @@
       "bad",
       1,
       "anger"
+    ],
+    [
+      "tactics",
+      1,
+      "fear"
     ],
     [
       "complain",
