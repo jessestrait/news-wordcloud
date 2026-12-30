@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-30T13:02:10.756Z",
+  "generated_at": "2026-12-30T13:17:13.929Z",
   "article_count": 50,
   "top_words": [
     [
       "attack",
-      18,
+      19,
       "anger"
     ],
     [
@@ -14,7 +14,7 @@
     ],
     [
       "strike",
-      13,
+      14,
       "anger"
     ],
     [
@@ -34,18 +34,13 @@
     ],
     [
       "leader",
-      7,
+      8,
       "trust"
     ],
     [
       "people",
-      5,
+      6,
       "trust"
-    ],
-    [
-      "war",
-      5,
-      "anger"
     ],
     [
       "president",
@@ -66,6 +61,11 @@
       "law",
       4,
       "trust"
+    ],
+    [
+      "war",
+      4,
+      "anger"
     ],
     [
       "killed",
@@ -96,6 +96,16 @@
       "government",
       3,
       "fear"
+    ],
+    [
+      "public",
+      2,
+      "anticipation"
+    ],
+    [
+      "american",
+      2,
+      "sadness"
     ],
     [
       "anti",
@@ -366,26 +376,16 @@
       "prisoner",
       1,
       "anger"
-    ],
-    [
-      "trade",
-      1,
-      "trust"
-    ],
-    [
-      "threaten",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
-    "joy": 24,
-    "trust": 72,
+    "joy": 23,
+    "trust": 73,
     "fear": 48,
     "surprise": 11,
-    "sadness": 15,
+    "sadness": 16,
     "disgust": 5,
-    "anger": 134,
-    "anticipation": 17
+    "anger": 135,
+    "anticipation": 18
   }
 }
