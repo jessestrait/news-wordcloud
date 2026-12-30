@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T14:33:07.436Z",
+  "generated_at": "2026-12-30T14:48:09.859Z",
   "article_count": 50,
   "top_words": [
     [
@@ -98,14 +98,14 @@
       "fear"
     ],
     [
-      "public",
-      2,
-      "anticipation"
-    ],
-    [
       "anti",
       2,
       "anger"
+    ],
+    [
+      "public",
+      2,
+      "anticipation"
     ],
     [
       "council",
@@ -223,6 +223,26 @@
       "trust"
     ],
     [
+      "complain",
+      1,
+      "anger"
+    ],
+    [
+      "chants",
+      1,
+      "anger"
+    ],
+    [
+      "investigation",
+      1,
+      "anticipation"
+    ],
+    [
+      "failure",
+      1,
+      "fear"
+    ],
+    [
       "vows",
       1,
       "joy"
@@ -251,26 +271,6 @@
       "sincere",
       1,
       "trust"
-    ],
-    [
-      "complain",
-      1,
-      "anger"
-    ],
-    [
-      "chants",
-      1,
-      "anger"
-    ],
-    [
-      "investigation",
-      1,
-      "anticipation"
-    ],
-    [
-      "failure",
-      1,
-      "fear"
     ],
     [
       "fever",
