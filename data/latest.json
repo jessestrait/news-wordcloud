@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T14:48:31.355Z",
+  "generated_at": "2026-12-30T15:03:34.031Z",
   "article_count": 50,
   "top_words": [
     [
@@ -28,6 +28,11 @@
       "fear"
     ],
     [
+      "people",
+      7,
+      "trust"
+    ],
+    [
       "world",
       7,
       "trust"
@@ -43,9 +48,9 @@
       "trust"
     ],
     [
-      "people",
-      6,
-      "trust"
+      "family",
+      4,
+      "joy"
     ],
     [
       "hit",
@@ -88,14 +93,14 @@
       "anger"
     ],
     [
-      "family",
-      3,
-      "joy"
-    ],
-    [
       "government",
       3,
       "fear"
+    ],
+    [
+      "house",
+      2,
+      "joy"
     ],
     [
       "anti",
@@ -131,11 +136,6 @@
       "game",
       2,
       "anticipation"
-    ],
-    [
-      "nation",
-      2,
-      "trust"
     ],
     [
       "happened",
@@ -193,11 +193,6 @@
       "anger"
     ],
     [
-      "show",
-      2,
-      "trust"
-    ],
-    [
       "force",
       2,
       "anger"
@@ -223,22 +218,7 @@
       "trust"
     ],
     [
-      "complain",
-      1,
-      "anger"
-    ],
-    [
-      "chants",
-      1,
-      "anger"
-    ],
-    [
-      "investigation",
-      1,
-      "anticipation"
-    ],
-    [
-      "failure",
+      "tactics",
       1,
       "fear"
     ],
@@ -266,6 +246,61 @@
       "showed",
       1,
       "trust"
+    ],
+    [
+      "sentenced",
+      1,
+      "anger"
+    ],
+    [
+      "filth",
+      1,
+      "disgust"
+    ],
+    [
+      "officer",
+      1,
+      "trust"
+    ],
+    [
+      "david",
+      1,
+      "trust"
+    ],
+    [
+      "vomited",
+      1,
+      "disgust"
+    ],
+    [
+      "smell",
+      1,
+      "anger"
+    ],
+    [
+      "bad",
+      1,
+      "anger"
+    ],
+    [
+      "complain",
+      1,
+      "anger"
+    ],
+    [
+      "chants",
+      1,
+      "anger"
+    ],
+    [
+      "investigation",
+      1,
+      "anticipation"
+    ],
+    [
+      "failure",
+      1,
+      "fear"
     ],
     [
       "sincere",
@@ -341,51 +376,16 @@
       "tricked",
       1,
       "surprise"
-    ],
-    [
-      "quest",
-      1,
-      "anticipation"
-    ],
-    [
-      "hopes",
-      1,
-      "surprise"
-    ],
-    [
-      "completion",
-      1,
-      "joy"
-    ],
-    [
-      "disputed",
-      1,
-      "anger"
-    ],
-    [
-      "coerce",
-      1,
-      "anger"
-    ],
-    [
-      "holiday",
-      1,
-      "joy"
-    ],
-    [
-      "truce",
-      1,
-      "joy"
     ]
   ],
   "emotion_totals": {
-    "joy": 23,
-    "trust": 74,
+    "joy": 25,
+    "trust": 73,
     "fear": 48,
     "surprise": 11,
     "sadness": 15,
-    "disgust": 5,
-    "anger": 135,
-    "anticipation": 18
+    "disgust": 7,
+    "anger": 137,
+    "anticipation": 17
   }
 }
