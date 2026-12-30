@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T23:08:46.022Z",
+  "generated_at": "2026-12-30T23:23:48.221Z",
   "article_count": 50,
   "top_words": [
     [
@@ -43,24 +43,14 @@
       "trust"
     ],
     [
-      "family",
-      5,
-      "joy"
-    ],
-    [
       "missile",
       5,
       "fear"
     ],
     [
-      "government",
-      4,
-      "fear"
-    ],
-    [
-      "threat",
-      4,
-      "anger"
+      "family",
+      5,
+      "joy"
     ],
     [
       "hit",
@@ -69,6 +59,16 @@
     ],
     [
       "war",
+      4,
+      "anger"
+    ],
+    [
+      "government",
+      4,
+      "fear"
+    ],
+    [
+      "threat",
       4,
       "anger"
     ],
@@ -233,6 +233,21 @@
       "anger"
     ],
     [
+      "shortly",
+      1,
+      "anticipation"
+    ],
+    [
+      "start",
+      1,
+      "anticipation"
+    ],
+    [
+      "feeling",
+      1,
+      "anger"
+    ],
+    [
       "criticizes",
       1,
       "anger"
@@ -299,21 +314,6 @@
     ],
     [
       "bad",
-      1,
-      "anger"
-    ],
-    [
-      "shortly",
-      1,
-      "anticipation"
-    ],
-    [
-      "start",
-      1,
-      "anticipation"
-    ],
-    [
-      "feeling",
       1,
       "anger"
     ],
