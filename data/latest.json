@@ -1,12 +1,7 @@
 {
-  "generated_at": "2026-12-30T04:56:41.231Z",
+  "generated_at": "2026-12-30T05:11:43.537Z",
   "article_count": 50,
   "top_words": [
-    [
-      "strike",
-      16,
-      "anger"
-    ],
     [
       "attack",
       15,
@@ -18,8 +13,13 @@
       "anger"
     ],
     [
+      "strike",
+      14,
+      "anger"
+    ],
+    [
       "military",
-      8,
+      9,
       "fear"
     ],
     [
@@ -28,9 +28,9 @@
       "trust"
     ],
     [
-      "killed",
+      "world",
       6,
-      "fear"
+      "trust"
     ],
     [
       "missile",
@@ -43,14 +43,14 @@
       "trust"
     ],
     [
-      "world",
+      "war",
       5,
-      "trust"
+      "anger"
     ],
     [
-      "war",
+      "killed",
       4,
-      "anger"
+      "fear"
     ],
     [
       "law",
@@ -101,6 +101,21 @@
       "government",
       3,
       "fear"
+    ],
+    [
+      "america",
+      2,
+      "sadness"
+    ],
+    [
+      "game",
+      2,
+      "anticipation"
+    ],
+    [
+      "nation",
+      2,
+      "trust"
     ],
     [
       "council",
@@ -243,6 +258,31 @@
       "sadness"
     ],
     [
+      "fight",
+      1,
+      "anger"
+    ],
+    [
+      "recruits",
+      1,
+      "trust"
+    ],
+    [
+      "tricked",
+      1,
+      "surprise"
+    ],
+    [
+      "quest",
+      1,
+      "anticipation"
+    ],
+    [
+      "hopes",
+      1,
+      "surprise"
+    ],
+    [
       "completion",
       1,
       "joy"
@@ -336,56 +376,16 @@
       "struggle",
       1,
       "anger"
-    ],
-    [
-      "defended",
-      1,
-      "trust"
-    ],
-    [
-      "attacking",
-      1,
-      "anger"
-    ],
-    [
-      "fear",
-      1,
-      "anger"
-    ],
-    [
-      "bombs",
-      1,
-      "anger"
-    ],
-    [
-      "wary",
-      1,
-      "fear"
-    ],
-    [
-      "puppy",
-      1,
-      "trust"
-    ],
-    [
-      "credibility",
-      1,
-      "trust"
-    ],
-    [
-      "illegal",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
     "joy": 23,
-    "trust": 67,
-    "fear": 50,
-    "surprise": 8,
+    "trust": 69,
+    "fear": 48,
+    "surprise": 10,
     "sadness": 18,
     "disgust": 5,
-    "anger": 135,
-    "anticipation": 17
+    "anger": 133,
+    "anticipation": 20
   }
 }
