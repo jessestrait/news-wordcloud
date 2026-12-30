@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T12:16:43.009Z",
+  "generated_at": "2026-12-30T12:31:45.332Z",
   "article_count": 50,
   "top_words": [
     [
@@ -14,7 +14,7 @@
     ],
     [
       "strike",
-      15,
+      14,
       "anger"
     ],
     [
@@ -385,7 +385,7 @@
     "surprise": 11,
     "sadness": 16,
     "disgust": 5,
-    "anger": 135,
+    "anger": 134,
     "anticipation": 17
   }
 }
