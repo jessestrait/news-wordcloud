@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T05:57:18.978Z",
+  "generated_at": "2026-12-30T06:12:21.197Z",
   "article_count": 50,
   "top_words": [
     [
@@ -48,14 +48,14 @@
       "anger"
     ],
     [
-      "killed",
-      4,
-      "fear"
-    ],
-    [
       "law",
       4,
       "trust"
+    ],
+    [
+      "killed",
+      4,
+      "fear"
     ],
     [
       "people",
@@ -103,6 +103,21 @@
       "fear"
     ],
     [
+      "council",
+      2,
+      "trust"
+    ],
+    [
+      "condemn",
+      2,
+      "anger"
+    ],
+    [
+      "allies",
+      2,
+      "trust"
+    ],
+    [
       "america",
       2,
       "sadness"
@@ -114,11 +129,6 @@
     ],
     [
       "nation",
-      2,
-      "trust"
-    ],
-    [
-      "council",
       2,
       "trust"
     ],
@@ -136,16 +146,6 @@
       "storm",
       2,
       "anger"
-    ],
-    [
-      "condemn",
-      2,
-      "anger"
-    ],
-    [
-      "allies",
-      2,
-      "trust"
     ],
     [
       "gaza",
@@ -258,6 +258,21 @@
       "sadness"
     ],
     [
+      "isolated",
+      1,
+      "fear"
+    ],
+    [
+      "emergency",
+      1,
+      "fear"
+    ],
+    [
+      "denounce",
+      1,
+      "anger"
+    ],
+    [
       "fight",
       1,
       "anger"
@@ -331,21 +346,6 @@
       "flooding",
       1,
       "fear"
-    ],
-    [
-      "isolated",
-      1,
-      "fear"
-    ],
-    [
-      "emergency",
-      1,
-      "fear"
-    ],
-    [
-      "denounce",
-      1,
-      "anger"
     ],
     [
       "rising",
