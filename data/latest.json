@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-30T16:49:31.253Z",
+  "generated_at": "2026-12-30T17:04:33.504Z",
   "article_count": 50,
   "top_words": [
     [
       "attack",
-      18,
+      19,
       "anger"
     ],
     [
@@ -16,11 +16,6 @@
       "strike",
       15,
       "anger"
-    ],
-    [
-      "military",
-      9,
-      "fear"
     ],
     [
       "president",
@@ -43,8 +38,13 @@
       "trust"
     ],
     [
-      "leader",
+      "military",
       7,
+      "fear"
+    ],
+    [
+      "leader",
+      6,
       "trust"
     ],
     [
@@ -78,6 +78,11 @@
       "fear"
     ],
     [
+      "letters",
+      3,
+      "anticipation"
+    ],
+    [
       "power",
       3,
       "anticipation"
@@ -93,9 +98,14 @@
       "anger"
     ],
     [
-      "government",
-      3,
-      "fear"
+      "guardian",
+      2,
+      "trust"
+    ],
+    [
+      "politics",
+      2,
+      "anger"
     ],
     [
       "house",
@@ -188,6 +198,11 @@
       "anger"
     ],
     [
+      "government",
+      2,
+      "fear"
+    ],
+    [
       "rule",
       2,
       "fear"
@@ -218,8 +233,13 @@
       "anger"
     ],
     [
-      "official",
-      2,
+      "hardships",
+      1,
+      "sadness"
+    ],
+    [
+      "religion",
+      1,
       "trust"
     ],
     [
@@ -333,11 +353,6 @@
       "disgust"
     ],
     [
-      "politics",
-      1,
-      "anger"
-    ],
-    [
       "histories",
       1,
       "trust"
@@ -361,31 +376,16 @@
       "isolated",
       1,
       "fear"
-    ],
-    [
-      "emergency",
-      1,
-      "fear"
-    ],
-    [
-      "denounce",
-      1,
-      "anger"
-    ],
-    [
-      "fight",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
-    "joy": 26,
+    "joy": 24,
     "trust": 74,
-    "fear": 47,
+    "fear": 43,
     "surprise": 11,
     "sadness": 15,
     "disgust": 7,
-    "anger": 140,
-    "anticipation": 17
+    "anger": 138,
+    "anticipation": 19
   }
 }
