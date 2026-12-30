@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T08:44:44.512Z",
+  "generated_at": "2026-12-30T08:59:46.801Z",
   "article_count": 50,
   "top_words": [
     [
@@ -23,11 +23,6 @@
       "fear"
     ],
     [
-      "president",
-      7,
-      "trust"
-    ],
-    [
       "world",
       7,
       "trust"
@@ -43,6 +38,11 @@
       "fear"
     ],
     [
+      "president",
+      6,
+      "trust"
+    ],
+    [
       "people",
       5,
       "trust"
@@ -53,7 +53,7 @@
       "anger"
     ],
     [
-      "expert",
+      "experts",
       4,
       "trust"
     ],
@@ -71,11 +71,6 @@
       "killed",
       4,
       "fear"
-    ],
-    [
-      "america",
-      3,
-      "sadness"
     ],
     [
       "hit",
@@ -121,6 +116,11 @@
       "allies",
       2,
       "trust"
+    ],
+    [
+      "america",
+      2,
+      "sadness"
     ],
     [
       "game",
@@ -243,9 +243,9 @@
       "fear"
     ],
     [
-      "plans",
+      "second",
       1,
-      "anticipation"
+      "trust"
     ],
     [
       "john",
@@ -253,7 +253,12 @@
       "disgust"
     ],
     [
-      "second",
+      "politics",
+      1,
+      "anger"
+    ],
+    [
+      "histories",
       1,
       "trust"
     ],
@@ -371,11 +376,6 @@
       "shootings",
       1,
       "anger"
-    ],
-    [
-      "pretty",
-      1,
-      "joy"
     ]
   ],
   "emotion_totals": {
@@ -383,9 +383,9 @@
     "trust": 73,
     "fear": 49,
     "surprise": 11,
-    "sadness": 17,
+    "sadness": 16,
     "disgust": 5,
-    "anger": 131,
-    "anticipation": 21
+    "anger": 132,
+    "anticipation": 20
   }
 }
