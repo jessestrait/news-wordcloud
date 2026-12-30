@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T22:38:24.200Z",
+  "generated_at": "2026-12-30T22:53:26.178Z",
   "article_count": 50,
   "top_words": [
     [
@@ -308,6 +308,11 @@
       "anticipation"
     ],
     [
+      "start",
+      1,
+      "anticipation"
+    ],
+    [
       "feeling",
       1,
       "anger"
@@ -371,11 +376,6 @@
       "changing",
       1,
       "fear"
-    ],
-    [
-      "housing",
-      1,
-      "joy"
     ]
   ],
   "emotion_totals": {
@@ -386,6 +386,6 @@
     "sadness": 16,
     "disgust": 7,
     "anger": 139,
-    "anticipation": 21
+    "anticipation": 22
   }
 }
