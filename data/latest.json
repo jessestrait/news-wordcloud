@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-30T14:18:05.114Z",
+  "generated_at": "2026-12-30T14:33:07.436Z",
   "article_count": 50,
   "top_words": [
     [
       "attack",
-      17,
-      "anger"
-    ],
-    [
-      "strike",
-      15,
+      18,
       "anger"
     ],
     [
       "trump",
+      16,
+      "anger"
+    ],
+    [
+      "strike",
       15,
       "anger"
     ],
@@ -46,11 +46,6 @@
       "people",
       6,
       "trust"
-    ],
-    [
-      "threat",
-      4,
-      "anger"
     ],
     [
       "hit",
@@ -86,6 +81,11 @@
       "death",
       3,
       "sadness"
+    ],
+    [
+      "threat",
+      3,
+      "anger"
     ],
     [
       "family",
@@ -223,7 +223,17 @@
       "trust"
     ],
     [
-      "never",
+      "vows",
+      1,
+      "joy"
+    ],
+    [
+      "defiance",
+      1,
+      "anger"
+    ],
+    [
+      "doubt",
       1,
       "fear"
     ],
@@ -366,26 +376,16 @@
       "truce",
       1,
       "joy"
-    ],
-    [
-      "prisoner",
-      1,
-      "anger"
-    ],
-    [
-      "trade",
-      1,
-      "trust"
     ]
   ],
   "emotion_totals": {
-    "joy": 22,
+    "joy": 23,
     "trust": 74,
     "fear": 48,
     "surprise": 11,
     "sadness": 15,
     "disgust": 5,
-    "anger": 133,
+    "anger": 135,
     "anticipation": 18
   }
 }
