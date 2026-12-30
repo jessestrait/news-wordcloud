@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T22:23:22.057Z",
+  "generated_at": "2026-12-30T22:38:24.200Z",
   "article_count": 50,
   "top_words": [
     [
@@ -23,11 +23,6 @@
       "trust"
     ],
     [
-      "president",
-      7,
-      "trust"
-    ],
-    [
       "people",
       7,
       "trust"
@@ -40,6 +35,11 @@
     [
       "leader",
       7,
+      "trust"
+    ],
+    [
+      "president",
+      6,
       "trust"
     ],
     [
@@ -81,6 +81,11 @@
       "law",
       4,
       "trust"
+    ],
+    [
+      "happened",
+      3,
+      "anticipation"
     ],
     [
       "powerful",
@@ -138,11 +143,6 @@
       "joy"
     ],
     [
-      "peace",
-      2,
-      "joy"
-    ],
-    [
       "anti",
       2,
       "anger"
@@ -164,11 +164,6 @@
     ],
     [
       "game",
-      2,
-      "anticipation"
-    ],
-    [
-      "happened",
       2,
       "anticipation"
     ],
@@ -308,6 +303,11 @@
       "anger"
     ],
     [
+      "shortly",
+      1,
+      "anticipation"
+    ],
+    [
       "feeling",
       1,
       "anger"
@@ -379,13 +379,13 @@
     ]
   ],
   "emotion_totals": {
-    "joy": 24,
-    "trust": 72,
+    "joy": 23,
+    "trust": 71,
     "fear": 42,
     "surprise": 10,
     "sadness": 16,
     "disgust": 7,
     "anger": 139,
-    "anticipation": 19
+    "anticipation": 21
   }
 }
