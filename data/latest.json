@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T01:09:09.577Z",
+  "generated_at": "2026-12-30T01:24:12.197Z",
   "article_count": 50,
   "top_words": [
     [
@@ -28,24 +28,29 @@
       "trust"
     ],
     [
-      "missile",
-      7,
-      "fear"
-    ],
-    [
-      "president",
-      7,
-      "trust"
-    ],
-    [
       "killed",
       6,
       "fear"
     ],
     [
+      "missile",
+      6,
+      "fear"
+    ],
+    [
+      "president",
+      6,
+      "trust"
+    ],
+    [
       "world",
       5,
       "trust"
+    ],
+    [
+      "war",
+      4,
+      "anger"
     ],
     [
       "law",
@@ -58,14 +63,14 @@
       "trust"
     ],
     [
-      "war",
-      4,
-      "anger"
-    ],
-    [
       "rule",
       4,
       "fear"
+    ],
+    [
+      "hit",
+      3,
+      "anger"
     ],
     [
       "death",
@@ -109,11 +114,6 @@
     ],
     [
       "storm",
-      2,
-      "anger"
-    ],
-    [
-      "hit",
       2,
       "anger"
     ],
@@ -238,11 +238,6 @@
       "anger"
     ],
     [
-      "warns",
-      2,
-      "fear"
-    ],
-    [
       "attempt",
       2,
       "anticipation"
@@ -256,6 +251,21 @@
       "nun",
       2,
       "trust"
+    ],
+    [
+      "holiday",
+      1,
+      "joy"
+    ],
+    [
+      "truce",
+      1,
+      "joy"
+    ],
+    [
+      "prisoner",
+      1,
+      "anger"
     ],
     [
       "trade",
@@ -366,26 +376,16 @@
       "exaggerate",
       1,
       "anger"
-    ],
-    [
-      "incursion",
-      1,
-      "fear"
-    ],
-    [
-      "accident",
-      1,
-      "fear"
     ]
   ],
   "emotion_totals": {
-    "joy": 21,
-    "trust": 72,
-    "fear": 54,
+    "joy": 23,
+    "trust": 70,
+    "fear": 51,
     "surprise": 8,
     "sadness": 18,
     "disgust": 5,
-    "anger": 135,
+    "anger": 136,
     "anticipation": 19
   }
 }
