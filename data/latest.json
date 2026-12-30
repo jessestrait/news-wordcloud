@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T19:21:24.512Z",
+  "generated_at": "2026-12-30T19:36:27.031Z",
   "article_count": 50,
   "top_words": [
     [
@@ -9,13 +9,18 @@
     ],
     [
       "trump",
-      17,
+      18,
       "anger"
     ],
     [
       "strike",
       15,
       "anger"
+    ],
+    [
+      "world",
+      8,
+      "trust"
     ],
     [
       "president",
@@ -33,23 +38,28 @@
       "trust"
     ],
     [
-      "world",
-      7,
-      "trust"
-    ],
-    [
       "military",
       7,
       "fear"
     ],
     [
       "leader",
-      6,
+      7,
       "trust"
     ],
     [
       "war",
       5,
+      "anger"
+    ],
+    [
+      "government",
+      4,
+      "fear"
+    ],
+    [
+      "threat",
+      4,
       "anger"
     ],
     [
@@ -78,6 +88,11 @@
       "fear"
     ],
     [
+      "condemn",
+      3,
+      "anger"
+    ],
+    [
       "letters",
       3,
       "anticipation"
@@ -88,14 +103,19 @@
       "anticipation"
     ],
     [
+      "america",
+      3,
+      "sadness"
+    ],
+    [
       "death",
       3,
       "sadness"
     ],
     [
-      "threat",
-      3,
-      "anger"
+      "surrender",
+      2,
+      "fear"
     ],
     [
       "guardian",
@@ -133,19 +153,9 @@
       "trust"
     ],
     [
-      "condemn",
-      2,
-      "anger"
-    ],
-    [
       "allies",
       2,
       "trust"
-    ],
-    [
-      "america",
-      2,
-      "sadness"
     ],
     [
       "game",
@@ -198,11 +208,6 @@
       "anger"
     ],
     [
-      "government",
-      2,
-      "fear"
-    ],
-    [
       "rule",
       2,
       "fear"
@@ -233,29 +238,24 @@
       "anger"
     ],
     [
+      "criticizes",
+      1,
+      "anger"
+    ],
+    [
       "vows",
       1,
       "joy"
     ],
     [
-      "defiance",
-      1,
-      "anger"
-    ],
-    [
-      "doubt",
+      "never",
       1,
       "fear"
     ],
     [
-      "presented",
+      "ridiculous",
       1,
-      "surprise"
-    ],
-    [
-      "showed",
-      1,
-      "trust"
+      "anger"
     ],
     [
       "hardships",
@@ -379,13 +379,13 @@
     ]
   ],
   "emotion_totals": {
-    "joy": 24,
-    "trust": 74,
-    "fear": 43,
-    "surprise": 11,
-    "sadness": 15,
+    "joy": 23,
+    "trust": 72,
+    "fear": 45,
+    "surprise": 10,
+    "sadness": 16,
     "disgust": 7,
-    "anger": 138,
+    "anger": 140,
     "anticipation": 19
   }
 }
