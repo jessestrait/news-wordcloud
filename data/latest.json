@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T16:34:28.989Z",
+  "generated_at": "2026-12-30T16:49:31.253Z",
   "article_count": 50,
   "top_words": [
     [
@@ -53,14 +53,14 @@
       "anger"
     ],
     [
-      "hit",
-      4,
-      "anger"
-    ],
-    [
       "family",
       4,
       "joy"
+    ],
+    [
+      "hit",
+      4,
+      "anger"
     ],
     [
       "experts",
@@ -98,12 +98,12 @@
       "fear"
     ],
     [
-      "peace",
+      "house",
       2,
       "joy"
     ],
     [
-      "house",
+      "peace",
       2,
       "joy"
     ],
@@ -223,36 +223,6 @@
       "trust"
     ],
     [
-      "vows",
-      1,
-      "joy"
-    ],
-    [
-      "defiance",
-      1,
-      "anger"
-    ],
-    [
-      "doubt",
-      1,
-      "fear"
-    ],
-    [
-      "presented",
-      1,
-      "surprise"
-    ],
-    [
-      "showed",
-      1,
-      "trust"
-    ],
-    [
-      "feeling",
-      1,
-      "anger"
-    ],
-    [
       "sentenced",
       1,
       "anger"
@@ -284,6 +254,36 @@
     ],
     [
       "bad",
+      1,
+      "anger"
+    ],
+    [
+      "vows",
+      1,
+      "joy"
+    ],
+    [
+      "defiance",
+      1,
+      "anger"
+    ],
+    [
+      "doubt",
+      1,
+      "fear"
+    ],
+    [
+      "presented",
+      1,
+      "surprise"
+    ],
+    [
+      "showed",
+      1,
+      "trust"
+    ],
+    [
+      "feeling",
       1,
       "anger"
     ],
