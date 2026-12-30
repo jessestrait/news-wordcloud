@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-30T13:32:37.132Z",
+  "generated_at": "2026-12-30T13:47:39.648Z",
   "article_count": 50,
   "top_words": [
     [
       "attack",
-      19,
+      18,
       "anger"
     ],
     [
@@ -23,11 +23,6 @@
       "fear"
     ],
     [
-      "world",
-      8,
-      "trust"
-    ],
-    [
       "missile",
       8,
       "fear"
@@ -38,14 +33,24 @@
       "trust"
     ],
     [
+      "world",
+      7,
+      "trust"
+    ],
+    [
+      "president",
+      6,
+      "trust"
+    ],
+    [
       "people",
       6,
       "trust"
     ],
     [
-      "president",
-      5,
-      "trust"
+      "threat",
+      4,
+      "anger"
     ],
     [
       "hit",
@@ -83,11 +88,6 @@
       "sadness"
     ],
     [
-      "threat",
-      3,
-      "anger"
-    ],
-    [
       "family",
       3,
       "joy"
@@ -98,14 +98,14 @@
       "fear"
     ],
     [
-      "public",
-      2,
-      "anticipation"
-    ],
-    [
       "american",
       2,
       "sadness"
+    ],
+    [
+      "public",
+      2,
+      "anticipation"
     ],
     [
       "anti",
@@ -228,17 +228,7 @@
       "trust"
     ],
     [
-      "growing",
-      1,
-      "joy"
-    ],
-    [
-      "criticism",
-      1,
-      "anger"
-    ],
-    [
-      "warns",
+      "never",
       1,
       "fear"
     ],
@@ -376,16 +366,26 @@
       "prisoner",
       1,
       "anger"
+    ],
+    [
+      "trade",
+      1,
+      "trust"
+    ],
+    [
+      "threaten",
+      1,
+      "anger"
     ]
   ],
   "emotion_totals": {
-    "joy": 23,
+    "joy": 22,
     "trust": 73,
     "fear": 48,
     "surprise": 11,
     "sadness": 16,
     "disgust": 5,
-    "anger": 135,
+    "anger": 134,
     "anticipation": 18
   }
 }
