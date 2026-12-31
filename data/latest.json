@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-31T02:25:31.607Z",
+  "generated_at": "2026-12-31T02:40:33.591Z",
   "article_count": 50,
   "top_words": [
     [
-      "attack",
-      19,
+      "trump",
+      20,
       "anger"
     ],
     [
-      "trump",
-      18,
+      "attack",
+      20,
       "anger"
     ],
     [
@@ -23,16 +23,6 @@
       "trust"
     ],
     [
-      "people",
-      7,
-      "trust"
-    ],
-    [
-      "military",
-      7,
-      "fear"
-    ],
-    [
       "leader",
       7,
       "trust"
@@ -41,6 +31,16 @@
       "president",
       6,
       "trust"
+    ],
+    [
+      "people",
+      6,
+      "trust"
+    ],
+    [
+      "military",
+      6,
+      "fear"
     ],
     [
       "war",
@@ -128,6 +128,16 @@
       "sadness"
     ],
     [
+      "iran",
+      2,
+      "anger"
+    ],
+    [
+      "congress",
+      2,
+      "disgust"
+    ],
+    [
       "truce",
       2,
       "joy"
@@ -188,11 +198,6 @@
       "anger"
     ],
     [
-      "gaza",
-      2,
-      "anger"
-    ],
-    [
       "victim",
       2,
       "anger"
@@ -246,6 +251,21 @@
       "devastating",
       2,
       "anger"
+    ],
+    [
+      "frustrated",
+      1,
+      "anger"
+    ],
+    [
+      "conflict",
+      1,
+      "anger"
+    ],
+    [
+      "seize",
+      1,
+      "fear"
     ],
     [
       "exchange",
@@ -356,36 +376,16 @@
       "tactics",
       1,
       "fear"
-    ],
-    [
-      "complain",
-      1,
-      "anger"
-    ],
-    [
-      "chants",
-      1,
-      "anger"
-    ],
-    [
-      "investigation",
-      1,
-      "anticipation"
-    ],
-    [
-      "failure",
-      1,
-      "fear"
     ]
   ],
   "emotion_totals": {
-    "joy": 23,
-    "trust": 71,
+    "joy": 22,
+    "trust": 70,
     "fear": 42,
-    "surprise": 10,
+    "surprise": 9,
     "sadness": 16,
-    "disgust": 7,
-    "anger": 145,
-    "anticipation": 23
+    "disgust": 8,
+    "anger": 149,
+    "anticipation": 22
   }
 }
