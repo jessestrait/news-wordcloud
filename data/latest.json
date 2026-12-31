@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T22:38:34.901Z",
+  "generated_at": "2026-12-31T22:53:36.861Z",
   "article_count": 50,
   "top_words": [
     [
@@ -143,6 +143,11 @@
       "anger"
     ],
     [
+      "conflict",
+      2,
+      "anger"
+    ],
+    [
       "shortly",
       2,
       "anticipation"
@@ -159,11 +164,6 @@
     ],
     [
       "crackdown",
-      2,
-      "anger"
-    ],
-    [
-      "conflict",
       2,
       "anger"
     ],
