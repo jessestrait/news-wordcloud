@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T11:31:08.610Z",
+  "generated_at": "2026-12-31T11:46:10.799Z",
   "article_count": 50,
   "top_words": [
     [
@@ -9,12 +9,17 @@
     ],
     [
       "trump",
-      18,
+      17,
       "anger"
     ],
     [
       "strike",
       14,
+      "anger"
+    ],
+    [
+      "war",
+      7,
       "anger"
     ],
     [
@@ -26,11 +31,6 @@
       "president",
       6,
       "trust"
-    ],
-    [
-      "war",
-      6,
-      "anger"
     ],
     [
       "people",
@@ -88,6 +88,11 @@
       "trust"
     ],
     [
+      "iran",
+      3,
+      "anger"
+    ],
+    [
       "storm",
       3,
       "anger"
@@ -101,11 +106,6 @@
       "leave",
       3,
       "sadness"
-    ],
-    [
-      "iran",
-      3,
-      "anger"
     ],
     [
       "prisoner",
@@ -136,6 +136,11 @@
       "america",
       3,
       "sadness"
+    ],
+    [
+      "force",
+      3,
+      "anger"
     ],
     [
       "holiday",
@@ -208,8 +213,18 @@
       "anger"
     ],
     [
-      "force",
-      2,
+      "planning",
+      1,
+      "trust"
+    ],
+    [
+      "prepared",
+      1,
+      "trust"
+    ],
+    [
+      "conflict",
+      1,
       "anger"
     ],
     [
@@ -361,30 +376,15 @@
       "expulsion",
       1,
       "anger"
-    ],
-    [
-      "ruling",
-      1,
-      "fear"
-    ],
-    [
-      "unlawful",
-      1,
-      "anger"
-    ],
-    [
-      "tension",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
     "joy": 21,
-    "trust": 66,
-    "fear": 48,
+    "trust": 68,
+    "fear": 47,
     "surprise": 9,
     "sadness": 14,
-    "disgust": 8,
+    "disgust": 7,
     "anger": 141,
     "anticipation": 22
   }
