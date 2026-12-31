@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T14:18:29.161Z",
+  "generated_at": "2026-12-31T14:33:31.621Z",
   "article_count": 50,
   "top_words": [
     [
@@ -138,14 +138,14 @@
       "anger"
     ],
     [
-      "holiday",
-      2,
-      "joy"
-    ],
-    [
       "guardian",
       2,
       "trust"
+    ],
+    [
+      "holiday",
+      2,
+      "joy"
     ],
     [
       "american",
@@ -228,6 +228,21 @@
       "anger"
     ],
     [
+      "accused",
+      1,
+      "anger"
+    ],
+    [
+      "crackdown",
+      1,
+      "anger"
+    ],
+    [
+      "church",
+      1,
+      "joy"
+    ],
+    [
       "police",
       1,
       "fear"
@@ -246,11 +261,6 @@
       "believed",
       1,
       "trust"
-    ],
-    [
-      "church",
-      1,
-      "joy"
     ],
     [
       "detention",
@@ -366,16 +376,6 @@
       "corruption",
       1,
       "disgust"
-    ],
-    [
-      "allegations",
-      1,
-      "anger"
-    ],
-    [
-      "cabinet",
-      1,
-      "trust"
     ]
   ],
   "emotion_totals": {
@@ -385,7 +385,7 @@
     "surprise": 10,
     "sadness": 14,
     "disgust": 7,
-    "anger": 137,
+    "anger": 139,
     "anticipation": 23
   }
 }
