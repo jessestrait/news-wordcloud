@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T10:15:12.369Z",
+  "generated_at": "2026-12-31T10:30:14.872Z",
   "article_count": 50,
   "top_words": [
     [
@@ -9,7 +9,7 @@
     ],
     [
       "trump",
-      17,
+      18,
       "anger"
     ],
     [
@@ -233,14 +233,29 @@
       "anger"
     ],
     [
-      "obituary",
-      2,
-      "sadness"
-    ],
-    [
       "anger",
       2,
       "anger"
+    ],
+    [
+      "unintended",
+      1,
+      "surprise"
+    ],
+    [
+      "official",
+      1,
+      "trust"
+    ],
+    [
+      "watching",
+      1,
+      "fear"
+    ],
+    [
+      "waste",
+      1,
+      "disgust"
     ],
     [
       "riots",
@@ -361,31 +376,16 @@
       "never",
       1,
       "fear"
-    ],
-    [
-      "ridiculous",
-      1,
-      "anger"
-    ],
-    [
-      "frustrated",
-      1,
-      "anger"
-    ],
-    [
-      "conflict",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
     "joy": 22,
-    "trust": 67,
-    "fear": 44,
+    "trust": 68,
+    "fear": 45,
     "surprise": 8,
-    "sadness": 15,
-    "disgust": 9,
-    "anger": 142,
+    "sadness": 14,
+    "disgust": 10,
+    "anger": 143,
     "anticipation": 22
   }
 }
