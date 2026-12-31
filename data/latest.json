@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-31T11:00:42.205Z",
+  "generated_at": "2026-12-31T11:15:44.583Z",
   "article_count": 50,
   "top_words": [
     [
       "attack",
-      20,
+      19,
       "anger"
     ],
     [
@@ -23,11 +23,6 @@
       "trust"
     ],
     [
-      "people",
-      6,
-      "trust"
-    ],
-    [
       "president",
       6,
       "trust"
@@ -38,9 +33,9 @@
       "anger"
     ],
     [
-      "military",
-      6,
-      "fear"
+      "people",
+      5,
+      "trust"
     ],
     [
       "government",
@@ -53,19 +48,24 @@
       "trust"
     ],
     [
+      "threat",
+      5,
+      "anger"
+    ],
+    [
       "missile",
       5,
       "fear"
     ],
     [
-      "leader",
+      "military",
       5,
-      "trust"
+      "fear"
     ],
     [
-      "threat",
+      "killed",
       4,
-      "anger"
+      "fear"
     ],
     [
       "hit",
@@ -81,6 +81,16 @@
       "law",
       4,
       "trust"
+    ],
+    [
+      "leader",
+      4,
+      "trust"
+    ],
+    [
+      "storm",
+      3,
+      "anger"
     ],
     [
       "politics",
@@ -128,9 +138,9 @@
       "sadness"
     ],
     [
-      "killed",
-      3,
-      "fear"
+      "holiday",
+      2,
+      "joy"
     ],
     [
       "failure",
@@ -143,32 +153,12 @@
       "fear"
     ],
     [
-      "americans",
-      2,
-      "sadness"
-    ],
-    [
       "leaving",
       2,
       "sadness"
     ],
     [
-      "congress",
-      2,
-      "disgust"
-    ],
-    [
       "truce",
-      2,
-      "joy"
-    ],
-    [
-      "guardian",
-      2,
-      "trust"
-    ],
-    [
-      "house",
       2,
       "joy"
     ],
@@ -198,11 +188,6 @@
       "anticipation"
     ],
     [
-      "storm",
-      2,
-      "anger"
-    ],
-    [
       "victim",
       2,
       "anger"
@@ -211,11 +196,6 @@
       "death",
       2,
       "sadness"
-    ],
-    [
-      "white",
-      2,
-      "joy"
     ],
     [
       "media",
@@ -233,9 +213,49 @@
       "anger"
     ],
     [
-      "anger",
-      2,
+      "feared",
+      1,
       "anger"
+    ],
+    [
+      "avalanche",
+      1,
+      "fear"
+    ],
+    [
+      "buries",
+      1,
+      "sadness"
+    ],
+    [
+      "rescue",
+      1,
+      "surprise"
+    ],
+    [
+      "teams",
+      1,
+      "trust"
+    ],
+    [
+      "police",
+      1,
+      "fear"
+    ],
+    [
+      "shot",
+      1,
+      "anger"
+    ],
+    [
+      "suspect",
+      1,
+      "fear"
+    ],
+    [
+      "believed",
+      1,
+      "trust"
     ],
     [
       "unintended",
@@ -356,36 +376,16 @@
       "tension",
       1,
       "anger"
-    ],
-    [
-      "hostility",
-      1,
-      "anger"
-    ],
-    [
-      "revolution",
-      1,
-      "anger"
-    ],
-    [
-      "vows",
-      1,
-      "joy"
-    ],
-    [
-      "never",
-      1,
-      "fear"
     ]
   ],
   "emotion_totals": {
-    "joy": 22,
-    "trust": 68,
-    "fear": 45,
-    "surprise": 8,
+    "joy": 21,
+    "trust": 66,
+    "fear": 48,
+    "surprise": 9,
     "sadness": 14,
-    "disgust": 10,
-    "anger": 143,
+    "disgust": 8,
+    "anger": 141,
     "anticipation": 22
   }
 }
