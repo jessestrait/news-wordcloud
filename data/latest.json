@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T13:32:59.755Z",
+  "generated_at": "2026-12-31T13:48:02.094Z",
   "article_count": 50,
   "top_words": [
     [
@@ -63,6 +63,11 @@
       "fear"
     ],
     [
+      "killed",
+      4,
+      "fear"
+    ],
+    [
       "power",
       4,
       "anticipation"
@@ -71,11 +76,6 @@
       "letter",
       4,
       "anticipation"
-    ],
-    [
-      "killed",
-      4,
-      "fear"
     ],
     [
       "hit",
@@ -138,6 +138,11 @@
       "anger"
     ],
     [
+      "holiday",
+      2,
+      "joy"
+    ],
+    [
       "guardian",
       2,
       "trust"
@@ -156,11 +161,6 @@
       "iran",
       2,
       "anger"
-    ],
-    [
-      "holiday",
-      2,
-      "joy"
     ],
     [
       "failure",
@@ -226,6 +226,26 @@
       "force",
       2,
       "anger"
+    ],
+    [
+      "police",
+      1,
+      "fear"
+    ],
+    [
+      "shot",
+      1,
+      "anger"
+    ],
+    [
+      "suspect",
+      1,
+      "fear"
+    ],
+    [
+      "believed",
+      1,
+      "trust"
     ],
     [
       "church",
@@ -294,26 +314,6 @@
     ],
     [
       "teams",
-      1,
-      "trust"
-    ],
-    [
-      "police",
-      1,
-      "fear"
-    ],
-    [
-      "shot",
-      1,
-      "anger"
-    ],
-    [
-      "suspect",
-      1,
-      "fear"
-    ],
-    [
-      "believed",
       1,
       "trust"
     ],
