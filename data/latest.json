@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-31T13:17:17.774Z",
+  "generated_at": "2026-12-31T13:32:20.116Z",
   "article_count": 50,
   "top_words": [
     [
       "attack",
-      20,
+      17,
       "anger"
     ],
     [
       "trump",
-      17,
+      15,
       "anger"
     ],
     [
@@ -36,6 +36,11 @@
       "president",
       6,
       "trust"
+    ],
+    [
+      "family",
+      5,
+      "joy"
     ],
     [
       "people",
@@ -78,16 +83,6 @@
       "anger"
     ],
     [
-      "family",
-      4,
-      "joy"
-    ],
-    [
-      "law",
-      4,
-      "trust"
-    ],
-    [
       "military",
       4,
       "fear"
@@ -101,11 +96,6 @@
       "leader",
       4,
       "trust"
-    ],
-    [
-      "iran",
-      3,
-      "anger"
     ],
     [
       "storm",
@@ -138,17 +128,32 @@
       "anger"
     ],
     [
-      "america",
+      "law",
       3,
-      "sadness"
+      "trust"
     ],
     [
-      "force",
+      "raid",
       3,
       "anger"
     ],
     [
+      "guardian",
+      2,
+      "trust"
+    ],
+    [
+      "american",
+      2,
+      "sadness"
+    ],
+    [
       "conflict",
+      2,
+      "anger"
+    ],
+    [
+      "iran",
       2,
       "anger"
     ],
@@ -198,6 +203,11 @@
       "trust"
     ],
     [
+      "america",
+      2,
+      "sadness"
+    ],
+    [
       "game",
       2,
       "anticipation"
@@ -213,8 +223,28 @@
       "disgust"
     ],
     [
-      "raid",
+      "force",
       2,
+      "anger"
+    ],
+    [
+      "church",
+      1,
+      "joy"
+    ],
+    [
+      "detention",
+      1,
+      "sadness"
+    ],
+    [
+      "bank",
+      1,
+      "trust"
+    ],
+    [
+      "prison",
+      1,
       "anger"
     ],
     [
@@ -346,46 +376,16 @@
       "cabinet",
       1,
       "trust"
-    ],
-    [
-      "safeguard",
-      1,
-      "trust"
-    ],
-    [
-      "appeal",
-      1,
-      "anticipation"
-    ],
-    [
-      "surveillance",
-      1,
-      "fear"
-    ],
-    [
-      "powering",
-      1,
-      "anticipation"
-    ],
-    [
-      "powered",
-      1,
-      "anticipation"
-    ],
-    [
-      "wreaking",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
-    "joy": 21,
+    "joy": 23,
     "trust": 68,
     "fear": 46,
     "surprise": 10,
-    "sadness": 13,
+    "sadness": 14,
     "disgust": 7,
-    "anger": 144,
+    "anger": 137,
     "anticipation": 23
   }
 }
