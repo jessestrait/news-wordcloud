@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T06:43:12.081Z",
+  "generated_at": "2026-12-31T06:58:14.390Z",
   "article_count": 50,
   "top_words": [
     [
@@ -18,6 +18,11 @@
       "anger"
     ],
     [
+      "world",
+      7,
+      "trust"
+    ],
+    [
       "people",
       6,
       "trust"
@@ -28,19 +33,14 @@
       "trust"
     ],
     [
-      "world",
+      "war",
       6,
-      "trust"
+      "anger"
     ],
     [
       "military",
       6,
       "fear"
-    ],
-    [
-      "leader",
-      6,
-      "trust"
     ],
     [
       "government",
@@ -53,14 +53,14 @@
       "trust"
     ],
     [
-      "war",
-      5,
-      "anger"
-    ],
-    [
       "missile",
       5,
       "fear"
+    ],
+    [
+      "leader",
+      5,
+      "trust"
     ],
     [
       "threat",
@@ -131,11 +131,6 @@
       "killed",
       3,
       "fear"
-    ],
-    [
-      "death",
-      3,
-      "sadness"
     ],
     [
       "failure",
@@ -213,6 +208,11 @@
       "anger"
     ],
     [
+      "death",
+      2,
+      "sadness"
+    ],
+    [
       "white",
       2,
       "joy"
@@ -221,11 +221,6 @@
       "media",
       2,
       "disgust"
-    ],
-    [
-      "violence",
-      2,
-      "anger"
     ],
     [
       "raid",
@@ -246,6 +241,21 @@
       "anger",
       2,
       "anger"
+    ],
+    [
+      "riots",
+      1,
+      "anger"
+    ],
+    [
+      "floods",
+      1,
+      "fear"
+    ],
+    [
+      "covered",
+      1,
+      "trust"
     ],
     [
       "domination",
@@ -366,26 +376,16 @@
       "conflict",
       1,
       "anger"
-    ],
-    [
-      "seize",
-      1,
-      "fear"
-    ],
-    [
-      "exchange",
-      1,
-      "trust"
     ]
   ],
   "emotion_totals": {
     "joy": 22,
-    "trust": 66,
-    "fear": 43,
+    "trust": 67,
+    "fear": 44,
     "surprise": 8,
-    "sadness": 17,
+    "sadness": 15,
     "disgust": 9,
-    "anger": 144,
-    "anticipation": 23
+    "anger": 142,
+    "anticipation": 22
   }
 }
