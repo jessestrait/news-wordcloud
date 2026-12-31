@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T18:20:51.222Z",
+  "generated_at": "2026-12-31T18:35:53.592Z",
   "article_count": 50,
   "top_words": [
     [
@@ -9,7 +9,7 @@
     ],
     [
       "trump",
-      15,
+      14,
       "anger"
     ],
     [
@@ -28,14 +28,14 @@
       "trust"
     ],
     [
-      "threat",
-      6,
-      "anger"
-    ],
-    [
       "president",
       6,
       "trust"
+    ],
+    [
+      "threat",
+      5,
+      "anger"
     ],
     [
       "letter",
@@ -98,6 +98,11 @@
       "trust"
     ],
     [
+      "dissident",
+      3,
+      "anger"
+    ],
+    [
       "storm",
       3,
       "anger"
@@ -135,6 +140,26 @@
     [
       "raid",
       3,
+      "anger"
+    ],
+    [
+      "shortly",
+      2,
+      "anticipation"
+    ],
+    [
+      "detention",
+      2,
+      "sadness"
+    ],
+    [
+      "house",
+      2,
+      "joy"
+    ],
+    [
+      "crackdown",
+      2,
       "anger"
     ],
     [
@@ -218,6 +243,11 @@
       "sadness"
     ],
     [
+      "fear",
+      2,
+      "anger"
+    ],
+    [
       "media",
       2,
       "disgust"
@@ -228,6 +258,16 @@
       "anger"
     ],
     [
+      "authorities",
+      1,
+      "trust"
+    ],
+    [
+      "base",
+      1,
+      "trust"
+    ],
+    [
       "loved",
       1,
       "joy"
@@ -236,11 +276,6 @@
       "fill",
       1,
       "trust"
-    ],
-    [
-      "dissident",
-      1,
-      "anger"
     ],
     [
       "daughter",
@@ -278,11 +313,6 @@
       "anger"
     ],
     [
-      "crackdown",
-      1,
-      "anger"
-    ],
-    [
       "church",
       1,
       "joy"
@@ -306,11 +336,6 @@
       "believed",
       1,
       "trust"
-    ],
-    [
-      "detention",
-      1,
-      "sadness"
     ],
     [
       "bank",
@@ -351,41 +376,16 @@
       "waste",
       1,
       "disgust"
-    ],
-    [
-      "riots",
-      1,
-      "anger"
-    ],
-    [
-      "floods",
-      1,
-      "fear"
-    ],
-    [
-      "covered",
-      1,
-      "trust"
-    ],
-    [
-      "domination",
-      1,
-      "anger"
-    ],
-    [
-      "improve",
-      1,
-      "joy"
     ]
   ],
   "emotion_totals": {
-    "joy": 24,
-    "trust": 69,
-    "fear": 46,
+    "joy": 25,
+    "trust": 68,
+    "fear": 44,
     "surprise": 9,
-    "sadness": 14,
+    "sadness": 15,
     "disgust": 7,
-    "anger": 139,
-    "anticipation": 24
+    "anger": 140,
+    "anticipation": 25
   }
 }
