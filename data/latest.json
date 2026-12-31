@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-31T13:02:15.331Z",
+  "generated_at": "2026-12-31T13:17:17.774Z",
   "article_count": 50,
   "top_words": [
     [
       "attack",
-      19,
+      20,
       "anger"
     ],
     [
       "trump",
-      16,
+      17,
       "anger"
     ],
     [
@@ -26,6 +26,11 @@
       "world",
       7,
       "trust"
+    ],
+    [
+      "threat",
+      6,
+      "anger"
     ],
     [
       "president",
@@ -48,14 +53,14 @@
       "trust"
     ],
     [
-      "threat",
-      5,
-      "anger"
-    ],
-    [
       "missile",
       5,
       "fear"
+    ],
+    [
+      "power",
+      4,
+      "anticipation"
     ],
     [
       "letter",
@@ -133,11 +138,6 @@
       "anger"
     ],
     [
-      "power",
-      3,
-      "anticipation"
-    ],
-    [
       "america",
       3,
       "sadness"
@@ -145,6 +145,11 @@
     [
       "force",
       3,
+      "anger"
+    ],
+    [
+      "conflict",
+      2,
       "anger"
     ],
     [
@@ -236,11 +241,6 @@
       "prepared",
       1,
       "trust"
-    ],
-    [
-      "conflict",
-      1,
-      "anger"
     ],
     [
       "feared",
@@ -379,13 +379,13 @@
     ]
   ],
   "emotion_totals": {
-    "joy": 22,
+    "joy": 21,
     "trust": 68,
     "fear": 46,
     "surprise": 10,
-    "sadness": 14,
+    "sadness": 13,
     "disgust": 7,
-    "anger": 141,
-    "anticipation": 22
+    "anger": 144,
+    "anticipation": 23
   }
 }
