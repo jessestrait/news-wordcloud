@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T15:49:20.761Z",
+  "generated_at": "2026-12-31T16:04:23.093Z",
   "article_count": 50,
   "top_words": [
     [
@@ -68,14 +68,14 @@
       "fear"
     ],
     [
-      "killed",
-      4,
-      "fear"
-    ],
-    [
       "power",
       4,
       "anticipation"
+    ],
+    [
+      "killed",
+      4,
+      "fear"
     ],
     [
       "hit",
@@ -138,6 +138,11 @@
       "anger"
     ],
     [
+      "conflict",
+      2,
+      "anger"
+    ],
+    [
       "guardian",
       2,
       "trust"
@@ -151,11 +156,6 @@
       "american",
       2,
       "sadness"
-    ],
-    [
-      "conflict",
-      2,
-      "anger"
     ],
     [
       "iran",
