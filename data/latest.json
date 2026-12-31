@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T14:48:34.210Z",
+  "generated_at": "2026-12-31T15:03:36.574Z",
   "article_count": 50,
   "top_words": [
     [
@@ -38,6 +38,11 @@
       "trust"
     ],
     [
+      "letter",
+      5,
+      "anticipation"
+    ],
+    [
       "family",
       5,
       "joy"
@@ -69,11 +74,6 @@
     ],
     [
       "power",
-      4,
-      "anticipation"
-    ],
-    [
-      "letter",
       4,
       "anticipation"
     ],
@@ -228,6 +228,26 @@
       "anger"
     ],
     [
+      "loved",
+      1,
+      "joy"
+    ],
+    [
+      "fill",
+      1,
+      "trust"
+    ],
+    [
+      "dissident",
+      1,
+      "anger"
+    ],
+    [
+      "daughter",
+      1,
+      "joy"
+    ],
+    [
       "feared",
       1,
       "anger"
@@ -303,21 +323,6 @@
       "anger"
     ],
     [
-      "reality",
-      1,
-      "surprise"
-    ],
-    [
-      "dissident",
-      1,
-      "anger"
-    ],
-    [
-      "daughter",
-      1,
-      "joy"
-    ],
-    [
       "planning",
       1,
       "trust"
@@ -371,21 +376,16 @@
       "improve",
       1,
       "joy"
-    ],
-    [
-      "corruption",
-      1,
-      "disgust"
     ]
   ],
   "emotion_totals": {
-    "joy": 23,
-    "trust": 68,
+    "joy": 24,
+    "trust": 69,
     "fear": 46,
-    "surprise": 10,
+    "surprise": 9,
     "sadness": 14,
     "disgust": 7,
     "anger": 139,
-    "anticipation": 23
+    "anticipation": 24
   }
 }
