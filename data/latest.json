@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T14:33:31.621Z",
+  "generated_at": "2026-12-31T14:48:34.210Z",
   "article_count": 50,
   "top_words": [
     [
@@ -228,6 +228,31 @@
       "anger"
     ],
     [
+      "feared",
+      1,
+      "anger"
+    ],
+    [
+      "avalanche",
+      1,
+      "fear"
+    ],
+    [
+      "buries",
+      1,
+      "sadness"
+    ],
+    [
+      "rescue",
+      1,
+      "surprise"
+    ],
+    [
+      "teams",
+      1,
+      "trust"
+    ],
+    [
       "accused",
       1,
       "anger"
@@ -299,31 +324,6 @@
     ],
     [
       "prepared",
-      1,
-      "trust"
-    ],
-    [
-      "feared",
-      1,
-      "anger"
-    ],
-    [
-      "avalanche",
-      1,
-      "fear"
-    ],
-    [
-      "buries",
-      1,
-      "sadness"
-    ],
-    [
-      "rescue",
-      1,
-      "surprise"
-    ],
-    [
-      "teams",
       1,
       "trust"
     ],
