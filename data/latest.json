@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T05:57:47.863Z",
+  "generated_at": "2026-12-31T06:12:49.798Z",
   "article_count": 50,
   "top_words": [
     [
@@ -9,13 +9,18 @@
     ],
     [
       "trump",
-      19,
+      17,
       "anger"
     ],
     [
       "strike",
-      15,
+      14,
       "anger"
+    ],
+    [
+      "people",
+      6,
+      "trust"
     ],
     [
       "president",
@@ -38,6 +43,11 @@
       "trust"
     ],
     [
+      "government",
+      5,
+      "fear"
+    ],
+    [
       "experts",
       5,
       "trust"
@@ -53,11 +63,6 @@
       "fear"
     ],
     [
-      "people",
-      5,
-      "trust"
-    ],
-    [
       "threat",
       4,
       "anger"
@@ -68,11 +73,6 @@
       "anger"
     ],
     [
-      "government",
-      4,
-      "fear"
-    ],
-    [
       "family",
       4,
       "joy"
@@ -81,6 +81,11 @@
       "law",
       4,
       "trust"
+    ],
+    [
+      "politics",
+      3,
+      "anger"
     ],
     [
       "leave",
@@ -133,6 +138,11 @@
       "sadness"
     ],
     [
+      "failure",
+      2,
+      "fear"
+    ],
+    [
       "surrender",
       2,
       "fear"
@@ -161,11 +171,6 @@
       "guardian",
       2,
       "trust"
-    ],
-    [
-      "politics",
-      2,
-      "anger"
     ],
     [
       "house",
@@ -241,6 +246,46 @@
       "anger",
       2,
       "anger"
+    ],
+    [
+      "domination",
+      1,
+      "anger"
+    ],
+    [
+      "improve",
+      1,
+      "joy"
+    ],
+    [
+      "corruption",
+      1,
+      "disgust"
+    ],
+    [
+      "allegations",
+      1,
+      "anger"
+    ],
+    [
+      "cabinet",
+      1,
+      "trust"
+    ],
+    [
+      "safeguard",
+      1,
+      "trust"
+    ],
+    [
+      "appeal",
+      1,
+      "anticipation"
+    ],
+    [
+      "surveillance",
+      1,
+      "fear"
     ],
     [
       "powering",
@@ -331,61 +376,16 @@
       "exchange",
       1,
       "trust"
-    ],
-    [
-      "deadly",
-      1,
-      "anger"
-    ],
-    [
-      "waiting",
-      1,
-      "anticipation"
-    ],
-    [
-      "bussed",
-      1,
-      "joy"
-    ],
-    [
-      "pounded",
-      1,
-      "anger"
-    ],
-    [
-      "shortly",
-      1,
-      "anticipation"
-    ],
-    [
-      "start",
-      1,
-      "anticipation"
-    ],
-    [
-      "feeling",
-      1,
-      "anger"
-    ],
-    [
-      "criticizes",
-      1,
-      "anger"
-    ],
-    [
-      "focus",
-      1,
-      "trust"
     ]
   ],
   "emotion_totals": {
     "joy": 22,
-    "trust": 65,
-    "fear": 41,
+    "trust": 66,
+    "fear": 43,
     "surprise": 8,
-    "sadness": 19,
-    "disgust": 8,
-    "anger": 147,
-    "anticipation": 22
+    "sadness": 17,
+    "disgust": 9,
+    "anger": 144,
+    "anticipation": 23
   }
 }
