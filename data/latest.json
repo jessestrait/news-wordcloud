@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T22:36:07.795Z",
+  "generated_at": "2027-01-01T22:51:10.077Z",
   "article_count": 50,
   "top_words": [
     [
@@ -9,7 +9,7 @@
     ],
     [
       "trump",
-      11,
+      12,
       "anger"
     ],
     [
@@ -116,11 +116,6 @@
       "prisoner",
       3,
       "anger"
-    ],
-    [
-      "diplomatic",
-      2,
-      "trust"
     ],
     [
       "base",
@@ -288,6 +283,11 @@
       "sadness"
     ],
     [
+      "diplomatic",
+      1,
+      "trust"
+    ],
+    [
       "attacked",
       1,
       "anger"
@@ -380,12 +380,12 @@
   ],
   "emotion_totals": {
     "joy": 23,
-    "trust": 65,
+    "trust": 64,
     "fear": 50,
     "surprise": 12,
     "sadness": 21,
     "disgust": 7,
-    "anger": 127,
+    "anger": 128,
     "anticipation": 27
   }
 }
