@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T06:42:21.474Z",
+  "generated_at": "2027-01-01T06:57:23.662Z",
   "article_count": 50,
   "top_words": [
     [
@@ -9,28 +9,18 @@
     ],
     [
       "trump",
-      14,
+      13,
       "anger"
     ],
     [
       "strike",
-      13,
+      12,
       "anger"
     ],
     [
       "war",
       8,
       "anger"
-    ],
-    [
-      "world",
-      6,
-      "trust"
-    ],
-    [
-      "president",
-      6,
-      "trust"
     ],
     [
       "threat",
@@ -48,17 +38,22 @@
       "joy"
     ],
     [
+      "world",
+      5,
+      "trust"
+    ],
+    [
       "people",
       5,
       "trust"
     ],
     [
-      "government",
+      "experts",
       5,
-      "fear"
+      "trust"
     ],
     [
-      "experts",
+      "president",
       5,
       "trust"
     ],
@@ -69,6 +64,11 @@
     ],
     [
       "killed",
+      4,
+      "fear"
+    ],
+    [
+      "government",
       4,
       "fear"
     ],
@@ -91,11 +91,6 @@
       "victim",
       4,
       "anger"
-    ],
-    [
-      "leader",
-      4,
-      "trust"
     ],
     [
       "dissident",
@@ -134,6 +129,11 @@
     ],
     [
       "law",
+      3,
+      "trust"
+    ],
+    [
+      "leader",
       3,
       "trust"
     ],
@@ -208,11 +208,6 @@
       "trust"
     ],
     [
-      "condemn",
-      2,
-      "anger"
-    ],
-    [
       "allies",
       2,
       "trust"
@@ -241,6 +236,11 @@
       "media",
       2,
       "disgust"
+    ],
+    [
+      "coming",
+      1,
+      "anticipation"
     ],
     [
       "battlefield",
@@ -380,12 +380,12 @@
   ],
   "emotion_totals": {
     "joy": 26,
-    "trust": 67,
-    "fear": 45,
-    "surprise": 8,
+    "trust": 64,
+    "fear": 43,
+    "surprise": 7,
     "sadness": 14,
     "disgust": 7,
-    "anger": 137,
-    "anticipation": 24
+    "anger": 134,
+    "anticipation": 25
   }
 }
