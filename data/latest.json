@@ -1,15 +1,15 @@
 {
-  "generated_at": "2027-01-01T13:16:01.662Z",
+  "generated_at": "2027-01-01T13:31:04.146Z",
   "article_count": 50,
   "top_words": [
     [
       "attack",
-      14,
+      13,
       "anger"
     ],
     [
       "trump",
-      10,
+      11,
       "anger"
     ],
     [
@@ -18,12 +18,17 @@
       "anger"
     ],
     [
+      "people",
+      7,
+      "trust"
+    ],
+    [
       "war",
       7,
       "anger"
     ],
     [
-      "people",
+      "president",
       5,
       "trust"
     ],
@@ -40,16 +45,6 @@
     [
       "world",
       5,
-      "trust"
-    ],
-    [
-      "experts",
-      5,
-      "trust"
-    ],
-    [
-      "president",
-      4,
       "trust"
     ],
     [
@@ -83,9 +78,19 @@
       "fear"
     ],
     [
+      "experts",
+      4,
+      "trust"
+    ],
+    [
       "hit",
       4,
       "anger"
+    ],
+    [
+      "leave",
+      3,
+      "sadness"
     ],
     [
       "conflict",
@@ -203,19 +208,9 @@
       "fear"
     ],
     [
-      "leave",
-      2,
-      "sadness"
-    ],
-    [
       "truce",
       2,
       "joy"
-    ],
-    [
-      "missile",
-      2,
-      "fear"
     ],
     [
       "happened",
@@ -253,9 +248,34 @@
       "anger"
     ],
     [
-      "media",
-      2,
-      "disgust"
+      "killing",
+      1,
+      "anger"
+    ],
+    [
+      "praises",
+      1,
+      "joy"
+    ],
+    [
+      "betrayal",
+      1,
+      "anger"
+    ],
+    [
+      "confidence",
+      1,
+      "fear"
+    ],
+    [
+      "obstacles",
+      1,
+      "anger"
+    ],
+    [
+      "predicts",
+      1,
+      "anticipation"
     ],
     [
       "doctor",
@@ -356,36 +376,16 @@
       "kills",
       1,
       "fear"
-    ],
-    [
-      "batters",
-      1,
-      "anger"
-    ],
-    [
-      "stripped",
-      1,
-      "anger"
-    ],
-    [
-      "birth",
-      1,
-      "fear"
-    ],
-    [
-      "legal",
-      1,
-      "trust"
     ]
   ],
   "emotion_totals": {
     "joy": 24,
-    "trust": 61,
-    "fear": 50,
+    "trust": 62,
+    "fear": 48,
     "surprise": 9,
-    "sadness": 18,
-    "disgust": 8,
-    "anger": 127,
-    "anticipation": 24
+    "sadness": 19,
+    "disgust": 7,
+    "anger": 128,
+    "anticipation": 25
   }
 }
