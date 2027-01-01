@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T19:49:37.546Z",
+  "generated_at": "2027-01-01T20:04:39.791Z",
   "article_count": 50,
   "top_words": [
     [
@@ -9,7 +9,7 @@
     ],
     [
       "trump",
-      10,
+      11,
       "anger"
     ],
     [
@@ -28,11 +28,6 @@
       "trust"
     ],
     [
-      "killed",
-      6,
-      "fear"
-    ],
-    [
       "president",
       6,
       "trust"
@@ -48,19 +43,19 @@
       "joy"
     ],
     [
+      "killed",
+      4,
+      "fear"
+    ],
+    [
       "death",
-      5,
+      4,
       "sadness"
     ],
     [
       "storm",
       4,
       "anger"
-    ],
-    [
-      "power",
-      4,
-      "anticipation"
     ],
     [
       "world",
@@ -73,9 +68,9 @@
       "anger"
     ],
     [
-      "gaza",
+      "military",
       3,
-      "anger"
+      "fear"
     ],
     [
       "conflict",
@@ -96,6 +91,11 @@
       "powerful",
       3,
       "anger"
+    ],
+    [
+      "power",
+      3,
+      "anticipation"
     ],
     [
       "threat",
@@ -128,8 +128,13 @@
       "anger"
     ],
     [
-      "victim",
-      3,
+      "base",
+      2,
+      "trust"
+    ],
+    [
+      "fear",
+      2,
       "anger"
     ],
     [
@@ -146,6 +151,11 @@
       "john",
       2,
       "disgust"
+    ],
+    [
+      "gaza",
+      2,
+      "anger"
     ],
     [
       "kill",
@@ -213,6 +223,11 @@
       "anger"
     ],
     [
+      "victims",
+      2,
+      "anger"
+    ],
+    [
       "guardian",
       2,
       "trust"
@@ -253,11 +268,6 @@
       "trust"
     ],
     [
-      "military",
-      2,
-      "fear"
-    ],
-    [
       "america",
       2,
       "sadness"
@@ -266,6 +276,26 @@
       "game",
       2,
       "anticipation"
+    ],
+    [
+      "attacked",
+      1,
+      "anger"
+    ],
+    [
+      "suggests",
+      1,
+      "trust"
+    ],
+    [
+      "store",
+      1,
+      "anticipation"
+    ],
+    [
+      "goods",
+      1,
+      "surprise"
     ],
     [
       "monks",
@@ -346,44 +376,14 @@
       "middle",
       1,
       "sadness"
-    ],
-    [
-      "class",
-      1,
-      "sadness"
-    ],
-    [
-      "opposed",
-      1,
-      "anger"
-    ],
-    [
-      "bereaved",
-      1,
-      "sadness"
-    ],
-    [
-      "justice",
-      1,
-      "trust"
-    ],
-    [
-      "fire",
-      1,
-      "fear"
-    ],
-    [
-      "relatives",
-      1,
-      "trust"
     ]
   ],
   "emotion_totals": {
-    "joy": 24,
-    "trust": 61,
-    "fear": 52,
-    "surprise": 11,
-    "sadness": 22,
+    "joy": 23,
+    "trust": 63,
+    "fear": 51,
+    "surprise": 12,
+    "sadness": 21,
     "disgust": 7,
     "anger": 132,
     "anticipation": 27
