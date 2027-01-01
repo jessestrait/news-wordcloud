@@ -1,26 +1,31 @@
 {
-  "generated_at": "2027-01-01T11:29:54.288Z",
+  "generated_at": "2027-01-01T11:44:56.332Z",
   "article_count": 50,
   "top_words": [
     [
       "attack",
-      15,
+      14,
       "anger"
     ],
     [
       "trump",
-      10,
+      9,
       "anger"
     ],
     [
       "strike",
-      9,
+      8,
       "anger"
     ],
     [
       "war",
       7,
       "anger"
+    ],
+    [
+      "people",
+      6,
+      "trust"
     ],
     [
       "family",
@@ -38,14 +43,14 @@
       "trust"
     ],
     [
-      "people",
+      "experts",
       5,
       "trust"
     ],
     [
-      "experts",
-      5,
-      "trust"
+      "death",
+      4,
+      "sadness"
     ],
     [
       "powerful",
@@ -71,11 +76,6 @@
       "killed",
       4,
       "fear"
-    ],
-    [
-      "president",
-      4,
-      "trust"
     ],
     [
       "hit",
@@ -118,14 +118,14 @@
       "fear"
     ],
     [
+      "president",
+      3,
+      "trust"
+    ],
+    [
       "prisoner",
       3,
       "anger"
-    ],
-    [
-      "happened",
-      3,
-      "anticipation"
     ],
     [
       "victim",
@@ -213,6 +213,11 @@
       "fear"
     ],
     [
+      "happened",
+      2,
+      "anticipation"
+    ],
+    [
       "council",
       2,
       "trust"
@@ -238,11 +243,6 @@
       "anticipation"
     ],
     [
-      "death",
-      2,
-      "sadness"
-    ],
-    [
       "fear",
       2,
       "anger"
@@ -253,9 +253,49 @@
       "disgust"
     ],
     [
-      "leader",
-      2,
+      "doctor",
+      1,
       "trust"
+    ],
+    [
+      "jailed",
+      1,
+      "fear"
+    ],
+    [
+      "grief",
+      1,
+      "sadness"
+    ],
+    [
+      "anger",
+      1,
+      "anger"
+    ],
+    [
+      "rekindled",
+      1,
+      "fear"
+    ],
+    [
+      "outrage",
+      1,
+      "anger"
+    ],
+    [
+      "jailing",
+      1,
+      "fear"
+    ],
+    [
+      "case",
+      1,
+      "fear"
+    ],
+    [
+      "helplessness",
+      1,
+      "fear"
     ],
     [
       "downfall",
@@ -336,56 +376,16 @@
       "dangerous",
       1,
       "fear"
-    ],
-    [
-      "warns",
-      1,
-      "fear"
-    ],
-    [
-      "coming",
-      1,
-      "anticipation"
-    ],
-    [
-      "battlefield",
-      1,
-      "fear"
-    ],
-    [
-      "advances",
-      1,
-      "fear"
-    ],
-    [
-      "shows",
-      1,
-      "trust"
-    ],
-    [
-      "modest",
-      1,
-      "trust"
-    ],
-    [
-      "gains",
-      1,
-      "joy"
-    ],
-    [
-      "base",
-      1,
-      "trust"
     ]
   ],
   "emotion_totals": {
     "joy": 26,
     "trust": 60,
-    "fear": 46,
+    "fear": 51,
     "surprise": 9,
-    "sadness": 15,
+    "sadness": 18,
     "disgust": 8,
-    "anger": 127,
-    "anticipation": 25
+    "anger": 126,
+    "anticipation": 24
   }
 }
