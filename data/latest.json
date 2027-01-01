@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T08:58:26.598Z",
+  "generated_at": "2027-01-01T09:13:28.622Z",
   "article_count": 50,
   "top_words": [
     [
@@ -14,13 +14,18 @@
     ],
     [
       "strike",
-      12,
+      11,
       "anger"
     ],
     [
       "war",
-      8,
+      7,
       "anger"
+    ],
+    [
+      "family",
+      6,
+      "joy"
     ],
     [
       "threat",
@@ -31,11 +36,6 @@
       "letter",
       5,
       "anticipation"
-    ],
-    [
-      "family",
-      5,
-      "joy"
     ],
     [
       "world",
@@ -49,11 +49,6 @@
     ],
     [
       "experts",
-      5,
-      "trust"
-    ],
-    [
-      "president",
       5,
       "trust"
     ],
@@ -73,14 +68,14 @@
       "fear"
     ],
     [
+      "president",
+      4,
+      "trust"
+    ],
+    [
       "hit",
       4,
       "anger"
-    ],
-    [
-      "missile",
-      4,
-      "fear"
     ],
     [
       "military",
@@ -136,6 +131,16 @@
       "leader",
       3,
       "trust"
+    ],
+    [
+      "mother",
+      2,
+      "sadness"
+    ],
+    [
+      "ruling",
+      2,
+      "fear"
     ],
     [
       "conflict",
@@ -198,9 +203,9 @@
       "joy"
     ],
     [
-      "anti",
+      "missile",
       2,
-      "anger"
+      "fear"
     ],
     [
       "council",
@@ -236,6 +241,31 @@
       "media",
       2,
       "disgust"
+    ],
+    [
+      "stripped",
+      1,
+      "anger"
+    ],
+    [
+      "birth",
+      1,
+      "fear"
+    ],
+    [
+      "legal",
+      1,
+      "trust"
+    ],
+    [
+      "dangerous",
+      1,
+      "fear"
+    ],
+    [
+      "warns",
+      1,
+      "fear"
     ],
     [
       "coming",
@@ -346,46 +376,16 @@
       "believed",
       1,
       "trust"
-    ],
-    [
-      "bank",
-      1,
-      "trust"
-    ],
-    [
-      "prison",
-      1,
-      "anger"
-    ],
-    [
-      "planning",
-      1,
-      "trust"
-    ],
-    [
-      "forces",
-      1,
-      "anger"
-    ],
-    [
-      "prepared",
-      1,
-      "trust"
-    ],
-    [
-      "unintended",
-      1,
-      "surprise"
     ]
   ],
   "emotion_totals": {
-    "joy": 26,
+    "joy": 27,
     "trust": 64,
-    "fear": 43,
-    "surprise": 7,
-    "sadness": 14,
+    "fear": 45,
+    "surprise": 5,
+    "sadness": 16,
     "disgust": 7,
-    "anger": 134,
+    "anger": 131,
     "anticipation": 25
   }
 }
