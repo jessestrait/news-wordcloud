@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T01:09:46.258Z",
+  "generated_at": "2027-01-01T01:24:48.510Z",
   "article_count": 50,
   "top_words": [
     [
@@ -19,12 +19,12 @@
     ],
     [
       "war",
-      7,
+      8,
       "anger"
     ],
     [
       "world",
-      7,
+      6,
       "trust"
     ],
     [
@@ -63,11 +63,6 @@
       "trust"
     ],
     [
-      "missile",
-      5,
-      "fear"
-    ],
-    [
       "power",
       4,
       "anticipation"
@@ -81,6 +76,11 @@
       "hit",
       4,
       "anger"
+    ],
+    [
+      "missile",
+      4,
+      "fear"
     ],
     [
       "military",
@@ -138,11 +138,6 @@
       "trust"
     ],
     [
-      "raid",
-      3,
-      "anger"
-    ],
-    [
       "conflict",
       2,
       "anger"
@@ -198,11 +193,6 @@
       "fear"
     ],
     [
-      "leaving",
-      2,
-      "sadness"
-    ],
-    [
       "truce",
       2,
       "joy"
@@ -253,9 +243,29 @@
       "disgust"
     ],
     [
-      "force",
-      2,
-      "anger"
+      "battlefield",
+      1,
+      "fear"
+    ],
+    [
+      "advances",
+      1,
+      "fear"
+    ],
+    [
+      "shows",
+      1,
+      "trust"
+    ],
+    [
+      "modest",
+      1,
+      "trust"
+    ],
+    [
+      "gains",
+      1,
+      "joy"
     ],
     [
       "base",
@@ -313,6 +323,11 @@
       "joy"
     ],
     [
+      "raids",
+      1,
+      "anger"
+    ],
+    [
       "police",
       1,
       "fear"
@@ -348,6 +363,11 @@
       "trust"
     ],
     [
+      "forces",
+      1,
+      "anger"
+    ],
+    [
       "prepared",
       1,
       "trust"
@@ -356,36 +376,16 @@
       "unintended",
       1,
       "surprise"
-    ],
-    [
-      "official",
-      1,
-      "trust"
-    ],
-    [
-      "watching",
-      1,
-      "fear"
-    ],
-    [
-      "waste",
-      1,
-      "disgust"
-    ],
-    [
-      "riots",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
-    "joy": 25,
+    "joy": 26,
     "trust": 67,
-    "fear": 44,
-    "surprise": 9,
-    "sadness": 15,
+    "fear": 45,
+    "surprise": 8,
+    "sadness": 14,
     "disgust": 7,
-    "anger": 140,
-    "anticipation": 25
+    "anger": 137,
+    "anticipation": 24
   }
 }
