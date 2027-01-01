@@ -1,10 +1,10 @@
 {
-  "generated_at": "2027-01-01T16:02:30.011Z",
+  "generated_at": "2027-01-01T16:17:32.325Z",
   "article_count": 50,
   "top_words": [
     [
       "attack",
-      12,
+      13,
       "anger"
     ],
     [
@@ -38,6 +38,11 @@
       "trust"
     ],
     [
+      "letter",
+      6,
+      "anticipation"
+    ],
+    [
       "family",
       5,
       "joy"
@@ -46,21 +51,6 @@
       "death",
       5,
       "sadness"
-    ],
-    [
-      "letter",
-      5,
-      "anticipation"
-    ],
-    [
-      "world",
-      5,
-      "trust"
-    ],
-    [
-      "powerful",
-      4,
-      "anger"
     ],
     [
       "storm",
@@ -73,12 +63,7 @@
       "anticipation"
     ],
     [
-      "threat",
-      4,
-      "anger"
-    ],
-    [
-      "experts",
+      "world",
       4,
       "trust"
     ],
@@ -103,14 +88,19 @@
       "anger"
     ],
     [
-      "leave",
-      3,
-      "sadness"
-    ],
-    [
       "avalanche",
       3,
       "fear"
+    ],
+    [
+      "powerful",
+      3,
+      "anger"
+    ],
+    [
+      "threat",
+      3,
+      "anger"
     ],
     [
       "dissident",
@@ -128,19 +118,34 @@
       "fear"
     ],
     [
+      "experts",
+      3,
+      "trust"
+    ],
+    [
       "prisoner",
       3,
       "anger"
     ],
     [
-      "military",
-      3,
-      "fear"
-    ],
-    [
       "victim",
       3,
       "anger"
+    ],
+    [
+      "trade",
+      2,
+      "trust"
+    ],
+    [
+      "jailed",
+      2,
+      "fear"
+    ],
+    [
+      "john",
+      2,
+      "disgust"
     ],
     [
       "kill",
@@ -156,6 +161,11 @@
       "emergency",
       2,
       "fear"
+    ],
+    [
+      "leave",
+      2,
+      "sadness"
     ],
     [
       "history",
@@ -243,6 +253,11 @@
       "trust"
     ],
     [
+      "military",
+      2,
+      "fear"
+    ],
+    [
       "america",
       2,
       "sadness"
@@ -251,6 +266,26 @@
       "game",
       2,
       "anticipation"
+    ],
+    [
+      "monks",
+      1,
+      "trust"
+    ],
+    [
+      "imprisonment",
+      1,
+      "anger"
+    ],
+    [
+      "appalling",
+      1,
+      "fear"
+    ],
+    [
+      "freedom",
+      1,
+      "joy"
     ],
     [
       "clash",
@@ -341,51 +376,16 @@
       "relatives",
       1,
       "trust"
-    ],
-    [
-      "ceremony",
-      1,
-      "surprise"
-    ],
-    [
-      "blaze",
-      1,
-      "anger"
-    ],
-    [
-      "killing",
-      1,
-      "anger"
-    ],
-    [
-      "praises",
-      1,
-      "joy"
-    ],
-    [
-      "betrayal",
-      1,
-      "anger"
-    ],
-    [
-      "confidence",
-      1,
-      "fear"
-    ],
-    [
-      "obstacles",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
     "joy": 24,
-    "trust": 63,
+    "trust": 61,
     "fear": 52,
     "surprise": 11,
-    "sadness": 23,
-    "disgust": 6,
-    "anger": 133,
-    "anticipation": 26
+    "sadness": 22,
+    "disgust": 7,
+    "anger": 132,
+    "anticipation": 27
   }
 }
