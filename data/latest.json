@@ -1,15 +1,15 @@
 {
-  "generated_at": "2027-01-01T22:51:23.104Z",
+  "generated_at": "2027-01-01T23:06:25.099Z",
   "article_count": 50,
   "top_words": [
     [
-      "attack",
+      "trump",
       13,
       "anger"
     ],
     [
-      "trump",
-      12,
+      "attack",
+      13,
       "anger"
     ],
     [
@@ -118,6 +118,11 @@
       "anger"
     ],
     [
+      "explosions",
+      2,
+      "fear"
+    ],
+    [
       "base",
       2,
       "trust"
@@ -126,11 +131,6 @@
       "fear",
       2,
       "anger"
-    ],
-    [
-      "trade",
-      2,
-      "trust"
     ],
     [
       "jailed",
@@ -258,16 +258,6 @@
       "anger"
     ],
     [
-      "happened",
-      2,
-      "anticipation"
-    ],
-    [
-      "council",
-      2,
-      "trust"
-    ],
-    [
       "america",
       2,
       "sadness"
@@ -275,6 +265,11 @@
     [
       "game",
       2,
+      "anticipation"
+    ],
+    [
+      "immediately",
+      1,
       "anticipation"
     ],
     [
@@ -306,6 +301,11 @@
       "goods",
       1,
       "surprise"
+    ],
+    [
+      "trade",
+      1,
+      "trust"
     ],
     [
       "monks",
@@ -380,12 +380,12 @@
   ],
   "emotion_totals": {
     "joy": 23,
-    "trust": 64,
-    "fear": 50,
+    "trust": 62,
+    "fear": 52,
     "surprise": 12,
     "sadness": 21,
     "disgust": 7,
-    "anger": 128,
+    "anger": 129,
     "anticipation": 27
   }
 }
