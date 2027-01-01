@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T10:59:30.540Z",
+  "generated_at": "2027-01-01T11:14:32.837Z",
   "article_count": 50,
   "top_words": [
     [
@@ -9,7 +9,7 @@
     ],
     [
       "trump",
-      9,
+      10,
       "anger"
     ],
     [
@@ -88,11 +88,6 @@
       "fear"
     ],
     [
-      "victim",
-      4,
-      "anger"
-    ],
-    [
       "conflict",
       3,
       "anger"
@@ -131,6 +126,16 @@
       "happened",
       3,
       "anticipation"
+    ],
+    [
+      "victim",
+      3,
+      "anger"
+    ],
+    [
+      "hopes",
+      2,
+      "surprise"
     ],
     [
       "rescue",
@@ -253,6 +258,31 @@
       "trust"
     ],
     [
+      "downfall",
+      1,
+      "fear"
+    ],
+    [
+      "unfulfilled",
+      1,
+      "anger"
+    ],
+    [
+      "frustration",
+      1,
+      "anger"
+    ],
+    [
+      "interested",
+      1,
+      "disgust"
+    ],
+    [
+      "deals",
+      1,
+      "surprise"
+    ],
+    [
       "humanitarian",
       1,
       "surprise"
@@ -346,45 +376,15 @@
       "base",
       1,
       "trust"
-    ],
-    [
-      "loved",
-      1,
-      "joy"
-    ],
-    [
-      "fill",
-      1,
-      "trust"
-    ],
-    [
-      "daughter",
-      1,
-      "joy"
-    ],
-    [
-      "feared",
-      1,
-      "anger"
-    ],
-    [
-      "buries",
-      1,
-      "sadness"
-    ],
-    [
-      "teams",
-      1,
-      "trust"
     ]
   ],
   "emotion_totals": {
     "joy": 26,
-    "trust": 62,
-    "fear": 45,
-    "surprise": 7,
+    "trust": 60,
+    "fear": 46,
+    "surprise": 9,
     "sadness": 15,
-    "disgust": 7,
+    "disgust": 8,
     "anger": 127,
     "anticipation": 25
   }
