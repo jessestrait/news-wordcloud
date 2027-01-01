@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T15:32:08.591Z",
+  "generated_at": "2027-01-01T15:47:11.404Z",
   "article_count": 50,
   "top_words": [
     [
@@ -88,16 +88,6 @@
       "anger"
     ],
     [
-      "gaza",
-      3,
-      "anger"
-    ],
-    [
-      "leave",
-      3,
-      "sadness"
-    ],
-    [
       "conflict",
       3,
       "anger"
@@ -106,6 +96,16 @@
       "deadly",
       3,
       "anger"
+    ],
+    [
+      "gaza",
+      3,
+      "anger"
+    ],
+    [
+      "leave",
+      3,
+      "sadness"
     ],
     [
       "avalanche",
@@ -253,6 +253,26 @@
       "anticipation"
     ],
     [
+      "humanitarian",
+      1,
+      "surprise"
+    ],
+    [
+      "rebel",
+      1,
+      "anger"
+    ],
+    [
+      "agreement",
+      1,
+      "trust"
+    ],
+    [
+      "covers",
+      1,
+      "trust"
+    ],
+    [
       "clash",
       1,
       "anger"
@@ -356,26 +376,6 @@
       "obstacles",
       1,
       "anger"
-    ],
-    [
-      "predicts",
-      1,
-      "anticipation"
-    ],
-    [
-      "doctor",
-      1,
-      "trust"
-    ],
-    [
-      "jailed",
-      1,
-      "fear"
-    ],
-    [
-      "grief",
-      1,
-      "sadness"
     ]
   ],
   "emotion_totals": {
