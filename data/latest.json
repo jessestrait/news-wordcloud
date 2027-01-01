@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T15:47:11.404Z",
+  "generated_at": "2027-01-01T16:02:13.937Z",
   "article_count": 50,
   "top_words": [
     [
@@ -88,17 +88,17 @@
       "anger"
     ],
     [
+      "gaza",
+      3,
+      "anger"
+    ],
+    [
       "conflict",
       3,
       "anger"
     ],
     [
       "deadly",
-      3,
-      "anger"
-    ],
-    [
-      "gaza",
       3,
       "anger"
     ],
@@ -253,6 +253,16 @@
       "anticipation"
     ],
     [
+      "clash",
+      1,
+      "anger"
+    ],
+    [
+      "soldiers",
+      1,
+      "anger"
+    ],
+    [
       "humanitarian",
       1,
       "surprise"
@@ -271,16 +281,6 @@
       "covers",
       1,
       "trust"
-    ],
-    [
-      "clash",
-      1,
-      "anger"
-    ],
-    [
-      "soldiers",
-      1,
-      "anger"
     ],
     [
       "love",
