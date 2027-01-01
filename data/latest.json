@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T15:01:48.392Z",
+  "generated_at": "2027-01-01T15:16:50.727Z",
   "article_count": 50,
   "top_words": [
     [
@@ -9,11 +9,16 @@
     ],
     [
       "trump",
-      11,
+      10,
       "anger"
     ],
     [
       "war",
+      9,
+      "anger"
+    ],
+    [
+      "strike",
       9,
       "anger"
     ],
@@ -23,9 +28,9 @@
       "trust"
     ],
     [
-      "strike",
-      7,
-      "anger"
+      "killed",
+      6,
+      "fear"
     ],
     [
       "president",
@@ -33,14 +38,14 @@
       "trust"
     ],
     [
+      "family",
+      5,
+      "joy"
+    ],
+    [
       "death",
       5,
       "sadness"
-    ],
-    [
-      "killed",
-      5,
-      "fear"
     ],
     [
       "letter",
@@ -63,11 +68,6 @@
       "anger"
     ],
     [
-      "family",
-      4,
-      "joy"
-    ],
-    [
       "power",
       4,
       "anticipation"
@@ -85,6 +85,11 @@
     [
       "hit",
       4,
+      "anger"
+    ],
+    [
+      "gaza",
+      3,
       "anger"
     ],
     [
@@ -136,6 +141,16 @@
       "victim",
       3,
       "anger"
+    ],
+    [
+      "kill",
+      2,
+      "fear"
+    ],
+    [
+      "bank",
+      2,
+      "trust"
     ],
     [
       "emergency",
@@ -238,8 +253,13 @@
       "anticipation"
     ],
     [
-      "fear",
-      2,
+      "clash",
+      1,
+      "anger"
+    ],
+    [
+      "soldiers",
+      1,
       "anger"
     ],
     [
@@ -356,36 +376,16 @@
       "grief",
       1,
       "sadness"
-    ],
-    [
-      "anger",
-      1,
-      "anger"
-    ],
-    [
-      "rekindled",
-      1,
-      "fear"
-    ],
-    [
-      "outrage",
-      1,
-      "anger"
-    ],
-    [
-      "jailing",
-      1,
-      "fear"
     ]
   ],
   "emotion_totals": {
-    "joy": 23,
-    "trust": 62,
-    "fear": 51,
+    "joy": 24,
+    "trust": 63,
+    "fear": 52,
     "surprise": 11,
     "sadness": 23,
     "disgust": 6,
-    "anger": 131,
+    "anger": 133,
     "anticipation": 26
   }
 }
