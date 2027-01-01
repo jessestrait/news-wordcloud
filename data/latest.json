@@ -1,10 +1,10 @@
 {
-  "generated_at": "2027-01-01T13:46:22.749Z",
+  "generated_at": "2027-01-01T14:01:25.160Z",
   "article_count": 50,
   "top_words": [
     [
       "attack",
-      13,
+      12,
       "anger"
     ],
     [
@@ -13,29 +13,34 @@
       "anger"
     ],
     [
-      "strike",
-      8,
+      "war",
+      9,
       "anger"
     ],
     [
       "people",
-      7,
+      8,
       "trust"
     ],
     [
-      "war",
+      "strike",
       7,
       "anger"
     ],
     [
       "president",
-      5,
+      6,
       "trust"
     ],
     [
-      "family",
+      "death",
       5,
-      "joy"
+      "sadness"
+    ],
+    [
+      "killed",
+      5,
+      "fear"
     ],
     [
       "letter",
@@ -48,11 +53,6 @@
       "trust"
     ],
     [
-      "death",
-      4,
-      "sadness"
-    ],
-    [
       "powerful",
       4,
       "anger"
@@ -63,6 +63,11 @@
       "anger"
     ],
     [
+      "family",
+      4,
+      "joy"
+    ],
+    [
       "power",
       4,
       "anticipation"
@@ -71,11 +76,6 @@
       "threat",
       4,
       "anger"
-    ],
-    [
-      "killed",
-      4,
-      "fear"
     ],
     [
       "experts",
@@ -136,6 +136,11 @@
       "victim",
       3,
       "anger"
+    ],
+    [
+      "emergency",
+      2,
+      "fear"
     ],
     [
       "history",
@@ -223,16 +228,6 @@
       "trust"
     ],
     [
-      "allies",
-      2,
-      "trust"
-    ],
-    [
-      "law",
-      2,
-      "trust"
-    ],
-    [
       "america",
       2,
       "sadness"
@@ -245,6 +240,76 @@
     [
       "fear",
       2,
+      "anger"
+    ],
+    [
+      "love",
+      1,
+      "joy"
+    ],
+    [
+      "money",
+      1,
+      "anger"
+    ],
+    [
+      "exiled",
+      1,
+      "anger"
+    ],
+    [
+      "explores",
+      1,
+      "anticipation"
+    ],
+    [
+      "reality",
+      1,
+      "surprise"
+    ],
+    [
+      "middle",
+      1,
+      "sadness"
+    ],
+    [
+      "class",
+      1,
+      "sadness"
+    ],
+    [
+      "opposed",
+      1,
+      "anger"
+    ],
+    [
+      "bereaved",
+      1,
+      "sadness"
+    ],
+    [
+      "justice",
+      1,
+      "trust"
+    ],
+    [
+      "fire",
+      1,
+      "fear"
+    ],
+    [
+      "relatives",
+      1,
+      "trust"
+    ],
+    [
+      "ceremony",
+      1,
+      "surprise"
+    ],
+    [
+      "blaze",
+      1,
       "anger"
     ],
     [
@@ -311,81 +376,16 @@
       "jailing",
       1,
       "fear"
-    ],
-    [
-      "case",
-      1,
-      "fear"
-    ],
-    [
-      "helplessness",
-      1,
-      "fear"
-    ],
-    [
-      "downfall",
-      1,
-      "fear"
-    ],
-    [
-      "unfulfilled",
-      1,
-      "anger"
-    ],
-    [
-      "frustration",
-      1,
-      "anger"
-    ],
-    [
-      "interested",
-      1,
-      "disgust"
-    ],
-    [
-      "deals",
-      1,
-      "surprise"
-    ],
-    [
-      "humanitarian",
-      1,
-      "surprise"
-    ],
-    [
-      "rebel",
-      1,
-      "anger"
-    ],
-    [
-      "agreement",
-      1,
-      "trust"
-    ],
-    [
-      "covers",
-      1,
-      "trust"
-    ],
-    [
-      "missing",
-      1,
-      "fear"
-    ],
-    [
-      "kills",
-      1,
-      "fear"
     ]
   ],
   "emotion_totals": {
-    "joy": 24,
+    "joy": 23,
     "trust": 62,
-    "fear": 48,
-    "surprise": 9,
-    "sadness": 19,
-    "disgust": 7,
-    "anger": 128,
-    "anticipation": 25
+    "fear": 51,
+    "surprise": 11,
+    "sadness": 23,
+    "disgust": 6,
+    "anger": 131,
+    "anticipation": 26
   }
 }
