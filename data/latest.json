@@ -1,15 +1,15 @@
 {
-  "generated_at": "2027-01-02T04:54:46.558Z",
+  "generated_at": "2027-01-02T05:09:48.783Z",
   "article_count": 50,
   "top_words": [
     [
-      "trump",
+      "attack",
       15,
       "anger"
     ],
     [
-      "attack",
-      15,
+      "trump",
+      14,
       "anger"
     ],
     [
@@ -28,12 +28,12 @@
       "anger"
     ],
     [
-      "people",
-      8,
+      "president",
+      7,
       "trust"
     ],
     [
-      "president",
+      "people",
       7,
       "trust"
     ],
@@ -64,6 +64,11 @@
     ],
     [
       "powerful",
+      3,
+      "anger"
+    ],
+    [
+      "fear",
       3,
       "anger"
     ],
@@ -103,11 +108,6 @@
       "sadness"
     ],
     [
-      "politics",
-      3,
-      "anger"
-    ],
-    [
       "government",
       3,
       "fear"
@@ -123,6 +123,16 @@
       "anger"
     ],
     [
+      "loss",
+      2,
+      "anger"
+    ],
+    [
+      "hopes",
+      2,
+      "surprise"
+    ],
+    [
       "launch",
       2,
       "anticipation"
@@ -131,6 +141,11 @@
       "missile",
       2,
       "fear"
+    ],
+    [
+      "ally",
+      2,
+      "trust"
     ],
     [
       "truce",
@@ -143,19 +158,9 @@
       "trust"
     ],
     [
-      "fear",
-      2,
-      "anger"
-    ],
-    [
       "jailed",
       2,
       "fear"
-    ],
-    [
-      "john",
-      2,
-      "disgust"
     ],
     [
       "gaza",
@@ -178,11 +183,6 @@
       "sadness"
     ],
     [
-      "history",
-      2,
-      "trust"
-    ],
-    [
       "rescue",
       2,
       "surprise"
@@ -196,11 +196,6 @@
       "ruling",
       2,
       "fear"
-    ],
-    [
-      "power",
-      2,
-      "anticipation"
     ],
     [
       "shortly",
@@ -233,19 +228,14 @@
       "trust"
     ],
     [
-      "world",
+      "politics",
       2,
-      "trust"
+      "anger"
     ],
     [
       "failure",
       2,
       "fear"
-    ],
-    [
-      "experts",
-      2,
-      "trust"
     ],
     [
       "prisoner",
@@ -283,6 +273,31 @@
       "fear"
     ],
     [
+      "change",
+      1,
+      "fear"
+    ],
+    [
+      "weight",
+      1,
+      "fear"
+    ],
+    [
+      "obesity",
+      1,
+      "disgust"
+    ],
+    [
+      "offering",
+      1,
+      "trust"
+    ],
+    [
+      "friendly",
+      1,
+      "joy"
+    ],
+    [
       "explosions",
       1,
       "fear"
@@ -306,11 +321,6 @@
       "pathetic",
       1,
       "disgust"
-    ],
-    [
-      "ally",
-      1,
-      "trust"
     ],
     [
       "criticism",
@@ -366,26 +376,16 @@
       "diplomatic",
       1,
       "trust"
-    ],
-    [
-      "attacked",
-      1,
-      "anger"
-    ],
-    [
-      "suggests",
-      1,
-      "trust"
     ]
   ],
   "emotion_totals": {
     "joy": 22,
-    "trust": 60,
+    "trust": 57,
     "fear": 54,
     "surprise": 11,
     "sadness": 23,
     "disgust": 8,
-    "anger": 145,
-    "anticipation": 25
+    "anger": 146,
+    "anticipation": 24
   }
 }
