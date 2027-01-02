@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T00:37:25.472Z",
+  "generated_at": "2027-01-02T00:52:27.687Z",
   "article_count": 50,
   "top_words": [
     [
@@ -14,7 +14,7 @@
     ],
     [
       "strike",
-      11,
+      12,
       "anger"
     ],
     [
@@ -48,24 +48,14 @@
       "joy"
     ],
     [
-      "threat",
+      "conflict",
       4,
       "anger"
-    ],
-    [
-      "military",
-      3,
-      "fear"
     ],
     [
       "killed",
       3,
       "fear"
-    ],
-    [
-      "conflict",
-      3,
-      "anger"
     ],
     [
       "deadly",
@@ -86,6 +76,11 @@
       "power",
       3,
       "anticipation"
+    ],
+    [
+      "threat",
+      3,
+      "anger"
     ],
     [
       "dissident",
@@ -118,6 +113,11 @@
       "sadness"
     ],
     [
+      "missile",
+      2,
+      "fear"
+    ],
+    [
       "denounce",
       2,
       "anger"
@@ -128,7 +128,12 @@
       "trust"
     ],
     [
-      "missile",
+      "truce",
+      2,
+      "joy"
+    ],
+    [
+      "military",
       2,
       "fear"
     ],
@@ -253,14 +258,19 @@
       "anger"
     ],
     [
-      "america",
-      2,
-      "sadness"
-    ],
-    [
       "brazen",
       1,
       "anger"
+    ],
+    [
+      "launch",
+      1,
+      "anticipation"
+    ],
+    [
+      "explosions",
+      1,
+      "fear"
     ],
     [
       "pathetic",
@@ -276,6 +286,21 @@
       "voted",
       1,
       "anger"
+    ],
+    [
+      "violations",
+      1,
+      "anger"
+    ],
+    [
+      "hails",
+      1,
+      "trust"
+    ],
+    [
+      "notable",
+      1,
+      "joy"
     ],
     [
       "giants",
@@ -296,16 +321,6 @@
       "heritage",
       1,
       "trust"
-    ],
-    [
-      "launch",
-      1,
-      "anticipation"
-    ],
-    [
-      "explosions",
-      1,
-      "fear"
     ],
     [
       "withdraws",
@@ -361,31 +376,16 @@
       "freedom",
       1,
       "joy"
-    ],
-    [
-      "clash",
-      1,
-      "anger"
-    ],
-    [
-      "soldiers",
-      1,
-      "anger"
-    ],
-    [
-      "humanitarian",
-      1,
-      "surprise"
     ]
   ],
   "emotion_totals": {
-    "joy": 20,
+    "joy": 22,
     "trust": 64,
-    "fear": 52,
-    "surprise": 12,
-    "sadness": 23,
+    "fear": 51,
+    "surprise": 11,
+    "sadness": 22,
     "disgust": 8,
-    "anger": 140,
+    "anger": 141,
     "anticipation": 24
   }
 }
