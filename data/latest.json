@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T10:43:21.935Z",
+  "generated_at": "2027-01-02T10:58:24.834Z",
   "article_count": 50,
   "top_words": [
     [
@@ -13,13 +13,13 @@
       "anger"
     ],
     [
-      "strike",
+      "iran",
       11,
       "anger"
     ],
     [
-      "iran",
-      10,
+      "strike",
+      11,
       "anger"
     ],
     [
@@ -61,11 +61,6 @@
       "launch",
       3,
       "anticipation"
-    ],
-    [
-      "mother",
-      3,
-      "sadness"
     ],
     [
       "victim",
@@ -208,6 +203,11 @@
       "anger"
     ],
     [
+      "mother",
+      2,
+      "sadness"
+    ],
+    [
       "ruling",
       2,
       "fear"
@@ -248,19 +248,9 @@
       "trust"
     ],
     [
-      "bombs",
+      "confirmation",
       1,
-      "anger"
-    ],
-    [
-      "strait",
-      1,
-      "fear"
-    ],
-    [
-      "hormuz",
-      1,
-      "fear"
+      "trust"
     ],
     [
       "pride",
@@ -376,14 +366,24 @@
       "stab",
       1,
       "anger"
+    ],
+    [
+      "objective",
+      1,
+      "trust"
+    ],
+    [
+      "complaints",
+      1,
+      "anger"
     ]
   ],
   "emotion_totals": {
     "joy": 25,
-    "trust": 63,
-    "fear": 53,
+    "trust": 64,
+    "fear": 51,
     "surprise": 13,
-    "sadness": 24,
+    "sadness": 23,
     "disgust": 7,
     "anger": 145,
     "anticipation": 23
