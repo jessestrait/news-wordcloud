@@ -1,10 +1,10 @@
 {
-  "generated_at": "2027-01-02T01:22:46.360Z",
+  "generated_at": "2027-01-02T01:37:48.464Z",
   "article_count": 50,
   "top_words": [
     [
       "trump",
-      15,
+      16,
       "anger"
     ],
     [
@@ -14,17 +14,17 @@
     ],
     [
       "strike",
-      12,
+      13,
+      "anger"
+    ],
+    [
+      "iran",
+      10,
       "anger"
     ],
     [
       "war",
       9,
-      "anger"
-    ],
-    [
-      "iran",
-      8,
       "anger"
     ],
     [
@@ -43,14 +43,14 @@
       "anticipation"
     ],
     [
+      "conflict",
+      5,
+      "anger"
+    ],
+    [
       "family",
       5,
       "joy"
-    ],
-    [
-      "conflict",
-      4,
-      "anger"
     ],
     [
       "killed",
@@ -73,11 +73,6 @@
       "fear"
     ],
     [
-      "power",
-      3,
-      "anticipation"
-    ],
-    [
       "threat",
       3,
       "anger"
@@ -91,11 +86,6 @@
       "american",
       3,
       "sadness"
-    ],
-    [
-      "world",
-      3,
-      "trust"
     ],
     [
       "politics",
@@ -113,19 +103,14 @@
       "sadness"
     ],
     [
+      "launch",
+      2,
+      "anticipation"
+    ],
+    [
       "missile",
       2,
       "fear"
-    ],
-    [
-      "denounce",
-      2,
-      "anger"
-    ],
-    [
-      "ally",
-      2,
-      "trust"
     ],
     [
       "truce",
@@ -173,11 +158,6 @@
       "trust"
     ],
     [
-      "emergency",
-      2,
-      "fear"
-    ],
-    [
       "leave",
       2,
       "sadness"
@@ -213,6 +193,11 @@
       "fear"
     ],
     [
+      "power",
+      2,
+      "anticipation"
+    ],
+    [
       "shortly",
       2,
       "anticipation"
@@ -243,6 +228,11 @@
       "trust"
     ],
     [
+      "world",
+      2,
+      "trust"
+    ],
+    [
       "failure",
       2,
       "fear"
@@ -263,7 +253,12 @@
       "anger"
     ],
     [
-      "launch",
+      "operations",
+      1,
+      "fear"
+    ],
+    [
+      "lull",
       1,
       "anticipation"
     ],
@@ -273,9 +268,19 @@
       "fear"
     ],
     [
+      "denounce",
+      1,
+      "anger"
+    ],
+    [
       "pathetic",
       1,
       "disgust"
+    ],
+    [
+      "ally",
+      1,
+      "trust"
     ],
     [
       "criticism",
@@ -371,21 +376,16 @@
       "appalling",
       1,
       "fear"
-    ],
-    [
-      "freedom",
-      1,
-      "joy"
     ]
   ],
   "emotion_totals": {
     "joy": 22,
-    "trust": 64,
-    "fear": 51,
+    "trust": 60,
+    "fear": 50,
     "surprise": 11,
     "sadness": 22,
     "disgust": 8,
-    "anger": 141,
-    "anticipation": 24
+    "anger": 144,
+    "anticipation": 25
   }
 }
