@@ -1,10 +1,10 @@
 {
-  "generated_at": "2027-01-02T15:46:16.888Z",
+  "generated_at": "2027-01-02T16:01:19.123Z",
   "article_count": 50,
   "top_words": [
     [
       "iran",
-      18,
+      20,
       "anger"
     ],
     [
@@ -14,7 +14,7 @@
     ],
     [
       "attack",
-      14,
+      13,
       "anger"
     ],
     [
@@ -23,18 +23,18 @@
       "anger"
     ],
     [
-      "president",
-      9,
-      "trust"
-    ],
-    [
       "war",
       8,
       "anger"
     ],
     [
+      "president",
+      8,
+      "trust"
+    ],
+    [
       "military",
-      7,
+      8,
       "fear"
     ],
     [
@@ -48,12 +48,12 @@
       "trust"
     ],
     [
-      "world",
-      3,
+      "leader",
+      4,
       "trust"
     ],
     [
-      "leader",
+      "world",
       3,
       "trust"
     ],
@@ -98,11 +98,6 @@
       "fear"
     ],
     [
-      "threat",
-      3,
-      "anger"
-    ],
-    [
       "dissident",
       3,
       "anger"
@@ -113,19 +108,14 @@
       "anticipation"
     ],
     [
-      "american",
-      3,
-      "sadness"
-    ],
-    [
-      "leaving",
-      2,
-      "sadness"
-    ],
-    [
       "middle",
       2,
       "sadness"
+    ],
+    [
+      "change",
+      2,
+      "fear"
     ],
     [
       "diplomacy",
@@ -218,6 +208,11 @@
       "fear"
     ],
     [
+      "threat",
+      2,
+      "anger"
+    ],
+    [
       "detention",
       2,
       "sadness"
@@ -226,6 +221,11 @@
       "crackdown",
       2,
       "anger"
+    ],
+    [
+      "american",
+      2,
+      "sadness"
     ],
     [
       "continue",
@@ -248,9 +248,19 @@
       "anger"
     ],
     [
+      "leaving",
+      1,
+      "sadness"
+    ],
+    [
       "retaliation",
       1,
       "anger"
+    ],
+    [
+      "launched",
+      1,
+      "anticipation"
     ],
     [
       "overwhelmed",
@@ -366,26 +376,16 @@
       "coerced",
       1,
       "anger"
-    ],
-    [
-      "threatened",
-      1,
-      "anger"
-    ],
-    [
-      "filled",
-      1,
-      "trust"
     ]
   ],
   "emotion_totals": {
-    "joy": 22,
+    "joy": 21,
     "trust": 70,
     "fear": 54,
     "surprise": 12,
-    "sadness": 24,
+    "sadness": 22,
     "disgust": 8,
-    "anger": 152,
-    "anticipation": 18
+    "anger": 151,
+    "anticipation": 19
   }
 }
