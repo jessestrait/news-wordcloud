@@ -1,15 +1,15 @@
 {
-  "generated_at": "2027-01-02T14:00:17.650Z",
+  "generated_at": "2027-01-02T14:15:19.892Z",
   "article_count": 50,
   "top_words": [
     [
       "trump",
-      18,
+      19,
       "anger"
     ],
     [
       "attack",
-      16,
+      15,
       "anger"
     ],
     [
@@ -19,7 +19,7 @@
     ],
     [
       "strike",
-      11,
+      12,
       "anger"
     ],
     [
@@ -118,9 +118,9 @@
       "fear"
     ],
     [
-      "leader",
+      "middle",
       2,
-      "trust"
+      "sadness"
     ],
     [
       "attempt",
@@ -238,12 +238,7 @@
       "anger"
     ],
     [
-      "fate",
-      1,
-      "anticipation"
-    ],
-    [
-      "retaliates",
+      "retaliation",
       1,
       "anger"
     ],
@@ -284,6 +279,11 @@
     ],
     [
       "diplomacy",
+      1,
+      "trust"
+    ],
+    [
+      "leader",
       1,
       "trust"
     ],
@@ -380,12 +380,12 @@
   ],
   "emotion_totals": {
     "joy": 25,
-    "trust": 63,
+    "trust": 62,
     "fear": 54,
     "surprise": 13,
-    "sadness": 22,
+    "sadness": 23,
     "disgust": 8,
-    "anger": 153,
-    "anticipation": 23
+    "anger": 154,
+    "anticipation": 22
   }
 }
