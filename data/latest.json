@@ -1,15 +1,15 @@
 {
-  "generated_at": "2027-01-02T00:07:05.847Z",
+  "generated_at": "2027-01-02T00:22:08.042Z",
   "article_count": 50,
   "top_words": [
     [
       "trump",
-      14,
+      15,
       "anger"
     ],
     [
       "attack",
-      14,
+      15,
       "anger"
     ],
     [
@@ -18,24 +18,24 @@
       "anger"
     ],
     [
+      "war",
+      9,
+      "anger"
+    ],
+    [
+      "iran",
+      8,
+      "anger"
+    ],
+    [
       "president",
       8,
       "trust"
     ],
     [
-      "war",
-      8,
-      "anger"
-    ],
-    [
       "people",
       8,
       "trust"
-    ],
-    [
-      "iran",
-      7,
-      "anger"
     ],
     [
       "letter",
@@ -54,13 +54,8 @@
     ],
     [
       "military",
-      4,
+      3,
       "fear"
-    ],
-    [
-      "world",
-      4,
-      "trust"
     ],
     [
       "killed",
@@ -98,6 +93,16 @@
       "anger"
     ],
     [
+      "american",
+      3,
+      "sadness"
+    ],
+    [
+      "world",
+      3,
+      "trust"
+    ],
+    [
       "politics",
       3,
       "anger"
@@ -108,14 +113,19 @@
       "fear"
     ],
     [
-      "experts",
-      3,
-      "trust"
-    ],
-    [
       "middle",
       2,
       "sadness"
+    ],
+    [
+      "denounce",
+      2,
+      "anger"
+    ],
+    [
+      "ally",
+      2,
+      "trust"
     ],
     [
       "missile",
@@ -173,11 +183,6 @@
       "trust"
     ],
     [
-      "hopes",
-      2,
-      "surprise"
-    ],
-    [
       "rescue",
       2,
       "surprise"
@@ -233,14 +238,14 @@
       "trust"
     ],
     [
-      "american",
-      2,
-      "sadness"
-    ],
-    [
       "failure",
       2,
       "fear"
+    ],
+    [
+      "experts",
+      2,
+      "trust"
     ],
     [
       "prisoner",
@@ -253,14 +258,44 @@
       "sadness"
     ],
     [
-      "game",
-      2,
-      "anticipation"
-    ],
-    [
       "brazen",
       1,
       "anger"
+    ],
+    [
+      "pathetic",
+      1,
+      "disgust"
+    ],
+    [
+      "criticism",
+      1,
+      "anger"
+    ],
+    [
+      "voted",
+      1,
+      "anger"
+    ],
+    [
+      "giants",
+      1,
+      "fear"
+    ],
+    [
+      "optimism",
+      1,
+      "surprise"
+    ],
+    [
+      "admired",
+      1,
+      "trust"
+    ],
+    [
+      "heritage",
+      1,
+      "trust"
     ],
     [
       "launch",
@@ -341,51 +376,16 @@
       "humanitarian",
       1,
       "surprise"
-    ],
-    [
-      "rebel",
-      1,
-      "anger"
-    ],
-    [
-      "agreement",
-      1,
-      "trust"
-    ],
-    [
-      "covers",
-      1,
-      "trust"
-    ],
-    [
-      "love",
-      1,
-      "joy"
-    ],
-    [
-      "money",
-      1,
-      "anger"
-    ],
-    [
-      "exiled",
-      1,
-      "anger"
-    ],
-    [
-      "explores",
-      1,
-      "anticipation"
     ]
   ],
   "emotion_totals": {
-    "joy": 21,
+    "joy": 20,
     "trust": 64,
     "fear": 52,
     "surprise": 12,
-    "sadness": 22,
-    "disgust": 7,
-    "anger": 135,
-    "anticipation": 27
+    "sadness": 23,
+    "disgust": 8,
+    "anger": 140,
+    "anticipation": 24
   }
 }
