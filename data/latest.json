@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T02:08:06.118Z",
+  "generated_at": "2027-01-02T02:23:08.230Z",
   "article_count": 50,
   "top_words": [
     [
@@ -253,6 +253,11 @@
       "anger"
     ],
     [
+      "explosions",
+      1,
+      "fear"
+    ],
+    [
       "operations",
       1,
       "fear"
@@ -261,11 +266,6 @@
       "lull",
       1,
       "anticipation"
-    ],
-    [
-      "explosions",
-      1,
-      "fear"
     ],
     [
       "denounce",
