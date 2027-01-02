@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T15:00:52.210Z",
+  "generated_at": "2027-01-02T15:15:54.565Z",
   "article_count": 50,
   "top_words": [
     [
@@ -9,7 +9,7 @@
     ],
     [
       "attack",
-      16,
+      15,
       "anger"
     ],
     [
@@ -19,7 +19,7 @@
     ],
     [
       "strike",
-      13,
+      14,
       "anger"
     ],
     [
@@ -121,11 +121,6 @@
       "middle",
       2,
       "sadness"
-    ],
-    [
-      "hit",
-      2,
-      "anger"
     ],
     [
       "show",
@@ -376,6 +371,11 @@
       "success",
       1,
       "joy"
+    ],
+    [
+      "attempt",
+      1,
+      "anticipation"
     ]
   ],
   "emotion_totals": {
@@ -385,7 +385,7 @@
     "surprise": 12,
     "sadness": 22,
     "disgust": 8,
-    "anger": 156,
+    "anger": 155,
     "anticipation": 20
   }
 }
