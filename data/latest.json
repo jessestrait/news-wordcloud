@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T12:14:08.843Z",
+  "generated_at": "2027-01-02T12:29:11.543Z",
   "article_count": 50,
   "top_words": [
     [
@@ -243,16 +243,6 @@
       "trust"
     ],
     [
-      "leader",
-      1,
-      "trust"
-    ],
-    [
-      "risk",
-      1,
-      "fear"
-    ],
-    [
       "offensive",
       1,
       "anger"
@@ -276,6 +266,16 @@
       "diplomacy",
       1,
       "trust"
+    ],
+    [
+      "leader",
+      1,
+      "trust"
+    ],
+    [
+      "risk",
+      1,
+      "fear"
     ],
     [
       "pride",
