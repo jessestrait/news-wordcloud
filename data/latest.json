@@ -1,20 +1,20 @@
 {
-  "generated_at": "2027-01-02T11:59:06.533Z",
+  "generated_at": "2027-01-02T12:14:08.843Z",
   "article_count": 50,
   "top_words": [
     [
       "trump",
-      16,
+      17,
       "anger"
     ],
     [
       "attack",
-      14,
+      15,
       "anger"
     ],
     [
       "iran",
-      12,
+      13,
       "anger"
     ],
     [
@@ -28,12 +28,12 @@
       "anger"
     ],
     [
-      "president",
-      8,
+      "people",
+      7,
       "trust"
     ],
     [
-      "people",
+      "president",
       7,
       "trust"
     ],
@@ -48,17 +48,12 @@
       "fear"
     ],
     [
-      "family",
+      "military",
       4,
-      "joy"
-    ],
-    [
-      "missile",
-      3,
       "fear"
     ],
     [
-      "military",
+      "missile",
       3,
       "fear"
     ],
@@ -76,6 +71,11 @@
       "fear",
       3,
       "anger"
+    ],
+    [
+      "family",
+      3,
+      "joy"
     ],
     [
       "deadly",
@@ -193,11 +193,6 @@
       "surprise"
     ],
     [
-      "powerful",
-      2,
-      "anger"
-    ],
-    [
       "storm",
       2,
       "anger"
@@ -246,6 +241,16 @@
       "confirmation",
       1,
       "trust"
+    ],
+    [
+      "leader",
+      1,
+      "trust"
+    ],
+    [
+      "risk",
+      1,
+      "fear"
     ],
     [
       "offensive",
@@ -371,21 +376,16 @@
       "success",
       1,
       "joy"
-    ],
-    [
-      "attempt",
-      1,
-      "anticipation"
     ]
   ],
   "emotion_totals": {
-    "joy": 26,
-    "trust": 65,
-    "fear": 53,
+    "joy": 25,
+    "trust": 64,
+    "fear": 55,
     "surprise": 12,
     "sadness": 22,
     "disgust": 8,
-    "anger": 149,
+    "anger": 151,
     "anticipation": 21
   }
 }
