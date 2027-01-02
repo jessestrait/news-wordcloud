@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T11:44:04.106Z",
+  "generated_at": "2027-01-02T11:59:06.533Z",
   "article_count": 50,
   "top_words": [
     [
@@ -9,17 +9,17 @@
     ],
     [
       "attack",
-      15,
+      14,
       "anger"
     ],
     [
       "iran",
-      11,
+      12,
       "anger"
     ],
     [
       "strike",
-      11,
+      12,
       "anger"
     ],
     [
@@ -34,7 +34,7 @@
     ],
     [
       "people",
-      6,
+      7,
       "trust"
     ],
     [
@@ -53,14 +53,14 @@
       "joy"
     ],
     [
-      "letter",
-      4,
-      "anticipation"
+      "missile",
+      3,
+      "fear"
     ],
     [
-      "launch",
+      "military",
       3,
-      "anticipation"
+      "fear"
     ],
     [
       "victim",
@@ -103,6 +103,11 @@
       "anger"
     ],
     [
+      "letter",
+      3,
+      "anticipation"
+    ],
+    [
       "american",
       3,
       "sadness"
@@ -138,9 +143,9 @@
       "surprise"
     ],
     [
-      "missile",
+      "launch",
       2,
-      "fear"
+      "anticipation"
     ],
     [
       "america",
@@ -151,11 +156,6 @@
       "truce",
       2,
       "joy"
-    ],
-    [
-      "military",
-      2,
-      "fear"
     ],
     [
       "base",
@@ -228,27 +228,47 @@
       "anger"
     ],
     [
-      "guardian",
-      2,
-      "trust"
-    ],
-    [
       "prisoner",
       2,
       "anger"
     ],
     [
-      "chance",
+      "wounded",
       1,
-      "surprise"
+      "anger"
     ],
     [
-      "leader",
+      "ministry",
+      1,
+      "joy"
+    ],
+    [
+      "confirmation",
       1,
       "trust"
     ],
     [
-      "confirmation",
+      "offensive",
+      1,
+      "anger"
+    ],
+    [
+      "confirmed",
+      1,
+      "trust"
+    ],
+    [
+      "stalemate",
+      1,
+      "anger"
+    ],
+    [
+      "stalled",
+      1,
+      "disgust"
+    ],
+    [
+      "diplomacy",
       1,
       "trust"
     ],
@@ -356,36 +376,16 @@
       "attempt",
       1,
       "anticipation"
-    ],
-    [
-      "second",
-      1,
-      "trust"
-    ],
-    [
-      "stab",
-      1,
-      "anger"
-    ],
-    [
-      "objective",
-      1,
-      "trust"
-    ],
-    [
-      "complaints",
-      1,
-      "anger"
     ]
   ],
   "emotion_totals": {
-    "joy": 25,
-    "trust": 64,
-    "fear": 51,
-    "surprise": 13,
-    "sadness": 23,
-    "disgust": 7,
-    "anger": 145,
-    "anticipation": 23
+    "joy": 26,
+    "trust": 65,
+    "fear": 53,
+    "surprise": 12,
+    "sadness": 22,
+    "disgust": 8,
+    "anger": 149,
+    "anticipation": 21
   }
 }
