@@ -1,25 +1,25 @@
 {
-  "generated_at": "2027-01-02T05:55:27.190Z",
+  "generated_at": "2027-01-02T06:10:29.433Z",
   "article_count": 50,
   "top_words": [
+    [
+      "trump",
+      15,
+      "anger"
+    ],
     [
       "attack",
       15,
       "anger"
     ],
     [
-      "trump",
-      14,
-      "anger"
-    ],
-    [
       "strike",
-      12,
+      11,
       "anger"
     ],
     [
       "iran",
-      9,
+      10,
       "anger"
     ],
     [
@@ -29,12 +29,12 @@
     ],
     [
       "president",
-      7,
+      8,
       "trust"
     ],
     [
       "people",
-      7,
+      6,
       "trust"
     ],
     [
@@ -121,6 +121,11 @@
       "bomb",
       2,
       "anger"
+    ],
+    [
+      "operation",
+      2,
+      "fear"
     ],
     [
       "loss",
@@ -273,6 +278,36 @@
       "fear"
     ],
     [
+      "attempt",
+      1,
+      "anticipation"
+    ],
+    [
+      "second",
+      1,
+      "trust"
+    ],
+    [
+      "stab",
+      1,
+      "anger"
+    ],
+    [
+      "objective",
+      1,
+      "trust"
+    ],
+    [
+      "complaints",
+      1,
+      "anger"
+    ],
+    [
+      "fury",
+      1,
+      "anger"
+    ],
+    [
       "change",
       1,
       "fear"
@@ -299,11 +334,6 @@
     ],
     [
       "explosions",
-      1,
-      "fear"
-    ],
-    [
-      "operations",
       1,
       "fear"
     ],
@@ -346,46 +376,16 @@
       "notable",
       1,
       "joy"
-    ],
-    [
-      "giants",
-      1,
-      "fear"
-    ],
-    [
-      "optimism",
-      1,
-      "surprise"
-    ],
-    [
-      "admired",
-      1,
-      "trust"
-    ],
-    [
-      "heritage",
-      1,
-      "trust"
-    ],
-    [
-      "withdraws",
-      1,
-      "sadness"
-    ],
-    [
-      "diplomatic",
-      1,
-      "trust"
     ]
   ],
   "emotion_totals": {
     "joy": 22,
-    "trust": 57,
-    "fear": 54,
+    "trust": 58,
+    "fear": 55,
     "surprise": 11,
     "sadness": 23,
     "disgust": 8,
-    "anger": 146,
+    "anger": 150,
     "anticipation": 24
   }
 }
