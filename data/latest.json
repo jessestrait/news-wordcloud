@@ -1,26 +1,31 @@
 {
-  "generated_at": "2027-01-02T14:45:48.343Z",
+  "generated_at": "2027-01-02T15:00:52.210Z",
   "article_count": 50,
   "top_words": [
     [
       "trump",
-      19,
+      17,
       "anger"
     ],
     [
       "attack",
-      15,
+      16,
       "anger"
     ],
     [
       "iran",
-      13,
+      14,
       "anger"
     ],
     [
       "strike",
-      12,
+      13,
       "anger"
+    ],
+    [
+      "president",
+      9,
+      "trust"
     ],
     [
       "war",
@@ -28,24 +33,19 @@
       "anger"
     ],
     [
-      "president",
-      7,
-      "trust"
-    ],
-    [
       "people",
       6,
       "trust"
     ],
     [
+      "military",
+      5,
+      "fear"
+    ],
+    [
       "conflict",
       5,
       "anger"
-    ],
-    [
-      "military",
-      4,
-      "fear"
     ],
     [
       "missile",
@@ -59,6 +59,11 @@
     ],
     [
       "ally",
+      3,
+      "trust"
+    ],
+    [
+      "base",
       3,
       "trust"
     ],
@@ -113,19 +118,14 @@
       "sadness"
     ],
     [
-      "government",
-      3,
-      "fear"
-    ],
-    [
       "middle",
       2,
       "sadness"
     ],
     [
-      "attempt",
+      "hit",
       2,
-      "anticipation"
+      "anger"
     ],
     [
       "show",
@@ -158,19 +158,9 @@
       "anticipation"
     ],
     [
-      "america",
-      2,
-      "sadness"
-    ],
-    [
       "truce",
       2,
       "joy"
-    ],
-    [
-      "base",
-      2,
-      "trust"
     ],
     [
       "jailed",
@@ -238,24 +228,19 @@
       "anger"
     ],
     [
+      "rails",
+      1,
+      "anger"
+    ],
+    [
       "retaliation",
       1,
       "anger"
     ],
     [
-      "chance",
-      1,
-      "surprise"
-    ],
-    [
-      "assassination",
+      "retaliates",
       1,
       "anger"
-    ],
-    [
-      "successful",
-      1,
-      "joy"
     ],
     [
       "offensive",
@@ -376,16 +361,31 @@
       "filled",
       1,
       "trust"
+    ],
+    [
+      "journeys",
+      1,
+      "fear"
+    ],
+    [
+      "secret",
+      1,
+      "trust"
+    ],
+    [
+      "success",
+      1,
+      "joy"
     ]
   ],
   "emotion_totals": {
-    "joy": 25,
-    "trust": 62,
-    "fear": 54,
-    "surprise": 13,
-    "sadness": 23,
+    "joy": 24,
+    "trust": 65,
+    "fear": 53,
+    "surprise": 12,
+    "sadness": 22,
     "disgust": 8,
-    "anger": 154,
-    "anticipation": 22
+    "anger": 156,
+    "anticipation": 20
   }
 }
