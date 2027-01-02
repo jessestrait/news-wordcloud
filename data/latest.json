@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T02:23:08.230Z",
+  "generated_at": "2027-01-02T02:38:10.323Z",
   "article_count": 50,
   "top_words": [
     [
@@ -248,6 +248,11 @@
       "anger"
     ],
     [
+      "leader",
+      1,
+      "trust"
+    ],
+    [
       "brazen",
       1,
       "anger"
@@ -371,16 +376,11 @@
       "imprisonment",
       1,
       "anger"
-    ],
-    [
-      "appalling",
-      1,
-      "fear"
     ]
   ],
   "emotion_totals": {
     "joy": 22,
-    "trust": 60,
+    "trust": 61,
     "fear": 50,
     "surprise": 11,
     "sadness": 22,
